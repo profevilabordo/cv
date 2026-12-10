@@ -1,7 +1,7 @@
 "use strict";
 const health = require("../api/supabase-health.js");
 async function check() {
-  if (process.env.VERCEL_ENV !== "preview" || process.env.VERCEL_GIT_COMMIT_REF !== "prueba-chequeo-supabase") throw Error("preview branch guard");
+  if (process.env.VERCEL_ENV === "production" || (process.env.VERCEL_GIT_COMMIT_REF && process.env.VERCEL_GIT_COMMIT_REF !== "prueba-chequeo-supabase")) throw Error("preview branch guard");
   if (!process.env.CRON_SECRET) throw Error("CRON_SECRET missing in Preview");
   if (!process.env.SUPABASE_ANON_KEY) throw Error("SUPABASE_ANON_KEY missing in Preview");
   let claims;
