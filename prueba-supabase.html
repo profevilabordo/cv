@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Prueba de Supabase · Cuaderno Vivo</title></head>
+<body><main><h1>Prueba de Supabase</h1><p>El secreto se usa para una solicitud al mismo sitio. No se guarda.</p>
+<form method="post"><label for="secret">CRON_SECRET de Preview</label> <input id="secret" type="password" autocomplete="off" required> <button>Probar</button></form>
+<p id="result" role="status"></p></main><script>
+'use strict';
+const form=document.querySelector('form'), input=document.querySelector('#secret'), out=document.querySelector('#result'), button=document.querySelector('button');
+form.addEventListener('submit',async(event)=>{
+  event.preventDefault();
+  if(!/^cv-(?:git-prueba-chequeo-supabase[^.]*|[a-z0-9]+-verovilas-projects)\.vercel\.app$/i.test(location.hostname)){out.textContent='Abrí la vista previa de Vercel.';return;}
+  const secret=input.value.trim();input.value='';
+  if(!secret)return;
+  button.disabled=true;out.textContent='Probando…';
+  try{
+    const r=await fetch('/api/supabase-health',{headers:{Authorization:'Bearer '+secret},cache:'no-store',redirect:'error'});
+    const body=await r.json().catch(()=>null);
+    out.textContent=r.status+' · '+(body?.ok===true?'ok: true':'ok: false');
+  }catch{out.textContent='No se pudo completar la solicitud.';}
+  finally{button.disabled=false;}
+});
+</script></body></html>
