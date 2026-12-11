@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cuaderno Vivo 2027 · versión de prueba</title>
+<style>
+:root{--prim:#6366F1;--txt:#111827;--gris:#6B7280;--linea:#E5E7EB;--fondo:#F9FAFB;--ok:#10B981;--mal:#EF4444;--amb:#F59E0B}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--txt);background:var(--fondo);line-height:1.45}
+header{background:var(--prim);color:#fff;padding:16px 20px}
+header h1{margin:0;font-size:22px}
+header p{margin:4px 0 0;opacity:.9;font-size:14px}
+.aviso{background:#FEF3C7;color:#92400E;padding:8px 20px;font-size:13px}
+.wrap{max-width:900px;margin:0 auto;padding:16px}
+nav.ruta{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}
+nav.ruta button{border:1px solid var(--linea);background:#fff;border-radius:999px;padding:7px 12px;font-size:13px;cursor:pointer}
+nav.ruta button.activo{background:var(--txt);color:#fff;border-color:var(--txt)}
+nav.ruta button.hecho::after{content:" ✓";color:var(--ok);font-weight:700}
+nav.ruta button:disabled{opacity:.45;cursor:not-allowed}
+nav.ruta button:disabled::before{content:"🔒 "}
+.card{background:#fff;border:1px solid var(--linea);border-radius:14px;padding:16px;margin:12px 0}
+.act h3{margin:0 0 4px;font-size:16px;display:flex;align-items:center;gap:8px}
+.ico{display:inline-flex;width:28px;height:28px;border-radius:8px;color:#fff;align-items:center;justify-content:center;font-size:15px;flex:none}
+.pag{color:var(--gris);font-size:12px;font-weight:400}
+.consigna{margin:0 0 10px;font-size:14px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+td,th{border:1px solid var(--linea);padding:6px 8px;text-align:left;vertical-align:middle}
+th{background:#F3F4F6}
+select,input[type=text],textarea{font:inherit;border:1px solid #D1D5DB;border-radius:8px;padding:6px 8px}
+textarea{width:100%;min-height:110px}
+input[type=text].ancho{width:100%}
+.opc{display:block;padding:6px 8px;border:1px solid var(--linea);border-radius:8px;margin:4px 0;cursor:pointer;font-size:14px}
+.opc input{margin-right:6px}
+.btn{background:var(--prim);color:#fff;border:0;border-radius:10px;padding:9px 16px;font-size:14px;cursor:pointer}
+.btn.sec{background:#fff;color:var(--txt);border:1px solid #D1D5DB}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.bien{background:#D1FAE5!important}
+.mal{background:#FEE2E2!important}
+.fb{font-size:13px;margin-top:8px}
+.banda{border-radius:14px;color:#fff;padding:14px 16px;margin-top:8px}
+.banda h2{margin:0;font-size:19px}
+.banda p{margin:2px 0 0;font-size:13px;opacity:.95}
+.chip{display:inline-block;background:#EEF2FF;color:#3730A3;border-radius:999px;padding:2px 10px;font-size:12px;margin:2px}
+.nota{font-size:28px;font-weight:800}
+.rub td{font-size:13px}
+.oculto{display:none}
+.intrusa button{margin:3px;border:1px solid #D1D5DB;background:#fff;border-radius:8px;padding:6px 10px;cursor:pointer}
+.intrusa button.sel{outline:3px solid var(--prim)}
+@media print{nav.ruta,.btn{display:none}}
+</style>
+</head>
+<body>
+<header><h1 id="titulo">Cuaderno Vivo</h1><p id="sub"></p></header>
+<div class="aviso">Versión de prueba 2027. Las respuestas se guardan solo en este navegador.</div>
+<div class="wrap">
+  <div id="inicio" class="card oculto">
+    <h3>¿Quién sos?</h3>
+    <p class="consigna">Escribí tu nombre y apellido para empezar. Así queda guardado tu avance en este navegador.</p>
+    <input type="text" id="nombre" class="ancho" placeholder="Nombre y apellido">
+    <p><button class="btn" onclick="empezar()">Empezar</button></p>
+  </div>
+  <nav class="ruta" id="ruta"></nav>
+  <main id="main"></main>
+</div>
+<script>
+// ================= utilidades =================
+function esc(t){return String(t==null?"":t).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;")}
+function norm(t){return String(t||"").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/[^a-z0-9 ]/g,"").trim()}
+function rng(seed){var h=2166136261;for(var i=0;i<seed.length;i++){h^=seed.charCodeAt(i);h=Math.imul(h,16777619)}return function(){h+=0x6D2B79F5;var t=h;t=Math.imul(t^t>>>15,t|1);t^=t+Math.imul(t^t>>>7,t|61);return((t^t>>>14)>>>0)/4294967296}}
+function mezclar(arr,seed){var a=arr.slice(),r=rng(seed);for(var k=0;k<10;k++){for(var i=a.length-1;i>0;i--){var j=Math.floor(r()*(i+1));var x=a[i];a[i]=a[j];a[j]=x}if(JSON.stringify(a)!==JSON.stringify(arr)||a.length<2)break}return a}
+var L="ABCD";
+var ICON={n1_ordenar_cronologicamente:["⇅","#6366F1","Ordenar en el tiempo"],n2_clasificador:["▤","#0EA5E9","Clasificar"],n3_completar_mapa:["✎","#8B5CF6","Completar"],n4_verdadero_falso:["✔","#10B981","Verdadero o falso"],n5_relacionar_columnas:["⇄","#F59E0B","Relacionar columnas"],n6_palabra_intrusa:["⊘","#EF4444","Palabra intrusa"],n8_causa_efecto:["→","#14B8A6","Causa y efecto"],n9_ordenar_proceso:["↻","#EC4899","Ordenar el proceso"],autochequeo:["✓","#22C55E","Autochequeo"],defini:["✍","#7C3AED","Definí con tus palabras"],comparador:["⚖","#2563EB","Comparar"],reflexion:["✦","#DB2777","Reflexión"],prueba:["★","#F59E0B","Prueba final"]};
+function titulo(key,pag,extra){var i=ICON[key];return '<h3><span class="ico" style="background:'+i[1]+'">'+i[0]+'</span>'+i[2]+(pag?' <span class="pag">(apunte, pág. '+esc(pag)+')</span>':'')+(extra||'')+'</h3>'}
+
+// ================= estado =================
+var params=new URLSearchParams(location.search);
+var UNIDAD=params.get("u")||"eeso206_3a_economia_u1_2027";
+var D=null, S=null, KEY=null, vista=null;
+function guardar(){localStorage.setItem(KEY,JSON.stringify(S))}
+function cargarEstado(nombre){KEY="cv2027|"+UNIDAD+"|"+norm(nombre);S=JSON.parse(localStorage.getItem(KEY)||"null")||{nombre:nombre,resp:{},nucleo:{},reflexion:{},prueba:null}}
+
+fetch("datos/"+UNIDAD+".json").then(function(r){if(!r.ok)throw new Error(r.status);return r.json()}).then(function(j){
+  D=j;document.documentElement.style.setProperty("--prim",D.color_primario||"#6366F1");
+  document.getElementById("titulo").textContent=(D.emoji?D.emoji+" ":"")+D.titulo;
+  document.getElementById("sub").textContent=D.escuela+" · "+D.materia+" · "+D.curso+" · Unidad "+D.unidad;
+  var modo=params.get("modo")||"en_linea";
+  if(modo==="papel"){vistaPapel();return}
+  var ult=localStorage.getItem("cv2027|ultimo|"+UNIDAD);
+  if(ult){document.getElementById("nombre").value=ult}
+  document.getElementById("inicio").classList.remove("oculto");
+}).catch(function(e){document.getElementById("main").innerHTML='<div class="card">No se pudo abrir la unidad '+esc(UNIDAD)+' ('+esc(e.message)+').</div>'});
+
+function empezar(){var n=document.getElementById("nombre").value.trim();if(n.length<3){alert("Escribí tu nombre y apellido.");return}
+  localStorage.setItem("cv2027|ultimo|"+UNIDAD,n);cargarEstado(n);document.getElementById("inicio").classList.add("oculto");ir(S.vista||"umbral")}
+
+// ================= ruta (núcleos que se desbloquean) =================
+function pasos(){var p=[{id:"umbral",t:"Umbral"},{id:"mapa",t:"Mapa"}];
+  D.nucleos.forEach(function(n){p.push({id:"n_"+n.id,t:"Núcleo "+n.id.toUpperCase()});p.push({id:"r_"+n.id,t:"Reflexión "+n.id.toUpperCase()})});
+  p.push({id:"prueba",t:"Prueba final"});p.push({id:"cierre",t:"Glosario"});p.push({id:"resumen",t:"Mi resumen"});return p}
+function bloqueado(id){
+  if(id.indexOf("n_")===0){var n=D.nucleos.find(function(x){return "n_"+x.id===id});return n.se_desbloquea_con && !S.reflexion[n.se_desbloquea_con]}
+  if(id.indexOf("r_")===0){return !S.nucleo[id.slice(2)]}
+  if(id==="prueba"){return !D.nucleos.every(function(n){return S.reflexion[n.id]})}
+  return false}
+function hecho(id){if(id.indexOf("n_")===0)return !!S.nucleo[id.slice(2)];if(id.indexOf("r_")===0)return !!S.reflexion[id.slice(2)];if(id==="prueba")return !!S.prueba;return false}
+function pintarRuta(){document.getElementById("ruta").innerHTML=pasos().map(function(p){return '<button class="'+(vista===p.id?"activo ":"")+(hecho(p.id)?"hecho":"")+'" '+(bloqueado(p.id)?"disabled":"")+' onclick="ir(\''+p.id+'\')">'+p.t+'</button>'}).join("")}
+function ir(id){if(bloqueado(id))return;vista=id;S.vista=id;guardar();pintarRuta();var m=document.getElementById("main");
+  if(id==="umbral")m.innerHTML=vUmbral();else if(id==="mapa")m.innerHTML=vMapa();else if(id==="cierre")m.innerHTML=vCierre();
+  else if(id==="prueba")m.innerHTML=vPrueba();else if(id==="resumen")m.innerHTML=vResumen();else if(id.indexOf("n_")===0)m.innerHTML=vNucleo(id.slice(2));else m.innerHTML=vReflexion(id.slice(2));
+  restaurar();window.scrollTo(0,0)}
+
+// ================= vistas simples =================
+function vUmbral(){var u=D.umbral;return '<div class="banda" style="background:var(--prim)"><h2>Para pensar antes de leer</h2><p>Leé el apunte de la unidad al lado: <a style="color:#fff" href="'+esc(D.pdf_teoria)+'" target="_blank">abrir el PDF de teoría</a></p></div>'+
+  u.preguntas_disparadoras.map(function(q,i){return '<div class="card"><h3>'+esc(q.emoji)+' '+esc(q.texto)+'</h3><textarea data-k="umbral_'+i+'" placeholder="Lo que pensás antes de leer..."></textarea><details><summary class="pag">Pista</summary>'+esc(q.pista)+'</details></div>'}).join("")+
+  '<p><button class="btn" onclick="ir(\'mapa\')">Seguir al mapa</button></p>'}
+function vMapa(){var m=D.mapa;return '<div class="banda" style="background:var(--prim)"><h2>Mapa de la unidad</h2></div>'+
+  m.panoramica_bloques.map(function(b){return '<div class="card"><h3>'+esc(b.emoji)+' '+esc(b.title)+' <span class="pag">'+esc(b.subtitle)+'</span></h3>'+b.items.map(function(x){return '<span class="chip">'+esc(x)+'</span>'}).join("")+'</div>'}).join("")+
+  '<p><button class="btn" onclick="ir(\'n_'+D.nucleos[0].id+'\')">Empezar el núcleo A</button></p>'}
+function vCierre(){var g=(D.cierre&&D.cierre.glosario)||[];return '<div class="banda" style="background:var(--prim)"><h2>Glosario</h2></div><div class="card"><table>'+g.map(function(x){return '<tr><th>'+esc(x.emoji)+' '+esc(x.termino)+'</th><td>'+esc(x.definicion)+'</td></tr>'}).join("")+'</table></div>'}
+
+// ================= núcleo: actividades cerradas =================
+function vNucleo(nid){var n=D.nucleos.find(function(x){return x.id===nid}),info=n.bloque_info,h='';
+  var p=info.paginas||[];h+='<div class="banda" style="background:'+esc(info.color)+'"><h2>Núcleo '+nid.toUpperCase()+' · '+esc(info.titulo.split(":").slice(1).join(":").trim()||info.titulo)+'</h2><p>Apunte: páginas '+(p.length?p[0]+"-"+p[p.length-1]:"")+'</p></div>';
+  Object.keys(n.actividades).forEach(function(k){h+='<div class="card act" id="act_'+k+'">'+actividad(nid,k,n.actividades[k])+'</div>'});
+  h+='<div class="card act">'+titulo("autochequeo")+'<p class="consigna">Tres preguntas rápidas para ver si entendiste.</p>'+n.autochequeo.map(function(q,i){return mc(nid+"_auto_"+i,q,true)}).join("")+'</div>';
+  var res=S.nucleo[nid];
+  h+='<div class="card" id="cierre_nucleo">'+(res?'<p>Núcleo terminado: <span class="nota">'+res.correctas+'/'+res.total+'</span></p><button class="btn" onclick="ir(\'r_'+nid+'\')">Ir a la reflexión '+nid.toUpperCase()+'</button>':'<button class="btn" onclick="corregirNucleo(\''+nid+'\')">Corregir el núcleo</button> <span class="pag">Después se abre la reflexión.</span>')+'</div>';
+  return h}
+
+function sel(k,opts){return '<select data-k="'+k+'"><option value="">–</option>'+opts.map(function(o){return '<option>'+o+'</option>'}).join("")+'</select>'}
+function actividad(nid,key,a){var pre=nid+"_"+key,sem=D.id+"-"+nid+"-"+key,h=titulo(key,a.paginas_referencia);
+  if(key==="n1_ordenar_cronologicamente"||key==="n9_ordenar_proceso"){
+    var items=key==="n1_ordenar_cronologicamente"?a.items:a.pasos_en_orden_correcto,mez=mezclar(items,sem),nums=items.map(function(_,i){return String(i+1)});
+    h+='<p class="consigna">'+esc(a.consigna||"Ordená.")+' Elegí 1, 2, 3… para cada uno.</p><table>'+mez.map(function(it){return '<tr><td style="width:70px">'+sel(pre+"_"+it.id,nums)+'</td><td>'+esc(it.text)+'</td></tr>'}).join("")+'</table>'}
+  else if(key==="n2_clasificador"){
+    h+='<p class="consigna">'+esc(a.consigna)+'</p><table><tr><th>Afirmación</th>'+a.categorias.map(function(c){return '<th>'+esc(c.name)+'</th>'}).join("")+'</tr>'+
+      a.items.map(function(it){return '<tr><td>'+esc(it.text)+'</td>'+a.categorias.map(function(c,ci){return '<td style="text-align:center"><input type="radio" name="'+pre+"_"+it.id+'" data-k="'+pre+"_"+it.id+'" value="'+ci+'"></td>'}).join("")+'</tr>'}).join("")+'</table>'}
+  else if(key==="n3_completar_mapa"){
+    h+='<p class="consigna">Completá con la palabra que falta.</p>'+a.blanks.map(function(b){return '<p>'+esc(b.texto_antes)+' <input type="text" data-k="'+pre+"_"+b.id+'" placeholder="'+esc(b.pista||"")+'"></p>'}).join("")}
+  else if(key==="n4_verdadero_falso"){
+    h+='<p class="consigna">Marcá verdadero o falso.</p>'+a.afirmaciones.map(function(f,i){return '<div class="opc" style="cursor:default">'+esc(f.texto)+'<br><label><input type="radio" name="'+pre+"_"+i+'" data-k="'+pre+"_"+i+'" value="V"> Verdadero</label> <label><input type="radio" name="'+pre+"_"+i+'" data-k="'+pre+"_"+i+'" value="F"> Falso</label></div>'}).join("")}
+  else if(key==="n5_relacionar_columnas"){
+    var der=mezclar(a.pares.map(function(_,i){return i}),sem),letras=der.map(function(_,j){return L[j]});
+    h+='<p class="consigna">Elegí la letra de la descripción que corresponde.</p><table>'+a.pares.map(function(p,i){return '<tr><td>'+(i+1)+'. '+esc(p.izquierda)+'</td><td style="width:70px">'+sel(pre+"_"+i,letras)+'</td><td>'+L[i]+'. '+esc(a.pares[der[i]].derecha)+'</td></tr>'}).join("")+'</table>'}
+  else if(key==="n6_palabra_intrusa"){
+    h+='<p class="consigna">Elegí la palabra que no corresponde al grupo.</p>'+a.grupos.map(function(g,gi){return '<div class="intrusa" style="margin:6px 0"><b>'+esc(g.pregunta)+'</b><br>'+g.palabras.map(function(w,wi){return '<button type="button" data-g="'+pre+"_"+gi+'" data-v="'+wi+'" onclick="elegirIntrusa(this)">'+esc(w.text)+'</button>'}).join("")+'</div>'}).join("")}
+  else if(key==="n8_causa_efecto"){
+    var ef=mezclar(a.efectos,sem),ns=a.causas.map(function(_,i){return String(i+1)});
+    h+='<p class="consigna">Elegí el número de la causa de cada efecto.</p><table><tr><th>Causas</th><th>Nº</th><th>Efectos</th></tr>'+a.causas.map(function(c,i){return '<tr><td>'+(i+1)+'. '+esc(c.text)+'</td><td style="width:70px">'+sel(pre+"_"+ef[i].id,ns)+'</td><td>'+esc(ef[i].text)+'</td></tr>'}).join("")+'</table>'}
+  return h+'<div class="fb" id="fb_'+pre+'"></div>'}
+
+function elegirIntrusa(b){var g=b.getAttribute("data-g");document.querySelectorAll('[data-g="'+g+'"]').forEach(function(x){x.classList.remove("sel")});b.classList.add("sel");S.resp[g]=b.getAttribute("data-v");guardar()}
+function mc(k,q,inmediato){return '<div style="margin:8px 0"><b>'+(q.numero?q.numero+". ":"")+esc(q.pregunta)+'</b>'+q.opciones.map(function(o,i){return '<label class="opc" id="lab_'+k+'_'+i+'"><input type="radio" name="'+k+'" data-k="'+k+'" value="'+i+'"'+(inmediato?' onchange="autoCheck(\''+k+'\','+q.correcta+')"':'')+'> <b>'+L[i]+')</b> '+esc(o)+'</label>'}).join("")+'<div class="fb" id="fb_'+k+'"></div></div>'}
+function autoCheck(k,c){var v=S.resp[k];var fb=document.getElementById("fb_"+k);for(var i=0;i<4;i++){var l=document.getElementById("lab_"+k+"_"+i);if(l)l.classList.remove("bien","mal")}
+  var lab=document.getElementById("lab_"+k+"_"+v);if(lab)lab.classList.add(String(v)===String(c)?"bien":"mal");fb.textContent=String(v)===String(c)?"¡Bien!":"Revisalo en el apunte y probá otra vez."}
+
+// guardado automático de cualquier campo con data-k
+document.addEventListener("input",function(e){var k=e.target.getAttribute&&e.target.getAttribute("data-k");if(k&&S){S.resp[k]=e.target.value;guardar()}});
+document.addEventListener("change",function(e){var k=e.target.getAttribute&&e.target.getAttribute("data-k");if(k&&S){S.resp[k]=e.target.value;guardar()}});
+function restaurar(){document.querySelectorAll("[data-k]").forEach(function(el){var k=el.getAttribute("data-k"),v=S.resp[k];if(v==null)return;if(el.type==="radio"){el.checked=(el.value===String(v))}else el.value=v});
+  document.querySelectorAll("[data-g]").forEach(function(b){if(S.resp[b.getAttribute("data-g")]===b.getAttribute("data-v"))b.classList.add("sel")});
+  if(vista&&vista.indexOf("n_")===0){D.nucleos.find(function(x){return "n_"+x.id===vista}).autochequeo.forEach(function(q,i){var k=vista.slice(2)+"_auto_"+i;if(S.resp[k]!=null)autoCheck(k,q.correcta)})}}
+
+function corregirNucleo(nid){var n=D.nucleos.find(function(x){return x.id===nid}),ok=0,tot=0;
+  function marcar(el,bien){if(!el)return;el.classList.remove("bien","mal");el.classList.add(bien?"bien":"mal")}
+  Object.keys(n.actividades).forEach(function(key){var a=n.actividades[key],pre=nid+"_"+key,sem=D.id+"-"+nid+"-"+key,c=0,t=0;
+    function q(k){return document.querySelector('[data-k="'+k+'"]')}
+    if(key==="n1_ordenar_cronologicamente"){a.orden_correcto.forEach(function(id,pos){var el=q(pre+"_"+id),b=S.resp[pre+"_"+id]===String(pos+1);t++;if(b)c++;marcar(el,b)})}
+    else if(key==="n9_ordenar_proceso"){a.pasos_en_orden_correcto.forEach(function(p,pos){var el=q(pre+"_"+p.id),b=S.resp[pre+"_"+p.id]===String(pos+1);t++;if(b)c++;marcar(el,b)})}
+    else if(key==="n2_clasificador"){a.items.forEach(function(it){var b=S.resp[pre+"_"+it.id]===String(it.categoria_correcta);t++;if(b)c++;var r=document.querySelector('[name="'+pre+"_"+it.id+'"]');if(r)marcar(r.closest("tr").cells[0],b)})}
+    else if(key==="n3_completar_mapa"){a.blanks.forEach(function(bk){var b=norm(S.resp[pre+"_"+bk.id])===norm(bk.respuesta_correcta);t++;if(b)c++;marcar(q(pre+"_"+bk.id),b)})}
+    else if(key==="n4_verdadero_falso"){a.afirmaciones.forEach(function(f,i){var b=S.resp[pre+"_"+i]===(f.correcto?"V":"F");t++;if(b)c++;var r=document.querySelector('[name="'+pre+"_"+i+'"]');if(r)marcar(r.closest(".opc"),b)})}
+    else if(key==="n5_relacionar_columnas"){var der=mezclar(a.pares.map(function(_,i){return i}),sem);a.pares.forEach(function(_,i){var b=S.resp[pre+"_"+i]===L[der.indexOf(i)];t++;if(b)c++;marcar(q(pre+"_"+i),b)})}
+    else if(key==="n6_palabra_intrusa"){a.grupos.forEach(function(g,gi){var ix=g.palabras.findIndex(function(w){return w.es_intrusa}),b=S.resp[pre+"_"+gi]===String(ix);t++;if(b)c++;var s=document.querySelector('[data-g="'+pre+"_"+gi+'"].sel');if(s)marcar(s,b)})}
+    else if(key==="n8_causa_efecto"){var idx={};a.causas.forEach(function(cz,i){idx[cz.id]=String(i+1)});a.efectos.forEach(function(e){var b=S.resp[pre+"_"+e.id]===idx[e.causa_id];t++;if(b)c++;marcar(q(pre+"_"+e.id),b)})}
+    ok+=c;tot+=t;var fb=document.getElementById("fb_"+pre);if(fb)fb.innerHTML='<b>'+c+'/'+t+'</b> correctas';});
+  var faltan=Object.keys(S.resp).length===0;
+  if(!S.nucleo[nid]){S.nucleo[nid]={correctas:ok,total:tot,fecha:new Date().toISOString()}}else{S.nucleo[nid].ultimo={correctas:ok,total:tot}}
+  guardar();pintarRuta();
+  document.getElementById("cierre_nucleo").innerHTML='<p>Primer intento: <span class="nota">'+S.nucleo[nid].correctas+'/'+S.nucleo[nid].total+'</span>'+(S.nucleo[nid].ultimo?' · último intento '+ok+'/'+tot:'')+'</p><p class="pag">Lo que está en rojo lo podés corregir y volver a apretar el botón. La nota que queda es la del primer intento.</p><button class="btn sec" onclick="corregirNucleo(\''+nid+'\')">Corregir otra vez</button> <button class="btn" onclick="ir(\'r_'+nid+'\')">Ir a la reflexión '+nid.toUpperCase()+'</button>'}
+
+// ================= reflexión =================
+function vReflexion(nid){var n=D.nucleos.find(function(x){return x.id===nid}),r=n.reflexion,enviada=S.reflexion[nid],h='';
+  h+='<div class="banda" style="background:'+ICON.reflexion[1]+'"><h2>Reflexión del núcleo '+nid.toUpperCase()+'</h2><p>Escribí con tus palabras. Esta parte la corrige la profe.</p></div>';
+  var d7=r.defini_con_tus_palabras;h+='<div class="card act">'+titulo("defini",d7.paginas_referencia)+d7.conceptos.map(function(c,i){return '<p><b>'+esc(c.termino)+'</b> <span class="pag">'+esc(c.pista||"")+'</span></p><textarea data-k="'+nid+'_def_'+i+'" style="min-height:70px"></textarea>'}).join("")+'</div>';
+  var cp=r.comparador,a=cp.concepto_a.nombre,b=cp.concepto_b.nombre;
+  h+='<div class="card act">'+titulo("comparador",cp.paginas_referencia)+'<p class="consigna">Compará '+esc(a)+' y '+esc(b)+'.</p><p><b>En qué se parecen</b></p>'+
+    ["s1","s2"].map(function(k){return '<input type="text" class="ancho" style="margin:3px 0" data-k="'+nid+'_cmp_'+k+'">'}).join("")+
+    '<table style="margin-top:8px"><tr><th>Solo '+esc(a)+'</th><th>Solo '+esc(b)+'</th></tr><tr><td><input type="text" class="ancho" data-k="'+nid+'_cmp_d1"><input type="text" class="ancho" style="margin-top:4px" data-k="'+nid+'_cmp_d2"></td><td><input type="text" class="ancho" data-k="'+nid+'_cmp_d3"><input type="text" class="ancho" style="margin-top:4px" data-k="'+nid+'_cmp_d4"></td></tr></table></div>';
+  var pr=r.pregunta;h+='<div class="card act">'+titulo("reflexion")+'<p class="consigna"><b>'+esc(pr.titulo)+'.</b> '+esc(pr.consigna)+'</p>';
+  if(pr.roles)h+='<p>'+pr.roles.map(function(ro){return '<label class="opc"><input type="radio" name="'+nid+'_rol" data-k="'+nid+'_rol" value="'+esc(ro.id)+'"> '+esc(ro.emoji)+' <b>'+esc(ro.label)+'</b>: '+esc(ro.desc)+'</label>'}).join("")+'</p>';
+  h+='<textarea data-k="'+nid+'_preg" style="min-height:170px"></textarea><p class="pag">Te va a corregir con: '+pr.rubrica.criterios.map(function(c){return esc(c.criterio)}).join(" · ")+'.</p></div>';
+  h+='<div class="card" id="envio_'+nid+'">'+(enviada?'<p>Reflexión enviada el '+new Date(enviada.fecha).toLocaleString("es-AR")+'. Ya podés seguir.</p>'+siguiente(nid):'<button class="btn" onclick="enviarReflexion(\''+nid+'\')">Enviar reflexión</button> <span class="pag">Al enviarla se abre lo que sigue.</span>')+'</div>';
+  return h}
+function siguiente(nid){var i=D.nucleos.findIndex(function(x){return x.id===nid});var sig=D.nucleos[i+1];return sig?'<button class="btn" onclick="ir(\'n_'+sig.id+'\')">Ir al núcleo '+sig.id.toUpperCase()+'</button>':'<button class="btn" onclick="ir(\'prueba\')">Ir a la prueba final</button>'}
+function enviarReflexion(nid){var n=D.nucleos.find(function(x){return x.id===nid});var falta=[];
+  n.reflexion.defini_con_tus_palabras.conceptos.forEach(function(c,i){if((S.resp[nid+"_def_"+i]||"").trim().length<15)falta.push("definí "+c.termino)});
+  if(["s1","s2","d1","d2","d3","d4"].filter(function(k){return (S.resp[nid+"_cmp_"+k]||"").trim().length>2}).length<4)falta.push("el comparador (al menos 4 casilleros)");
+  if(n.reflexion.pregunta.roles&&!S.resp[nid+"_rol"])falta.push("elegir un rol");
+  if((S.resp[nid+"_preg"]||"").trim().split(/\s+/).length<40)falta.push("la pregunta de reflexión (al menos 40 palabras)");
+  if(falta.length){alert("Te falta completar: "+falta.join(", ")+".");return}
+  S.reflexion[nid]={fecha:new Date().toISOString(),leida:false};guardar();pintarRuta();document.getElementById("envio_"+nid).innerHTML='<p>¡Enviada! Ya podés seguir.</p>'+siguiente(nid)}
+
+// ================= prueba final =================
+function vPrueba(){var pf=D.prueba_final,h='<div class="banda" style="background:'+ICON.prueba[1]+'"><h2>'+esc(pf.titulo)+'</h2><p>'+pf.preguntas.length+' preguntas. Se entrega una sola vez.</p></div><div class="card">';
+  h+=pf.preguntas.map(function(q){return mc("pf_"+q.numero,q,false)}).join("");
+  h+='</div><div class="card" id="pf_res">'+(S.prueba?resultadoPrueba():'<button class="btn" onclick="entregarPrueba()">Entregar la prueba</button>')+'</div>';return h}
+function entregarPrueba(){var pf=D.prueba_final,sin=pf.preguntas.filter(function(q){return S.resp["pf_"+q.numero]==null});
+  if(sin.length&&!confirm("Te faltan "+sin.length+" preguntas. ¿Entregás igual?"))return;
+  var ok=pf.preguntas.filter(function(q){return S.resp["pf_"+q.numero]===String(q.correcta)}).length;
+  S.prueba={correctas:ok,total:pf.preguntas.length,respuestas:pf.preguntas.map(function(q){var v=S.resp["pf_"+q.numero];return v==null?"-":L[+v]}).join(""),fecha:new Date().toISOString()};
+  guardar();pintarRuta();ir("prueba")}
+function resultadoPrueba(){var pf=D.prueba_final;
+  setTimeout(function(){document.querySelectorAll('[name^="pf_"]').forEach(function(r){r.disabled=true});pf.preguntas.forEach(function(q){var k="pf_"+q.numero,v=S.resp[k];var lc=document.getElementById("lab_"+k+"_"+q.correcta);if(lc)lc.classList.add("bien");if(v!=null&&String(v)!==String(q.correcta)){var lv=document.getElementById("lab_"+k+"_"+v);if(lv)lv.classList.add("mal")}var fb=document.getElementById("fb_"+k);if(fb)fb.textContent=q.explicacion||""})},0);
+  return '<p>Resultado: <span class="nota">'+S.prueba.correctas+'/'+S.prueba.total+'</span></p><p class="pag">Tus respuestas: '+S.prueba.respuestas+'</p>'}
+
+// ================= resumen para mostrar a la profe =================
+function vResumen(){var h='<div class="banda" style="background:var(--prim)"><h2>Mi resumen · '+esc(S.nombre)+'</h2><p>Mostralo a la profe o guardalo en PDF.</p></div><div class="card"><table><tr><th>Parte</th><th>Resultado</th></tr>';
+  D.nucleos.forEach(function(n){var r=S.nucleo[n.id];h+='<tr><td>Núcleo '+n.id.toUpperCase()+'</td><td>'+(r?r.correctas+'/'+r.total+' (primer intento)':'sin hacer')+'</td></tr><tr><td>Reflexión '+n.id.toUpperCase()+'</td><td>'+(S.reflexion[n.id]?'enviada el '+new Date(S.reflexion[n.id].fecha).toLocaleDateString("es-AR"):'sin enviar')+'</td></tr>'});
+  h+='<tr><td>Prueba final</td><td>'+(S.prueba?S.prueba.correctas+'/'+S.prueba.total+' · respuestas '+S.prueba.respuestas:'sin entregar')+'</td></tr></table></div>';
+  D.nucleos.forEach(function(n){if(!S.reflexion[n.id])return;var r=n.reflexion;h+='<div class="card"><h3>Reflexión '+n.id.toUpperCase()+'</h3>'+
+    r.defini_con_tus_palabras.conceptos.map(function(c,i){return '<p><b>'+esc(c.termino)+':</b> '+esc(S.resp[n.id+"_def_"+i])+'</p>'}).join("")+
+    '<p><b>'+esc(r.comparador.concepto_a.nombre)+' y '+esc(r.comparador.concepto_b.nombre)+'.</b> Se parecen: '+esc([S.resp[n.id+"_cmp_s1"],S.resp[n.id+"_cmp_s2"]].filter(Boolean).join("; "))+'. Solo '+esc(r.comparador.concepto_a.nombre)+': '+esc([S.resp[n.id+"_cmp_d1"],S.resp[n.id+"_cmp_d2"]].filter(Boolean).join("; "))+'. Solo '+esc(r.comparador.concepto_b.nombre)+': '+esc([S.resp[n.id+"_cmp_d3"],S.resp[n.id+"_cmp_d4"]].filter(Boolean).join("; "))+'.</p>'+
+    '<p><b>'+esc(r.pregunta.titulo)+(S.resp[n.id+"_rol"]&&r.pregunta.roles?' ('+esc((r.pregunta.roles.find(function(x){return x.id===S.resp[n.id+"_rol"]})||{}).label)+')':'')+':</b> '+esc(S.resp[n.id+"_preg"])+'</p></div>'});
+  return h+'<p><button class="btn" onclick="window.print()">Imprimir o guardar en PDF</button></p>'}
+
+// ================= modo papel =================
+function vistaPapel(){document.getElementById("main").innerHTML='<div class="card"><h3>Modo papel</h3><p class="consigna">Este curso trabaja con el cuadernillo impreso. Desde acá se descarga el PDF de esta unidad.</p>'+
+  '<p><a class="btn" href="pdfs/2027/'+esc(D.id)+'_alumno.pdf" target="_blank">Descargar el PDF</a></p></div>'}
+</script>
+</body>
+</html>
