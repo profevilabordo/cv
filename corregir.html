@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Corregir con el celular · Cuaderno Vivo</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'DM Sans',sans-serif}
+body{min-height:100vh;background:linear-gradient(180deg,#F8FAFC 0%,#EEF2FF 50%,#FFF7ED 100%);padding:16px}
+h1,h2{font-family:'Space Grotesk',sans-serif}
+.cnt{max-width:560px;margin:0 auto}
+.hdr{text-align:center;margin-bottom:16px}.hdr h1{font-size:24px;font-weight:800;background:linear-gradient(135deg,#6366F1,#EC4899);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.hdr p{font-size:13px;color:#6B7280;margin-top:4px}
+.sh{padding:20px 24px;border-radius:20px 20px 0 0;color:#fff;background:linear-gradient(135deg,#0891B2,#6366F1)}
+.sh h2{font-size:20px}.sh p{font-size:13px;opacity:.85;margin-top:4px}
+.sb{padding:16px;background:#fff;border-radius:0 0 20px 20px;box-shadow:0 4px 20px rgba(0,0,0,.05);display:flex;flex-direction:column;gap:12px}
+.visor{position:relative;border-radius:14px;overflow:hidden;background:#111;aspect-ratio:3/4}
+.visor video{width:100%;height:100%;object-fit:cover;display:block}
+.guia{position:absolute;inset:6%;border:3px dashed rgba(255,255,255,.7);border-radius:12px;pointer-events:none}
+.estado{position:absolute;left:0;right:0;bottom:0;padding:10px;background:rgba(0,0,0,.55);color:#fff;font-size:13px;text-align:center}
+.btn{display:block;width:100%;padding:12px;border-radius:12px;border:none;background:linear-gradient(135deg,#6366F1,#8B5CF6);color:#fff;font-size:15px;font-weight:700;cursor:pointer;font-family:inherit;text-align:center}
+.btn.sec{background:#fff;color:#374151;border:2px solid #E5E7EB}
+select,input[type=text]{width:100%;padding:10px 12px;border-radius:10px;border:2px solid #E5E7EB;font-size:14px;font-family:inherit}
+.nota{width:110px;height:110px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;margin:0 auto;font-weight:800}
+.nota b{font-size:34px;line-height:1}.nota span{font-size:13px}
+.chips{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+.chip{padding:6px 4px;border-radius:10px;text-align:center;font-size:13px;font-weight:700}
+.ok{background:#D1FAE5;color:#065F46}.no{background:#FEE2E2;color:#991B1B}.va{background:#F3F4F6;color:#6B7280}.du{background:#FEF3C7;color:#92400E}
+table{width:100%;border-collapse:collapse;font-size:13px}td,th{padding:7px 6px;border-bottom:1px solid #F3F4F6;text-align:left}
+.ayuda{font-size:12px;color:#6B7280;line-height:1.5}
+.oculto{display:none!important}
+</style>
+</head>
+<body>
+<div class="cnt">
+  <div class="hdr"><span style="font-size:28px">📷</span> <h1 style="display:inline">Corregir con el celular</h1><p>Cuaderno Vivo · hojas de respuestas de los tests, el autotest y la prueba final</p></div>
+  <div class="sh"><h2 id="titulo">Apuntá a la hoja</h2><p id="subt">Que se vean los cuatro cuadrados negros y el código QR</p></div>
+  <div class="sb">
+    <div id="vistaCamara">
+      <div class="visor"><video id="video" playsinline muted></video><div class="guia"></div><div class="estado" id="estado">Tocá «Abrir la cámara»</div></div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px">
+        <button class="btn" id="btnCamara" onclick="abrirCamara()">📷 Abrir la cámara</button>
+        <label class="btn sec">🖼️ Usar una foto<input type="file" accept="image/*" capture="environment" class="oculto" onchange="desdeFoto(this)"></label>
+      </div>
+      <details style="margin-top:10px"><summary class="ayuda" style="cursor:pointer">Si el QR no se lee</summary>
+        <p class="ayuda" style="margin:6px 0">Elegí el test a mano y volvé a escanear. Se usa solo cuando no se puede leer el código.</p>
+        <select id="testManual"><option value="">— elegir —</option></select></details>
+    </div>
+    <div id="vistaResultado" class="oculto"></div>
+    <p class="ayuda">💡 Hoja apoyada sobre la mesa, con buena luz y sin sombra encima. Las respuestas se leen en el celular: no se manda ninguna foto a ningún lado.</p>
+  </div>
+  <div class="sb" style="margin-top:16px;border-radius:20px"><h2 style="font-size:16px">📋 Notas guardadas</h2><div id="lista"></div></div>
+</div>
+<canvas id="lienzo" class="oculto"></canvas>
+<script src="https://cdn.jsdelivr.net/npm/jsqr@1.4.0/dist/jsQR.js"></script>
+<script>
+// ================= lector =================
+// ===== Lector de hojas de respuestas Cuaderno Vivo 2027 =====
+// Misma geometría que generar_pdfs_2027.py (mm, desde la esquina de arriba a la izquierda).
+var HOJA={ancho:174,marca:10,x0:45,dx:16,y0:44,dy:8.5,radio:3.2,qr:34,qr_x:126,qr_y:42};
+function leerQR(txt){if(!txt||txt.indexOf("CV27;")!==0)return null;var o={};txt.split(";").slice(1).forEach(function(p){var kv=p.split("=");o[kv[0]]=kv[1]});o.n=+o.n;o.h=+o.h;return o.t&&o.n?o:null}
+function aGris(img){var d=img.data,n=img.width*img.height,g=new Uint8Array(n);for(var i=0,j=0;i<n;i++,j+=4)g[i]=(d[j]*299+d[j+1]*587+d[j+2]*114)/1000;return g}
+function otsu(g){var h=new Array(256).fill(0);for(var i=0;i<g.length;i++)h[g[i]]++;var tot=g.length,sum=0;for(i=0;i<256;i++)sum+=i*h[i];var sB=0,wB=0,max=0,t=128;
+  for(i=0;i<256;i++){wB+=h[i];if(!wB)continue;var wF=tot-wB;if(!wF)break;sB+=i*h[i];var mB=sB/wB,mF=(sum-sB)/wF,v=wB*wF*(mB-mF)*(mB-mF);if(v>max){max=v;t=i}}return t}
+// umbral local: compara cada píxel con el promedio de su vecindario (aguanta sombras)
+function binarizar(g,w,h){var ii=new Float64Array((w+1)*(h+1));for(var y=0;y<h;y++){var s=0;for(var x=0;x<w;x++){s+=g[y*w+x];ii[(y+1)*(w+1)+x+1]=ii[y*(w+1)+x+1]+s}}
+  var r=Math.max(8,Math.round(Math.min(w,h)/16)),b=new Uint8Array(w*h),tg=otsu(g);
+  for(y=0;y<h;y++){var y1=Math.max(0,y-r),y2=Math.min(h,y+r+1);for(x=0;x<w;x++){var x1=Math.max(0,x-r),x2=Math.min(w,x+r+1),a=(x2-x1)*(y2-y1),m=(ii[y2*(w+1)+x2]-ii[y1*(w+1)+x2]-ii[y2*(w+1)+x1]+ii[y1*(w+1)+x1])/a;
+    var v=g[y*w+x];b[y*w+x]=(v<m*0.78&&v<tg+30)?1:0}}return b}
+function componentes(b,w,h){var lab=new Int32Array(w*h),out=[],st=new Int32Array(w*h);
+  for(var i=0;i<w*h;i++){if(!b[i]||lab[i])continue;var id=out.length+1,top=0,area=0,x0=w,x1=0,y0=h,y1=0,sx=0,sy=0;st[top++]=i;lab[i]=id;
+    while(top){var p=st[--top],x=p%w,y=(p-x)/w;area++;sx+=x;sy+=y;if(x<x0)x0=x;if(x>x1)x1=x;if(y<y0)y0=y;if(y>y1)y1=y;
+      if(x>0&&b[p-1]&&!lab[p-1]){lab[p-1]=id;st[top++]=p-1}if(x<w-1&&b[p+1]&&!lab[p+1]){lab[p+1]=id;st[top++]=p+1}
+      if(y>0&&b[p-w]&&!lab[p-w]){lab[p-w]=id;st[top++]=p-w}if(y<h-1&&b[p+w]&&!lab[p+w]){lab[p+w]=id;st[top++]=p+w}}
+    out.push({area:area,cx:sx/area,cy:sy/area,bw:x1-x0+1,bh:y1-y0+1})}return out}
+// homografía de 4 puntos (mm de la hoja -> píxeles)
+function homografia(src,dst){var A=[],B=[];for(var i=0;i<4;i++){var X=src[i][0],Y=src[i][1],u=dst[i][0],v=dst[i][1];A.push([X,Y,1,0,0,0,-u*X,-u*Y]);B.push(u);A.push([0,0,0,X,Y,1,-v*X,-v*Y]);B.push(v)}
+  for(var c=0;c<8;c++){var piv=c;for(var r=c+1;r<8;r++)if(Math.abs(A[r][c])>Math.abs(A[piv][c]))piv=r;var t=A[c];A[c]=A[piv];A[piv]=t;t=B[c];B[c]=B[piv];B[piv]=t;
+    if(Math.abs(A[c][c])<1e-12)return null;for(r=0;r<8;r++){if(r===c)continue;var f=A[r][c]/A[c][c];for(var k=c;k<8;k++)A[r][k]-=f*A[c][k];B[r]-=f*B[c]}}
+  var m=B.map(function(v,i){return v/A[i][i]});return function(X,Y){var d=m[6]*X+m[7]*Y+1;return [(m[0]*X+m[1]*Y+m[2])/d,(m[3]*X+m[4]*Y+m[5])/d]}}
+// analiza una imagen (ImageData). qrInfo: {t,n,h} y qrCentro en píxeles (de jsQR)
+function analizarHoja(img,qrInfo,qrCentro){var w=img.width,h=img.height,g=aGris(img),b=binarizar(g,w,h),cs=componentes(b,w,h);
+  var cand=cs.filter(function(c){var asp=c.bw/c.bh,fill=c.area/(c.bw*c.bh);return c.bw>=8&&c.bh>=8&&asp>0.6&&asp<1.65&&fill>0.6});
+  if(cand.length<4)return {error:"No encuentro los cuatro cuadrados negros de las esquinas."};
+  var maxA=Math.max.apply(null,cand.map(function(c){return c.area}));cand=cand.filter(function(c){return c.area>=maxA*0.45});
+  if(cand.length<4)return {error:"No encuentro los cuatro cuadrados negros de las esquinas."};
+  var pick=function(f){return cand.reduce(function(a,c){return f(c)>f(a)?c:a})};
+  var tl=pick(function(c){return -(c.cx+c.cy)}),br=pick(function(c){return c.cx+c.cy}),tr=pick(function(c){return c.cx-c.cy}),bl=pick(function(c){return c.cy-c.cx});
+  if(new Set([tl,br,tr,bl]).size<4)return {error:"No encuentro los cuatro cuadrados negros de las esquinas."};
+  var W=HOJA.ancho,H=qrInfo.h,m=HOJA.marca/2,src=[[m,m],[W-m,m],[W-m,H-m],[m,H-m]],pts=[tl,tr,br,bl].map(function(c){return [c.cx,c.cy]});
+  // la hoja puede estar girada: elijo el giro que deja el QR donde tiene que estar
+  var qrEsp=[HOJA.qr_x+HOJA.qr/2,HOJA.qr_y+HOJA.qr/2],mejor=null,md=Infinity;
+  for(var r=0;r<4;r++){var d=[0,1,2,3].map(function(i){return pts[(i+r)%4]}),Hm=homografia(src,d);if(!Hm)continue;
+    if(!qrCentro){if(r===0){mejor=Hm;md=0}continue}var p=Hm(qrEsp[0],qrEsp[1]),dist=Math.hypot(p[0]-qrCentro.x,p[1]-qrCentro.y);if(dist<md){md=dist;mejor=Hm}}
+  if(!mejor)return {error:"No pude ubicar la hoja. Probá con la hoja más derecha."};
+  var escala=Math.hypot(tr.cx-tl.cx,tr.cy-tl.cy)/(W-2*m);if(qrCentro&&md>escala*20)return {error:"La hoja está muy torcida o doblada. Probá de nuevo."};
+  var resp=[],marcas=[];
+  for(var i=0;i<qrInfo.n;i++){var fila=[];
+    for(var j=0;j<4;j++){var cx=HOJA.x0+j*HOJA.dx,cy=HOJA.y0+i*HOJA.dy,osc=0,tot=0;
+      for(var a=-2;a<=2;a+=0.5)for(var bb=-2;bb<=2;bb+=0.5){if(a*a+bb*bb>4.2)continue;var q=mejor(cx+a,cy+bb),px=Math.round(q[0]),py=Math.round(q[1]);if(px<0||py<0||px>=w||py>=h)continue;tot++;if(b[py*w+px])osc++}
+      fila.push(tot?osc/tot:0)}
+    marcas.push(fila);var orden=fila.map(function(v,k){return [v,k]}).sort(function(x,y){return y[0]-x[0]});
+    if(orden[0][0]<0.35)resp.push(null);else if(orden[1][0]>=0.35&&orden[1][0]>orden[0][0]*0.6)resp.push("?");else resp.push(orden[0][1])}
+  return {respuestas:resp,marcas:marcas,esquinas:[tl,tr,br,bl]}}
+// ================= página =================
+var L4="ABCD",UNIDADES={},flujo=null,ultimo=null,repetido=0,pausa=false,actual=null;
+var NOMBRE_TEST={tb_a:"Test del bloque A",tb_b:"Test del bloque B",tb_c:"Test del bloque C",at:"Autotest final",pf:"Prueba final"};
+function esc(t){return String(t==null?"":t).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;")}
+function cargarUnidad(u){if(UNIDADES[u])return Promise.resolve(UNIDADES[u]);return fetch("datos/"+encodeURIComponent(u)+".json").then(function(r){if(!r.ok)throw new Error("no encuentro la unidad "+u);return r.json()}).then(function(d){UNIDADES[u]=d;return d})}
+function preguntasDe(D,t){if(t==="at")return D.autotest_final&&D.autotest_final.preguntas;if(t==="pf")return D.prueba_final&&D.prueba_final.preguntas;
+  var n=D.nucleos.find(function(x){return "tb_"+x.id===t});return n&&n.test_bloque&&n.test_bloque.preguntas}
+function estado(t){document.getElementById("estado").textContent=t}
+// opciones del test a mano (unidad 2027 de prueba; se puede pasar otra con ?u=)
+var UNI=new URLSearchParams(location.search).get("u")||"eeso206_3a_economia_u1_2027";
+cargarUnidad(UNI).then(function(D){var s=document.getElementById("testManual");
+  D.nucleos.forEach(function(n){if(n.test_bloque)s.add(new Option("Test del bloque "+n.id.toUpperCase()+" ("+n.test_bloque.preguntas.length+")","tb_"+n.id))});
+  if(D.autotest_final)s.add(new Option("Autotest final ("+D.autotest_final.preguntas.length+")","at"));s.add(new Option("Prueba final ("+D.prueba_final.preguntas.length+")","pf"))}).catch(function(){});
+function infoManual(){var t=document.getElementById("testManual").value,D=UNIDADES[UNI];if(!t||!D)return null;var n=preguntasDe(D,t).length;return {u:UNI,t:t,n:n,h:Math.round((HOJA.y0+HOJA.dy*(n-1)+26)*10)/10}}
+
+function abrirCamara(){if(!navigator.mediaDevices){estado("Este navegador no deja usar la cámara. Probá con «Usar una foto».");return}
+  navigator.mediaDevices.getUserMedia({video:{facingMode:"environment",width:{ideal:1920},height:{ideal:1080}},audio:false}).then(function(s){flujo=s;var v=document.getElementById("video");v.srcObject=s;v.play();
+    document.getElementById("btnCamara").classList.add("oculto");estado("Buscando la hoja…");pausa=false;setTimeout(ciclo,400)}).catch(function(e){estado("No pude abrir la cámara ("+e.name+"). Probá con «Usar una foto».")})}
+function ciclo(){if(pausa||!flujo)return;var v=document.getElementById("video");if(v.videoWidth){procesar(v,v.videoWidth,v.videoHeight,false)}setTimeout(ciclo,350)}
+function desdeFoto(inp){var f=inp.files&&inp.files[0];if(!f)return;var im=new Image();im.onload=function(){procesar(im,im.naturalWidth,im.naturalHeight,true);URL.revokeObjectURL(im.src)};im.src=URL.createObjectURL(f);inp.value=""}
+function procesar(fuente,w,h,unaVez){var esc_=Math.min(1,1400/Math.max(w,h)),cw=Math.round(w*esc_),ch=Math.round(h*esc_),cv=document.getElementById("lienzo");cv.width=cw;cv.height=ch;
+  var ctx=cv.getContext("2d",{willReadFrequently:true});ctx.drawImage(fuente,0,0,cw,ch);var img=ctx.getImageData(0,0,cw,ch);
+  var q=window.jsQR?jsQR(img.data,cw,ch,{inversionAttempts:"dontInvert"}):null,info=q?leerQR(q.data):null,cen=null;
+  if(q){var lo=q.location;cen={x:(lo.topLeftCorner.x+lo.topRightCorner.x+lo.bottomLeftCorner.x+lo.bottomRightCorner.x)/4,y:(lo.topLeftCorner.y+lo.topRightCorner.y+lo.bottomLeftCorner.y+lo.bottomRightCorner.y)/4}}
+  if(!info)info=infoManual();
+  if(!info){estado(q?"Ese código no es de una hoja de Cuaderno Vivo.":"No leo el código QR. Acercate un poco o elegí el test a mano abajo.");if(unaVez)alert("No pude leer el código QR. Elegí el test a mano en «Si el QR no se lee» y probá de nuevo.");return}
+  var r=analizarHoja(img,info,cen);
+  if(r.error){estado(r.error);if(unaVez)alert(r.error);return}
+  var clave=r.respuestas.join(",");if(!unaVez){if(clave===ultimo)repetido++;else{ultimo=clave;repetido=1}if(repetido<2){estado("Leyendo… quedate quieta un segundo");return}}
+  pausa=true;if(navigator.vibrate)navigator.vibrate(120);mostrar(info,r)}
+function mostrar(info,r){cargarUnidad(info.u).then(function(D){var pregs=preguntasDe(D,info.t);if(!pregs){alert("La unidad no tiene ese test.");otra();return}
+  var ok=0,html='<div class="chips">';
+  pregs.forEach(function(q,i){var a=r.respuestas[i],bien=a===q.correcta;if(bien)ok++;
+    var cl=a===null?"va":a==="?"?"du":bien?"ok":"no",txt=a===null?"—":a==="?"?"2 marcas":L4[a];
+    html+='<div class="chip '+cl+'">'+(i+1)+'. '+txt+(cl==="no"||cl==="va"||cl==="du"?'<br><small>era '+L4[q.correcta]+'</small>':'')+'</div>'});
+  html+='</div>';var tot=pregs.length,nota=Math.round(ok/tot*100)/10,col=nota>=7?"#10B981":nota>=6?"#F59E0B":"#EF4444";
+  var dudas=r.respuestas.filter(function(x){return x==="?"}).length,vacias=r.respuestas.filter(function(x){return x===null}).length;
+  actual={t:info.t,u:info.u,ok:ok,tot:tot,nota:nota,resp:r.respuestas.map(function(a){return a===null?"-":a==="?"?"?":L4[a]}).join("")};
+  document.getElementById("titulo").textContent=NOMBRE_TEST[info.t]||info.t;document.getElementById("subt").textContent=D.materia+" · "+D.curso+" · Unidad "+D.unidad;
+  document.getElementById("vistaCamara").classList.add("oculto");var v=document.getElementById("vistaResultado");v.classList.remove("oculto");
+  v.innerHTML='<div class="nota" style="background:'+col+'18;border:4px solid '+col+';color:'+col+'"><b>'+ok+'/'+tot+'</b><span>nota '+String(nota).replace(".",",")+'</span></div>'+
+    (dudas||vacias?'<p class="ayuda" style="text-align:center">'+(vacias?vacias+' sin marcar':'')+(dudas&&vacias?' · ':'')+(dudas?dudas+' con dos marcas (cuentan como mal)':'')+'</p>':'')+html+
+    '<input type="text" id="nombreAlumno" placeholder="Nombre del alumno (opcional)"><button class="btn" onclick="guardarNota()">💾 Guardar y escanear otra</button><button class="btn sec" onclick="otra()">Escanear otra sin guardar</button>'})}
+function otra(){document.getElementById("vistaResultado").classList.add("oculto");document.getElementById("vistaCamara").classList.remove("oculto");document.getElementById("titulo").textContent="Apuntá a la hoja";
+  document.getElementById("subt").textContent="Que se vean los cuatro cuadrados negros y el código QR";ultimo=null;repetido=0;pausa=false;if(flujo){estado("Buscando la hoja…");setTimeout(ciclo,600)}}
+function lista(){return JSON.parse(localStorage.getItem("cv2027|notas")||"[]")}
+function guardarNota(){var l=lista();l.unshift({fecha:new Date().toISOString(),nombre:document.getElementById("nombreAlumno").value.trim(),test:NOMBRE_TEST[actual.t]||actual.t,unidad:actual.u,correctas:actual.ok,total:actual.tot,nota:actual.nota,respuestas:actual.resp});
+  localStorage.setItem("cv2027|notas",JSON.stringify(l));pintarLista();otra()}
+function pintarLista(){var l=lista(),el=document.getElementById("lista");if(!l.length){el.innerHTML='<p class="ayuda">Todavía no guardaste ninguna. Quedan guardadas solo en este celular.</p>';return}
+  el.innerHTML='<table><tr><th>Alumno</th><th>Test</th><th>Nota</th></tr>'+l.slice(0,50).map(function(x){return '<tr><td>'+esc(x.nombre||"—")+'</td><td>'+esc(x.test)+'</td><td><b>'+x.correctas+'/'+x.total+'</b> ('+String(x.nota).replace(".",",")+')</td></tr>'}).join("")+'</table>'+
+  '<div style="display:grid;grid-template-columns:1fr 1fr;gap:8px"><button class="btn" onclick="descargar()">⬇️ Bajar planilla</button><button class="btn sec" onclick="if(confirm(\'¿Borrar todas las notas guardadas en este celular?\')){localStorage.removeItem(\'cv2027|notas\');pintarLista()}">Borrar la lista</button></div>'}
+function descargar(){var l=lista(),filas=[["Fecha","Alumno","Test","Correctas","Total","Nota","Respuestas"]].concat(l.map(function(x){return [new Date(x.fecha).toLocaleString("es-AR"),x.nombre,x.test,x.correctas,x.total,String(x.nota).replace(".",","),x.respuestas]}));
+  var csv="\ufeff"+filas.map(function(f){return f.map(function(c){return '"'+String(c==null?"":c).replace(/"/g,'""')+'"'}).join(";")}).join("\n");
+  var a=document.createElement("a");a.href=URL.createObjectURL(new Blob([csv],{type:"text/csv"}));a.download="notas_cuaderno_vivo.csv";a.click()}
+pintarLista();
+</script>
+</body>
+</html>
