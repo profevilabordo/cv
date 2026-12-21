@@ -70,7 +70,7 @@ function norm(t){return String(t||"").toLowerCase().normalize("NFD").replace(/[�
 function rng(seed){var h=2166136261;for(var i=0;i<seed.length;i++){h^=seed.charCodeAt(i);h=Math.imul(h,16777619)}return function(){h+=0x6D2B79F5;var t=h;t=Math.imul(t^t>>>15,t|1);t^=t+Math.imul(t^t>>>7,t|61);return((t^t>>>14)>>>0)/4294967296}}
 function mezclar(arr,seed){var a=arr.slice(),r=rng(seed);for(var k=0;k<10;k++){for(var i=a.length-1;i>0;i--){var j=Math.floor(r()*(i+1));var x=a[i];a[i]=a[j];a[j]=x}if(JSON.stringify(a)!==JSON.stringify(arr)||a.length<2)break}return a}
 var L="ABCD";
-var ICON={n1_ordenar_cronologicamente:["⇅","#6366F1","Ordenar en el tiempo"],n2_clasificador:["▤","#0EA5E9","Clasificar"],n3_completar_mapa:["✎","#8B5CF6","Completar"],n4_verdadero_falso:["✔","#10B981","Verdadero o falso"],n5_relacionar_columnas:["⇄","#F59E0B","Relacionar columnas"],n6_palabra_intrusa:["⊘","#EF4444","Palabra intrusa"],n8_causa_efecto:["→","#14B8A6","Causa y efecto"],n9_ordenar_proceso:["↻","#EC4899","Ordenar el proceso"],autochequeo:["✓","#22C55E","Autochequeo"],defini:["✍","#7C3AED","Definí con tus palabras"],comparador:["⚖","#2563EB","Comparar"],reflexion:["✦","#DB2777","Reflexión"],prueba:["★","#F59E0B","Prueba final"]};
+var ICON={n1_ordenar_cronologicamente:["⇅","#6366F1","Ordenar en el tiempo"],n2_clasificador:["▤","#0EA5E9","Clasificar"],n3_completar_mapa:["✎","#8B5CF6","Completar"],n4_verdadero_falso:["✔","#10B981","Verdadero o falso"],n5_relacionar_columnas:["⇄","#F59E0B","Relacionar columnas"],n6_palabra_intrusa:["⊘","#EF4444","Palabra intrusa"],n8_causa_efecto:["→","#14B8A6","Causa y efecto"],n9_ordenar_proceso:["↻","#EC4899","Ordenar el proceso"],autochequeo:["✓","#22C55E","Autochequeo"],defini:["✍","#7C3AED","Definí con tus palabras"],comparador:["⚖","#2563EB","Comparar"],reflexion:["✦","#DB2777","Reflexión"],prueba:["★","#F59E0B","Prueba final"],test:["◆","#0891B2","Test del bloque"],autotest:["↺","#16A34A","Autotest final"]};
 function titulo(key,pag,extra){var i=ICON[key];return '<h3><span class="ico" style="background:'+i[1]+'">'+i[0]+'</span>'+i[2]+(pag?' <span class="pag">(apunte, pág. '+esc(pag)+')</span>':'')+(extra||'')+'</h3>'}
 
 // ================= estado =================
@@ -78,7 +78,7 @@ var params=new URLSearchParams(location.search);
 var UNIDAD=params.get("u")||"eeso206_3a_economia_u1_2027";
 var D=null, S=null, KEY=null, vista=null;
 function guardar(){localStorage.setItem(KEY,JSON.stringify(S))}
-function cargarEstado(nombre){KEY="cv2027|"+UNIDAD+"|"+norm(nombre);S=JSON.parse(localStorage.getItem(KEY)||"null")||{nombre:nombre,resp:{},nucleo:{},reflexion:{},prueba:null}}
+function cargarEstado(nombre){KEY="cv2027|"+UNIDAD+"|"+norm(nombre);S=JSON.parse(localStorage.getItem(KEY)||"null")||{nombre:nombre,resp:{},nucleo:{},reflexion:{},prueba:null};S.test=S.test||{};S.autotest=S.autotest||null}
 
 fetch("datos/"+UNIDAD+".json").then(function(r){if(!r.ok)throw new Error(r.status);return r.json()}).then(function(j){
   D=j;document.documentElement.style.setProperty("--prim",D.color_primario||"#6366F1");
@@ -96,18 +96,22 @@ function empezar(){var n=document.getElementById("nombre").value.trim();if(n.len
 
 // ================= ruta (núcleos que se desbloquean) =================
 function pasos(){var p=[{id:"umbral",t:"Umbral"},{id:"mapa",t:"Mapa"}];
-  D.nucleos.forEach(function(n){p.push({id:"n_"+n.id,t:"Núcleo "+n.id.toUpperCase()});p.push({id:"r_"+n.id,t:"Reflexión "+n.id.toUpperCase()})});
-  p.push({id:"prueba",t:"Prueba final"});p.push({id:"cierre",t:"Glosario"});p.push({id:"resumen",t:"Mi resumen"});return p}
+  D.nucleos.forEach(function(n){p.push({id:"n_"+n.id,t:"Núcleo "+n.id.toUpperCase()});p.push({id:"r_"+n.id,t:"Reflexión "+n.id.toUpperCase()});if(n.test_bloque)p.push({id:"t_"+n.id,t:"Test "+n.id.toUpperCase()})});
+  if(D.autotest_final)p.push({id:"autotest",t:"Autotest final"});p.push({id:"prueba",t:"Prueba final"});p.push({id:"cierre",t:"Glosario"});p.push({id:"resumen",t:"Mi resumen"});return p}
 function bloqueado(id){
-  if(id.indexOf("n_")===0){var n=D.nucleos.find(function(x){return "n_"+x.id===id});return n.se_desbloquea_con && !S.reflexion[n.se_desbloquea_con]}
+  if(id.indexOf("n_")===0){var n=D.nucleos.find(function(x){return "n_"+x.id===id});return n.se_desbloquea_con && !bloqueTerminado(n.se_desbloquea_con)}
+  if(id.indexOf("t_")===0){return !S.reflexion[id.slice(2)]}
+  if(id==="autotest"){return !D.nucleos.every(function(n){return bloqueTerminado(n.id)})}
   if(id.indexOf("r_")===0){return !S.nucleo[id.slice(2)]}
-  if(id==="prueba"){return !D.nucleos.every(function(n){return S.reflexion[n.id]})}
+  if(id==="prueba"){return !D.nucleos.every(function(n){return bloqueTerminado(n.id)})}
   return false}
-function hecho(id){if(id.indexOf("n_")===0)return !!S.nucleo[id.slice(2)];if(id.indexOf("r_")===0)return !!S.reflexion[id.slice(2)];if(id==="prueba")return !!S.prueba;return false}
+// un bloque termina con su test (o con la reflexión si el JSON no trae test)
+function bloqueTerminado(nid){var n=D.nucleos.find(function(x){return x.id===nid});return n&&n.test_bloque?!!S.test[nid]:!!S.reflexion[nid]}
+function hecho(id){if(id.indexOf("t_")===0)return !!S.test[id.slice(2)];if(id==="autotest")return !!S.autotest;if(id.indexOf("n_")===0)return !!S.nucleo[id.slice(2)];if(id.indexOf("r_")===0)return !!S.reflexion[id.slice(2)];if(id==="prueba")return !!S.prueba;return false}
 function pintarRuta(){document.getElementById("ruta").innerHTML=pasos().map(function(p){return '<button class="'+(vista===p.id?"activo ":"")+(hecho(p.id)?"hecho":"")+'" '+(bloqueado(p.id)?"disabled":"")+' onclick="ir(\''+p.id+'\')">'+p.t+'</button>'}).join("")}
 function ir(id){if(bloqueado(id))return;vista=id;S.vista=id;guardar();pintarRuta();var m=document.getElementById("main");
   if(id==="umbral")m.innerHTML=vUmbral();else if(id==="mapa")m.innerHTML=vMapa();else if(id==="cierre")m.innerHTML=vCierre();
-  else if(id==="prueba")m.innerHTML=vPrueba();else if(id==="resumen")m.innerHTML=vResumen();else if(id.indexOf("n_")===0)m.innerHTML=vNucleo(id.slice(2));else m.innerHTML=vReflexion(id.slice(2));
+  else if(id==="prueba")m.innerHTML=vPrueba();else if(id==="autotest")m.innerHTML=vAutotest();else if(id.indexOf("t_")===0)m.innerHTML=vTest(id.slice(2));else if(id==="resumen")m.innerHTML=vResumen();else if(id.indexOf("n_")===0)m.innerHTML=vNucleo(id.slice(2));else m.innerHTML=vReflexion(id.slice(2));
   restaurar();window.scrollTo(0,0)}
 
 // ================= vistas simples =================
@@ -160,6 +164,7 @@ document.addEventListener("input",function(e){var k=e.target.getAttribute&&e.tar
 document.addEventListener("change",function(e){var k=e.target.getAttribute&&e.target.getAttribute("data-k");if(k&&S){S.resp[k]=e.target.value;guardar()}});
 function restaurar(){document.querySelectorAll("[data-k]").forEach(function(el){var k=el.getAttribute("data-k"),v=S.resp[k];if(v==null)return;if(el.type==="radio"){el.checked=(el.value===String(v))}else el.value=v});
   document.querySelectorAll("[data-g]").forEach(function(b){if(S.resp[b.getAttribute("data-g")]===b.getAttribute("data-v"))b.classList.add("sel")});
+  if(vista==="autotest"){D.autotest_final.preguntas.forEach(function(q){var k="at_"+q.numero;if(S.resp[k]!=null)autoCheck(k,q.correcta)});puntajeAutotest()}
   if(vista&&vista.indexOf("n_")===0){D.nucleos.find(function(x){return "n_"+x.id===vista}).autochequeo.forEach(function(q,i){var k=vista.slice(2)+"_auto_"+i;if(S.resp[k]!=null)autoCheck(k,q.correcta)})}}
 
 function corregirNucleo(nid){var n=D.nucleos.find(function(x){return x.id===nid}),ok=0,tot=0;
@@ -193,7 +198,8 @@ function vReflexion(nid){var n=D.nucleos.find(function(x){return x.id===nid}),r=
   h+='<textarea data-k="'+nid+'_preg" style="min-height:170px"></textarea><p class="pag">Te va a corregir con: '+pr.rubrica.criterios.map(function(c){return esc(c.criterio)}).join(" · ")+'.</p></div>';
   h+='<div class="card" id="envio_'+nid+'">'+(enviada?'<p>Reflexión enviada el '+new Date(enviada.fecha).toLocaleString("es-AR")+'. Ya podés seguir.</p>'+siguiente(nid):'<button class="btn" onclick="enviarReflexion(\''+nid+'\')">Enviar reflexión</button> <span class="pag">Al enviarla se abre lo que sigue.</span>')+'</div>';
   return h}
-function siguiente(nid){var i=D.nucleos.findIndex(function(x){return x.id===nid});var sig=D.nucleos[i+1];return sig?'<button class="btn" onclick="ir(\'n_'+sig.id+'\')">Ir al núcleo '+sig.id.toUpperCase()+'</button>':'<button class="btn" onclick="ir(\'prueba\')">Ir a la prueba final</button>'}
+function siguiente(nid){var nn=D.nucleos.find(function(x){return x.id===nid});if(nn.test_bloque)return '<button class="btn" onclick="ir(\'t_'+nid+'\')">Ir al test del bloque '+nid.toUpperCase()+'</button>';return siguienteBloque(nid)}
+function siguienteBloque(nid){var i=D.nucleos.findIndex(function(x){return x.id===nid});var sig=D.nucleos[i+1];return sig?'<button class="btn" onclick="ir(\'n_'+sig.id+'\')">Ir al núcleo '+sig.id.toUpperCase()+'</button>':(D.autotest_final?'<button class="btn" onclick="ir(\'autotest\')">Ir al autotest final</button>':'<button class="btn" onclick="ir(\'prueba\')">Ir a la prueba final</button>')}
 function enviarReflexion(nid){var n=D.nucleos.find(function(x){return x.id===nid});var falta=[];
   n.reflexion.defini_con_tus_palabras.conceptos.forEach(function(c,i){if((S.resp[nid+"_def_"+i]||"").trim().length<15)falta.push("definí "+c.termino)});
   if(["s1","s2","d1","d2","d3","d4"].filter(function(k){return (S.resp[nid+"_cmp_"+k]||"").trim().length>2}).length<4)falta.push("el comparador (al menos 4 casilleros)");
@@ -206,18 +212,46 @@ function enviarReflexion(nid){var n=D.nucleos.find(function(x){return x.id===nid
 function vPrueba(){var pf=D.prueba_final,h='<div class="banda" style="background:'+ICON.prueba[1]+'"><h2>'+esc(pf.titulo)+'</h2><p>'+pf.preguntas.length+' preguntas. Se entrega una sola vez.</p></div><div class="card">';
   h+=pf.preguntas.map(function(q){return mc("pf_"+q.numero,q,false)}).join("");
   h+='</div><div class="card" id="pf_res">'+(S.prueba?resultadoPrueba():'<button class="btn" onclick="entregarPrueba()">Entregar la prueba</button>')+'</div>';return h}
-function entregarPrueba(){var pf=D.prueba_final,sin=pf.preguntas.filter(function(q){return S.resp["pf_"+q.numero]==null});
-  if(sin.length&&!confirm("Te faltan "+sin.length+" preguntas. ¿Entregás igual?"))return;
-  var ok=pf.preguntas.filter(function(q){return S.resp["pf_"+q.numero]===String(q.correcta)}).length;
-  S.prueba={correctas:ok,total:pf.preguntas.length,respuestas:pf.preguntas.map(function(q){var v=S.resp["pf_"+q.numero];return v==null?"-":L[+v]}).join(""),fecha:new Date().toISOString()};
-  guardar();pintarRuta();ir("prueba")}
+function entregarPrueba(){var r=entregarCerrado("pf_",D.prueba_final.preguntas);if(!r)return;S.prueba=r;guardar();pintarRuta();ir("prueba")}
 function resultadoPrueba(){var pf=D.prueba_final;
   setTimeout(function(){document.querySelectorAll('[name^="pf_"]').forEach(function(r){r.disabled=true});pf.preguntas.forEach(function(q){var k="pf_"+q.numero,v=S.resp[k];var lc=document.getElementById("lab_"+k+"_"+q.correcta);if(lc)lc.classList.add("bien");if(v!=null&&String(v)!==String(q.correcta)){var lv=document.getElementById("lab_"+k+"_"+v);if(lv)lv.classList.add("mal")}var fb=document.getElementById("fb_"+k);if(fb)fb.textContent=q.explicacion||""})},0);
   return '<p>Resultado: <span class="nota">'+S.prueba.correctas+'/'+S.prueba.total+'</span></p><p class="pag">Tus respuestas: '+S.prueba.respuestas+'</p>'}
 
+// ================= test de cada bloque (una entrega) =================
+function vTest(nid){var n=D.nucleos.find(function(x){return x.id===nid}),t=n.test_bloque,pre="tb_"+nid+"_",r=S.test[nid];
+  var h='<div class="banda" style="background:'+ICON.test[1]+'"><h2>'+esc(t.titulo)+'</h2><p>'+esc(t.instrucciones||(t.preguntas.length+' preguntas. Se entrega una sola vez.'))+'</p></div><div class="card">';
+  h+=t.preguntas.map(function(q){return mc(pre+q.numero,q,false)}).join("");
+  h+='</div><div class="card">'+(r?resultadoCerrado(pre,t.preguntas,r)+siguienteBloque(nid):'<button class="btn" onclick="entregarTest(\''+nid+'\')">Entregar el test</button>')+'</div>';return h}
+function entregarTest(nid){var t=D.nucleos.find(function(x){return x.id===nid}).test_bloque,pre="tb_"+nid+"_";
+  var r=entregarCerrado(pre,t.preguntas);if(!r)return;S.test[nid]=r;guardar();pintarRuta();ir("t_"+nid)}
+// corrige preguntas de opción múltiple que se entregan una vez (tests y prueba final)
+function entregarCerrado(pre,pregs){var sin=pregs.filter(function(q){return S.resp[pre+q.numero]==null});
+  if(sin.length&&!confirm("Te faltan "+sin.length+" preguntas. ¿Entregás igual?"))return null;
+  var ok=pregs.filter(function(q){return S.resp[pre+q.numero]===String(q.correcta)}).length;
+  return {correctas:ok,total:pregs.length,respuestas:pregs.map(function(q){var v=S.resp[pre+q.numero];return v==null?"-":L[+v]}).join(""),fecha:new Date().toISOString()}}
+function resultadoCerrado(pre,pregs,r){
+  setTimeout(function(){document.querySelectorAll('[name^="'+pre+'"]').forEach(function(x){x.disabled=true});pregs.forEach(function(q){var k=pre+q.numero,v=S.resp[k];var lc=document.getElementById("lab_"+k+"_"+q.correcta);if(lc)lc.classList.add("bien");if(v!=null&&String(v)!==String(q.correcta)){var lv=document.getElementById("lab_"+k+"_"+v);if(lv)lv.classList.add("mal")}var fb=document.getElementById("fb_"+k);if(fb)fb.textContent=q.explicacion||""})},0);
+  return '<p>Resultado: <span class="nota">'+r.correctas+'/'+r.total+'</span></p><p class="pag">Tus respuestas: '+r.respuestas+'</p>'}
+
+// ================= autotest final (para practicar, se repite) =================
+function vAutotest(){var t=D.autotest_final;
+  var h='<div class="banda" style="background:'+ICON.autotest[1]+'"><h2>'+esc(t.titulo)+'</h2><p>'+esc(t.instrucciones)+'</p></div><div class="card">';
+  h+=t.preguntas.map(function(q){return mc("at_"+q.numero,q,true)}).join("");
+  h+='</div><div class="card"><p id="at_puntaje"></p><button class="btn" onclick="terminarAutotest()">Terminé, ver mi puntaje</button> <button class="btn sec" onclick="repetirAutotest()">Empezar de nuevo</button> <button class="btn" onclick="ir(\'prueba\')">Ir a la prueba final</button></div>';return h}
+function contarAutotest(){var p=D.autotest_final.preguntas;return {ok:p.filter(function(q){return S.resp["at_"+q.numero]===String(q.correcta)}).length,resp:p.filter(function(q){return S.resp["at_"+q.numero]!=null}).length,total:p.length}}
+function puntajeAutotest(){var el=document.getElementById("at_puntaje");if(!el)return;var c=contarAutotest(),a=S.autotest;
+  el.innerHTML='Vas '+c.ok+' bien de '+c.resp+' respondidas (son '+c.total+').'+(a?' <span class="pag">Mejor puntaje: '+a.mejor+'/'+c.total+' · intentos: '+a.intentos+'</span>':'')}
+function terminarAutotest(){var c=contarAutotest();if(c.resp<c.total&&!confirm("Te faltan "+(c.total-c.resp)+" preguntas. ¿Ver el puntaje igual?"))return;
+  var a=S.autotest||{mejor:0,intentos:0};a.intentos++;a.ultimo=c.ok;a.mejor=Math.max(a.mejor,c.ok);a.total=c.total;a.fecha=new Date().toISOString();S.autotest=a;guardar();pintarRuta();
+  alert("Sacaste "+c.ok+" de "+c.total+".");puntajeAutotest()}
+function repetirAutotest(){D.autotest_final.preguntas.forEach(function(q){delete S.resp["at_"+q.numero]});guardar();ir("autotest")}
+// actualiza el puntaje a medida que responde
+document.addEventListener("change",function(e){if(vista==="autotest")setTimeout(puntajeAutotest,0)});
+
 // ================= resumen para mostrar a la profe =================
 function vResumen(){var h='<div class="banda" style="background:var(--prim)"><h2>Mi resumen · '+esc(S.nombre)+'</h2><p>Mostralo a la profe o guardalo en PDF.</p></div><div class="card"><table><tr><th>Parte</th><th>Resultado</th></tr>';
-  D.nucleos.forEach(function(n){var r=S.nucleo[n.id];h+='<tr><td>Núcleo '+n.id.toUpperCase()+'</td><td>'+(r?r.correctas+'/'+r.total+' (primer intento)':'sin hacer')+'</td></tr><tr><td>Reflexión '+n.id.toUpperCase()+'</td><td>'+(S.reflexion[n.id]?'enviada el '+new Date(S.reflexion[n.id].fecha).toLocaleDateString("es-AR"):'sin enviar')+'</td></tr>'});
+  D.nucleos.forEach(function(n){var r=S.nucleo[n.id];h+='<tr><td>Núcleo '+n.id.toUpperCase()+'</td><td>'+(r?r.correctas+'/'+r.total+' (primer intento)':'sin hacer')+'</td></tr><tr><td>Reflexión '+n.id.toUpperCase()+'</td><td>'+(S.reflexion[n.id]?'enviada el '+new Date(S.reflexion[n.id].fecha).toLocaleDateString("es-AR"):'sin enviar')+'</td></tr>'+(n.test_bloque?'<tr><td>Test '+n.id.toUpperCase()+'</td><td>'+(S.test[n.id]?S.test[n.id].correctas+'/'+S.test[n.id].total+' · respuestas '+S.test[n.id].respuestas:'sin entregar')+'</td></tr>':'')});
+  if(D.autotest_final)h+='<tr><td>Autotest final (práctica)</td><td>'+(S.autotest?'mejor '+S.autotest.mejor+'/'+S.autotest.total+' · '+S.autotest.intentos+' intento'+(S.autotest.intentos>1?'s':''):'sin hacer')+'</td></tr>';
   h+='<tr><td>Prueba final</td><td>'+(S.prueba?S.prueba.correctas+'/'+S.prueba.total+' · respuestas '+S.prueba.respuestas:'sin entregar')+'</td></tr></table></div>';
   D.nucleos.forEach(function(n){if(!S.reflexion[n.id])return;var r=n.reflexion;h+='<div class="card"><h3>Reflexión '+n.id.toUpperCase()+'</h3>'+
     r.defini_con_tus_palabras.conceptos.map(function(c,i){return '<p><b>'+esc(c.termino)+':</b> '+esc(S.resp[n.id+"_def_"+i])+'</p>'}).join("")+
