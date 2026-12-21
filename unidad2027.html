@@ -75,6 +75,38 @@ th{color:#6B7280;font-size:12px;text-transform:uppercase;letter-spacing:.5px}
 <div id="app"><p style="text-align:center;padding:60px;color:#6B7280">Cargando...</p></div>
 <div id="confettiBox" style="position:fixed;top:40%;left:0;right:0;pointer-events:none"></div>
 <script>
+// Clave del día: la misma que pide el campus (index.html). Si ya entraste al campus en esta pestaña, no la vuelve a pedir.
+(function(){
+  var HASHES = ["5817ae4948371f9b6b7d94615c0704e6a13ba5a773938351ebd832d0fcdbdf2f", "afcf1117d0035e556f4b1a57453516cd247feb68ab616e780199637821d7172a"];
+  if (HASHES.indexOf(sessionStorage.getItem("campus_auth")) >= 0) return;
+  async function hash(t){ var b = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(t)); return Array.from(new Uint8Array(b)).map(function(x){return x.toString(16).padStart(2,"0")}).join(""); }
+  function mostrar(){
+    var o = document.createElement("div");
+    o.id = "claveOverlay";
+    o.style.cssText = "position:fixed;inset:0;z-index:99999;background:#0F172A;display:flex;align-items:center;justify-content:center;font-family:inherit";
+    o.innerHTML = '<div style="background:#1E293B;border-radius:18px;padding:32px 28px;width:min(340px,90vw);text-align:center;color:#E2E8F0">'
+      + '<div style="font-size:36px">\u{1F4D3}</div><h2 style="margin:8px 0 4px;font-size:20px;color:#C4B5FD">Campus Cuaderno Vivo</h2>'
+      + '<p style="margin:0 0 16px;font-size:13px;color:#94A3B8">Ingresá la clave del día para acceder</p>'
+      + '<input id="claveInput" type="text" autocomplete="off" placeholder="Clave de acceso..." style="width:100%;box-sizing:border-box;padding:12px;border-radius:10px;border:1px solid #6366F1;background:#0F172A;color:#fff;font-size:15px;text-align:center">'
+      + '<button id="claveBtn" style="margin-top:12px;width:100%;padding:12px;border:0;border-radius:10px;background:linear-gradient(90deg,#6366F1,#8B5CF6);color:#fff;font-weight:700;font-size:15px;cursor:pointer">Entrar</button>'
+      + '<p id="claveError" style="display:none;margin:10px 0 0;font-size:13px;color:#F87171">Clave incorrecta. Pedile la clave a tu profe.</p></div>';
+    document.body.appendChild(o);
+    var inp = document.getElementById("claveInput"); inp.focus();
+    async function probar(){
+      var h = await hash(inp.value.trim().toLowerCase());
+      if (HASHES.indexOf(h) >= 0) {
+        sessionStorage.setItem("campus_auth", h);
+        if (h === HASHES[0]) sessionStorage.setItem("is_docente", "true");
+        o.remove();
+      } else { document.getElementById("claveError").style.display = "block"; }
+    }
+    document.getElementById("claveBtn").onclick = probar;
+    inp.onkeydown = function(e){ if (e.key === "Enter") probar(); };
+  }
+  if (document.body) mostrar(); else document.addEventListener("DOMContentLoaded", mostrar);
+})();
+</script>
+<script>
 // ================= utilidades =================
 function esc(t){return String(t==null?"":t).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;")}
 function norm(t){return String(t||"").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/[^a-z0-9 ]/g,"").trim()}
