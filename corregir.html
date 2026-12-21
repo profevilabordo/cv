@@ -39,7 +39,7 @@ table{width:100%;border-collapse:collapse;font-size:13px}td,th{padding:7px 6px;b
   <div class="sh"><h2 id="titulo">Apuntá a la hoja</h2><p id="subt">Que se vean los cuatro cuadrados negros y el código QR</p></div>
   <div class="sb">
     <div id="vistaCamara">
-      <div class="visor"><video id="video" playsinline muted></video><div class="guia"></div><div class="estado" id="estado">Tocá «Abrir la cámara»</div></div>
+      <div class="visor"><video id="video" playsinline muted></video><div class="guia"></div><div class="estado" id="estado">Tocá «Abrir la cámara»</div><button id="btnLuz" class="oculto" onclick="cambiarLuz()" style="position:absolute;top:10px;right:10px;z-index:5;border:0;border-radius:999px;padding:8px 14px;font-weight:700;font-size:14px;background:rgba(255,255,255,.9);color:#111;cursor:pointer">🔦 Linterna</button></div>
       <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px">
         <button class="btn" id="btnCamara" onclick="abrirCamara()">📷 Abrir la cámara</button>
         <label class="btn sec">🖼️ Usar una foto<input type="file" accept="image/*" capture="environment" class="oculto" onchange="desdeFoto(this)"></label>
@@ -120,8 +120,17 @@ cargarUnidad(UNI).then(function(D){var s=document.getElementById("testManual");
 function infoManual(){var t=document.getElementById("testManual").value,D=UNIDADES[UNI];if(!t||!D)return null;var n=preguntasDe(D,t).length;return {u:UNI,t:t,n:n,h:Math.round((HOJA.y0+HOJA.dy*(n-1)+26)*10)/10}}
 
 function abrirCamara(){if(!navigator.mediaDevices){estado("Este navegador no deja usar la cámara. Probá con «Usar una foto».");return}
-  navigator.mediaDevices.getUserMedia({video:{facingMode:"environment",width:{ideal:1920},height:{ideal:1080}},audio:false}).then(function(s){flujo=s;var v=document.getElementById("video");v.srcObject=s;v.play();
+  navigator.mediaDevices.getUserMedia({video:{facingMode:"environment",width:{ideal:1920},height:{ideal:1080}},audio:false}).then(function(s){flujo=s;prepararLuz(s);var v=document.getElementById("video");v.srcObject=s;v.play();
     document.getElementById("btnCamara").classList.add("oculto");estado("Buscando la hoja…");pausa=false;setTimeout(ciclo,400)}).catch(function(e){estado("No pude abrir la cámara ("+e.name+"). Probá con «Usar una foto».")})}
+var luz=false,pistaLuz=null;
+function prepararLuz(s){
+  // La linterna solo aparece si el teléfono deja prenderla desde la web (Android con Chrome, y algunos iPhone con iOS reciente).
+  try{pistaLuz=s.getVideoTracks()[0];var cap=pistaLuz.getCapabilities?pistaLuz.getCapabilities():{};
+    if(cap.torch)document.getElementById("btnLuz").classList.remove("oculto");}catch(e){}}
+function cambiarLuz(){if(!pistaLuz)return;var nueva=!luz;
+  pistaLuz.applyConstraints({advanced:[{torch:nueva}]}).then(function(){luz=nueva;var b=document.getElementById("btnLuz");
+    b.textContent=luz?"🔦 Apagar":"🔦 Linterna";b.style.background=luz?"#FACC15":"rgba(255,255,255,.9)"})
+  .catch(function(){document.getElementById("btnLuz").classList.add("oculto");estado("Este teléfono no deja prender la linterna desde la página. Probá con «Usar una foto» y el flash de la cámara.")})}
 function ciclo(){if(pausa||!flujo)return;var v=document.getElementById("video");if(v.videoWidth){procesar(v,v.videoWidth,v.videoHeight,false)}setTimeout(ciclo,350)}
 function desdeFoto(inp){var f=inp.files&&inp.files[0];if(!f)return;var im=new Image();im.onload=function(){procesar(im,im.naturalWidth,im.naturalHeight,true);URL.revokeObjectURL(im.src)};im.src=URL.createObjectURL(f);inp.value=""}
 function procesar(fuente,w,h,unaVez){var esc_=Math.min(1,1400/Math.max(w,h)),cw=Math.round(w*esc_),ch=Math.round(h*esc_),cv=document.getElementById("lienzo");cv.width=cw;cv.height=ch;
