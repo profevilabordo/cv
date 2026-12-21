@@ -1,0 +1,2829 @@
+{
+  "formato": "cuaderno-vivo-2027",
+  "version_formato": 1,
+  "estado": "PRUEBA - revisar lo marcado como propuesta",
+  "id": "eetp602_6a_org_gestion_com_u2",
+  "escuela": "EETP N°602",
+  "curso": "6° A",
+  "materia": "Organización y Gestión Comercial",
+  "unidad": 2,
+  "titulo": "Finanzas Personales & Matemática Financiera",
+  "emoji": "💰",
+  "color_primario": "#6366F1",
+  "color_secundario": "#EC4899",
+  "pdf_teoria": "pdfs/eetp602_6a_org_gestion_com_u2.pdf",
+  "secciones": {
+    "papel": [
+      "umbral",
+      "mapa",
+      "nucleos",
+      "prueba_final",
+      "cierre"
+    ],
+    "en_linea": [
+      "umbral",
+      "mapa",
+      "nucleos",
+      "senales",
+      "sabias",
+      "cruces",
+      "emocional",
+      "autotest_final",
+      "prueba_final",
+      "cierre"
+    ],
+    "anexo_papel_opcional": [
+      "senales",
+      "sabias",
+      "cruces"
+    ]
+  },
+  "umbral": {
+    "preguntas_disparadoras": [
+      {
+        "emoji": "💸",
+        "texto": "¿Te pasó alguna vez llegar a fin de mes sin saber en qué se fue la plata?",
+        "pista": "La mayoría de las personas no registra sus gastos. Los gastos hormiga (cafés, apps, snacks) suman mucho más de lo que parecen..."
+      },
+      {
+        "emoji": "💳",
+        "texto": "Si comprás algo en 12 cuotas con tarjeta, ¿creés que pagás lo mismo que al contado?",
+        "pista": "Una tarjeta con TEA 210% puede hacerte pagar un 52% más que el precio original. ¿Cuánto pagás realmente?"
+      },
+      {
+        "emoji": "🏦",
+        "texto": "Un plazo fijo te paga 8% mensual, pero la inflación es 10% mensual. ¿Estás ganando o perdiendo dinero?",
+        "pista": "Tasa real = tasa nominal - inflación. Si el resultado es negativo, perdés poder de compra aunque el banco te pague intereses..."
+      }
+    ],
+    "situaciones_conecta": [
+      {
+        "emoji": "💸",
+        "label": "Cobré y a los pocos días no me quedaba nada"
+      },
+      {
+        "emoji": "💳",
+        "label": "Pagué el mínimo de la tarjeta y la deuda no bajó"
+      },
+      {
+        "emoji": "🎯",
+        "label": "Quise ahorrar para algo pero nunca llegué"
+      },
+      {
+        "emoji": "📱",
+        "label": "Vi una cuota y me pareció barata sin pensar en el total"
+      }
+    ],
+    "termometro_pregunta": "¿Cuánto sabés sobre cómo manejar tu dinero de forma inteligente?"
+  },
+  "mapa": {
+    "ruta_paradas": [
+      {
+        "id": 0,
+        "emoji": "💸",
+        "title": "Finanzas personales",
+        "desc": "Qué son, los 4 pilares y por qué importa empezar hoy",
+        "color": "#6366F1"
+      },
+      {
+        "id": 1,
+        "emoji": "💰",
+        "title": "Ingresos, gastos y presupuesto",
+        "desc": "Tipos de ingresos y gastos, regla 50/30/20 y armado del presupuesto",
+        "color": "#3B82F6"
+      },
+      {
+        "id": 2,
+        "emoji": "🎯",
+        "title": "Ahorro, deudas y metas",
+        "desc": "Hábito de ahorro, deudas buenas y malas, metas SMART",
+        "color": "#10B981"
+      },
+      {
+        "id": 3,
+        "emoji": "🧮",
+        "title": "Interés simple y compuesto",
+        "desc": "Fórmulas, comparación de regímenes y el efecto del tiempo",
+        "color": "#F59E0B"
+      },
+      {
+        "id": 4,
+        "emoji": "📊",
+        "title": "Tasas, inflación y aplicaciones",
+        "desc": "TNA, TEA, CFT, tasa real, plazo fijo, préstamos y tarjetas",
+        "color": "#EC4899"
+      }
+    ],
+    "panoramica_bloques": [
+      {
+        "id": "a",
+        "emoji": "💸",
+        "title": "BLOQUE A",
+        "subtitle": "Finanzas personales: ingresos, gastos y presupuesto (páginas 3-5)",
+        "color": "#6366F1",
+        "items": [
+          "Concepto de finanzas personales y los 4 pilares",
+          "Tipos de ingresos: activos, pasivos y extraordinarios",
+          "Tipos de gastos: fijos, variables y hormiga",
+          "El presupuesto personal y la regla 50/30/20",
+          "Necesidades vs. deseos: cómo priorizar"
+        ]
+      },
+      {
+        "id": "b",
+        "emoji": "🎯",
+        "title": "BLOQUE B",
+        "subtitle": "Ahorro, deudas y metas financieras (páginas 6-9)",
+        "color": "#10B981",
+        "items": [
+          "El ahorro como hábito: 'pagáte a vos primero'",
+          "Deudas buenas y malas: crédito responsable",
+          "El pago mínimo de tarjeta y la trampa del interés",
+          "Metas financieras: corto, mediano y largo plazo",
+          "Método SMART para definir metas concretas"
+        ]
+      },
+      {
+        "id": "c",
+        "emoji": "🧮",
+        "title": "BLOQUE C",
+        "subtitle": "Matemática financiera: intereses, tasas e inflación (páginas 10-18)",
+        "color": "#EC4899",
+        "items": [
+          "Valor del dinero en el tiempo: inflación, costo de oportunidad y riesgo",
+          "Interés simple: I = C × i × n",
+          "Interés compuesto: M = C × (1+i)^n",
+          "TNA, TEA, CFT y tasa real vs. nominal",
+          "Inflación y ecuación de Fisher en contexto argentino"
+        ]
+      }
+    ],
+    "mapa_mental": {
+      "centro": {
+        "emoji": "💰",
+        "title": "FINANZAS PERSONALES & MATEMÁTICA FINANCIERA"
+      },
+      "ramas": [
+        {
+          "id": "finanzas",
+          "emoji": "💸",
+          "title": "Finanzas personales",
+          "color": "#6366F1",
+          "items": [
+            "Ganar, gastar, ahorrar, proteger",
+            "Ingresos activos y pasivos",
+            "Gastos fijos, variables y hormiga",
+            "Presupuesto: regla 50/30/20"
+          ]
+        },
+        {
+          "id": "ahorro_deuda",
+          "emoji": "🎯",
+          "title": "Ahorro y deudas",
+          "color": "#10B981",
+          "items": [
+            "Pagáte a vos primero",
+            "Deuda buena vs. deuda mala",
+            "El pago mínimo es una trampa",
+            "Metas SMART"
+          ]
+        },
+        {
+          "id": "interes",
+          "emoji": "🧮",
+          "title": "Interés",
+          "color": "#F59E0B",
+          "items": [
+            "Simple: I = C × i × n",
+            "Compuesto: M = C × (1+i)^n",
+            "Simple = lineal; Compuesto = exponencial",
+            "Capital, tasa, tiempo, monto"
+          ]
+        },
+        {
+          "id": "tasas",
+          "emoji": "📊",
+          "title": "Tasas e inflación",
+          "color": "#EC4899",
+          "items": [
+            "TNA: tasa nominal anual",
+            "TEA: incluye capitalización",
+            "CFT: el costo real del crédito",
+            "Tasa real = nominal − inflación"
+          ]
+        }
+      ]
+    }
+  },
+  "nucleos": [
+    {
+      "id": "a",
+      "bloque_info": {
+        "id": "a",
+        "emoji": "🛒",
+        "titulo": "BLOQUE A: Fundamentos de la compra estratégica y finanzas personales",
+        "color": "#6366F1",
+        "paginas": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      "actividades": {
+        "n1_ordenar_cronologicamente": {
+          "consigna": "Ordená los pasos para armar un presupuesto personal correctamente:",
+          "items": [
+            {
+              "id": 3,
+              "text": "Hacer la cuenta: restar gastos a ingresos",
+              "emoji": "🧮"
+            },
+            {
+              "id": 1,
+              "text": "Estimar los ingresos del mes",
+              "emoji": "💰"
+            },
+            {
+              "id": 5,
+              "text": "Ajustar: recortar gastos o buscar más ingresos si el resultado es negativo",
+              "emoji": "✂️"
+            },
+            {
+              "id": 2,
+              "text": "Listar todos los gastos: fijos primero, luego variables y hormiga",
+              "emoji": "📋"
+            },
+            {
+              "id": 4,
+              "text": "Revisar y comparar con lo que realmente se gastó",
+              "emoji": "🔍"
+            }
+          ],
+          "orden_correcto": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "paginas_referencia": "apunte"
+        },
+        "n2_clasificador": {
+          "consigna": "Clasificá cada concepto según pertenezca a INTERÉS SIMPLE o INTERÉS COMPUESTO:",
+          "categorias": [
+            {
+              "name": "Interés Simple",
+              "color": "#3B82F6",
+              "emoji": "📏"
+            },
+            {
+              "name": "Interés Compuesto",
+              "color": "#EC4899",
+              "emoji": "📈"
+            }
+          ],
+          "items": [
+            {
+              "id": 1,
+              "text": "Los intereses siempre se calculan sobre el capital original",
+              "categoria_correcta": 0
+            },
+            {
+              "id": 2,
+              "text": "Los intereses generados se suman al capital del período siguiente",
+              "categoria_correcta": 1
+            },
+            {
+              "id": 3,
+              "text": "El crecimiento es lineal: el interés mensual siempre es el mismo",
+              "categoria_correcta": 0
+            },
+            {
+              "id": 4,
+              "text": "El crecimiento es exponencial: cada vez se generan más intereses",
+              "categoria_correcta": 1
+            },
+            {
+              "id": 5,
+              "text": "Fórmula: I = C × i × n",
+              "categoria_correcta": 0
+            },
+            {
+              "id": 6,
+              "text": "Fórmula: M = C × (1 + i)^n",
+              "categoria_correcta": 1
+            }
+          ],
+          "paginas_referencia": "apunte"
+        },
+        "n3_completar_mapa": {
+          "blanks": [
+            {
+              "id": "a",
+              "texto_antes": "La regla 50/30/20 propone destinar el 20% de los ingresos al",
+              "respuesta_correcta": "ahorro",
+              "pista": "A_____"
+            },
+            {
+              "id": "b",
+              "texto_antes": "El CFT (Costo Financiero Total) incluye intereses, seguros, comisiones e",
+              "respuesta_correcta": "impuestos",
+              "pista": "I_________"
+            },
+            {
+              "id": "c",
+              "texto_antes": "Si la tasa nominal es menor que la inflación, la tasa real es",
+              "respuesta_correcta": "negativa",
+              "pista": "N_______"
+            }
+          ],
+          "paginas_referencia": "apunte"
+        },
+        "n4_verdadero_falso": {
+          "afirmaciones": [
+            {
+              "texto": "Si pagás siempre el mínimo de la tarjeta de crédito, cancelás la deuda más rápido.",
+              "correcto": false,
+              "explicacion": "Falso. Pagar solo el mínimo es una trampa: el resto de la deuda sigue generando intereses compuestos altísimos. Lo que compraste puede terminar costándote el doble o el triple."
+            },
+            {
+              "texto": "Un plazo fijo que rinde 8% mensual cuando la inflación es 10% mensual genera una tasa real negativa.",
+              "correcto": true,
+              "explicacion": "Correcto. La tasa real ≈ 8% - 10% = -2%. Aunque el banco te paga intereses, perdés poder de compra. Tener el dinero en el banco no alcanza para mantener su valor."
+            },
+            {
+              "texto": "Las deudas siempre son malas y hay que evitarlas a toda costa.",
+              "correcto": false,
+              "explicacion": "Falso. Existen deudas 'buenas' (para estudiar, emprender, comprar una herramienta de trabajo) con tasas razonables y plan de pago viable. Lo importante es el propósito, la tasa y si podés pagarla sin sacrificar necesidades básicas."
+            }
+          ],
+          "paginas_referencia": "apunte"
+        },
+        "n5_relacionar_columnas": {
+          "pares": [
+            {
+              "izquierda": "TNA",
+              "derecha": "Tasa Nominal Anual: la que publicitan los bancos",
+              "emoji": "📢"
+            },
+            {
+              "izquierda": "TEA",
+              "derecha": "Tasa Efectiva Anual: incluye capitalización, siempre mayor",
+              "emoji": "📈"
+            },
+            {
+              "izquierda": "CFT",
+              "derecha": "Costo Financiero Total: incluye todo, el más honesto",
+              "emoji": "🔍"
+            },
+            {
+              "izquierda": "Ecuación de Fisher",
+              "derecha": "Relaciona tasa nominal, inflación y tasa real",
+              "emoji": "🧮"
+            }
+          ],
+          "paginas_referencia": "apunte"
+        },
+        "n6_palabra_intrusa": {
+          "grupos": [
+            {
+              "pregunta": "¿Cuál NO es un tipo de ingreso?",
+              "palabras": [
+                {
+                  "text": "Ingreso activo",
+                  "es_intrusa": false
+                },
+                {
+                  "text": "Ingreso pasivo",
+                  "es_intrusa": false
+                },
+                {
+                  "text": "Ingreso extraordinario",
+                  "es_intrusa": false
+                },
+                {
+                  "text": "Gasto fijo",
+                  "es_intrusa": true
+                }
+              ],
+              "explicacion": "Un gasto fijo es dinero que sale, no que entra. Los ingresos son activos (trabajo), pasivos (alquileres, inversiones) y extraordinarios (premios, ventas puntuales).",
+              "emoji": "💰",
+              "id": 0,
+              "paginas": "apunte"
+            },
+            {
+              "pregunta": "¿Cuál NO es una característica de una meta SMART?",
+              "palabras": [
+                {
+                  "text": "Específica",
+                  "es_intrusa": false
+                },
+                {
+                  "text": "Medible",
+                  "es_intrusa": false
+                },
+                {
+                  "text": "Impulsiva",
+                  "es_intrusa": true
+                },
+                {
+                  "text": "Temporal",
+                  "es_intrusa": false
+                }
+              ],
+              "explicacion": "Las metas SMART son: Específicas, Medibles, Alcanzables, Relevantes y Temporales. 'Impulsiva' es lo opuesto a una buena meta financiera.",
+              "emoji": "🎯",
+              "id": 1,
+              "paginas": "apunte"
+            }
+          ],
+          "paginas_referencia": "apunte"
+        },
+        "n8_causa_efecto": {
+          "causas": [
+            {
+              "id": 1,
+              "text": "Solo pagás el mínimo de la tarjeta de crédito cada mes",
+              "emoji": "💳"
+            },
+            {
+              "id": 2,
+              "text": "Separás el 10% de tus ingresos apenas cobrás (antes de gastar)",
+              "emoji": "🐷"
+            },
+            {
+              "id": 3,
+              "text": "La inflación mensual supera la tasa del plazo fijo",
+              "emoji": "📉"
+            },
+            {
+              "id": 4,
+              "text": "Tomás un préstamo a tasa fija cuando la inflación proyectada es muy alta",
+              "emoji": "🏦"
+            }
+          ],
+          "efectos": [
+            {
+              "id": 1,
+              "causa_id": 1,
+              "text": "La deuda crece por intereses compuestos y puede duplicarse o triplicarse",
+              "emoji": "⚠️"
+            },
+            {
+              "id": 2,
+              "causa_id": 2,
+              "text": "Acumulás un fondo de emergencia y alcanzás metas financieras concretas",
+              "emoji": "✅"
+            },
+            {
+              "id": 3,
+              "causa_id": 3,
+              "text": "Tu tasa real es negativa: perdés poder de compra aunque cobres intereses",
+              "emoji": "📊"
+            },
+            {
+              "id": 4,
+              "causa_id": 4,
+              "text": "La deuda se 'licúa': devolvés pesos que valen menos que los que recibiste",
+              "emoji": "💧"
+            }
+          ],
+          "paginas_referencia": "apunte"
+        },
+        "n9_ordenar_proceso": {
+          "consigna": "Ordená los pasos para calcular cuánto terminás pagando por un producto financiado con tarjeta:",
+          "pasos_en_orden_correcto": [
+            {
+              "id": 1,
+              "text": "Identificar la TEA que cobra la tarjeta",
+              "emoji": "🔍"
+            },
+            {
+              "id": 2,
+              "text": "Convertir la TEA a TEM: TEM = (1 + TEA)^(1/12) - 1",
+              "emoji": "🧮"
+            },
+            {
+              "id": 3,
+              "text": "Calcular la cuota mensual usando sistema francés",
+              "emoji": "📋"
+            },
+            {
+              "id": 4,
+              "text": "Multiplicar cuota por cantidad de cuotas para obtener el total pagado",
+              "emoji": "✖️"
+            },
+            {
+              "id": 5,
+              "text": "Comparar el total con el precio de contado y calcular el sobrecosto",
+              "emoji": "⚖️"
+            }
+          ],
+          "paginas_referencia": "apunte"
+        }
+      },
+      "autochequeo": [
+        {
+          "pregunta": "¿Cuáles son los cuatro pilares de las finanzas personales según el apunte?",
+          "opciones": [
+            "Ganar, invertir, prestar y cobrar",
+            "Ganar, gastar, ahorrar y proteger",
+            "Ahorrar, pedir prestado, gastar y donar",
+            "Trabajar, comprar, vender y endeudarse"
+          ],
+          "correcta": 1,
+          "explicacion": "El apunte organiza las finanzas personales en cuatro pilares: ganar, gastar, ahorrar y proteger. Repasá la página 3.",
+          "propuesta": true
+        },
+        {
+          "pregunta": "En la regla 50/30/20, ¿qué porcentaje de los ingresos se reserva para el ahorro?",
+          "opciones": [
+            "El 20%",
+            "El 50%",
+            "El 30%",
+            "El 10%"
+          ],
+          "correcta": 0,
+          "explicacion": "La regla 50/30/20 destina el 50% a necesidades, el 30% a deseos y el 20% al ahorro. Repasá la página 5.",
+          "propuesta": true
+        },
+        {
+          "pregunta": "¿Qué propone la frase “Pagáte a vos primero”?",
+          "opciones": [
+            "Darte un gusto cada vez que cobrás, antes de pagar lo demás",
+            "Pagar primero tus deudas y después ver si sobra algo",
+            "Separar una parte para ahorrar apenas cobrás, antes de gastar",
+            "Ahorrar solamente lo que te queda a fin de mes"
+          ],
+          "correcta": 2,
+          "explicacion": "La idea es apartar el ahorro apenas entra el dinero y recién después distribuir el resto en gastos. Repasá la página 7.",
+          "propuesta": true
+        }
+      ],
+      "reflexion": {
+        "defini_con_tus_palabras": {
+          "conceptos": [
+            {
+              "termino": "Interés compuesto",
+              "pista": "¿Por qué Einstein lo llamó 'la fuerza más poderosa del universo'?",
+              "palabras_clave": [
+                "interés",
+                "capital",
+                "capitalización",
+                "exponencial",
+                "crece",
+                "acumula",
+                "período",
+                "reinvierte"
+              ],
+              "respuesta_modelo": "Es el mecanismo por el cual los intereses de cada período se suman al capital y, desde el período siguiente, también generan intereses (“interés sobre interés”). Su monto se calcula con M = C × (1 + i)^n.",
+              "respuesta_modelo_propuesta": true
+            },
+            {
+              "termino": "Tasa real",
+              "pista": "¿Qué obtenés cuando le restás la inflación a la tasa nominal?",
+              "palabras_clave": [
+                "inflación",
+                "nominal",
+                "poder",
+                "compra",
+                "Fisher",
+                "real",
+                "descuento",
+                "pérdida"
+              ],
+              "respuesta_modelo": "Es la tasa que resulta de descontarle la inflación a la tasa nominal. Muestra si de verdad ganás o perdés poder de compra: si la inflación supera a la tasa nominal, es negativa.",
+              "respuesta_modelo_propuesta": true
+            },
+            {
+              "termino": "Presupuesto personal",
+              "pista": "¿Para qué sirve planificar cuánto vas a ganar y cuánto vas a gastar?",
+              "palabras_clave": [
+                "planificar",
+                "ingresos",
+                "gastos",
+                "plan",
+                "control",
+                "mensual",
+                "metas",
+                "superávit"
+              ],
+              "respuesta_modelo": "Es un plan que detalla cuánto esperás ganar y cuánto pensás gastar en un período, generalmente un mes. Se arma estimando los ingresos, listando los gastos y restando unos de otros.",
+              "respuesta_modelo_propuesta": true
+            }
+          ],
+          "paginas_referencia": "apunte"
+        },
+        "comparador": {
+          "concepto_a": {
+            "nombre": "Deuda buena",
+            "emoji": "✅",
+            "color": "#10B981"
+          },
+          "concepto_b": {
+            "nombre": "Deuda mala",
+            "emoji": "⚠️",
+            "color": "#EF4444"
+          },
+          "paginas_referencia": "apunte",
+          "respuesta_modelo": {
+            "similitudes": [
+              "Las dos implican devolver dinero prestado con intereses",
+              "En las dos importa por qué te endeudás, a qué tasa y si podés pagar"
+            ],
+            "diferencias_a": [
+              "Se toma para algo que genera valor a futuro: educación, herramientas de trabajo o vivienda",
+              "Tiene una tasa razonable y un plan de pago que podés cumplir sin asfixiarte"
+            ],
+            "diferencias_b": [
+              "Financia consumo que pierde valor rápido: ropa, electrónica o salidas",
+              "Tiene tasas altísimas y, si los intereses se acumulan, se vuelve una trampa"
+            ]
+          },
+          "respuesta_modelo_propuesta": true
+        },
+        "pregunta": {
+          "titulo": "Mi plata, mi plan",
+          "origen": "nueva",
+          "consigna": "Pensá en cómo manejás hoy tu dinero: cuánto recibís, en qué lo gastás y si ahorrás algo. Usando al menos dos conceptos del Bloque A (tipos de ingresos, gastos fijos, variables u hormiga, presupuesto, regla 50/30/20, necesidades y deseos, “pagáte a vos primero”), explicá qué cambiarías para manejarlo mejor. Incluí un ejemplo concreto de tu vida cotidiana.",
+          "lineas_papel": 8,
+          "rubrica": {
+            "niveles": [
+              "Logrado",
+              "En proceso",
+              "A revisar"
+            ],
+            "puntaje_por_nivel": [
+              2,
+              1,
+              0
+            ],
+            "criterios": [
+              {
+                "criterio": "Usa conceptos del bloque",
+                "logrado": "Usa dos o más conceptos y los explica bien",
+                "en_proceso": "Nombra un concepto o los usa sin explicarlos",
+                "a_revisar": "No usa conceptos del bloque"
+              },
+              {
+                "criterio": "Da un ejemplo propio",
+                "logrado": "El ejemplo es de su vida cotidiana y se relaciona con los conceptos",
+                "en_proceso": "Da un ejemplo pero no lo relaciona con los conceptos",
+                "a_revisar": "No da ejemplo"
+              },
+              {
+                "criterio": "Propone un cambio con sus palabras",
+                "logrado": "Dice qué cambiaría y explica por qué",
+                "en_proceso": "Propone un cambio sin justificarlo",
+                "a_revisar": "No propone cambios o copia frases del apunte"
+              }
+            ],
+            "propuesta": true
+          },
+          "respuesta_modelo": "Hoy recibo plata de algunas changas y de regalos, o sea ingresos activos y extraordinarios, pero no sé bien en qué se me va. Creo que tengo muchos gastos hormiga, por ejemplo la gaseosa y los snacks del recreo todos los días. Armaría un presupuesto mensual: estimo lo que entra, anoto primero los gastos fijos, como la carga de la SUBE, y después los variables. También aplicaría “pagáte a vos primero”: apenas cobro separo un 10% para ahorrar, y los deseos, como salir los sábados, quedan para después de cubrir las necesidades y el ahorro."
+        }
+      },
+      "test_bloque": {
+        "titulo": "Test del bloque A",
+        "instrucciones": "Diez preguntas sobre todo el bloque. Se entrega una sola vez y queda la nota.",
+        "preguntas": [
+          {
+            "pregunta": "Según el apunte, ¿qué son las finanzas personales?",
+            "opciones": [
+              "Las decisiones y acciones que cada persona toma sobre su dinero",
+              "Las cuentas que llevan los contadores de una empresa",
+              "Los cálculos que hace un banco para otorgar un préstamo",
+              "Las reglas que fija el Estado sobre el uso del dinero"
+            ],
+            "correcta": 0,
+            "explicacion": "Son el conjunto de decisiones y acciones que cada persona toma respecto de su dinero a lo largo de la vida, no algo exclusivo de empresarios o contadores. Repasá la página 3.",
+            "propuesta": true,
+            "numero": 1
+          },
+          {
+            "pregunta": "Un estudiante cobra por arreglar computadoras de vecinos los fines de semana. ¿Qué tipo de ingreso es?",
+            "opciones": [
+              "Pasivo",
+              "Extraordinario",
+              "Activo",
+              "Variable"
+            ],
+            "correcta": 2,
+            "explicacion": "Es un ingreso activo porque se obtiene trabajando, como un sueldo, una changa o un freelance. Repasá la página 4.",
+            "propuesta": true,
+            "numero": 2
+          },
+          {
+            "pregunta": "Recibir dinero de regalo para tu cumpleaños es un ejemplo de ingreso…",
+            "opciones": [
+              "Activo",
+              "Extraordinario",
+              "Pasivo",
+              "Fijo"
+            ],
+            "correcta": 1,
+            "explicacion": "Los ingresos extraordinarios llegan de forma esporádica, como un regalo, una venta puntual o un premio. Repasá la página 4.",
+            "propuesta": true,
+            "numero": 3
+          },
+          {
+            "pregunta": "La cuota mensual del celular, que se repite todos los meses con un valor similar, es un gasto…",
+            "opciones": [
+              "Variable",
+              "Hormiga",
+              "Extraordinario",
+              "Fijo"
+            ],
+            "correcta": 3,
+            "explicacion": "Los gastos fijos se repiten todos los meses con un valor similar, como el alquiler, la cuota del celular o el transporte. Repasá la página 4.",
+            "propuesta": true,
+            "numero": 4
+          },
+          {
+            "pregunta": "Si en un mes tus gastos superan a tus ingresos, estás en…",
+            "opciones": [
+              "Superávit",
+              "Equilibrio",
+              "Déficit",
+              "Ahorro"
+            ],
+            "correcta": 2,
+            "explicacion": "Hay déficit cuando se gasta más de lo que se gana; el superávit es la situación contraria. Repasá la página 4.",
+            "propuesta": true,
+            "numero": 5
+          },
+          {
+            "pregunta": "Si tus ingresos son irregulares, ¿qué recomienda el apunte para estimarlos al armar el presupuesto?",
+            "opciones": [
+              "Usar un promedio de los últimos tres meses",
+              "Tomar el ingreso del mejor mes del año",
+              "Calcular solo con el ingreso más bajo",
+              "Esperar a fin de mes para ver cuánto entró"
+            ],
+            "correcta": 0,
+            "explicacion": "En el primer paso del presupuesto, si los ingresos son irregulares, se usa como referencia el promedio de los últimos tres meses. Repasá la página 5.",
+            "propuesta": true,
+            "numero": 6
+          },
+          {
+            "pregunta": "Al listar los gastos del presupuesto, ¿cuáles conviene anotar primero y por qué?",
+            "opciones": [
+              "Los variables, porque cambian cada mes",
+              "Los hormiga, porque son los más chicos",
+              "Los deseos, porque son los que más importan",
+              "Los fijos, porque son obligatorios"
+            ],
+            "correcta": 3,
+            "explicacion": "El apunte indica anotar primero los gastos fijos porque son obligatorios, y después los variables. Repasá la página 5.",
+            "propuesta": true,
+            "numero": 7
+          },
+          {
+            "pregunta": "En la regla 50/30/20, ¿en qué parte entran las salidas y las suscripciones?",
+            "opciones": [
+              "En el 50% de necesidades",
+              "En el 30% de deseos",
+              "En el 20% de ahorro",
+              "En el 20% de imprevistos"
+            ],
+            "correcta": 1,
+            "explicacion": "El 30% de deseos incluye entretenimiento, salidas, ropa que no es urgente y suscripciones. Repasá la página 5.",
+            "propuesta": true,
+            "numero": 8
+          },
+          {
+            "pregunta": "Según el apunte, ¿cuándo conviene satisfacer los deseos?",
+            "opciones": [
+              "Después de cubrir las necesidades y el ahorro",
+              "Antes de ahorrar, para no perder la motivación",
+              "Nunca, porque los deseos son gastos inútiles",
+              "Solo cuando se pueden pagar con tarjeta"
+            ],
+            "correcta": 0,
+            "explicacion": "Darse gustos está bien, pero los deseos se satisfacen después de cubrir las necesidades y el ahorro: es una cuestión de prioridades. Repasá la página 6.",
+            "propuesta": true,
+            "numero": 9
+          },
+          {
+            "pregunta": "¿Por qué el apunte dice que no conviene guardar los ahorros “debajo del colchón”?",
+            "opciones": [
+              "Porque así se gastan más rápido ante una tentación",
+              "Porque generan intereses demasiado bajos para tus metas",
+              "Porque pierden valor, sobre todo con la inflación argentina",
+              "Porque no se pueden usar para armar un presupuesto"
+            ],
+            "correcta": 2,
+            "explicacion": "El dinero quieto pierde valor por la inflación; por eso conviene buscar opciones que al menos la compensen. Repasá la página 7.",
+            "propuesta": true,
+            "numero": 10
+          }
+        ]
+      },
+      "se_desbloquea_con": null
+    },
+    {
+      "id": "b",
+      "bloque_info": {
+        "id": "b",
+        "emoji": "🧮",
+        "titulo": "BLOQUE B: Matemática financiera e intereses",
+        "color": "#3B82F6",
+        "paginas": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ]
+      },
+      "actividades": {
+        "n1_ordenar_cronologicamente": {
+          "consigna": "Ordená los pasos del cálculo de interés compuesto para un plazo de 3 períodos:",
+          "paginas_referencia": "apunte",
+          "items": [
+            {
+              "id": 0,
+              "emoji": "💰",
+              "text": "Identificar el capital inicial (C)"
+            },
+            {
+              "id": 1,
+              "emoji": "📊",
+              "text": "Identificar la tasa del período (i)"
+            },
+            {
+              "id": 2,
+              "emoji": "🔢",
+              "text": "Identificar la cantidad de períodos (n)"
+            },
+            {
+              "id": 3,
+              "emoji": "🧮",
+              "text": "Aplicar la fórmula: M = C × (1 + i)^n"
+            },
+            {
+              "id": 4,
+              "emoji": "✅",
+              "text": "Calcular el interés: I = M − C"
+            }
+          ],
+          "orden_correcto": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "n2_clasificador": {
+          "consigna": "Clasificá cada instrumento o situación según sea una oportunidad de AHORRO o una forma de DEUDA:",
+          "paginas_referencia": "apunte",
+          "categorias": [
+            {
+              "name": "Ahorro / inversión",
+              "emoji": "🐷",
+              "color": "#10B981"
+            },
+            {
+              "name": "Deuda / crédito",
+              "emoji": "💳",
+              "color": "#EF4444"
+            }
+          ],
+          "items": [
+            {
+              "id": 0,
+              "text": "Plazo fijo UVA",
+              "categoria_correcta": 0
+            },
+            {
+              "id": 1,
+              "text": "Cuotas con tarjeta de crédito",
+              "categoria_correcta": 1
+            },
+            {
+              "id": 2,
+              "text": "Cuenta remunerada en billetera virtual",
+              "categoria_correcta": 0
+            },
+            {
+              "id": 3,
+              "text": "Préstamo personal a TEA 210%",
+              "categoria_correcta": 1
+            },
+            {
+              "id": 4,
+              "text": "Fondo común de inversión",
+              "categoria_correcta": 0
+            },
+            {
+              "id": 5,
+              "text": "Pago mínimo de tarjeta",
+              "categoria_correcta": 1
+            }
+          ]
+        },
+        "n3_completar_mapa": {
+          "paginas_referencia": "apunte",
+          "blanks": [
+            {
+              "id": "b1",
+              "texto_antes": "La fórmula del montante en interés compuesto es M = C × (1 + i) elevado a la",
+              "respuesta_correcta": "n",
+              "pista": "N (cantidad de períodos)"
+            },
+            {
+              "id": "b2",
+              "texto_antes": "Para convertir TNA a tasa mensual, se divide la TNA por",
+              "respuesta_correcta": "12",
+              "pista": "__ (meses del año)"
+            },
+            {
+              "id": "b3",
+              "texto_antes": "Si la tasa real es negativa, significa que la inflación supera a la tasa",
+              "respuesta_correcta": "nominal",
+              "pista": "N______"
+            }
+          ]
+        },
+        "n4_verdadero_falso": {
+          "paginas_referencia": "apunte",
+          "afirmaciones": [
+            {
+              "texto": "La TEA siempre es igual o mayor que la TNA para el mismo producto financiero.",
+              "correcto": true,
+              "explicacion": "Verdadero. La TEA incluye la capitalización de intereses, lo que la hace siempre mayor o igual que la TNA. La TNA es solo la tasa 'de góndola'."
+            },
+            {
+              "texto": "El interés compuesto crece de forma lineal, igual que el simple.",
+              "correcto": false,
+              "explicacion": "Falso. El interés compuesto crece de forma exponencial porque los intereses se suman al capital y generan nuevos intereses. El simple crece linealmente."
+            },
+            {
+              "texto": "El CFT (Costo Financiero Total) siempre es mayor que la TNA.",
+              "correcto": true,
+              "explicacion": "Verdadero. El CFT incluye la TNA más seguros, comisiones e impuestos. Siempre es mayor y es el indicador más honesto del costo de un crédito."
+            }
+          ]
+        },
+        "n5_relacionar_columnas": {
+          "paginas_referencia": "apunte",
+          "pares": [
+            {
+              "izquierda": "I = C × i × n",
+              "derecha": "Fórmula del interés simple",
+              "emoji": "📏"
+            },
+            {
+              "izquierda": "M = C × (1 + i)^n",
+              "derecha": "Fórmula del montante compuesto",
+              "emoji": "📈"
+            },
+            {
+              "izquierda": "TEM = (1 + TEA)^(1/12) − 1",
+              "derecha": "Conversión de TEA a tasa mensual",
+              "emoji": "🔄"
+            },
+            {
+              "izquierda": "(1+r) = (1+i)/(1+π)",
+              "derecha": "Ecuación de Fisher: tasa real",
+              "emoji": "🧮"
+            }
+          ]
+        },
+        "n6_palabra_intrusa": {
+          "paginas_referencia": "apunte",
+          "grupos": [
+            {
+              "id": 0,
+              "emoji": "🏦",
+              "pregunta": "¿Cuál NO es un tipo de tasa de interés mencionado en el apunte?",
+              "paginas": "apunte",
+              "palabras": [
+                {
+                  "text": "TNA",
+                  "es_intrusa": false
+                },
+                {
+                  "text": "TEA",
+                  "es_intrusa": false
+                },
+                {
+                  "text": "CFT",
+                  "es_intrusa": false
+                },
+                {
+                  "text": "TIR",
+                  "es_intrusa": true
+                }
+              ],
+              "explicacion": "La TIR (Tasa Interna de Retorno) es un concepto de finanzas corporativas no mencionado en este apunte. TNA, TEA y CFT sí se trabajan."
+            },
+            {
+              "id": 1,
+              "emoji": "💰",
+              "pregunta": "¿Cuál NO es un tipo de gasto según el apunte?",
+              "paginas": "apunte",
+              "palabras": [
+                {
+                  "text": "Gasto fijo",
+                  "es_intrusa": false
+                },
+                {
+                  "text": "Gasto variable",
+                  "es_intrusa": false
+                },
+                {
+                  "text": "Gasto hormiga",
+                  "es_intrusa": false
+                },
+                {
+                  "text": "Gasto activo",
+                  "es_intrusa": true
+                }
+              ],
+              "explicacion": "'Gasto activo' no es una categoría del apunte. Los tipos de gasto trabajados son fijo, variable y hormiga."
+            }
+          ]
+        },
+        "n8_causa_efecto": {
+          "paginas_referencia": "apunte",
+          "causas": [
+            {
+              "id": 0,
+              "emoji": "📈",
+              "text": "Invertís $100.000 al 5% mensual compuesto durante 5 años"
+            },
+            {
+              "id": 1,
+              "emoji": "💳",
+              "text": "Comprás $300.000 con tarjeta (TEA 210%) y solo pagás el mínimo"
+            },
+            {
+              "id": 2,
+              "emoji": "🏦",
+              "text": "La TNA del plazo fijo es 7% y la inflación mensual es 9%"
+            },
+            {
+              "id": 3,
+              "emoji": "💧",
+              "text": "Tomás un préstamo en pesos a tasa fija en contexto de alta inflación"
+            }
+          ],
+          "efectos": [
+            {
+              "id": 0,
+              "causa_id": 0,
+              "emoji": "✅",
+              "text": "Obtenés más de $1.800.000 por el poder del interés compuesto"
+            },
+            {
+              "id": 1,
+              "causa_id": 1,
+              "emoji": "⚠️",
+              "text": "La deuda puede triplicarse: terminás pagando $900.000 por algo que costó $300.000"
+            },
+            {
+              "id": 2,
+              "causa_id": 2,
+              "emoji": "📉",
+              "text": "La tasa real es -2%: perdés poder de compra aunque el banco te pague"
+            },
+            {
+              "id": 3,
+              "causa_id": 3,
+              "emoji": "💧",
+              "text": "La deuda se 'licúa': devolvés pesos que valen menos que los que recibiste"
+            }
+          ]
+        },
+        "n9_ordenar_proceso": {
+          "consigna": "Ordená los pasos para comparar dos opciones de crédito y elegir la más conveniente:",
+          "paginas_referencia": "apunte",
+          "pasos_en_orden_correcto": [
+            {
+              "id": 0,
+              "emoji": "📋",
+              "text": "Identificar el monto a financiar"
+            },
+            {
+              "id": 1,
+              "emoji": "🔍",
+              "text": "Buscar el CFT de cada opción (no solo la TNA)"
+            },
+            {
+              "id": 2,
+              "emoji": "🧮",
+              "text": "Calcular el total a pagar en cada opción (cuota × cantidad)"
+            },
+            {
+              "id": 3,
+              "emoji": "⚖️",
+              "text": "Comparar el total pagado vs. el precio de contado"
+            },
+            {
+              "id": 4,
+              "emoji": "✅",
+              "text": "Elegir la opción con menor CFT y sobrecosto razonable"
+            }
+          ]
+        }
+      },
+      "autochequeo": [
+        {
+          "pregunta": "Según el apunte, ¿cuál es un ejemplo de deuda “buena”?",
+          "opciones": [
+            "Financiar unas vacaciones en 12 cuotas con la tarjeta",
+            "Comprar ropa de marca en cuotas con interés alto",
+            "Pagar salidas con la tarjeta y abonar el mínimo",
+            "Un préstamo para estudiar o iniciar un emprendimiento"
+          ],
+          "correcta": 3,
+          "explicacion": "La deuda buena se toma para adquirir algo que genera valor a futuro, como la educación o un emprendimiento. Repasá la página 8.",
+          "propuesta": true
+        },
+        {
+          "pregunta": "¿Qué horizonte temporal tiene una meta financiera de mediano plazo?",
+          "opciones": [
+            "Hasta 1 año",
+            "De 1 a 5 años",
+            "Más de 5 años",
+            "De 6 meses a 2 años"
+          ],
+          "correcta": 1,
+          "explicacion": "El apunte clasifica las metas en corto plazo (hasta 1 año), mediano (de 1 a 5 años) y largo (más de 5 años). Repasá la página 9.",
+          "propuesta": true
+        },
+        {
+          "pregunta": "En una operación financiera, ¿qué es el capital (C)?",
+          "opciones": [
+            "El dinero inicial sobre el que se calculan los intereses",
+            "El dinero final que recibís sumando los intereses",
+            "El porcentaje que se aplica en cada período",
+            "La cantidad de períodos que dura la operación"
+          ],
+          "correcta": 0,
+          "explicacion": "El capital es la cantidad inicial, también llamada valor presente o principal. Repasá la página 12.",
+          "propuesta": true
+        }
+      ],
+      "reflexion": {
+        "defini_con_tus_palabras": {
+          "paginas_referencia": "apunte",
+          "conceptos": [
+            {
+              "termino": "TNA (Tasa Nominal Anual)",
+              "pista": "¿Es la tasa que te muestra el banco? ¿Incluye capitalización?",
+              "palabras_clave": [
+                "anual",
+                "publicitan",
+                "bancos",
+                "nominal",
+                "sin capitalización",
+                "dividir por 12"
+              ],
+              "respuesta_modelo": "Tasa Nominal Anual: es la tasa que se publicita, proporcional y sin capitalización. Se divide por la cantidad de períodos del año para obtener la tasa del período (por ejemplo, TNA 72% ÷ 12 = 6% mensual).",
+              "respuesta_modelo_propuesta": true
+            },
+            {
+              "termino": "TEA (Tasa Efectiva Anual)",
+              "pista": "¿Qué la diferencia de la TNA? ¿Por qué es siempre mayor?",
+              "palabras_clave": [
+                "capitalización",
+                "efectiva",
+                "anual",
+                "mayor",
+                "real",
+                "compuesta"
+              ],
+              "respuesta_modelo": "Tasa Efectiva Anual: es lo que realmente ganás o pagás en un año, incluyendo la capitalización de los intereses. Se calcula con TEA = (1 + TNA/m)^m − 1.",
+              "respuesta_modelo_propuesta": true
+            },
+            {
+              "termino": "Ecuación de Fisher",
+              "pista": "¿Qué tres variables relaciona? ¿Cuándo da negativa?",
+              "palabras_clave": [
+                "tasa real",
+                "nominal",
+                "inflación",
+                "poder de compra",
+                "negativa",
+                "Fisher"
+              ],
+              "respuesta_modelo": "Es la fórmula que relaciona la tasa nominal, la inflación y la tasa real: 1 + i real = (1 + i nominal) / (1 + π). En forma simplificada, tasa real ≈ tasa nominal − inflación.",
+              "respuesta_modelo_propuesta": true
+            }
+          ]
+        },
+        "comparador": {
+          "paginas_referencia": "apunte",
+          "concepto_a": {
+            "nombre": "Interés Simple",
+            "emoji": "📏",
+            "color": "#3B82F6"
+          },
+          "concepto_b": {
+            "nombre": "Interés Compuesto",
+            "emoji": "📈",
+            "color": "#EC4899"
+          },
+          "respuesta_modelo": {
+            "similitudes": [
+              "Los dos calculan intereses a partir del capital, la tasa y el tiempo",
+              "En los dos la tasa y el tiempo tienen que estar en la misma unidad"
+            ],
+            "diferencias_a": [
+              "Los intereses se calculan siempre sobre el capital original",
+              "Crece en línea recta y se usa en operaciones de corto plazo"
+            ],
+            "diferencias_b": [
+              "Los intereses se suman al capital y generan nuevos intereses",
+              "Crece de forma exponencial y lo usan la mayoría de las operaciones actuales"
+            ]
+          },
+          "respuesta_modelo_propuesta": true
+        },
+        "pregunta": {
+          "titulo": "¿La inflación siempre gana?",
+          "origen": "adaptada de tu Crítica (Relectura)",
+          "consigna": "Leé la frase: «El ahorro en pesos no tiene sentido en Argentina porque la inflación siempre gana». En 8 renglones, escribí: una fortaleza (qué tiene de verdad), una debilidad (qué simplifica o deja de lado) y una conclusión en la que uses al menos una herramienta del apunte que la matice, por ejemplo la tasa real, la ecuación de Fisher o el plazo fijo UVA.",
+          "lineas_papel": 8,
+          "rubrica": {
+            "niveles": [
+              "Logrado",
+              "En proceso",
+              "A revisar"
+            ],
+            "puntaje_por_nivel": [
+              2,
+              1,
+              0
+            ],
+            "criterios": [
+              {
+                "criterio": "Señala una fortaleza",
+                "logrado": "Explica qué tiene de verdad la frase con un dato o concepto del apunte",
+                "en_proceso": "Dice que tiene algo de verdad sin explicar por qué",
+                "a_revisar": "No señala ninguna fortaleza"
+              },
+              {
+                "criterio": "Señala una debilidad",
+                "logrado": "Muestra qué simplifica o deja de lado la frase y lo justifica",
+                "en_proceso": "Nombra una debilidad sin justificarla",
+                "a_revisar": "No señala ninguna debilidad"
+              },
+              {
+                "criterio": "Concluye con una herramienta financiera",
+                "logrado": "Llega a una conclusión propia usando bien una herramienta del apunte",
+                "en_proceso": "Concluye pero la herramienta está mal usada o solo nombrada",
+                "a_revisar": "No concluye o no usa ninguna herramienta"
+              }
+            ],
+            "propuesta": true
+          },
+          "respuesta_modelo": "La frase tiene algo de verdad: en muchos períodos la tasa real fue negativa y quien tenía pesos quietos perdía poder de compra. Si un plazo fijo rinde 6% mensual y la inflación es 10%, la tasa real es de alrededor de −4%. Pero simplifica, porque la inflación no siempre gana: si el plazo fijo rinde 8% y la inflación es 5%, la tasa real es positiva, de cerca de +3%. Además deja de lado las opciones ajustadas por inflación, como el plazo fijo UVA. Mi conclusión es que el problema no es ahorrar en pesos sino dejarlos quietos: antes de elegir dónde ahorrar hay que calcular la tasa real con la ecuación de Fisher."
+        }
+      },
+      "test_bloque": {
+        "titulo": "Test del bloque B",
+        "instrucciones": "Diez preguntas sobre todo el bloque. Se entrega una sola vez y queda la nota.",
+        "preguntas": [
+          {
+            "pregunta": "Según el apunte, ¿qué implica el endeudamiento responsable?",
+            "opciones": [
+              "Tener tarjeta de crédito, pagar siempre el mínimo y no superar las 12 cuotas mensuales",
+              "Pedir prestado solo a un banco, tener una garantía y no comprometer más del 50% de los ingresos",
+              "Conocer la TNA, endeudarse solo para consumo y pagar todas las cuotas antes de su vencimiento",
+              "Conocer la tasa, tener un plan de pago realista y no comprometer más del 30% de los ingresos en cuotas"
+            ],
+            "correcta": 3,
+            "explicacion": "Las tres condiciones del endeudamiento responsable son conocer la tasa de interés, tener un plan de pago realista y no comprometer más del 30% de los ingresos en cuotas. Repasá la página 8.",
+            "propuesta": true,
+            "numero": 1
+          },
+          {
+            "pregunta": "¿Qué caracteriza a una deuda “mala”?",
+            "opciones": [
+              "Se usa para comprar herramientas de trabajo a tasa razonable",
+              "Financia consumo que pierde valor rápido, a tasas altísimas",
+              "Tiene un plan de pago que se puede cumplir sin asfixiarse",
+              "Se toma para pagar una carrera o un curso de formación"
+            ],
+            "correcta": 1,
+            "explicacion": "La deuda mala financia consumo que pierde valor rápidamente, como ropa o salidas, a tasas muy altas, y puede volverse una trampa. Repasá la página 8.",
+            "propuesta": true,
+            "numero": 2
+          },
+          {
+            "pregunta": "¿Cuál es la “regla de oro” antes de endeudarte?",
+            "opciones": [
+              "Preguntarte si podés pagar las cuotas sin dejar de cubrir necesidades ni ahorro",
+              "Elegir siempre el plan que tenga la mayor cantidad de cuotas posible",
+              "Endeudarte solo si el banco te permite pagar el mínimo cada mes",
+              "Comparar el precio del producto con el que tiene otro comercio"
+            ],
+            "correcta": 0,
+            "explicacion": "La regla de oro es preguntarte si podés pagar las cuotas sin dejar de cubrir tus necesidades básicas ni tu ahorro; si no, hay que esperar. Repasá la página 8.",
+            "propuesta": true,
+            "numero": 3
+          },
+          {
+            "pregunta": "Querés comprarte un departamento dentro de 10 años. ¿Qué tipo de meta financiera es?",
+            "opciones": [
+              "De corto plazo",
+              "De mediano plazo",
+              "De largo plazo",
+              "De emergencia"
+            ],
+            "correcta": 2,
+            "explicacion": "Las metas de largo plazo superan los 5 años, como un auto, un departamento o la independencia financiera. Repasá la página 9.",
+            "propuesta": true,
+            "numero": 4
+          },
+          {
+            "pregunta": "¿Cuál de estas metas cumple con el método SMART?",
+            "opciones": [
+              "Quiero ahorrar todo lo que pueda durante este año para algo lindo",
+              "Juntar $150.000 en 6 meses, ahorrando $25.000 por mes, para una silla gamer",
+              "Algún día me voy a comprar una notebook nueva para la facultad",
+              "Voy a gastar un poco menos en salidas para tener más plata guardada"
+            ],
+            "correcta": 1,
+            "explicacion": "Es la única que es específica, medible, alcanzable, relevante y temporal: dice qué, cuánto y para cuándo. Repasá la página 9.",
+            "propuesta": true,
+            "numero": 5
+          },
+          {
+            "pregunta": "¿Cuál de estas razones explica por qué $100.000 hoy valen más que $100.000 dentro de un año?",
+            "opciones": [
+              "La deflación: los precios bajan a medida que pasa el tiempo",
+              "El interés simple: siempre se calcula sobre el monto final",
+              "El presupuesto: obliga a gastar todo el dinero en el mes",
+              "El costo de oportunidad: hoy podrías invertirlos y generar más dinero"
+            ],
+            "correcta": 3,
+            "explicacion": "El costo de oportunidad es una de las tres razones del valor del dinero en el tiempo, junto con la inflación y el riesgo. Repasá la página 11.",
+            "propuesta": true,
+            "numero": 6
+          },
+          {
+            "pregunta": "Según el apunte, ¿qué herramienta permite “traducir” cantidades de dinero de distintos momentos a un mismo momento?",
+            "opciones": [
+              "El interés",
+              "El presupuesto",
+              "La regla 50/30/20",
+              "El registro de gastos"
+            ],
+            "correcta": 0,
+            "explicacion": "Para comparar dinero ubicado en distintos momentos del tiempo se usa el interés. Repasá la página 11.",
+            "propuesta": true,
+            "numero": 7
+          },
+          {
+            "pregunta": "Si la tasa de interés es mensual, ¿en qué unidad tiene que estar el tiempo?",
+            "opciones": [
+              "En años",
+              "En días",
+              "En meses",
+              "En semanas"
+            ],
+            "correcta": 2,
+            "explicacion": "La tasa y el tiempo siempre tienen que estar en la misma unidad; mezclar unidades es el error más común. Repasá la página 12.",
+            "propuesta": true,
+            "numero": 8
+          },
+          {
+            "pregunta": "Depositás $50.000 en un plazo fijo y al final retirás $53.000. ¿Qué representan esos $53.000?",
+            "opciones": [
+              "El capital (C): el dinero inicial",
+              "La tasa (i): el porcentaje ganado",
+              "El interés (I): la ganancia obtenida",
+              "El monto (M): capital más intereses"
+            ],
+            "correcta": 3,
+            "explicacion": "El monto es el resultado final: el capital original más los intereses generados (M = C + I). Repasá la página 12.",
+            "propuesta": true,
+            "numero": 9
+          },
+          {
+            "pregunta": "En el ejemplo del apunte, prestás $80.000 al 3% mensual de interés simple durante 4 meses. ¿Cuánto interés se genera cada mes?",
+            "opciones": [
+              "$2.400 el primer mes y después cada vez más",
+              "$2.400 todos los meses",
+              "$9.600 todos los meses",
+              "$3.000 todos los meses"
+            ],
+            "correcta": 1,
+            "explicacion": "En el interés simple el interés se calcula siempre sobre el capital original: 80.000 × 0,03 = $2.400 por mes. Repasá la página 13.",
+            "propuesta": true,
+            "numero": 10
+          }
+        ]
+      },
+      "se_desbloquea_con": "a"
+    },
+    {
+      "id": "c",
+      "bloque_info": {
+        "id": "c",
+        "emoji": "🧮",
+        "titulo": "BLOQUE C: Matemática financiera — intereses, tasas e inflación",
+        "color": "#EC4899",
+        "paginas": [
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ]
+      },
+      "actividades": {
+        "n1_ordenar_cronologicamente": {
+          "consigna": "Ordená la tabla de capitalización de interés compuesto para $80.000 al 3% mensual durante 4 meses:",
+          "paginas_referencia": "14",
+          "items": [
+            {
+              "id": 0,
+              "emoji": "1️⃣",
+              "text": "Mes 1 → Capital inicial $80.000 → Interés $2.400 → Capital final $82.400"
+            },
+            {
+              "id": 1,
+              "emoji": "2️⃣",
+              "text": "Mes 2 → Capital inicial $82.400 → Interés $2.472 → Capital final $84.872"
+            },
+            {
+              "id": 2,
+              "emoji": "3️⃣",
+              "text": "Mes 3 → Capital inicial $84.872 → Interés $2.546 → Capital final $87.418"
+            },
+            {
+              "id": 3,
+              "emoji": "4️⃣",
+              "text": "Mes 4 → Capital inicial $87.418 → Interés $2.623 → Capital final $90.041"
+            }
+          ],
+          "orden_correcto": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        "n2_clasificador": {
+          "consigna": "Clasificá cada afirmación según corresponda a interés SIMPLE o interés COMPUESTO:",
+          "paginas_referencia": "13-14",
+          "categorias": [
+            {
+              "name": "Interés Simple",
+              "emoji": "📏",
+              "color": "#3B82F6"
+            },
+            {
+              "name": "Interés Compuesto",
+              "emoji": "📈",
+              "color": "#EC4899"
+            }
+          ],
+          "items": [
+            {
+              "id": 0,
+              "text": "Los intereses siempre se calculan sobre el capital original",
+              "categoria_correcta": 0
+            },
+            {
+              "id": 1,
+              "text": "Los intereses generados se suman al capital del período siguiente",
+              "categoria_correcta": 1
+            },
+            {
+              "id": 2,
+              "text": "El crecimiento es lineal: el interés mensual es siempre el mismo importe",
+              "categoria_correcta": 0
+            },
+            {
+              "id": 3,
+              "text": "El crecimiento es exponencial: cada período se generan más intereses",
+              "categoria_correcta": 1
+            },
+            {
+              "id": 4,
+              "text": "Fórmula: I = C × i × n",
+              "categoria_correcta": 0
+            },
+            {
+              "id": 5,
+              "text": "Fórmula: M = C × (1 + i)^n",
+              "categoria_correcta": 1
+            }
+          ]
+        },
+        "n3_completar_mapa": {
+          "paginas_referencia": "13-16, 18",
+          "blanks": [
+            {
+              "id": "c1",
+              "texto_antes": "En interés simple, el monto final se calcula con la fórmula M = C × (1 +",
+              "respuesta_correcta": "i × n",
+              "pista": "i × _"
+            },
+            {
+              "id": "c2",
+              "texto_antes": "La TEA siempre es mayor que la TNA porque incluye el efecto de la",
+              "respuesta_correcta": "capitalización",
+              "pista": "C____________"
+            },
+            {
+              "id": "c3",
+              "texto_antes": "Si la inflación supera a la tasa nominal, la tasa real es",
+              "respuesta_correcta": "negativa",
+              "pista": "N_______"
+            }
+          ]
+        },
+        "n4_verdadero_falso": {
+          "paginas_referencia": "13-15, 18",
+          "afirmaciones": [
+            {
+              "texto": "En interés compuesto, si el plazo es corto (1 o 2 períodos), la diferencia con el interés simple es enorme.",
+              "correcto": false,
+              "explicacion": "Falso. El efecto exponencial del compuesto se vuelve significativo a medida que crece el plazo. En pocos períodos, la diferencia es pequeña; con el tiempo, se hace enorme."
+            },
+            {
+              "texto": "Como deudor, preferís el interés simple porque tu deuda crece más lento que con el compuesto.",
+              "correcto": true,
+              "explicacion": "Verdadero. El interés simple genera menos deuda porque no capitaliza. Como deudor, el compuesto trabaja en tu contra: los intereses generan más intereses."
+            },
+            {
+              "texto": "El CFT (Costo Financiero Total) es siempre igual a la TNA del préstamo.",
+              "correcto": false,
+              "explicacion": "Falso. El CFT incluye TNA más seguros, comisiones, gastos de otorgamiento e impuestos. Siempre es mayor que la TNA y es el único indicador honesto del costo real."
+            }
+          ]
+        },
+        "n5_relacionar_columnas": {
+          "paginas_referencia": "12, 16, 18",
+          "pares": [
+            {
+              "izquierda": "Capital (C)",
+              "derecha": "Cantidad de dinero inicial sobre la cual se calculan los intereses",
+              "emoji": "💰"
+            },
+            {
+              "izquierda": "Tasa (i)",
+              "derecha": "Porcentaje aplicado al capital por cada período",
+              "emoji": "📊"
+            },
+            {
+              "izquierda": "Tiempo (n)",
+              "derecha": "Cantidad de períodos durante los cuales el capital genera intereses",
+              "emoji": "⏳"
+            },
+            {
+              "izquierda": "Monto (M)",
+              "derecha": "Capital original más todos los intereses generados al final",
+              "emoji": "🏦"
+            }
+          ]
+        },
+        "n6_palabra_intrusa": {
+          "paginas_referencia": "16-18",
+          "grupos": [
+            {
+              "id": 0,
+              "emoji": "🏦",
+              "pregunta": "¿Cuál NO es una de las cuatro variables del interés según el apunte?",
+              "paginas": "12",
+              "palabras": [
+                {
+                  "text": "Capital",
+                  "es_intrusa": false
+                },
+                {
+                  "text": "Tasa",
+                  "es_intrusa": false
+                },
+                {
+                  "text": "Tiempo",
+                  "es_intrusa": false
+                },
+                {
+                  "text": "Inflación",
+                  "es_intrusa": true
+                }
+              ],
+              "explicacion": "Las cuatro variables del interés son: Capital, Tasa, Tiempo y Monto. La inflación es un concepto macroeconómico distinto, aunque se relaciona con la tasa real."
+            },
+            {
+              "id": 1,
+              "emoji": "💳",
+              "pregunta": "¿Cuál NO es una aplicación financiera estudiada en el Bloque 2?",
+              "paginas": "17",
+              "palabras": [
+                {
+                  "text": "Plazo fijo",
+                  "es_intrusa": false
+                },
+                {
+                  "text": "Préstamo personal",
+                  "es_intrusa": false
+                },
+                {
+                  "text": "Tarjeta de crédito",
+                  "es_intrusa": false
+                },
+                {
+                  "text": "Ficha de stock",
+                  "es_intrusa": true
+                }
+              ],
+              "explicacion": "La ficha de stock pertenece a gestión de inventarios, no a matemática financiera. Las aplicaciones del Bloque 2 son plazo fijo, préstamos y tarjetas de crédito."
+            }
+          ]
+        },
+        "n8_causa_efecto": {
+          "paginas_referencia": "14-15, 17-18",
+          "causas": [
+            {
+              "id": 0,
+              "emoji": "📈",
+              "text": "Invertís $100.000 al 5% mensual compuesto durante 5 años"
+            },
+            {
+              "id": 1,
+              "emoji": "💳",
+              "text": "Comprás $300.000 con tarjeta (TEA 210%) y solo pagás el mínimo cada mes"
+            },
+            {
+              "id": 2,
+              "emoji": "🏦",
+              "text": "El plazo fijo rinde 6% mensual pero la inflación mensual es 10%"
+            },
+            {
+              "id": 3,
+              "emoji": "💧",
+              "text": "Tomás un préstamo en pesos a tasa fija en contexto de alta inflación"
+            }
+          ],
+          "efectos": [
+            {
+              "id": 0,
+              "causa_id": 0,
+              "emoji": "✅",
+              "text": "Obtenés más de $1.800.000 gracias al efecto exponencial del interés compuesto"
+            },
+            {
+              "id": 1,
+              "causa_id": 1,
+              "emoji": "⚠️",
+              "text": "La deuda puede triplicarse: terminás pagando $900.000 por algo que costó $300.000"
+            },
+            {
+              "id": 2,
+              "causa_id": 2,
+              "emoji": "📉",
+              "text": "Tu tasa real es -4%: perdés poder de compra aunque el banco te pague intereses"
+            },
+            {
+              "id": 3,
+              "causa_id": 3,
+              "emoji": "💧",
+              "text": "La deuda se 'licúa': devolvés pesos que valen menos que los que recibiste"
+            }
+          ]
+        },
+        "n9_ordenar_proceso": {
+          "consigna": "Ordená los pasos correctos para calcular la tasa real usando la ecuación de Fisher:",
+          "paginas_referencia": "18",
+          "pasos_en_orden_correcto": [
+            {
+              "id": 0,
+              "emoji": "🔍",
+              "text": "Identificar la tasa nominal del período (i)"
+            },
+            {
+              "id": 1,
+              "emoji": "📊",
+              "text": "Identificar la tasa de inflación del mismo período (π)"
+            },
+            {
+              "id": 2,
+              "emoji": "🧮",
+              "text": "Aplicar: (1 + i_real) = (1 + i_nominal) ÷ (1 + π)"
+            },
+            {
+              "id": 3,
+              "emoji": "✅",
+              "text": "Interpretar: si el resultado es negativo, estás perdiendo poder de compra"
+            }
+          ]
+        }
+      },
+      "autochequeo": [
+        {
+          "pregunta": "¿Cómo se lo conoce popularmente al interés compuesto?",
+          "opciones": [
+            "Como “interés fijo mensual”",
+            "Como “interés sin capitalización”",
+            "Como “interés sobre interés”",
+            "Como “interés del capital original”"
+          ],
+          "correcta": 2,
+          "explicacion": "En el interés compuesto los intereses se suman al capital y también generan intereses: por eso se lo llama “interés sobre interés”. Repasá la página 14.",
+          "propuesta": true
+        },
+        {
+          "pregunta": "¿Qué significa la sigla TNA?",
+          "opciones": [
+            "Tasa Neta Acumulada",
+            "Tasa Normal Ajustada",
+            "Tasa Nacional Anual",
+            "Tasa Nominal Anual"
+          ],
+          "correcta": 3,
+          "explicacion": "TNA quiere decir Tasa Nominal Anual: es la tasa que se publicita y no contempla capitalización. Repasá la página 16.",
+          "propuesta": true
+        },
+        {
+          "pregunta": "¿Cómo define el apunte a la inflación?",
+          "opciones": [
+            "Suba puntual del precio de un solo producto",
+            "Aumento sostenido y generalizado de los precios",
+            "Aumento de las tasas que cobran los bancos",
+            "Baja sostenida y generalizada de los precios"
+          ],
+          "correcta": 1,
+          "explicacion": "La inflación es el aumento sostenido y generalizado de los precios, que hace perder poder de compra al dinero. Repasá la página 18.",
+          "propuesta": true
+        }
+      ],
+      "reflexion": {
+        "defini_con_tus_palabras": {
+          "paginas_referencia": "11, 16, 18",
+          "conceptos": [
+            {
+              "termino": "Valor del dinero en el tiempo",
+              "pista": "¿Por qué preferís $100.000 hoy antes que dentro de un año?",
+              "palabras_clave": [
+                "inflación",
+                "costo de oportunidad",
+                "riesgo",
+                "poder de compra",
+                "hoy vale más",
+                "tiempo"
+              ],
+              "respuesta_modelo": "Es el principio por el cual un peso hoy vale más que un peso mañana, por la inflación, el costo de oportunidad y el riesgo. Para comparar dinero de distintos momentos se usa el interés.",
+              "respuesta_modelo_propuesta": true
+            },
+            {
+              "termino": "Tasa real",
+              "pista": "¿Qué obtenés cuando le restás la inflación a la tasa nominal?",
+              "palabras_clave": [
+                "inflación",
+                "nominal",
+                "poder",
+                "compra",
+                "Fisher",
+                "negativa",
+                "descontar"
+              ],
+              "respuesta_modelo": "Es la tasa que queda después de restarle la inflación a la tasa nominal, según la ecuación de Fisher. Si es negativa, perdés poder de compra aunque el banco te pague intereses.",
+              "respuesta_modelo_propuesta": true
+            },
+            {
+              "termino": "CFT (Costo Financiero Total)",
+              "pista": "¿Por qué es el dato más honesto de un crédito?",
+              "palabras_clave": [
+                "seguros",
+                "comisiones",
+                "impuestos",
+                "tasa",
+                "real",
+                "crédito",
+                "total"
+              ],
+              "respuesta_modelo": "Costo Financiero Total: reúne los intereses, comisiones, seguros e impuestos de una operación. Es el único número que refleja el costo real de un crédito.",
+              "respuesta_modelo_propuesta": true
+            }
+          ]
+        },
+        "comparador": {
+          "paginas_referencia": "16",
+          "concepto_a": {
+            "nombre": "TNA (Tasa Nominal Anual)",
+            "emoji": "📢",
+            "color": "#3B82F6"
+          },
+          "concepto_b": {
+            "nombre": "TEA (Tasa Efectiva Anual)",
+            "emoji": "📈",
+            "color": "#EC4899"
+          },
+          "respuesta_modelo": {
+            "similitudes": [
+              "Las dos son formas de expresar una tasa de interés en términos anuales",
+              "Las dos aparecen en publicidades de bancos y en resúmenes de tarjetas"
+            ],
+            "diferencias_a": [
+              "Es la tasa que se publicita, proporcional y sin capitalización",
+              "Se divide por los períodos del año para obtener la tasa del período"
+            ],
+            "diferencias_b": [
+              "Incluye la capitalización: es lo que realmente ganás o pagás en un año",
+              "Se calcula con TEA = (1 + TNA/m)^m − 1 a partir de la TNA"
+            ]
+          },
+          "respuesta_modelo_propuesta": true
+        },
+        "pregunta": {
+          "titulo": "Tribunal: ¿cuotas en pesos con inflación?",
+          "origen": "adaptada de tu Tribunal (Relectura)",
+          "consigna": "Afirmación a debatir: «En Argentina, con alta inflación, tiene sentido endeudarse en pesos a tasa fija para comprar bienes durables en cuotas». Elegí un rol: a favor, en contra o analista con una posición equilibrada. Escribí dos argumentos y apoyá cada uno con evidencia del apunte (por ejemplo: la deuda que se licúa, la tasa real y la ecuación de Fisher, el CFT, las tarjetas con TEA superiores al 200% o la regla de no comprometer más del 30% de tus ingresos en cuotas). Cerrá con una frase que resuma tu postura.",
+          "roles": [
+            {
+              "id": "favor",
+              "label": "A favor de endeudarse",
+              "emoji": "💳",
+              "color": "#10B981",
+              "desc": "Argumentá que en inflación alta conviene endeudarse en pesos: la deuda se licúa, el bien conserva valor y esperás más poder adquisitivo en el futuro."
+            },
+            {
+              "id": "contra",
+              "label": "En contra de endeudarse",
+              "emoji": "🚫",
+              "color": "#EF4444",
+              "desc": "Argumentá que las tasas argentinas (TEA 200%+) hacen que el sobrecosto supere cualquier beneficio y que es mejor ahorrar primero."
+            },
+            {
+              "id": "juez",
+              "label": "Analista financiero/a",
+              "emoji": "📊",
+              "color": "#6366F1",
+              "desc": "Presentá un análisis con números: calculá la tasa real de una deuda típica argentina y determiná en qué condiciones conviene o no endeudarse."
+            }
+          ],
+          "lineas_papel": 8,
+          "rubrica": {
+            "niveles": [
+              "Logrado",
+              "En proceso",
+              "A revisar"
+            ],
+            "puntaje_por_nivel": [
+              2,
+              1,
+              0
+            ],
+            "criterios": [
+              {
+                "criterio": "Toma una postura clara",
+                "logrado": "Elige un rol y lo sostiene en toda la respuesta",
+                "en_proceso": "Elige un rol pero lo cambia o lo mezcla",
+                "a_revisar": "No toma ninguna postura"
+              },
+              {
+                "criterio": "Da dos argumentos con evidencia",
+                "logrado": "Da dos argumentos y cada uno se apoya en un concepto o dato del apunte",
+                "en_proceso": "Da un solo argumento con evidencia o dos sin evidencia",
+                "a_revisar": "No da argumentos o no se relacionan con el tema"
+              },
+              {
+                "criterio": "Cierra con una síntesis",
+                "logrado": "Termina con una frase que resume su postura y se desprende de los argumentos",
+                "en_proceso": "Cierra con una frase que no se relaciona del todo con lo anterior",
+                "a_revisar": "No tiene cierre"
+              }
+            ],
+            "propuesta": true
+          },
+          "respuesta_modelo": "Elijo la posición equilibrada. Primer argumento: con una deuda a tasa fija, si la inflación sube mucho la deuda se licúa, porque devuelvo pesos que valen menos que los que recibí. Pero eso solo conviene si la tasa real de la deuda es negativa, es decir, si la inflación supera la tasa que pago, y eso se calcula con la ecuación de Fisher. Segundo argumento: no alcanza con mirar la TNA; hay que pedir el CFT, que incluye intereses, comisiones, seguros e impuestos, porque con tarjetas que cobran TEA superiores al 200% el sobrecosto puede ser enorme. Además, las cuotas no deberían superar el 30% de mis ingresos. En síntesis: comprar un bien durable en cuotas fijas puede ser inteligente, pero solo si calculé la tasa real y las cuotas no me impiden cubrir mis necesidades y mi ahorro."
+        }
+      },
+      "test_bloque": {
+        "titulo": "Test del bloque C",
+        "instrucciones": "Diez preguntas sobre todo el bloque. Se entrega una sola vez y queda la nota.",
+        "preguntas": [
+          {
+            "pregunta": "Con $80.000 al 3% mensual de interés compuesto durante 4 meses, ¿cuánto interés total se genera según el apunte?",
+            "opciones": [
+              "$9.600",
+              "$2.400",
+              "$10.041",
+              "$12.000"
+            ],
+            "correcta": 2,
+            "explicacion": "La tabla del apunte muestra que, con capitalización, el interés acumulado a los 4 meses es de $10.041. Repasá la página 14.",
+            "propuesta": true,
+            "numero": 1
+          },
+          {
+            "pregunta": "¿Cuál es la fórmula del monto a interés compuesto?",
+            "opciones": [
+              "M = C × (1 + i)^n",
+              "M = C × (1 + i × n)",
+              "M = C × i × n",
+              "M = C − (1 + i)^n"
+            ],
+            "correcta": 0,
+            "explicacion": "En el interés compuesto el monto se calcula con M = C × (1 + i)^n; la fórmula con (1 + i × n) es la del interés simple. Repasá la página 14.",
+            "propuesta": true,
+            "numero": 2
+          },
+          {
+            "pregunta": "Según el apunte, ¿cuándo trabaja el interés compuesto en tu contra?",
+            "opciones": [
+              "Cuando ahorrás",
+              "Cuando invertís",
+              "Cuando hacés un presupuesto",
+              "Cuando te endeudás"
+            ],
+            "correcta": 3,
+            "explicacion": "El interés compuesto trabaja a tu favor cuando ahorrás o invertís, y en tu contra cuando te endeudás. Repasá la página 14.",
+            "propuesta": true,
+            "numero": 3
+          },
+          {
+            "pregunta": "En un gráfico, ¿cómo crece el monto a interés simple comparado con el compuesto?",
+            "opciones": [
+              "Los dos crecen en línea recta, pero el compuesto arranca más arriba",
+              "El simple crece en línea recta y el compuesto cada vez más rápido",
+              "El simple crece cada vez más rápido y el compuesto en línea recta",
+              "Los dos crecen igual hasta el mes 12 y después se separan"
+            ],
+            "correcta": 1,
+            "explicacion": "El interés simple crece de forma lineal y el compuesto de forma exponencial; a mayor plazo, mayor diferencia. Repasá la página 15.",
+            "propuesta": true,
+            "numero": 4
+          },
+          {
+            "pregunta": "Como deudor, ¿qué condiciones te convienen según el apunte?",
+            "opciones": [
+              "Tasas lo más bajas posible y plazos cortos",
+              "Tasas altas pero con plazos muy largos",
+              "Interés compuesto con capitalización mensual",
+              "Plazos largos para pagar cuotas más chicas"
+            ],
+            "correcta": 0,
+            "explicacion": "Como deudores queremos tasas bajas y plazos cortos, porque el interés compuesto trabaja en nuestra contra. Repasá la página 15.",
+            "propuesta": true,
+            "numero": 5
+          },
+          {
+            "pregunta": "En la fórmula que relaciona la TNA con la TEA, ¿qué representa la letra m?",
+            "opciones": [
+              "La cantidad de meses que dura el préstamo",
+              "El monto final de la operación",
+              "La cantidad de capitalizaciones al año",
+              "La tasa de inflación del período"
+            ],
+            "correcta": 2,
+            "explicacion": "m es la cantidad de capitalizaciones al año: 12 si es mensual, 365 si es diaria. Repasá la página 16.",
+            "propuesta": true,
+            "numero": 6
+          },
+          {
+            "pregunta": "¿Qué es un plazo fijo UVA?",
+            "opciones": [
+              "Un plazo fijo que se hace en dólares",
+              "Un plazo fijo ajustado por inflación",
+              "Un plazo fijo sin plazo mínimo de depósito",
+              "Un plazo fijo con interés simple garantizado"
+            ],
+            "correcta": 1,
+            "explicacion": "El apunte distingue los plazos fijos tradicionales de los UVA, que se ajustan por inflación. Repasá la página 17.",
+            "propuesta": true,
+            "numero": 7
+          },
+          {
+            "pregunta": "En los préstamos personales con sistema francés, ¿cómo son las cuotas?",
+            "opciones": [
+              "Iguales, con más intereses al final",
+              "Decrecientes, con todo el interés al inicio",
+              "Crecientes, sin intereses en la primera",
+              "Iguales, con más intereses al inicio"
+            ],
+            "correcta": 3,
+            "explicacion": "El sistema francés tiene cuotas iguales, y en las primeras se paga una parte mayor de intereses. Repasá la página 17.",
+            "propuesta": true,
+            "numero": 8
+          },
+          {
+            "pregunta": "Usás la tarjeta de crédito y pagás el total antes del vencimiento. ¿Qué pasa con los intereses?",
+            "opciones": [
+              "Pagás intereses solo sobre el pago mínimo",
+              "Pagás una TEA superior al 200%",
+              "No pagás intereses",
+              "Pagás intereses simples durante un mes"
+            ],
+            "correcta": 2,
+            "explicacion": "Si pagás el total antes del vencimiento, la tarjeta no cobra interés; los intereses aparecen si pagás solo el mínimo. Repasá la página 17.",
+            "propuesta": true,
+            "numero": 9
+          },
+          {
+            "pregunta": "Según el apunte, ¿por qué muchos argentinos buscan refugio en el dólar o en inversiones indexadas (UVA, CER)?",
+            "opciones": [
+              "Porque en muchos períodos la tasa real fue negativa y los pesos perdían valor",
+              "Porque los plazos fijos en pesos tuvieron siempre una tasa real positiva",
+              "Porque las inversiones indexadas no tienen ningún tipo de riesgo",
+              "Porque el interés simple rinde más que el compuesto cuando hay inflación"
+            ],
+            "correcta": 0,
+            "explicacion": "Con tasa real negativa, quienes tenían plata en pesos perdían valor constantemente; por eso se buscan opciones que protejan del efecto de la inflación. Repasá la página 18.",
+            "propuesta": true,
+            "numero": 10
+          }
+        ]
+      },
+      "se_desbloquea_con": "b"
+    }
+  ],
+  "reflexion_integradora_opcional": {
+    "origen": "tu Tesis (Relectura)",
+    "consigna": "Formulá una tesis respondiendo: ¿La educación financiera debería ser obligatoria en la escuela secundaria argentina? Usá al menos 2 argumentos basados en lo que aprendiste en la unidad (presupuesto, interés compuesto, tasas, inflación) y conectá con la realidad de un egresado técnico que ingresa al mundo laboral."
+  },
+  "autotest_final": {
+    "titulo": "Autotest final",
+    "instrucciones": "Veinte preguntas de toda la unidad para practicar antes de la prueba final. Te dice al instante si está bien, y podés repetirlo las veces que quieras.",
+    "preguntas": [
+      {
+        "pregunta": "¿Qué son los ingresos pasivos?",
+        "opciones": [
+          "Los que se obtienen trabajando, como un sueldo o una changa",
+          "Los que generan dinero sin trabajo constante, como alquileres o inversiones",
+          "Los que llegan de forma esporádica, como un regalo o un premio",
+          "Los que se pagan con tarjeta, como las compras en cuotas"
+        ],
+        "correcta": 1,
+        "explicacion": "Los ingresos pasivos generan dinero sin trabajo constante, por ejemplo alquileres, inversiones o regalías. Repasá la página 4.",
+        "propuesta": true,
+        "numero": 1
+      },
+      {
+        "pregunta": "¿Para qué sirve el registro de gastos, según el apunte?",
+        "opciones": [
+          "Para juzgarse por cada gasto innecesario del mes",
+          "Para pedir un préstamo con mejores condiciones",
+          "Para calcular la tasa real de un plazo fijo",
+          "Para tener información real y tomar mejores decisiones"
+        ],
+        "correcta": 3,
+        "explicacion": "El objetivo del registro de gastos no es juzgarse, sino tener información real para decidir mejor. Repasá la página 4.",
+        "propuesta": true,
+        "numero": 2
+      },
+      {
+        "pregunta": "Según el apunte, ¿qué es el presupuesto personal?",
+        "opciones": [
+          "Un plan de cuánto esperás ganar y cuánto pensás gastar en un período",
+          "Un registro de lo que ya gastaste durante la semana pasada",
+          "Una lista de los deseos que querés comprar durante el año",
+          "Un cálculo de los intereses que te cobra la tarjeta de crédito"
+        ],
+        "correcta": 0,
+        "explicacion": "El presupuesto es un plan que detalla ingresos esperados y gastos previstos, generalmente para un mes. Repasá la página 5.",
+        "propuesta": true,
+        "numero": 3
+      },
+      {
+        "pregunta": "Al hacer la cuenta del presupuesto, el resultado da negativo. ¿Qué propone el apunte?",
+        "opciones": [
+          "Cubrir la diferencia pagando el mínimo de la tarjeta",
+          "Dejar de anotar los gastos hormiga de ese mes",
+          "Ajustar recortando gastos o buscando más ingresos",
+          "Esperar al mes siguiente sin cambiar nada"
+        ],
+        "correcta": 2,
+        "explicacion": "Si los gastos superan a los ingresos en la cuenta final, hay que ajustar: recortar gastos o conseguir más ingresos. Repasá la página 5.",
+        "propuesta": true,
+        "numero": 4
+      },
+      {
+        "pregunta": "Un celular puede ser necesidad o deseo. Según el apunte, ¿qué lo convierte probablemente en un deseo?",
+        "opciones": [
+          "Que lo uses para comunicarte con tu familia",
+          "Que lo necesites para trabajar o estudiar",
+          "Que sea el último modelo con 256 GB",
+          "Que lo compres con tu propio dinero"
+        ],
+        "correcta": 2,
+        "explicacion": "Un celular para comunicarte y trabajar puede ser una necesidad, pero el último modelo con 256 GB es probablemente un deseo. Repasá la página 6.",
+        "propuesta": true,
+        "numero": 5
+      },
+      {
+        "pregunta": "Según el apunte, ¿de qué depende principalmente poder ahorrar?",
+        "opciones": [
+          "De la disciplina y la constancia",
+          "De tener ingresos altos",
+          "De no tener ningún gasto fijo",
+          "De conseguir una tasa de interés alta"
+        ],
+        "correcta": 0,
+        "explicacion": "El ahorro no depende de cuánto ganes sino del hábito: hay personas con ingresos modestos que logran ahorrar. Repasá la página 7.",
+        "propuesta": true,
+        "numero": 6
+      },
+      {
+        "pregunta": "¿Con qué porcentaje sugiere el apunte empezar a ahorrar?",
+        "opciones": [
+          "Con un 50% de lo que recibís",
+          "Con un 30% de lo que recibís",
+          "Con lo que sobre a fin de mes",
+          "Con un 10% de lo que recibís"
+        ],
+        "correcta": 3,
+        "explicacion": "El apunte propone empezar con algo alcanzable, un 10%, y lo importante es ser constante. Repasá la página 7.",
+        "propuesta": true,
+        "numero": 7
+      },
+      {
+        "pregunta": "¿Por qué las metas financieras ayudan a resistir tentaciones?",
+        "opciones": [
+          "Porque te obligan a no gastar nada hasta cumplirlas",
+          "Porque sabés que cada peso ahorrado te acerca a algo concreto",
+          "Porque el banco te premia con más intereses al cumplirlas",
+          "Porque reemplazan la necesidad de armar un presupuesto"
+        ],
+        "correcta": 1,
+        "explicacion": "Con metas claras es más fácil decir “hoy no” a un gasto impulsivo: son el motor del ahorro. Repasá la página 9.",
+        "propuesta": true,
+        "numero": 8
+      },
+      {
+        "pregunta": "Querés comprarte unos auriculares dentro de unos meses. ¿Qué tipo de meta es?",
+        "opciones": [
+          "De corto plazo",
+          "De mediano plazo",
+          "De largo plazo",
+          "De plazo indefinido"
+        ],
+        "correcta": 0,
+        "explicacion": "Las metas de corto plazo son de hasta 1 año, como comprarte auriculares o armar un fondo de emergencia básico. Repasá la página 9.",
+        "propuesta": true,
+        "numero": 9
+      },
+      {
+        "pregunta": "Según el apunte, ¿qué es lo más importante al trabajar con matemática financiera?",
+        "opciones": [
+          "Memorizar todas las fórmulas de la unidad",
+          "Resolver las cuentas sin usar calculadora",
+          "Entender la lógica detrás de los números",
+          "Saber matemática avanzada antes de empezar"
+        ],
+        "correcta": 2,
+        "explicacion": "El bloque usa fórmulas sencillas y permite calculadora: lo importante es entender la lógica, no memorizar. Repasá la página 10.",
+        "propuesta": true,
+        "numero": 10
+      },
+      {
+        "pregunta": "¿Qué es el interés, según el apunte?",
+        "opciones": [
+          "El dinero inicial que se deposita en un banco",
+          "El precio que se paga por usar dinero ajeno",
+          "El aumento generalizado de los precios",
+          "El total que se devuelve al final de un préstamo"
+        ],
+        "correcta": 1,
+        "explicacion": "El interés es el “precio” por usar dinero ajeno, o la ganancia por prestar el propio. Repasá la página 12.",
+        "propuesta": true,
+        "numero": 11
+      },
+      {
+        "pregunta": "Prestás $40.000 al 5% mensual de interés simple durante 2 meses. ¿Cuál es el monto que te devuelven?",
+        "opciones": [
+          "$4.000",
+          "$42.000",
+          "$44.100",
+          "$44.000"
+        ],
+        "correcta": 3,
+        "explicacion": "I = 40.000 × 0,05 × 2 = $4.000, y el monto es M = C + I = $44.000. Repasá la página 13.",
+        "propuesta": true,
+        "numero": 12
+      },
+      {
+        "pregunta": "¿En qué tipo de operaciones se usa el interés simple, según el apunte?",
+        "opciones": [
+          "En los plazos fijos que se renuevan automáticamente",
+          "En las deudas de tarjeta cuando pagás el mínimo",
+          "En la mayoría de las inversiones de largo plazo",
+          "En operaciones de corto plazo, como descubiertos bancarios"
+        ],
+        "correcta": 3,
+        "explicacion": "El interés simple se usa en operaciones de corto plazo: descubiertos, algunos préstamos entre particulares y ciertas operaciones comerciales. Repasá la página 13.",
+        "propuesta": true,
+        "numero": 13
+      },
+      {
+        "pregunta": "¿Qué pasa con la diferencia entre el interés simple y el compuesto a medida que aumenta el plazo?",
+        "opciones": [
+          "Se mantiene siempre igual",
+          "Se hace cada vez mayor",
+          "Se achica hasta desaparecer",
+          "Pasa a favorecer al interés simple"
+        ],
+        "correcta": 1,
+        "explicacion": "A mayor plazo, mayor es la diferencia entre los dos regímenes, porque el compuesto crece de forma exponencial. Repasá la página 15.",
+        "propuesta": true,
+        "numero": 14
+      },
+      {
+        "pregunta": "Una publicidad bancaria dice “TNA 75%”. ¿Qué representa ese número?",
+        "opciones": [
+          "Lo que realmente ganás en un año con capitalización",
+          "La tasa que queda después de descontar la inflación",
+          "La tasa publicitada, proporcional y sin capitalización",
+          "El costo total del crédito con comisiones e impuestos"
+        ],
+        "correcta": 2,
+        "explicacion": "La TNA es la tasa que se publicita; no contempla capitalización y se usa para calcular la tasa del período. Repasá la página 16.",
+        "propuesta": true,
+        "numero": 15
+      },
+      {
+        "pregunta": "¿Cuál es el plazo mínimo habitual de un plazo fijo, según el apunte?",
+        "opciones": [
+          "30 días",
+          "7 días",
+          "90 días",
+          "1 año"
+        ],
+        "correcta": 0,
+        "explicacion": "En un plazo fijo depositás dinero por un período mínimo, generalmente 30 días. Repasá la página 17.",
+        "propuesta": true,
+        "numero": 16
+      },
+      {
+        "pregunta": "Según el apunte, ¿cuál es el dato más importante para conocer el costo real de un préstamo?",
+        "opciones": [
+          "La TNA (Tasa Nominal Anual)",
+          "El CFT (Costo Financiero Total)",
+          "La tasa mensual del período",
+          "El valor de la primera cuota"
+        ],
+        "correcta": 1,
+        "explicacion": "El CFT es el único número que refleja el costo real de la operación; por eso hay que pedirlo siempre. Repasá la página 17.",
+        "propuesta": true,
+        "numero": 17
+      },
+      {
+        "pregunta": "Con la fórmula simplificada de Fisher, ¿cómo se calcula aproximadamente la tasa real?",
+        "opciones": [
+          "Tasa nominal menos inflación",
+          "Tasa nominal más inflación",
+          "Inflación menos tasa nominal",
+          "Tasa nominal por inflación"
+        ],
+        "correcta": 0,
+        "explicacion": "En términos simplificados, la tasa real es aproximadamente la tasa nominal menos la inflación del período. Repasá la página 18.",
+        "propuesta": true,
+        "numero": 18
+      },
+      {
+        "pregunta": "Tomaste un préstamo a tasa fija y la inflación sube mucho. Según el apunte, ¿qué pasa con tu deuda en términos reales?",
+        "opciones": [
+          "Aumenta al ritmo de la inflación",
+          "Se mantiene exactamente igual",
+          "Se convierte en deuda en dólares",
+          "Se “licúa”: vale menos"
+        ],
+        "correcta": 3,
+        "explicacion": "Con tasa fija e inflación alta, en términos reales la deuda vale menos: se licúa. Repasá la página 18.",
+        "propuesta": true,
+        "numero": 19
+      },
+      {
+        "pregunta": "Según el apunte, ¿qué suelen hacer los bancos en contextos inflacionarios?",
+        "opciones": [
+          "Bajar las tasas para fomentar el crédito",
+          "Dejar de ofrecer plazos fijos en pesos",
+          "Cobrar tasas muy altas o ajustables",
+          "Prestar solo a interés simple"
+        ],
+        "correcta": 2,
+        "explicacion": "Como la inflación licúa las deudas a tasa fija, los bancos suelen cobrar tasas muy altas o ajustables. Repasá la página 18.",
+        "propuesta": true,
+        "numero": 20
+      }
+    ]
+  },
+  "prueba_final": {
+    "titulo": "Prueba final de la unidad",
+    "instrucciones": "Marcá una sola opción por pregunta en la hoja de respuestas. Rellená el círculo completo.",
+    "opciones_por_pregunta": 4,
+    "puntaje_por_pregunta": 1,
+    "clave": "BABCBBADCDACDAC",
+    "preguntas": [
+      {
+        "pregunta": "¿Qué son los gastos hormiga?",
+        "opciones": [
+          "Gastos muy grandes e inesperados",
+          "Gastos pequeños y frecuentes que acumulados suman mucho",
+          "Los gastos básicos de alimentación",
+          "Los gastos fijos que se repiten cada mes"
+        ],
+        "correcta": 1,
+        "explicacion": "Los gastos hormiga son pequeños desembolsos cotidianos (un café, una app, un snack) que pasan desapercibidos pero, acumulados en el mes, pueden representar una parte importante del presupuesto.",
+        "origen": "tu autotest",
+        "numero": 1
+      },
+      {
+        "pregunta": "Calculá el interés simple de $50.000 al 4% mensual durante 3 meses.",
+        "opciones": [
+          "$6.000",
+          "$8.000",
+          "$2.000",
+          "$12.000"
+        ],
+        "correcta": 0,
+        "explicacion": "I = C × i × n = 50.000 × 0,04 × 3 = $6.000. En interés simple, el interés mensual es siempre el mismo ($2.000) porque se calcula sobre el capital original.",
+        "origen": "tu autotest",
+        "numero": 2
+      },
+      {
+        "pregunta": "¿Qué diferencia al interés compuesto del simple?",
+        "opciones": [
+          "El compuesto siempre tiene tasas más altas",
+          "En el compuesto, los intereses generados se suman al capital y generan más intereses",
+          "El simple es para préstamos y el compuesto para ahorros",
+          "No hay diferencia si el plazo es corto"
+        ],
+        "correcta": 1,
+        "explicacion": "En interés compuesto, los intereses del período anterior se capitalizan: se suman al capital. Eso hace que la base de cálculo crezca cada período, generando un crecimiento exponencial.",
+        "origen": "tu autotest",
+        "numero": 3
+      },
+      {
+        "pregunta": "La TNA de un banco es 72%. ¿Cuál es la tasa mensual equivalente?",
+        "opciones": [
+          "72%",
+          "7,2%",
+          "6%",
+          "0,6%"
+        ],
+        "correcta": 2,
+        "explicacion": "La tasa mensual se obtiene dividiendo la TNA por 12: 72% ÷ 12 = 6% mensual. Esta es la tasa del período que se usa para calcular intereses mensuales.",
+        "origen": "tu autotest",
+        "numero": 4
+      },
+      {
+        "pregunta": "Un plazo fijo rinde 7% mensual. La inflación mensual es 9%. ¿Cuál es la tasa real aproximada?",
+        "opciones": [
+          "+2%",
+          "-2%",
+          "+16%",
+          "-0,5%"
+        ],
+        "correcta": 1,
+        "explicacion": "Tasa real ≈ tasa nominal - inflación = 7% - 9% = -2%. La tasa real es negativa: aunque recibís intereses, perdés poder de compra porque los precios suben más rápido que tu rendimiento.",
+        "origen": "tu autotest",
+        "numero": 5
+      },
+      {
+        "pregunta": "¿Qué incluye el CFT que no incluye la TNA?",
+        "opciones": [
+          "Solo el capital del préstamo",
+          "Seguros, comisiones e impuestos además de la tasa de interés",
+          "La inflación proyectada",
+          "El valor de cuota mensual"
+        ],
+        "correcta": 1,
+        "explicacion": "El CFT (Costo Financiero Total) incluye todo: tasa de interés, seguros de vida y desempleo, gastos de otorgamiento, comisiones e impuestos. Por eso siempre es mayor que la TNA y es el indicador más honesto del costo real de un crédito.",
+        "origen": "tu autotest",
+        "numero": 6
+      },
+      {
+        "pregunta": "¿Cuál de estos es un gasto variable?",
+        "opciones": [
+          "La ropa y las salidas, que cambian según el mes",
+          "El alquiler, que se repite todos los meses",
+          "La cuota del celular, con un valor similar cada mes",
+          "El transporte de todos los días a la escuela"
+        ],
+        "correcta": 0,
+        "explicacion": "Los gastos variables cambian según el mes, como salidas, ropa y entretenimiento. Repasá la página 4.",
+        "origen": "nueva",
+        "propuesta": true,
+        "numero": 7
+      },
+      {
+        "pregunta": "En la regla 50/30/20, ¿qué incluye el 50% de necesidades?",
+        "opciones": [
+          "Salidas, ropa no urgente y suscripciones",
+          "Dinero para metas futuras e imprevistos",
+          "Plazos fijos, préstamos e inversiones",
+          "Vivienda, transporte, alimentación y servicios"
+        ],
+        "correcta": 3,
+        "explicacion": "El 50% de necesidades cubre los gastos esenciales: vivienda, transporte, alimentación y servicios. Repasá la página 5.",
+        "origen": "nueva",
+        "propuesta": true,
+        "numero": 8
+      },
+      {
+        "pregunta": "¿Qué beneficio del ahorro destaca el apunte?",
+        "opciones": [
+          "Garantiza que tus ingresos van a aumentar todos los meses",
+          "Evita que tengas que armar un presupuesto mensual",
+          "Da libertad para elegir sin tener que endeudarse ante un imprevisto",
+          "Permite satisfacer los deseos antes que las necesidades"
+        ],
+        "correcta": 2,
+        "explicacion": "Ahorrar da tranquilidad, permite alcanzar metas y, sobre todo, da libertad para elegir con calma. Repasá la página 7.",
+        "origen": "nueva",
+        "propuesta": true,
+        "numero": 9
+      },
+      {
+        "pregunta": "¿Qué significa la “T” del método SMART para metas financieras?",
+        "opciones": [
+          "Total: cuánto dinero en total",
+          "Tasa: a qué interés",
+          "Tangible: algo que se pueda tocar",
+          "Temporal: para cuándo"
+        ],
+        "correcta": 3,
+        "explicacion": "SMART significa Específica, Medible, Alcanzable, Relevante y Temporal; la T pregunta para cuándo. Repasá la página 9.",
+        "origen": "nueva",
+        "propuesta": true,
+        "numero": 10
+      },
+      {
+        "pregunta": "Según el apunte, ¿cuáles son las tres razones por las que el dinero de hoy vale más que el de mañana?",
+        "opciones": [
+          "Inflación, costo de oportunidad y riesgo",
+          "Inflación, impuestos y comisiones bancarias",
+          "Costo de oportunidad, ahorro y presupuesto",
+          "Riesgo, deuda y tasa nominal anual"
+        ],
+        "correcta": 0,
+        "explicacion": "El valor del dinero en el tiempo se explica por la inflación, el costo de oportunidad y el riesgo e incertidumbre. Repasá la página 11.",
+        "origen": "nueva",
+        "propuesta": true,
+        "numero": 11
+      },
+      {
+        "pregunta": "¿Cuál es la fórmula del interés simple?",
+        "opciones": [
+          "I = C × (1 + i)^n",
+          "I = C + i + n",
+          "I = C × i × n",
+          "I = C ÷ (i × n)"
+        ],
+        "correcta": 2,
+        "explicacion": "En el interés simple, el interés es capital por tasa por cantidad de períodos. Repasá la página 13.",
+        "origen": "nueva",
+        "propuesta": true,
+        "numero": 12
+      },
+      {
+        "pregunta": "Querés ahorrar durante muchos años. ¿Qué régimen te conviene como ahorrista y por qué?",
+        "opciones": [
+          "El simple, porque los intereses se calculan siempre igual",
+          "El simple, porque crece de forma exponencial",
+          "El compuesto, porque crece en línea recta",
+          "El compuesto, porque tus intereses generan más intereses"
+        ],
+        "correcta": 3,
+        "explicacion": "Como ahorrista conviene el interés compuesto: tus intereses generan más intereses y, cuanto antes empezás, más aprovechás el efecto exponencial. Repasá la página 15.",
+        "origen": "nueva",
+        "propuesta": true,
+        "numero": 13
+      },
+      {
+        "pregunta": "Según el apunte, ¿qué riesgo tiene un plazo fijo?",
+        "opciones": [
+          "Si la inflación supera la tasa, perdés poder de compra",
+          "Cobra intereses compuestos altísimos si no pagás",
+          "Compromete tus ingresos futuros con cada cuota",
+          "No podés retirar nunca el capital depositado"
+        ],
+        "correcta": 0,
+        "explicacion": "El plazo fijo es seguro y simple, pero si la inflación supera la tasa, perdés poder de compra. Repasá la página 17.",
+        "origen": "nueva",
+        "propuesta": true,
+        "numero": 14
+      },
+      {
+        "pregunta": "Según el cierre del apunte, ¿qué ventaja tienen los técnicos en informática para manejar sus finanzas?",
+        "opciones": [
+          "Tienen acceso a tasas más bajas en los bancos",
+          "No necesitan armar un presupuesto mensual",
+          "Saben usar planillas de cálculo y programar simuladores",
+          "Pueden pedir préstamos sin mirar el CFT"
+        ],
+        "correcta": 2,
+        "explicacion": "El cierre destaca que saben usar planillas, programar simuladores y entienden la lógica matemática. Repasá la página 20.",
+        "origen": "nueva",
+        "propuesta": true,
+        "numero": 15
+      }
+    ]
+  },
+  "repaso_vf_en_linea": [
+    {
+      "texto": "Si pagás siempre el mínimo de la tarjeta de crédito, cancelás la deuda más rápido.",
+      "correcto": false,
+      "explicacion": "Falso. Pagar solo el mínimo es una trampa: el resto de la deuda sigue generando intereses compuestos altísimos. Lo que compraste puede terminar costándote el doble o el triple."
+    },
+    {
+      "texto": "Un plazo fijo que rinde 8% mensual cuando la inflación es 10% mensual genera una tasa real negativa.",
+      "correcto": true,
+      "explicacion": "Correcto. La tasa real ≈ 8% - 10% = -2%. Aunque el banco te paga intereses, perdés poder de compra. Tener el dinero en el banco no alcanza para mantener su valor."
+    },
+    {
+      "texto": "Las deudas siempre son malas y hay que evitarlas a toda costa.",
+      "correcto": false,
+      "explicacion": "Falso. Existen deudas 'buenas' (para estudiar, emprender, comprar una herramienta de trabajo) con tasas razonables y plan de pago viable."
+    },
+    {
+      "texto": "La TEA siempre es mayor o igual que la TNA para el mismo producto financiero.",
+      "correcto": true,
+      "explicacion": "Verdadero. La TEA incluye la capitalización de intereses, lo que la hace siempre mayor o igual que la TNA."
+    },
+    {
+      "texto": "El CFT y la TNA reflejan el mismo costo de un crédito.",
+      "correcto": false,
+      "explicacion": "Falso. El CFT incluye TNA más seguros, comisiones e impuestos. Siempre es mayor que la TNA y es el único indicador honesto del costo real."
+    }
+  ],
+  "senales": {
+    "conceptos_clave": [
+      {
+        "termino": "El valor del dinero en el tiempo",
+        "definicion": "Un peso hoy vale más que un peso mañana por tres razones: la inflación erosiona el poder adquisitivo, el costo de oportunidad (ese dinero podría estar generando rendimiento) y el riesgo e incertidumbre del futuro.",
+        "emoji": "⏳",
+        "importancia": "Es el fundamento de toda la matemática financiera. Sin entenderlo, no podés comparar opciones de ahorro, inversión ni crédito.",
+        "color": "#6366F1"
+      },
+      {
+        "termino": "Interés compuesto",
+        "definicion": "Mecanismo por el cual los intereses generados se suman al capital y también generan intereses. Fórmula: M = C × (1+i)^n. Crece de forma exponencial a diferencia del interés simple que crece linealmente.",
+        "emoji": "📈",
+        "importancia": "Trabaja a tu favor cuando ahorrás o invertís, y en tu contra cuando te endeudás. Cuanto antes empecés a ahorrar, más lo aprovechás.",
+        "color": "#EC4899"
+      },
+      {
+        "termino": "Tasa real vs. tasa nominal",
+        "definicion": "La tasa nominal es la que te publicitan. La tasa real descuenta la inflación: (1+r) = (1+i)/(1+π). Si la inflación supera la tasa nominal, la tasa real es negativa y perdés poder de compra.",
+        "emoji": "🔍",
+        "importancia": "En Argentina, ignorar la tasa real lleva a tomar decisiones que parecen ganadoras pero en realidad son pérdidas. Es el concepto más importante para el contexto argentino.",
+        "color": "#F59E0B"
+      },
+      {
+        "termino": "CFT: Costo Financiero Total",
+        "definicion": "Indicador que incluye tasa de interés, seguros, comisiones e impuestos. La ley argentina obliga a los bancos a publicarlo. Siempre es mayor que la TNA o la TEA. Es el único número que refleja el costo real de un crédito.",
+        "emoji": "💡",
+        "importancia": "Sin mirar el CFT, no podés comparar créditos honestamente. Una tarjeta con TNA 140% puede tener CFT 248%. La diferencia puede ser de más del 30%.",
+        "color": "#10B981"
+      }
+    ],
+    "semaforo_conceptos": [
+      {
+        "termino": "Valor del dinero en el tiempo",
+        "emoji": "⏳"
+      },
+      {
+        "termino": "Interés simple vs. compuesto",
+        "emoji": "📈"
+      },
+      {
+        "termino": "TNA, TEA y CFT",
+        "emoji": "🏦"
+      },
+      {
+        "termino": "Tasa real e inflación",
+        "emoji": "📉"
+      },
+      {
+        "termino": "Presupuesto y regla 50/30/20",
+        "emoji": "💰"
+      }
+    ],
+    "postits_conceptos": [
+      "Valor del dinero en el tiempo",
+      "Interés compuesto",
+      "Tasa real vs. nominal",
+      "CFT"
+    ]
+  },
+  "sabias": {
+    "flip_cards": [
+      {
+        "frente": "Einstein y el interés compuesto",
+        "dorso": "Se le atribuye a Albert Einstein haber dicho que el interés compuesto es 'la octava maravilla del mundo. Quien lo entiende, lo gana; quien no lo entiende, lo paga'. Si invertís $100.000 al 5% mensual compuesto, en 5 años tenés más de $1.800.000. En interés simple solo tendrías $400.000. La diferencia: $1.400.000 generados solo por capitalizar intereses.",
+        "emoji": "🧠",
+        "color": "#6366F1"
+      },
+      {
+        "frente": "El pago mínimo: la trampa perfecta",
+        "dorso": "Si comprás algo en $300.000 con tarjeta (TEA 210%) y solo pagás el mínimo cada mes, podés tardar más de 10 años en cancelar la deuda y terminar pagando más de $900.000. Lo que costó $300.000 termina costando $900.000. Los bancos diseñaron el pago mínimo para que esto ocurra exactamente así.",
+        "emoji": "💳",
+        "color": "#EF4444"
+      },
+      {
+        "frente": "¿Sabías que los argentinos inventaron el plazo fijo UVA?",
+        "dorso": "En 2016, el Banco Central creó el plazo fijo UVA (Unidad de Valor Adquisitivo), que ajusta el capital por inflación. A diferencia del plazo fijo tradicional donde podés perder poder de compra, el UVA garantiza que siempre te devuelvan el equivalente a lo que depositaste más un interés real. Es una solución argentina al problema de ahorrar en un país con alta inflación crónica.",
+        "emoji": "🇦🇷",
+        "color": "#F59E0B"
+      }
+    ],
+    "linea_de_tiempo": [
+      {
+        "year": "Siglo XVII",
+        "text": "Los primeros bancos europeos formalizan el interés compuesto en operaciones de comercio marítimo",
+        "emoji": "⛵"
+      },
+      {
+        "year": "1776",
+        "text": "Adam Smith en 'La riqueza de las naciones' analiza el rol del crédito y el interés en la economía",
+        "emoji": "📖"
+      },
+      {
+        "year": "1930s",
+        "text": "Las tarjetas de crédito comienzan a popularizarse en EEUU, democratizando el acceso al crédito",
+        "emoji": "💳"
+      },
+      {
+        "year": "1991",
+        "text": "La Convertibilidad argentina fija el peso al dólar; el ahorro en pesos se percibe como seguro",
+        "emoji": "🇦🇷"
+      },
+      {
+        "year": "2016",
+        "text": "Argentina lanza el plazo fijo UVA, ajustado por inflación, como herramienta de ahorro real",
+        "emoji": "🏦"
+      },
+      {
+        "year": "2024",
+        "text": "Las fintechs y billeteras virtuales ofrecen cuentas remuneradas con capitalización diaria accesibles desde el celular",
+        "emoji": "📱"
+      }
+    ],
+    "encuesta": {
+      "pregunta": "¿Qué dato te impactó más?",
+      "opciones": [
+        {
+          "text": "El pago mínimo puede triplicar lo que pagás",
+          "emoji": "💳",
+          "votos_iniciales": 52
+        },
+        {
+          "text": "El interés compuesto hace crecer $100k a $1.8M en 5 años",
+          "emoji": "📈",
+          "votos_iniciales": 31
+        },
+        {
+          "text": "Argentina inventó el plazo fijo ajustado por inflación",
+          "emoji": "🇦🇷",
+          "votos_iniciales": 17
+        }
+      ]
+    }
+  },
+  "cruces": {
+    "consigna_general": "Elegí un tema de cada bloque y preparalo para explicárselo a un compañero con ejemplos del mundo real. Podés usar cuadro comparativo, esquema, mini exposición o infografía.",
+    "bloques": [
+      {
+        "id": "a",
+        "emoji": "💸",
+        "titulo": "BLOQUE A: Finanzas personales y presupuesto",
+        "color": "#6366F1",
+        "temas_sugeridos": [
+          "Los 4 pilares de las finanzas personales: ganar, gastar, ahorrar y proteger",
+          "Tipos de ingresos y gastos: cómo clasificarlos con ejemplos reales",
+          "Cómo armar un presupuesto personal usando la regla 50/30/20",
+          "Diferencia entre necesidades y deseos: ejemplos concretos de la vida cotidiana",
+          "Por qué registrar los gastos durante una semana cambia la percepción del dinero"
+        ],
+        "placeholder": "Escribí acá el tema que elegiste, el ejemplo que vas a usar y cómo lo explicarías..."
+      },
+      {
+        "id": "b",
+        "emoji": "🎯",
+        "titulo": "BLOQUE B: Ahorro, deudas y metas",
+        "color": "#10B981",
+        "temas_sugeridos": [
+          "'Pagáte a vos primero': por qué separar el ahorro antes de gastar",
+          "Deudas buenas vs. malas: ejemplos y las tres condiciones del endeudamiento responsable",
+          "El pago mínimo de tarjeta: cuánto terminás pagando y por qué es una trampa",
+          "Cómo fijar una meta SMART para ahorrar algo concreto en 6 meses",
+          "Por qué el 30% de ingresos en cuotas es el límite razonable de endeudamiento"
+        ],
+        "placeholder": "Escribí acá el tema que elegiste, el ejemplo que vas a usar y cómo lo explicarías..."
+      },
+      {
+        "id": "c",
+        "emoji": "🧮",
+        "titulo": "BLOQUE C: Matemática financiera",
+        "color": "#EC4899",
+        "temas_sugeridos": [
+          "Por qué un peso hoy vale más que un peso mañana: las 3 razones del valor temporal",
+          "Interés simple vs. compuesto: mismos datos, resultados distintos con el tiempo",
+          "TNA, TEA y CFT: qué mira cada una y cuál es la más honesta para comparar créditos",
+          "Cómo calcular si un plazo fijo te hace ganar o perder frente a la inflación",
+          "Aplicación a tarjetas: calcular el costo real de financiar una compra en cuotas"
+        ],
+        "placeholder": "Escribí acá el tema que elegiste, el ejemplo que vas a usar y cómo lo explicarías..."
+      }
+    ]
+  },
+  "cierre": {
+    "glosario": [
+      {
+        "termino": "Finanzas personales",
+        "definicion": "Conjunto de decisiones y acciones que cada persona toma respecto de su dinero: ganar, gastar, ahorrar y proteger.",
+        "emoji": "💰",
+        "categoria": "Concepto base"
+      },
+      {
+        "termino": "Presupuesto personal",
+        "definicion": "Plan que detalla cuánto se espera ganar y cuánto se planea gastar en un período. Herramienta central para el control financiero.",
+        "emoji": "📋",
+        "categoria": "Herramienta"
+      },
+      {
+        "termino": "Interés simple",
+        "definicion": "Régimen donde los intereses siempre se calculan sobre el capital original. Fórmula: I = C × i × n. Crecimiento lineal.",
+        "emoji": "📏",
+        "categoria": "Matemática financiera"
+      },
+      {
+        "termino": "Interés compuesto",
+        "definicion": "Régimen donde los intereses se capitalizan: se suman al capital y generan nuevos intereses. Fórmula: M = C × (1+i)^n. Crecimiento exponencial.",
+        "emoji": "📈",
+        "categoria": "Matemática financiera"
+      },
+      {
+        "termino": "TNA",
+        "definicion": "Tasa Nominal Anual. La tasa que los bancos publicitan. No incluye capitalización. Se divide por 12 para obtener la tasa mensual.",
+        "emoji": "📢",
+        "categoria": "Tasas"
+      },
+      {
+        "termino": "TEA",
+        "definicion": "Tasa Efectiva Anual. Lo que realmente ganás o pagás en un año, incluyendo capitalización. Siempre mayor que la TNA.",
+        "emoji": "📊",
+        "categoria": "Tasas"
+      },
+      {
+        "termino": "CFT",
+        "definicion": "Costo Financiero Total. Incluye intereses, seguros, comisiones e impuestos. El indicador más completo del costo de un crédito. La ley obliga a los bancos a publicarlo.",
+        "emoji": "🔍",
+        "categoria": "Crédito"
+      },
+      {
+        "termino": "Ecuación de Fisher",
+        "definicion": "Relaciona tasa nominal, inflación y tasa real: (1+r) = (1+i)/(1+π). Si la inflación supera a la tasa nominal, la tasa real es negativa.",
+        "emoji": "🧮",
+        "categoria": "Matemática financiera"
+      }
+    ],
+    "recursos": [
+      {
+        "tipo": "🎬 Video",
+        "title": "El interés compuesto explicado con ejemplos reales",
+        "desc": "Video en español que muestra con números concretos cómo el interés compuesto multiplica ahorros y deudas a lo largo del tiempo.",
+        "nivel": "Introductorio",
+        "color": "#6366F1"
+      },
+      {
+        "tipo": "🌐 Web",
+        "title": "Calculadora de préstamos del BCRA",
+        "desc": "La herramienta oficial del Banco Central argentino para simular cuotas, ver el CFT y comparar distintos productos financieros del mercado local.",
+        "nivel": "Introductorio",
+        "color": "#10B981"
+      },
+      {
+        "tipo": "📖 Libro",
+        "title": "Padre Rico, Padre Pobre — Robert Kiyosaki",
+        "desc": "Libro de finanzas personales más vendido del mundo. Accesible, polémico y lleno de ideas sobre activos, pasivos e independencia financiera.",
+        "nivel": "Introductorio",
+        "color": "#F59E0B"
+      },
+      {
+        "tipo": "🎬 Video",
+        "title": "¿Cómo funciona la inflación en Argentina? — Eco explicado",
+        "desc": "Canal argentino que explica con claridad y humor los conceptos económicos que afectan el día a día: inflación, tasas, dólar y más.",
+        "nivel": "Intermedio",
+        "color": "#EC4899"
+      },
+      {
+        "tipo": "📄 Artículo",
+        "title": "BCRA: ¿Qué es el CFT y por qué importa?",
+        "desc": "Explicación oficial del Banco Central sobre el Costo Financiero Total y cómo usarlo para comparar productos financieros antes de endeudarse.",
+        "nivel": "Intermedio",
+        "color": "#8B5CF6"
+      }
+    ]
+  }
+}

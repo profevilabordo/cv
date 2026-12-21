@@ -1,0 +1,2883 @@
+{
+  "formato": "cuaderno-vivo-2027",
+  "version_formato": 1,
+  "estado": "PRUEBA - revisar lo marcado como propuesta",
+  "id": "eetp602_5a_org_gestion_u2",
+  "escuela": "EETP N°602",
+  "curso": "5° A",
+  "materia": "Organización y Gestión",
+  "unidad": 2,
+  "titulo": "Operatoria Comercial y Contable: del registro al plan de cuentas",
+  "emoji": "🧾",
+  "color_primario": "#7C3AED",
+  "color_secundario": "#5B21B6",
+  "pdf_teoria": "pdfs/eetp602_5a_org_gestion_u2.pdf",
+  "secciones": {
+    "papel": [
+      "umbral",
+      "mapa",
+      "nucleos",
+      "prueba_final",
+      "cierre"
+    ],
+    "en_linea": [
+      "umbral",
+      "mapa",
+      "nucleos",
+      "senales",
+      "sabias",
+      "cruces",
+      "emocional",
+      "autotest_final",
+      "prueba_final",
+      "cierre"
+    ],
+    "anexo_papel_opcional": [
+      "senales",
+      "sabias",
+      "cruces"
+    ]
+  },
+  "umbral": {
+    "preguntas_disparadoras": [
+      {
+        "emoji": "🧾",
+        "texto": "¿Alguna vez compraste algo y te dieron una factura, un ticket o un recibo? ¿Sabés para qué sirve cada uno y cuál es la diferencia?",
+        "pista": "Pensá en qué información tiene cada comprobante, quién lo emite, quién lo recibe y para qué lo necesita cada parte..."
+      },
+      {
+        "emoji": "💰",
+        "texto": "Cuando pagás algo de $12.100 que tiene IVA incluido, ¿cuánto de ese importe es el precio real del producto y cuánto es impuesto?",
+        "pista": "No se puede sacar el IVA multiplicando por 0,21... ¿sabés cuál es la operación correcta?"
+      },
+      {
+        "emoji": "📱",
+        "texto": "Si quisieras abrir un servicio técnico de computadoras, ¿cómo sabrías si hay mercado para eso en tu barrio? ¿Y cómo lo darías a conocer?",
+        "pista": "Pensá en investigar la competencia, conocer a tus clientes y usar herramientas de marketing digital..."
+      }
+    ],
+    "situaciones_conecta": [
+      {
+        "emoji": "🛒",
+        "label": "Recibí una factura o ticket al comprar algo"
+      },
+      {
+        "emoji": "💳",
+        "label": "Pagué con tarjeta de débito o crédito"
+      },
+      {
+        "emoji": "📊",
+        "label": "Vi o hice una cuenta de cuánto ganó o gastó alguien"
+      },
+      {
+        "emoji": "📣",
+        "label": "Vi publicidad y me pregunté por qué me convencía (o no)"
+      }
+    ],
+    "termometro_pregunta": "¿Cuánto sabés sobre documentos comerciales, IVA y gestión de un negocio?"
+  },
+  "mapa": {
+    "ruta_paradas": [
+      {
+        "id": 0,
+        "emoji": "📂",
+        "title": "Fuentes y documentos",
+        "desc": "Fuentes de registración, documentos comerciales y su clasificación",
+        "color": "#6366F1"
+      },
+      {
+        "id": 1,
+        "emoji": "🏛️",
+        "title": "Patrimonio y cuentas",
+        "desc": "Activo, pasivo, PN, variaciones patrimoniales, cuentas T y plan de cuentas",
+        "color": "#3B82F6"
+      },
+      {
+        "id": 2,
+        "emoji": "🧮",
+        "title": "IVA y facturación",
+        "desc": "Alícuotas, agregar/extraer IVA, tipos de factura A/B/C y llenado de documentos",
+        "color": "#10B981"
+      },
+      {
+        "id": 3,
+        "emoji": "🏪",
+        "title": "Gestión comercial",
+        "desc": "Planificar, organizar, dirigir y controlar un comercio. Investigación de mercado",
+        "color": "#F59E0B"
+      },
+      {
+        "id": 4,
+        "emoji": "📣",
+        "title": "Marketing y 4P",
+        "desc": "Concepto de marketing, ciclo de vida del producto y Marketing Mix (4P)",
+        "color": "#EC4899"
+      }
+    ],
+    "panoramica_bloques": [
+      {
+        "id": "a",
+        "emoji": "📂",
+        "title": "BLOQUE A",
+        "subtitle": "Registración, patrimonio y cuentas (páginas 2-10)",
+        "items": [
+          "Fuentes de registración: internas y externas",
+          "Documentos comerciales: factura, remito, NC, ND, recibo, cheque",
+          "Patrimonio: activo, pasivo, patrimonio neto y ecuación contable",
+          "Variaciones patrimoniales: permutativas y modificativas",
+          "Cuentas contables: clasificación y estructura en T. Plan de cuentas"
+        ],
+        "color": "#6366F1"
+      },
+      {
+        "id": "b",
+        "emoji": "🧮",
+        "title": "BLOQUE B",
+        "subtitle": "IVA y llenado de documentos (páginas 11-22)",
+        "items": [
+          "IVA: alícuotas 21%, 10,5% y 27%. Categorías frente al IVA",
+          "Agregar IVA a un precio neto (×1,21)",
+          "Extraer IVA de un precio final (÷1,21)",
+          "Débito fiscal, crédito fiscal e IVA a pagar al fisco",
+          "Tipos de factura A, B y C. Remito, nota de crédito/débito, recibo y cheque"
+        ],
+        "color": "#10B981"
+      },
+      {
+        "id": "c",
+        "emoji": "📣",
+        "title": "BLOQUE C",
+        "subtitle": "Gestión comercial y marketing (páginas 23-32)",
+        "items": [
+          "Gestión comercial: las 4 funciones (planificar, organizar, dirigir, controlar)",
+          "Investigación de mercado: tipos de información y métodos",
+          "Marketing: concepto, evolución y conceptos clave",
+          "Desarrollo de productos y ciclo de vida",
+          "Marketing Mix: las 4P (Producto, Precio, Plaza, Promoción)"
+        ],
+        "color": "#EC4899"
+      }
+    ],
+    "mapa_mental": {
+      "centro": {
+        "emoji": "🧾",
+        "title": "OPERATORIA COMERCIAL Y CONTABLE"
+      },
+      "ramas": [
+        {
+          "id": "documentos",
+          "emoji": "📂",
+          "title": "Documentos",
+          "color": "#6366F1",
+          "items": [
+            "Fuentes de registración",
+            "Factura, remito, NC, ND",
+            "Recibo, cheque, pagaré",
+            "Factura electrónica y CAE"
+          ]
+        },
+        {
+          "id": "contabilidad",
+          "emoji": "⚖️",
+          "title": "Contabilidad",
+          "color": "#3B82F6",
+          "items": [
+            "Activo, Pasivo, Patrimonio Neto",
+            "Ecuación contable",
+            "Variaciones permutativas y modificativas",
+            "Cuentas T y plan de cuentas"
+          ]
+        },
+        {
+          "id": "iva",
+          "emoji": "🧮",
+          "title": "IVA",
+          "color": "#10B981",
+          "items": [
+            "Alícuotas: 21%, 10,5%, 27%",
+            "Agregar IVA: ×1,21",
+            "Extraer IVA: ÷1,21",
+            "Débito y crédito fiscal"
+          ]
+        },
+        {
+          "id": "marketing",
+          "emoji": "📣",
+          "title": "Marketing",
+          "color": "#F59E0B",
+          "items": [
+            "Investigación de mercado",
+            "Ciclo de vida del producto",
+            "4P: Producto, Precio, Plaza, Promoción",
+            "Marketing digital"
+          ]
+        }
+      ]
+    }
+  },
+  "nucleos": [
+    {
+      "id": "a",
+      "bloque_info": {
+        "id": "a",
+        "emoji": "📂",
+        "titulo": "BLOQUE A: Registración, patrimonio y cuentas",
+        "color": "#6366F1",
+        "paginas": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "actividades": {
+        "n1_ordenar_cronologicamente": {
+          "consigna": "Ordená la secuencia lógica que sigue una operación comercial desde que ocurre hasta que queda registrada:",
+          "paginas_referencia": "2-3",
+          "items": [
+            {
+              "id": 0,
+              "emoji": "🤝",
+              "text": "Se realiza la operación (venta, compra, cobro)"
+            },
+            {
+              "id": 1,
+              "emoji": "📄",
+              "text": "Se emite o recibe el documento comercial"
+            },
+            {
+              "id": 2,
+              "emoji": "📋",
+              "text": "Se registra en la cuenta contable correspondiente"
+            },
+            {
+              "id": 3,
+              "emoji": "📊",
+              "text": "Se refleja en el patrimonio de la empresa"
+            }
+          ],
+          "orden_correcto": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        "n2_clasificador": {
+          "consigna": "Clasificá cada documento según sea de origen interno o externo para la empresa:",
+          "paginas_referencia": "2",
+          "categorias": [
+            {
+              "name": "Fuente Interna",
+              "emoji": "🏠",
+              "color": "#6366F1"
+            },
+            {
+              "name": "Fuente Externa",
+              "emoji": "🌐",
+              "color": "#10B981"
+            }
+          ],
+          "items": [
+            {
+              "id": 0,
+              "text": "Factura que emitimos a un cliente",
+              "categoria_correcta": 0
+            },
+            {
+              "id": 1,
+              "text": "Factura que nos hace un proveedor",
+              "categoria_correcta": 1
+            },
+            {
+              "id": 2,
+              "text": "Recibo de cobro que emitimos nosotros",
+              "categoria_correcta": 0
+            },
+            {
+              "id": 3,
+              "text": "Resumen de cuenta del banco",
+              "categoria_correcta": 1
+            },
+            {
+              "id": 4,
+              "text": "Remito que acompaña la mercadería que entregamos",
+              "categoria_correcta": 0
+            },
+            {
+              "id": 5,
+              "text": "Ticket de combustible de un proveedor",
+              "categoria_correcta": 1
+            }
+          ]
+        },
+        "n3_completar_mapa": {
+          "paginas_referencia": "2, 6-7",
+          "blanks": [
+            {
+              "id": "b1",
+              "texto_antes": "La frase clásica del mundo contable es: lo que no está",
+              "respuesta_correcta": "documentado",
+              "pista": "D___________",
+              "texto_despues": ", no existe"
+            },
+            {
+              "id": "b2",
+              "texto_antes": "El Patrimonio Neto es la diferencia entre el Activo y el",
+              "respuesta_correcta": "Pasivo",
+              "pista": "P_____"
+            },
+            {
+              "id": "b3",
+              "texto_antes": "La ecuación contable fundamental es: Activo = Pasivo +",
+              "respuesta_correcta": "Patrimonio Neto",
+              "pista": "P__________ N___"
+            }
+          ]
+        },
+        "n4_verdadero_falso": {
+          "paginas_referencia": "2-10",
+          "afirmaciones": [
+            {
+              "texto": "El remito tiene valor fiscal y puede reemplazar a la factura.",
+              "correcto": false,
+              "explicacion": "Falso. El remito no tiene valor fiscal (no reemplaza a la factura). Sirve para que el comprador firme conformidad de recepción de la mercadería."
+            },
+            {
+              "texto": "Una variación permutativa modifica la composición del patrimonio pero NO cambia el patrimonio neto.",
+              "correcto": true,
+              "explicacion": "Verdadero. Las variaciones permutativas cambian cosas 'de lugar' pero el total del activo y el patrimonio neto no varían."
+            },
+            {
+              "texto": "El cheque es un documento no negociable porque no se puede transmitir a terceros.",
+              "correcto": false,
+              "explicacion": "Falso. El cheque es un documento negociable: puede transmitirse a terceros por endoso y funciona casi como dinero."
+            }
+          ]
+        },
+        "n5_relacionar_columnas": {
+          "paginas_referencia": "3-4, 6",
+          "pares": [
+            {
+              "izquierda": "Factura",
+              "derecha": "Documento de compraventa que detalla precios, cantidades e impuestos",
+              "emoji": "🧾"
+            },
+            {
+              "izquierda": "Nota de crédito",
+              "derecha": "Disminuye una deuda (devoluciones, descuentos, errores a favor del comprador)",
+              "emoji": "⬇️"
+            },
+            {
+              "izquierda": "Nota de débito",
+              "derecha": "Aumenta una deuda (intereses por mora, gastos no incluidos, errores a favor del vendedor)",
+              "emoji": "⬆️"
+            },
+            {
+              "izquierda": "Recibo",
+              "derecha": "Respalda un cobro: lo emite quien recibe el dinero",
+              "emoji": "✅"
+            }
+          ]
+        },
+        "n6_palabra_intrusa": {
+          "paginas_referencia": "6, 8-9",
+          "grupos": [
+            {
+              "id": 0,
+              "emoji": "⚖️",
+              "pregunta": "¿Cuál NO es un componente del patrimonio?",
+              "paginas": "6",
+              "palabras": [
+                {
+                  "text": "Activo",
+                  "es_intrusa": false
+                },
+                {
+                  "text": "Pasivo",
+                  "es_intrusa": false
+                },
+                {
+                  "text": "Patrimonio Neto",
+                  "es_intrusa": false
+                },
+                {
+                  "text": "Resultado Bruto",
+                  "es_intrusa": true
+                }
+              ],
+              "explicacion": "El patrimonio se compone de Activo, Pasivo y Patrimonio Neto. 'Resultado Bruto' no es un componente del patrimonio en sí, sino un concepto del estado de resultados."
+            },
+            {
+              "id": 1,
+              "emoji": "📒",
+              "pregunta": "¿Cuál NO es una cuenta del Activo?",
+              "paginas": "8-9",
+              "palabras": [
+                {
+                  "text": "Caja",
+                  "es_intrusa": false
+                },
+                {
+                  "text": "Mercaderías",
+                  "es_intrusa": false
+                },
+                {
+                  "text": "Deudores por ventas",
+                  "es_intrusa": false
+                },
+                {
+                  "text": "Proveedores",
+                  "es_intrusa": true
+                }
+              ],
+              "explicacion": "Proveedores es una cuenta del Pasivo, ya que representa una deuda de la empresa con sus proveedores, no un bien o derecho."
+            }
+          ]
+        },
+        "n8_causa_efecto": {
+          "paginas_referencia": "7-8",
+          "causas": [
+            {
+              "id": 0,
+              "emoji": "🏦",
+              "text": "Una empresa retira $50.000 del banco para tener en caja"
+            },
+            {
+              "id": 1,
+              "emoji": "💼",
+              "text": "Se vende un servicio técnico por $80.000 al contado"
+            },
+            {
+              "id": 2,
+              "emoji": "👷",
+              "text": "Se paga el sueldo de un empleado por $300.000"
+            },
+            {
+              "id": 3,
+              "emoji": "📦",
+              "text": "Se compra mercadería a un proveedor en cuenta corriente por $100.000"
+            }
+          ],
+          "efectos": [
+            {
+              "id": 0,
+              "causa_id": 0,
+              "emoji": "🔄",
+              "text": "Variación permutativa: Caja sube, Banco baja. El PN no cambia"
+            },
+            {
+              "id": 1,
+              "causa_id": 1,
+              "emoji": "📈",
+              "text": "Variación modificativa positiva: sube el Activo y sube el Patrimonio Neto"
+            },
+            {
+              "id": 2,
+              "causa_id": 2,
+              "emoji": "📉",
+              "text": "Variación modificativa negativa: baja el Activo y baja el Patrimonio Neto"
+            },
+            {
+              "id": 3,
+              "causa_id": 3,
+              "emoji": "🔄",
+              "text": "Variación permutativa: sube Mercaderías (activo) y sube Proveedores (pasivo). El PN no cambia"
+            }
+          ]
+        },
+        "n9_ordenar_proceso": {
+          "consigna": "Ordená los cinco grupos de cuentas contables según la codificación estándar del plan de cuentas (del 1 al 5):",
+          "paginas_referencia": "9-10",
+          "pasos_en_orden_correcto": [
+            {
+              "id": 0,
+              "emoji": "🏦",
+              "text": "1 — ACTIVO"
+            },
+            {
+              "id": 1,
+              "emoji": "💳",
+              "text": "2 — PASIVO"
+            },
+            {
+              "id": 2,
+              "emoji": "👤",
+              "text": "3 — PATRIMONIO NETO"
+            },
+            {
+              "id": 3,
+              "emoji": "📈",
+              "text": "4 — RESULTADOS POSITIVOS (Ingresos)"
+            },
+            {
+              "id": 4,
+              "emoji": "📉",
+              "text": "5 — RESULTADOS NEGATIVOS (Gastos)"
+            }
+          ]
+        }
+      },
+      "autochequeo": [
+        {
+          "pregunta": "¿Qué dice la frase clásica del mundo contable que cita el apunte?",
+          "opciones": [
+            "Lo que no se cobra, no se vende",
+            "Lo que no se paga, no se debe",
+            "Lo que no está documentado, no existe",
+            "Lo que no se vende, no se registra"
+          ],
+          "correcta": 2,
+          "explicacion": "Sin un documento que respalde lo ocurrido, una operación no se registra. Repasá la página 2.",
+          "propuesta": true
+        },
+        {
+          "pregunta": "¿Cuál es la ecuación contable básica?",
+          "opciones": [
+            "Activo = Pasivo + Patrimonio Neto",
+            "Pasivo = Activo + Patrimonio Neto",
+            "Patrimonio Neto = Activo + Pasivo",
+            "Activo = Pasivo − Patrimonio Neto"
+          ],
+          "correcta": 0,
+          "explicacion": "Lo que tiene la empresa (activo) es igual a lo que debe (pasivo) más lo que es de los dueños (PN), y se cumple siempre. Repasá la página 7.",
+          "propuesta": true
+        },
+        {
+          "pregunta": "En una cuenta T, ¿cómo se llama el lado izquierdo?",
+          "opciones": [
+            "Haber",
+            "Debe",
+            "Saldo",
+            "Activo"
+          ],
+          "correcta": 1,
+          "explicacion": "La cuenta T tiene dos columnas: a la izquierda el Debe y a la derecha el Haber. Repasá la página 9.",
+          "propuesta": true
+        }
+      ],
+      "reflexion": {
+        "defini_con_tus_palabras": {
+          "paginas_referencia": "2, 6, 8",
+          "conceptos": [
+            {
+              "termino": "Fuente de registración",
+              "pista": "¿Qué es ese papel o formulario que da origen a un asiento contable?",
+              "palabras_clave": [
+                "documento",
+                "respaldo",
+                "operación",
+                "registro",
+                "comprobante",
+                "constancia"
+              ],
+              "respuesta_modelo": "Es el documento, papel o constancia que da origen y respalda una anotación contable, como una factura, un recibo o un resumen del banco. Sin ese respaldo la operación no se registra: lo que no está documentado, no existe.",
+              "respuesta_modelo_propuesta": true
+            },
+            {
+              "termino": "Patrimonio Neto",
+              "pista": "¿Qué les quedaría a los dueños si vendieran todo y pagaran todas las deudas?",
+              "palabras_clave": [
+                "activo",
+                "pasivo",
+                "diferencia",
+                "dueños",
+                "propio",
+                "ecuación"
+              ],
+              "respuesta_modelo": "Es la diferencia entre el activo y el pasivo (PN = Activo − Pasivo). Es lo que verdaderamente les pertenece a los dueños: lo que les quedaría si la empresa vendiera todo y pagara todas sus deudas.",
+              "respuesta_modelo_propuesta": true
+            },
+            {
+              "termino": "Cuenta contable",
+              "pista": "¿Qué es ese 'casillero' donde se anotan todas las operaciones del mismo tipo?",
+              "palabras_clave": [
+                "registro",
+                "mismo tipo",
+                "aumentos",
+                "disminuciones",
+                "debe",
+                "haber"
+              ],
+              "respuesta_modelo": "Es un registro, como un casillero, que reúne todas las operaciones del mismo tipo y muestra los aumentos y disminuciones de un bien, derecho, obligación, ingreso o gasto. Cada cuenta tiene un nombre claro, como Caja, Mercaderías o Proveedores.",
+              "respuesta_modelo_propuesta": true
+            }
+          ]
+        },
+        "comparador": {
+          "paginas_referencia": "7-8",
+          "concepto_a": {
+            "nombre": "Variación Permutativa",
+            "emoji": "🔄",
+            "color": "#6366F1"
+          },
+          "concepto_b": {
+            "nombre": "Variación Modificativa",
+            "emoji": "⚖️",
+            "color": "#EC4899"
+          },
+          "respuesta_modelo": {
+            "similitudes": [
+              "Las dos son cambios en el patrimonio que produce una operación de la empresa",
+              "En las dos se sigue cumpliendo la ecuación Activo = Pasivo + Patrimonio Neto"
+            ],
+            "diferencias_a": [
+              "No modifica el patrimonio neto: solo cambia su composición",
+              "Ejemplo: cobrar a un cliente o comprar mercadería a un proveedor en cuenta corriente"
+            ],
+            "diferencias_b": [
+              "Modifica el patrimonio neto: lo aumenta (positiva) o lo disminuye (negativa)",
+              "Ejemplo: vender un servicio (positiva) o pagar sueldos (negativa)"
+            ]
+          },
+          "respuesta_modelo_propuesta": true
+        },
+        "pregunta": {
+          "titulo": "El patrimonio en movimiento",
+          "origen": "nueva",
+          "consigna": "Pensá en un comercio que conozcas (el kiosco del barrio, una verdulería, un local de celulares) y elegí dos operaciones que haga en un día común: por ejemplo, cobrar una venta, pagar la luz o comprarle mercadería al proveedor. Explicá qué documento respalda cada operación y cómo cambia su patrimonio. Usá al menos dos conceptos del Bloque A (fuente de registración, activo, pasivo, patrimonio neto, variación permutativa o modificativa, cuenta) y un ejemplo de tu vida cotidiana.",
+          "lineas_papel": 8,
+          "rubrica": {
+            "niveles": [
+              "Logrado",
+              "En proceso",
+              "A revisar"
+            ],
+            "puntaje_por_nivel": [
+              2,
+              1,
+              0
+            ],
+            "criterios": [
+              {
+                "criterio": "Usa conceptos del bloque",
+                "logrado": "Usa dos o más conceptos y los explica bien",
+                "en_proceso": "Nombra un concepto o los usa sin explicarlos",
+                "a_revisar": "No usa conceptos del bloque"
+              },
+              {
+                "criterio": "Da un ejemplo propio",
+                "logrado": "El ejemplo es de su vida cotidiana y se relaciona con la idea",
+                "en_proceso": "Da un ejemplo pero no lo relaciona",
+                "a_revisar": "No da ejemplo"
+              },
+              {
+                "criterio": "Explica el efecto en el patrimonio",
+                "logrado": "Dice qué cuentas cambian y si el patrimonio neto sube, baja o queda igual",
+                "en_proceso": "Dice que el patrimonio cambia sin explicar cómo",
+                "a_revisar": "No explica el efecto"
+              }
+            ],
+            "propuesta": true
+          },
+          "respuesta_modelo": "El kiosco de mi barrio le compra gaseosas al proveedor y las paga a fin de mes. La factura del proveedor es la fuente de registración. Sube el activo (Mercaderías) y sube el pasivo (Proveedores) por el mismo importe: es una variación permutativa y el patrimonio neto no cambia. En cambio, cuando el kiosquero paga la luz con la boleta, baja la Caja y, como es un gasto, baja el patrimonio neto: es una variación modificativa negativa."
+        }
+      },
+      "test_bloque": {
+        "titulo": "Test del bloque A",
+        "instrucciones": "Diez preguntas sobre todo el bloque. Se entrega una sola vez y queda la nota.",
+        "preguntas": [
+          {
+            "pregunta": "Según su origen, una factura que nos hace un proveedor es una fuente de registración…",
+            "opciones": [
+              "Interna",
+              "Externa",
+              "Negociable",
+              "Laboral"
+            ],
+            "correcta": 1,
+            "explicacion": "Las fuentes externas las generan otras empresas o entidades y la nuestra las recibe. Repasá la página 2.",
+            "propuesta": true,
+            "numero": 1
+          },
+          {
+            "pregunta": "¿En qué consiste la función tributaria de los documentos comerciales?",
+            "opciones": [
+              "Sirven como prueba de que una operación se realizó",
+              "Son la base para registrar en los libros de la empresa",
+              "Transmiten datos entre las partes, como cantidades y precios",
+              "Permiten al fisco controlar las operaciones y cobrar los impuestos"
+            ],
+            "correcta": 3,
+            "explicacion": "La función tributaria es la que le sirve al fisco; las otras opciones son las funciones probatoria, contable e informativa. Repasá la página 3.",
+            "propuesta": true,
+            "numero": 2
+          },
+          {
+            "pregunta": "¿Cuál de estos documentos es negociable, es decir, puede transmitirse a terceros por endoso?",
+            "opciones": [
+              "El pagaré",
+              "El remito",
+              "El recibo",
+              "La factura"
+            ],
+            "correcta": 0,
+            "explicacion": "El pagaré, el cheque y la letra de cambio son negociables; factura, remito y recibo no se transmiten. Repasá la página 3.",
+            "propuesta": true,
+            "numero": 3
+          },
+          {
+            "pregunta": "Un vendedor le quiere cobrar a su cliente los intereses por haber pagado tarde. ¿Qué documento emite?",
+            "opciones": [
+              "Una nota de crédito",
+              "Un remito",
+              "Una nota de débito",
+              "Un recibo"
+            ],
+            "correcta": 2,
+            "explicacion": "La nota de débito aumenta la deuda del cliente, por ejemplo por intereses por mora. Repasá la página 3.",
+            "propuesta": true,
+            "numero": 4
+          },
+          {
+            "pregunta": "¿Qué es el CAE que lleva una factura electrónica?",
+            "opciones": [
+              "El código del producto que figura en el detalle",
+              "Un Código de Autorización Electrónico que valida ARCA",
+              "El número de cuenta corriente del comprador",
+              "El comprobante que respalda una transferencia"
+            ],
+            "correcta": 1,
+            "explicacion": "La factura electrónica se emite y se guarda digitalmente, y lleva un CAE que valida ARCA. Repasá la página 4.",
+            "propuesta": true,
+            "numero": 5
+          },
+          {
+            "pregunta": "Un cliente paga con tarjeta de débito. ¿Qué pasa con su dinero?",
+            "opciones": [
+              "Sale al instante de su cuenta bancaria",
+              "El banco se lo presta hasta un límite",
+              "Lo paga a fin de mes con el resumen",
+              "Sale de un saldo cargado sin cuenta bancaria"
+            ],
+            "correcta": 0,
+            "explicacion": "La tarjeta de débito está asociada a una cuenta del titular, que solo puede gastar lo que tiene en ella. Repasá la página 5.",
+            "propuesta": true,
+            "numero": 6
+          },
+          {
+            "pregunta": "En una operación con tarjeta, ¿qué hacen Visa, Mastercard o Cabal como empresas administradoras?",
+            "opciones": [
+              "Emiten la tarjeta y le prestan el dinero al titular",
+              "Aceptan el pago con tarjeta en su propio negocio",
+              "Conectan al comercio con el sistema y procesan el pago",
+              "Operan la red por la que viaja la información de la operación"
+            ],
+            "correcta": 3,
+            "explicacion": "Las administradoras operan la red; prestar el dinero es de la emisora y conectar al comercio es del adquirente. Repasá la página 6.",
+            "propuesta": true,
+            "numero": 7
+          },
+          {
+            "pregunta": "Según el apunte, ¿por qué a un comercio le conviene aceptar tarjetas aunque pague una comisión?",
+            "opciones": [
+              "Porque recibe el 100 % de la venta en el momento",
+              "Porque no paga impuestos sobre la comisión",
+              "Porque atrae más clientes y permite vender en cuotas",
+              "Porque así deja de pagar el IVA de sus ventas"
+            ],
+            "correcta": 2,
+            "explicacion": "Las tarjetas atraen clientes sin efectivo, permiten cuotas, reducen el manejo de efectivo y mejoran la trazabilidad. Repasá la página 6.",
+            "propuesta": true,
+            "numero": 8
+          },
+          {
+            "pregunta": "Una empresa paga la factura de luz del local. ¿Qué variación patrimonial produce?",
+            "opciones": [
+              "Modificativa negativa",
+              "Modificativa positiva",
+              "Permutativa, porque solo baja la caja",
+              "Permutativa, porque cambia activo por pasivo"
+            ],
+            "correcta": 0,
+            "explicacion": "Pagar la luz es un gasto: baja la caja y también disminuye el patrimonio neto. Repasá la página 8.",
+            "propuesta": true,
+            "numero": 9
+          },
+          {
+            "pregunta": "En el plan de cuentas del apunte, ¿con qué dígito empiezan las cuentas del Patrimonio Neto?",
+            "opciones": [
+              "1",
+              "3",
+              "2",
+              "5"
+            ],
+            "correcta": 1,
+            "explicacion": "El 1 es Activo, el 2 Pasivo, el 3 Patrimonio Neto, el 4 ingresos y el 5 gastos. Repasá la página 10.",
+            "propuesta": true,
+            "numero": 10
+          }
+        ]
+      },
+      "se_desbloquea_con": null
+    },
+    {
+      "id": "b",
+      "bloque_info": {
+        "id": "b",
+        "emoji": "🧮",
+        "titulo": "BLOQUE B: IVA y llenado de documentos",
+        "color": "#10B981",
+        "paginas": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22
+        ]
+      },
+      "actividades": {
+        "n1_ordenar_cronologicamente": {
+          "consigna": "Ordená los pasos correctos para extraer el IVA de un precio final (con IVA incluido):",
+          "paginas_referencia": "12-13",
+          "items": [
+            {
+              "id": 0,
+              "emoji": "💲",
+              "text": "Tomar el precio total (con IVA)"
+            },
+            {
+              "id": 1,
+              "emoji": "➗",
+              "text": "Dividir el precio total por 1,21 → resultado: precio neto"
+            },
+            {
+              "id": 2,
+              "emoji": "➖",
+              "text": "Restar precio total − precio neto → resultado: importe del IVA"
+            },
+            {
+              "id": 3,
+              "emoji": "✅",
+              "text": "Verificar: precio neto × 0,21 debe coincidir con el IVA calculado"
+            }
+          ],
+          "orden_correcto": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        "n2_clasificador": {
+          "consigna": "Clasificá cada caso según el tipo de factura que corresponde emitir (A, B o C):",
+          "paginas_referencia": "15",
+          "categorias": [
+            {
+              "name": "Factura A",
+              "emoji": "🅰️",
+              "color": "#6366F1"
+            },
+            {
+              "name": "Factura B",
+              "emoji": "🅱️",
+              "color": "#3B82F6"
+            },
+            {
+              "name": "Factura C",
+              "emoji": "©️",
+              "color": "#10B981"
+            }
+          ],
+          "items": [
+            {
+              "id": 0,
+              "text": "Responsable Inscripto vende a otro Responsable Inscripto",
+              "categoria_correcta": 0
+            },
+            {
+              "id": 1,
+              "text": "Responsable Inscripto vende a un consumidor final",
+              "categoria_correcta": 1
+            },
+            {
+              "id": 2,
+              "text": "Monotributista vende a un Responsable Inscripto",
+              "categoria_correcta": 2
+            },
+            {
+              "id": 3,
+              "text": "Responsable Inscripto vende a un monotributista",
+              "categoria_correcta": 1
+            },
+            {
+              "id": 4,
+              "text": "Exento vende a cualquier comprador",
+              "categoria_correcta": 2
+            },
+            {
+              "id": 5,
+              "text": "Monotributista vende a un consumidor final",
+              "categoria_correcta": 2
+            }
+          ]
+        },
+        "n3_completar_mapa": {
+          "paginas_referencia": "11-13",
+          "blanks": [
+            {
+              "id": "b1",
+              "texto_antes": "Para agregar IVA del 21% a un precio neto, se multiplica el precio neto por",
+              "respuesta_correcta": "1,21",
+              "pista": "1,__"
+            },
+            {
+              "id": "b2",
+              "texto_antes": "Para extraer el IVA del 21% de un precio final, se divide el precio total por",
+              "respuesta_correcta": "1,21",
+              "pista": "1,__"
+            },
+            {
+              "id": "b3",
+              "texto_antes": "El IVA que la empresa cobra en sus ventas se llama",
+              "respuesta_correcta": "débito fiscal",
+              "pista": "D_____ F_____"
+            }
+          ]
+        },
+        "n4_verdadero_falso": {
+          "paginas_referencia": "12-15",
+          "afirmaciones": [
+            {
+              "texto": "Para sacar el IVA de un precio final con IVA incluido, se multiplica el precio total por 0,21.",
+              "correcto": false,
+              "explicacion": "Falso. Ese es el error más frecuente. El correcto es dividir el precio total por 1,21 para obtener el neto, y luego restar para obtener el IVA. Multiplicar por 0,21 da un resultado incorrecto porque el 21% se aplica sobre el neto, no sobre el total."
+            },
+            {
+              "texto": "Los descuentos comerciales se aplican siempre sobre el precio neto, antes de calcular el IVA.",
+              "correcto": true,
+              "explicacion": "Verdadero. El descuento se aplica sobre el neto. Si se aplica sobre el total con IVA, el IVA queda mal calculado y el cliente paga más impuesto del que corresponde."
+            },
+            {
+              "texto": "En la Factura A el IVA está discriminado en una línea aparte y el comprador RI puede tomarlo como crédito fiscal.",
+              "correcto": true,
+              "explicacion": "Verdadero. La Factura A discrimina el IVA, lo que permite al comprador Responsable Inscripto computarlo como crédito fiscal en su declaración mensual."
+            }
+          ]
+        },
+        "n5_relacionar_columnas": {
+          "paginas_referencia": "4-5, 11, 15",
+          "pares": [
+            {
+              "izquierda": "Alícuota general (21%)",
+              "derecha": "La mayoría de productos y servicios",
+              "emoji": "📊"
+            },
+            {
+              "izquierda": "Alícuota reducida (10,5%)",
+              "derecha": "Algunos productos de canasta básica, intereses bancarios y salud privada",
+              "emoji": "⬇️"
+            },
+            {
+              "izquierda": "Alícuota incrementada (27%)",
+              "derecha": "Servicios públicos (luz, gas, agua, telecom) a RI",
+              "emoji": "⬆️"
+            },
+            {
+              "izquierda": "Bienes exentos (0%)",
+              "derecha": "Libros, leche fluida, medicamentos",
+              "emoji": "🆓"
+            }
+          ]
+        },
+        "n6_palabra_intrusa": {
+          "paginas_referencia": "13-15",
+          "grupos": [
+            {
+              "id": 0,
+              "emoji": "🧮",
+              "pregunta": "¿Cuál NO es un error frecuente al trabajar con IVA según el apunte?",
+              "paginas": "14",
+              "palabras": [
+                {
+                  "text": "Multiplicar el precio total por 0,21 para sacar el IVA",
+                  "es_intrusa": false
+                },
+                {
+                  "text": "Aplicar descuentos sobre el precio total en lugar del neto",
+                  "es_intrusa": false
+                },
+                {
+                  "text": "Usar la alícuota equivocada",
+                  "es_intrusa": false
+                },
+                {
+                  "text": "Dividir el precio total por 1,21",
+                  "es_intrusa": true
+                }
+              ],
+              "explicacion": "Dividir por 1,21 es el método CORRECTO para extraer el IVA, no un error. Todos los demás son errores frecuentes descriptos en el apunte."
+            },
+            {
+              "id": 1,
+              "emoji": "🧾",
+              "pregunta": "¿Cuál NO es un dato obligatorio en un recibo?",
+              "paginas": "21",
+              "palabras": [
+                {
+                  "text": "Quién recibe el dinero",
+                  "es_intrusa": false
+                },
+                {
+                  "text": "Importe en números y en letras",
+                  "es_intrusa": false
+                },
+                {
+                  "text": "Concepto de la deuda que se cancela",
+                  "es_intrusa": false
+                },
+                {
+                  "text": "Alícuota de IVA discriminada",
+                  "es_intrusa": true
+                }
+              ],
+              "explicacion": "El recibo no lleva IVA discriminado: es un comprobante de cobro, no de venta. Los datos clave son: quién paga y quién recibe, importe (en números y letras), concepto y forma de pago."
+            }
+          ]
+        },
+        "n8_causa_efecto": {
+          "paginas_referencia": "12-14",
+          "causas": [
+            {
+              "id": 0,
+              "emoji": "🛒",
+              "text": "Una empresa RI tiene ventas netas de $800.000 e IVA cobrado de $168.000"
+            },
+            {
+              "id": 1,
+              "emoji": "📦",
+              "text": "La misma empresa tuvo compras netas de $500.000 e IVA pagado de $105.000"
+            },
+            {
+              "id": 2,
+              "emoji": "💸",
+              "text": "Un cliente devuelve mercadería después de recibir una factura"
+            },
+            {
+              "id": 3,
+              "emoji": "⏰",
+              "text": "Un cliente se atrasa 15 días en el pago de una factura A"
+            }
+          ],
+          "efectos": [
+            {
+              "id": 0,
+              "causa_id": 0,
+              "emoji": "📊",
+              "text": "Débito fiscal del mes: $168.000"
+            },
+            {
+              "id": 1,
+              "causa_id": 1,
+              "emoji": "📊",
+              "text": "IVA a pagar al fisco = $168.000 − $105.000 = $63.000"
+            },
+            {
+              "id": 2,
+              "causa_id": 2,
+              "emoji": "⬇️",
+              "text": "Se emite una Nota de Crédito por el importe devuelto"
+            },
+            {
+              "id": 3,
+              "causa_id": 3,
+              "emoji": "⬆️",
+              "text": "Se emite una Nota de Débito por los intereses moratorios + IVA"
+            }
+          ]
+        },
+        "n9_ordenar_proceso": {
+          "consigna": "Ordená los pasos para calcular correctamente una factura con descuento e IVA:",
+          "paginas_referencia": "13",
+          "pasos_en_orden_correcto": [
+            {
+              "id": 0,
+              "emoji": "💲",
+              "text": "Tomar el precio neto original"
+            },
+            {
+              "id": 1,
+              "emoji": "➖",
+              "text": "Aplicar el descuento sobre el precio neto (neto con descuento)"
+            },
+            {
+              "id": 2,
+              "emoji": "🧮",
+              "text": "Calcular el IVA sobre el neto con descuento (× 0,21)"
+            },
+            {
+              "id": 3,
+              "emoji": "➕",
+              "text": "Sumar neto con descuento + IVA = Total a facturar"
+            }
+          ]
+        }
+      },
+      "autochequeo": [
+        {
+          "pregunta": "¿Cuál es la alícuota de IVA más usada, con la que se trabaja casi siempre?",
+          "opciones": [
+            "10,5 %",
+            "21 %",
+            "27 %",
+            "17,36 %"
+          ],
+          "correcta": 1,
+          "explicacion": "El 21 % es la alícuota general; el 10,5 % es la reducida y el 27 % la incrementada. Repasá la página 11.",
+          "propuesta": true
+        },
+        {
+          "pregunta": "¿Qué letra de factura emite un monotributista, sea quien sea el comprador?",
+          "opciones": [
+            "A",
+            "B",
+            "E",
+            "C"
+          ],
+          "correcta": 3,
+          "explicacion": "El monotributista no es agente del IVA, por eso emite factura C, sin IVA discriminado ni incluido. Repasá la página 15.",
+          "propuesta": true
+        },
+        {
+          "pregunta": "¿Qué documento viaja con la mercadería y lo firma el cliente al recibirla?",
+          "opciones": [
+            "El remito",
+            "El recibo",
+            "El pagaré",
+            "La nota de débito"
+          ],
+          "correcta": 0,
+          "explicacion": "El remito acompaña a la mercadería y el cliente firma conformidad al recibirla; no tiene valor fiscal. Repasá la página 19.",
+          "propuesta": true
+        }
+      ],
+      "reflexion": {
+        "defini_con_tus_palabras": {
+          "paginas_referencia": "4-5, 11, 13",
+          "conceptos": [
+            {
+              "termino": "Débito fiscal",
+              "pista": "¿Qué IVA genera la empresa cuando vende? ¿A quién se lo cobra?",
+              "palabras_clave": [
+                "IVA cobrado",
+                "ventas",
+                "clientes",
+                "fisco",
+                "responsable inscripto",
+                "declaración"
+              ],
+              "respuesta_modelo": "Es el IVA que una empresa Responsable Inscripta les cobra a sus clientes cuando vende. A fin de mes se le resta el crédito fiscal y se le paga al fisco la diferencia.",
+              "respuesta_modelo_propuesta": true
+            },
+            {
+              "termino": "Crédito fiscal",
+              "pista": "¿Qué IVA paga la empresa cuando compra? ¿Para qué lo usa?",
+              "palabras_clave": [
+                "IVA pagado",
+                "compras",
+                "proveedores",
+                "descontar",
+                "débito",
+                "neto"
+              ],
+              "respuesta_modelo": "Es el IVA que una empresa Responsable Inscripta les paga a sus proveedores cuando compra. Se descuenta del débito fiscal, así la empresa le paga al fisco solo la diferencia.",
+              "respuesta_modelo_propuesta": true
+            },
+            {
+              "termino": "Monotributista",
+              "pista": "¿Qué régimen es? ¿Qué factura emite? ¿Por qué no discrimina IVA?",
+              "palabras_clave": [
+                "régimen simplificado",
+                "cuota mensual",
+                "factura C",
+                "sin IVA",
+                "pequeño contribuyente",
+                "unificado"
+              ],
+              "respuesta_modelo": "Es el pequeño contribuyente del régimen simplificado: paga una cuota mensual única que incluye IVA, Ganancias y aportes jubilatorios y de obra social. No presenta declaraciones mensuales y emite factura C, sin IVA discriminado.",
+              "respuesta_modelo_propuesta": true
+            }
+          ]
+        },
+        "comparador": {
+          "paginas_referencia": "15-18",
+          "concepto_a": {
+            "nombre": "Factura A",
+            "emoji": "🅰️",
+            "color": "#6366F1"
+          },
+          "concepto_b": {
+            "nombre": "Factura B",
+            "emoji": "🅱️",
+            "color": "#3B82F6"
+          },
+          "respuesta_modelo": {
+            "similitudes": [
+              "Las dos las emite un Responsable Inscripto",
+              "Las dos llevan IVA y, como facturas electrónicas, llevan CAE"
+            ],
+            "diferencias_a": [
+              "Se emite cuando el comprador es otro Responsable Inscripto, identificado con CUIT",
+              "Discrimina el IVA y el comprador puede tomarlo como crédito fiscal"
+            ],
+            "diferencias_b": [
+              "Se emite al consumidor final, al monotributista o al exento",
+              "El IVA va incluido en el precio y el comprador no toma crédito fiscal"
+            ]
+          },
+          "respuesta_modelo_propuesta": true
+        },
+        "pregunta": {
+          "titulo": "TecnoVT a Domicilio bajo la lupa",
+          "origen": "adaptada de tu Crítica (Relectura)",
+          "consigna": "Releé el caso integrado “TecnoVT a Domicilio” (páginas 30 y 31 del apunte). Escribí una fortaleza del plan (una decisión que te parece bien pensada), una debilidad o riesgo (una decisión arriesgada, una P del mix que te parece descuidada o una información que buscarías antes de lanzar) y tu conclusión: ¿lo lanzarías así o qué cambiarías?",
+          "lineas_papel": 8,
+          "rubrica": {
+            "niveles": [
+              "Logrado",
+              "En proceso",
+              "A revisar"
+            ],
+            "puntaje_por_nivel": [
+              2,
+              1,
+              0
+            ],
+            "criterios": [
+              {
+                "criterio": "Fortaleza",
+                "logrado": "Nombra una decisión del caso y explica por qué está bien pensada",
+                "en_proceso": "Nombra una fortaleza sin explicarla",
+                "a_revisar": "No la escribe"
+              },
+              {
+                "criterio": "Debilidad o riesgo",
+                "logrado": "Señala un riesgo concreto del caso (precio, investigación, alguna de las 4P) y dice por qué",
+                "en_proceso": "Nombra un riesgo general sin relacionarlo con el caso",
+                "a_revisar": "No la escribe"
+              },
+              {
+                "criterio": "Conclusión",
+                "logrado": "Dice si lo lanzaría o qué cambiaría, con una razón",
+                "en_proceso": "Da una conclusión sin razones",
+                "a_revisar": "No concluye"
+              }
+            ],
+            "propuesta": true
+          },
+          "respuesta_modelo": "Fortaleza: la investigación combinó encuesta, observación, entrevistas y datos secundarios, y encontró un mercado poco atendido: solo dos servicios a domicilio que tardan de 3 a 5 días. Debilidad: el precio queda 15-20 % por encima del promedio y la encuesta fue a solo 50 vecinos; antes de lanzar preguntaría a más hogares si pagarían ese plus. Conclusión: lo lanzaría, porque las 4P cuentan la misma historia, pero empezaría por las pymes, que en las entrevistas dijeron que pagarían más por rapidez."
+        }
+      },
+      "test_bloque": {
+        "titulo": "Test del bloque B",
+        "instrucciones": "Diez preguntas sobre todo el bloque. Se entrega una sola vez y queda la nota.",
+        "preguntas": [
+          {
+            "pregunta": "Un mayorista vende un disco SSD a $ 50.000 + IVA (21 %). ¿Cuánto se paga en total?",
+            "opciones": [
+              "$ 10.500",
+              "$ 41.322,31",
+              "$ 60.500",
+              "$ 51.050"
+            ],
+            "correcta": 2,
+            "explicacion": "Para agregar el IVA se multiplica el neto por 1,21: 50.000 × 1,21 = 60.500. Repasá la página 11.",
+            "propuesta": true,
+            "numero": 1
+          },
+          {
+            "pregunta": "Un producto cuesta $ 96.800 con IVA del 21 % incluido. ¿Cuál es su precio neto?",
+            "opciones": [
+              "$ 80.000",
+              "$ 76.472",
+              "$ 16.800",
+              "$ 117.128"
+            ],
+            "correcta": 0,
+            "explicacion": "El neto se obtiene dividiendo el total por 1,21: 96.800 ÷ 1,21 = 80.000 (el IVA es 16.800). Repasá la página 12.",
+            "propuesta": true,
+            "numero": 2
+          },
+          {
+            "pregunta": "Si un precio incluye IVA del 21 %, ¿qué parte del precio total representa ese IVA?",
+            "opciones": [
+              "Exactamente el 21 %",
+              "Aproximadamente el 79 %",
+              "Exactamente el 1,21 %",
+              "Aproximadamente el 17,36 %"
+            ],
+            "correcta": 3,
+            "explicacion": "Sobre el total, el IVA es 21/121, o sea cerca del 17,36 %, porque el 21 % se calcula sobre el neto. Repasá la página 12.",
+            "propuesta": true,
+            "numero": 3
+          },
+          {
+            "pregunta": "Un libro técnico cuesta $ 20.000 + IVA al 10,5 %. ¿Cuánto es el IVA?",
+            "opciones": [
+              "$ 4.200",
+              "$ 2.100",
+              "$ 1.050",
+              "$ 5.400"
+            ],
+            "correcta": 1,
+            "explicacion": "Con la alícuota reducida se multiplica por 0,105: 20.000 × 0,105 = 2.100. Repasá la página 12.",
+            "propuesta": true,
+            "numero": 4
+          },
+          {
+            "pregunta": "Una empresa le vende a un RI por $ 300.000 + IVA y le hace un 10 % de descuento por pago contado. ¿Cuál es el total a facturar?",
+            "opciones": [
+              "$ 326.700",
+              "$ 333.000",
+              "$ 270.000",
+              "$ 356.700"
+            ],
+            "correcta": 0,
+            "explicacion": "El descuento va sobre el neto: 300.000 − 30.000 = 270.000, y 270.000 × 1,21 = 326.700. Repasá la página 13.",
+            "propuesta": true,
+            "numero": 5
+          },
+          {
+            "pregunta": "Un producto vale $ 200.000 + IVA al contado y en cuotas lleva un recargo del 15 %. ¿Cuál es el total a facturar en cuotas?",
+            "opciones": [
+              "$ 242.000",
+              "$ 272.000",
+              "$ 278.300",
+              "$ 230.000"
+            ],
+            "correcta": 2,
+            "explicacion": "El recargo se suma al neto: 200.000 + 30.000 = 230.000, y 230.000 × 1,21 = 278.300. Repasá la página 13.",
+            "propuesta": true,
+            "numero": 6
+          },
+          {
+            "pregunta": "En mayo, una empresa RI cobró $ 210.000 de IVA en sus ventas y pagó $ 126.000 de IVA en sus compras. ¿Cuánto IVA le paga al fisco?",
+            "opciones": [
+              "$ 336.000",
+              "$ 84.000",
+              "$ 210.000",
+              "$ 126.000"
+            ],
+            "correcta": 1,
+            "explicacion": "Se paga la diferencia entre débito y crédito fiscal: 210.000 − 126.000 = 84.000. Repasá la página 13.",
+            "propuesta": true,
+            "numero": 7
+          },
+          {
+            "pregunta": "En la factura B que TecnoVT le hace a una consumidora final, ¿cómo aparece el IVA?",
+            "opciones": [
+              "Discriminado en una línea aparte",
+              "No aparece porque la venta no lleva IVA",
+              "Sumado al final como otros tributos",
+              "Incluido dentro del precio, sin discriminar"
+            ],
+            "correcta": 3,
+            "explicacion": "En la factura B el IVA no se discrimina: el total ya lo tiene incluido. Repasá la página 16.",
+            "propuesta": true,
+            "numero": 8
+          },
+          {
+            "pregunta": "¿Por qué un cliente Responsable Inscripto no puede tomar crédito fiscal de una factura C?",
+            "opciones": [
+              "Porque el monotributista cobra el IVA aparte",
+              "Porque la factura C solo se usa al exportar",
+              "Porque la factura C no lleva IVA",
+              "Porque el crédito fiscal solo surge de notas de débito"
+            ],
+            "correcta": 2,
+            "explicacion": "El monotributista no es agente del IVA: en la factura C no hay IVA ni discriminado ni incluido. Repasá la página 18.",
+            "propuesta": true,
+            "numero": 9
+          },
+          {
+            "pregunta": "¿Qué información NO lleva un remito?",
+            "opciones": [
+              "Los precios y el IVA",
+              "Las cantidades entregadas",
+              "La descripción de los productos",
+              "La firma de quien recibe"
+            ],
+            "correcta": 0,
+            "explicacion": "El remito solo lleva cantidades y descripciones, y la firma del receptor; no tiene precios ni IVA. Repasá la página 19.",
+            "propuesta": true,
+            "numero": 10
+          }
+        ]
+      },
+      "se_desbloquea_con": "a"
+    },
+    {
+      "id": "c",
+      "bloque_info": {
+        "id": "c",
+        "emoji": "📣",
+        "titulo": "BLOQUE C: Gestión comercial y marketing",
+        "color": "#EC4899",
+        "paginas": [
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32
+        ]
+      },
+      "actividades": {
+        "n1_ordenar_cronologicamente": {
+          "consigna": "Ordená las etapas del desarrollo de un producto nuevo según el proceso clásico del apunte:",
+          "paginas_referencia": "26-27",
+          "items": [
+            {
+              "id": 0,
+              "emoji": "💡",
+              "text": "Generación de ideas"
+            },
+            {
+              "id": 1,
+              "emoji": "🔎",
+              "text": "Filtrado de ideas"
+            },
+            {
+              "id": 2,
+              "emoji": "📝",
+              "text": "Desarrollo del concepto"
+            },
+            {
+              "id": 3,
+              "emoji": "📣",
+              "text": "Estrategia de marketing"
+            },
+            {
+              "id": 4,
+              "emoji": "🧮",
+              "text": "Análisis económico"
+            },
+            {
+              "id": 5,
+              "emoji": "🛠️",
+              "text": "Desarrollo y prueba (prototipo)"
+            },
+            {
+              "id": 6,
+              "emoji": "🚀",
+              "text": "Lanzamiento al mercado"
+            }
+          ],
+          "orden_correcto": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        "n2_clasificador": {
+          "consigna": "Clasificá cada elemento según la P del Marketing Mix (4P) a la que pertenece:",
+          "paginas_referencia": "28-30",
+          "categorias": [
+            {
+              "name": "Producto",
+              "emoji": "📦",
+              "color": "#6366F1"
+            },
+            {
+              "name": "Precio",
+              "emoji": "💲",
+              "color": "#10B981"
+            },
+            {
+              "name": "Plaza",
+              "emoji": "🗺️",
+              "color": "#F59E0B"
+            },
+            {
+              "name": "Promoción",
+              "emoji": "📣",
+              "color": "#EC4899"
+            }
+          ],
+          "items": [
+            {
+              "id": 0,
+              "text": "Garantía de 30 días sobre la reparación",
+              "categoria_correcta": 0
+            },
+            {
+              "id": 1,
+              "text": "Precio de penetración para entrar al mercado",
+              "categoria_correcta": 1
+            },
+            {
+              "id": 2,
+              "text": "Venta directa en tienda online propia",
+              "categoria_correcta": 2
+            },
+            {
+              "id": 3,
+              "text": "Publicidad en Google Ads",
+              "categoria_correcta": 3
+            },
+            {
+              "id": 4,
+              "text": "Decidir si vender servicio Express, Hogar o Pyme",
+              "categoria_correcta": 0
+            },
+            {
+              "id": 5,
+              "text": "Ofrecer 3 cuotas sin interés",
+              "categoria_correcta": 1
+            },
+            {
+              "id": 6,
+              "text": "Cobertura solo en zona urbana de Venado Tuerto",
+              "categoria_correcta": 2
+            },
+            {
+              "id": 7,
+              "text": "Programa 'traé un amigo' con 20% de descuento",
+              "categoria_correcta": 3
+            }
+          ]
+        },
+        "n3_completar_mapa": {
+          "paginas_referencia": "25-26, 30",
+          "blanks": [
+            {
+              "id": "b1",
+              "texto_antes": "El marketing es el proceso por el cual las empresas crean valor para los clientes y construyen",
+              "respuesta_correcta": "relaciones",
+              "pista": "R_________"
+            },
+            {
+              "id": "b2",
+              "texto_antes": "La única P del Marketing Mix que genera ingresos (las demás generan gastos) es el",
+              "respuesta_correcta": "Precio",
+              "pista": "P_____"
+            },
+            {
+              "id": "b3",
+              "texto_antes": "El modelo AIDA describe los pasos del cliente: Atención, Interés, Deseo y",
+              "respuesta_correcta": "Acción",
+              "pista": "A_____"
+            }
+          ]
+        },
+        "n4_verdadero_falso": {
+          "paginas_referencia": "25, 27-30",
+          "afirmaciones": [
+            {
+              "texto": "El marketing es sinónimo de publicidad: hacer marketing es hacer publicidad.",
+              "correcto": false,
+              "explicacion": "Falso. La publicidad es solo una parte del marketing (la de comunicar). El marketing incluye también el diseño del producto, el precio, la distribución y mucho más."
+            },
+            {
+              "texto": "En la etapa de madurez del ciclo de vida, las ventas se estabilizan y la competencia es intensa.",
+              "correcto": true,
+              "explicacion": "Verdadero. La madurez es la etapa más larga: el mercado está saturado, hay mucha competencia, los precios bajan y las ganancias por unidad caen aunque el volumen sea grande."
+            },
+            {
+              "texto": "En el método de fijación de precios basado en valor percibido, el precio se calcula sumando el costo más un margen.",
+              "correcto": false,
+              "explicacion": "Falso. Eso es el método basado en costos. El basado en valor percibido se cobra según lo que el cliente percibe que vale, lo que permite márgenes mucho más altos."
+            }
+          ]
+        },
+        "n5_relacionar_columnas": {
+          "paginas_referencia": "27, 29",
+          "pares": [
+            {
+              "izquierda": "Introducción",
+              "derecha": "Ventas bajas, mucha inversión en publicidad, ganancias negativas o muy bajas",
+              "emoji": "🌱"
+            },
+            {
+              "izquierda": "Crecimiento",
+              "derecha": "Ventas crecen rápido, aparecen competidores, ganancias aumentan",
+              "emoji": "📈"
+            },
+            {
+              "izquierda": "Madurez",
+              "derecha": "Ventas estabilizadas, mercado saturado, gran competencia y precios bajos",
+              "emoji": "⚖️"
+            },
+            {
+              "izquierda": "Declinación",
+              "derecha": "Ventas bajan, producto envejece, hay que decidir relanzar o dejarlo morir",
+              "emoji": "📉"
+            }
+          ]
+        },
+        "n6_palabra_intrusa": {
+          "paginas_referencia": "24, 30",
+          "grupos": [
+            {
+              "id": 0,
+              "emoji": "🔍",
+              "pregunta": "¿Cuál NO es un método de investigación primaria?",
+              "paginas": "24-25",
+              "palabras": [
+                {
+                  "text": "Encuesta",
+                  "es_intrusa": false
+                },
+                {
+                  "text": "Focus group",
+                  "es_intrusa": false
+                },
+                {
+                  "text": "Observación",
+                  "es_intrusa": false
+                },
+                {
+                  "text": "Estadísticas del INDEC",
+                  "es_intrusa": true
+                }
+              ],
+              "explicacion": "Las estadísticas del INDEC son información secundaria (ya existe y fue generada por otros). Los métodos de investigación primaria son encuestas, entrevistas, focus groups, observación y datos digitales propios."
+            },
+            {
+              "id": 1,
+              "emoji": "📣",
+              "pregunta": "¿Cuál NO es una herramienta del mix promocional?",
+              "paginas": "30",
+              "palabras": [
+                {
+                  "text": "Publicidad",
+                  "es_intrusa": false
+                },
+                {
+                  "text": "Promoción de ventas",
+                  "es_intrusa": false
+                },
+                {
+                  "text": "Relaciones públicas",
+                  "es_intrusa": false
+                },
+                {
+                  "text": "Canal de distribución",
+                  "es_intrusa": true
+                }
+              ],
+              "explicacion": "El canal de distribución pertenece a la P de Plaza, no a la P de Promoción. Las herramientas del mix promocional son: publicidad, venta personal, promoción de ventas, relaciones públicas y marketing directo/digital."
+            }
+          ]
+        },
+        "n8_causa_efecto": {
+          "paginas_referencia": "26-27, 29-31",
+          "causas": [
+            {
+              "id": 0,
+              "emoji": "🔍",
+              "text": "Antes de lanzar el servicio, se encuesta a 50 vecinos y el 78% prefiere que el técnico vaya a la casa"
+            },
+            {
+              "id": 1,
+              "emoji": "🏷️",
+              "text": "Se usa precio de penetración bajo para entrar al mercado rápido"
+            },
+            {
+              "id": 2,
+              "emoji": "📱",
+              "text": "Se publican tips útiles en Instagram 3 veces por semana sin vender directamente"
+            },
+            {
+              "id": 3,
+              "emoji": "🖨️",
+              "text": "La tecnología de los DVDs envejece y los consumidores prefieren streaming"
+            }
+          ],
+          "efectos": [
+            {
+              "id": 0,
+              "causa_id": 0,
+              "emoji": "🎯",
+              "text": "Se define el servicio a domicilio como eje del producto, justificando un precio levemente más alto"
+            },
+            {
+              "id": 1,
+              "causa_id": 1,
+              "emoji": "📈",
+              "text": "Se gana cuota de mercado rápido, aunque el margen inicial sea bajo"
+            },
+            {
+              "id": 2,
+              "causa_id": 2,
+              "emoji": "🤝",
+              "text": "Se construye confianza y los seguidores se convierten en clientes (marketing de contenidos)"
+            },
+            {
+              "id": 3,
+              "causa_id": 3,
+              "emoji": "📉",
+              "text": "El producto entra en etapa de declinación: hay que relanzarlo, achicarlo o dejarlo morir"
+            }
+          ]
+        },
+        "n9_ordenar_proceso": {
+          "consigna": "Ordená los pasos de un proyecto de investigación de mercado según el apunte:",
+          "paginas_referencia": "25",
+          "pasos_en_orden_correcto": [
+            {
+              "id": 0,
+              "emoji": "❓",
+              "text": "Definir el problema: ¿qué queremos saber?"
+            },
+            {
+              "id": 1,
+              "emoji": "📋",
+              "text": "Planificar: método, muestra, presupuesto y plazos"
+            },
+            {
+              "id": 2,
+              "emoji": "🎤",
+              "text": "Recolectar la información (campo, encuestas, entrevistas)"
+            },
+            {
+              "id": 3,
+              "emoji": "📊",
+              "text": "Procesar los datos: planillas y gráficos"
+            },
+            {
+              "id": 4,
+              "emoji": "🔎",
+              "text": "Analizar e interpretar: patrones y hallazgos"
+            },
+            {
+              "id": 5,
+              "emoji": "📝",
+              "text": "Presentar conclusiones y recomendaciones"
+            }
+          ]
+        }
+      },
+      "autochequeo": [
+        {
+          "pregunta": "¿Cuáles son las cuatro funciones clásicas de la gestión?",
+          "opciones": [
+            "Comprar, vender, cobrar y pagar",
+            "Producir, distribuir, promocionar y vender",
+            "Investigar, diseñar, probar y lanzar",
+            "Planificar, organizar, dirigir y controlar"
+          ],
+          "correcta": 3,
+          "explicacion": "Toda gestión combina esas cuatro funciones en un ciclo permanente. Repasá la página 23.",
+          "propuesta": true
+        },
+        {
+          "pregunta": "En el modelo AIDA, ¿qué significa la última A?",
+          "opciones": [
+            "Atención",
+            "Ahorro",
+            "Acción",
+            "Análisis"
+          ],
+          "correcta": 2,
+          "explicacion": "AIDA es Atención, Interés, Deseo y Acción: la última A es el llamado a la acción, como “comprá ahora”. Repasá la página 30.",
+          "propuesta": true
+        },
+        {
+          "pregunta": "¿Quién formuló las 4P del Marketing Mix y en qué año?",
+          "opciones": [
+            "E. Jerome McCarthy, en 1960",
+            "Philip Kotler, en 1970",
+            "Henry Ford, en 1930",
+            "E. Jerome McCarthy, en 1990"
+          ],
+          "correcta": 0,
+          "explicacion": "Las 4P (Producto, Precio, Plaza y Promoción) las formuló McCarthy en 1960. Repasá la página 28.",
+          "propuesta": true
+        }
+      ],
+      "reflexion": {
+        "defini_con_tus_palabras": {
+          "paginas_referencia": "24-26, 29",
+          "conceptos": [
+            {
+              "termino": "Investigación de mercado",
+              "pista": "¿Cómo describirías ese proceso de juntar información antes de lanzar algo al mercado?",
+              "palabras_clave": [
+                "información",
+                "sistemático",
+                "consumidores",
+                "competencia",
+                "decisiones",
+                "mercado"
+              ],
+              "respuesta_modelo": "Es el proceso sistemático de recolectar, analizar e interpretar información sobre el mercado, los consumidores, los competidores y el contexto. Sirve para tomar mejores decisiones comerciales y no lanzar a ciegas.",
+              "respuesta_modelo_propuesta": true
+            },
+            {
+              "termino": "Posicionamiento",
+              "pista": "¿Qué lugar ocupa una marca o producto en la mente del consumidor?",
+              "palabras_clave": [
+                "mente",
+                "consumidor",
+                "competencia",
+                "percepción",
+                "diferenciación",
+                "imagen"
+              ],
+              "respuesta_modelo": "Es el lugar que ocupa una marca o producto en la mente del consumidor en relación con la competencia. Por ejemplo, TecnoVT a Domicilio quiere ser “el servicio técnico que llega rápido y soluciona en el momento”.",
+              "respuesta_modelo_propuesta": true
+            },
+            {
+              "termino": "Producto aumentado",
+              "pista": "¿Qué rodea al producto físico y le agrega valor más allá del objeto en sí?",
+              "palabras_clave": [
+                "garantía",
+                "postventa",
+                "servicio",
+                "soporte",
+                "financiación",
+                "experiencia"
+              ],
+              "respuesta_modelo": "Es todo lo que rodea al producto y le suma valor: garantía, instalación, servicio postventa, financiación, soporte técnico o devoluciones. Es lo que diferencia una oferta común de una realmente buena.",
+              "respuesta_modelo_propuesta": true
+            }
+          ]
+        },
+        "comparador": {
+          "paginas_referencia": "24",
+          "concepto_a": {
+            "nombre": "Información Primaria",
+            "emoji": "🎤",
+            "color": "#6366F1"
+          },
+          "concepto_b": {
+            "nombre": "Información Secundaria",
+            "emoji": "📰",
+            "color": "#10B981"
+          },
+          "respuesta_modelo": {
+            "similitudes": [
+              "Las dos son información que se usa en una investigación de mercado",
+              "Las dos sirven para tomar mejores decisiones comerciales"
+            ],
+            "diferencias_a": [
+              "La genera la propia empresa para responder una pregunta concreta, por ejemplo con una encuesta",
+              "Es a medida, pero más cara y más lenta"
+            ],
+            "diferencias_b": [
+              "Ya existe y la generaron otros: INDEC, cámaras del sector, consultoras, noticias",
+              "Es más rápida y barata, pero no siempre responde a lo que necesitamos"
+            ]
+          },
+          "respuesta_modelo_propuesta": true
+        },
+        "pregunta": {
+          "titulo": "Tribunal: ¿monotributista o Responsable Inscripto?",
+          "origen": "adaptada de tu Tribunal (Relectura)",
+          "consigna": "Debate: “A un técnico recién recibido le conviene empezar como monotributista y no directamente como Responsable Inscripto”. Elegí un rol: A favor (del Monotributo), En contra (a favor de empezar como Responsable Inscripto) o Posición equilibrada (qué debería analizar para decidir). Escribí dos argumentos y usá como evidencia datos del apunte sobre las categorías frente al IVA y los tipos de factura.",
+          "roles": [
+            {
+              "id": "fiscal",
+              "emoji": "📋",
+              "label": "A favor del Monotributo",
+              "desc": "Defendé que arrancar como monotributista es más simple, más barato y más accesible para quien recién empieza.",
+              "color": "#10B981"
+            },
+            {
+              "id": "defensa",
+              "emoji": "🧾",
+              "label": "A favor del RI",
+              "desc": "Defendé que ser Responsable Inscripto permite trabajar con empresas grandes, discriminar IVA y tener más credibilidad comercial.",
+              "color": "#6366F1"
+            },
+            {
+              "id": "juez",
+              "emoji": "⚖️",
+              "label": "Posición equilibrada",
+              "desc": "Proponé qué factores debería analizar un técnico recién recibido para elegir la categoría más conveniente según su situación.",
+              "color": "#EC4899"
+            }
+          ],
+          "lineas_papel": 8,
+          "rubrica": {
+            "niveles": [
+              "Logrado",
+              "En proceso",
+              "A revisar"
+            ],
+            "puntaje_por_nivel": [
+              2,
+              1,
+              0
+            ],
+            "criterios": [
+              {
+                "criterio": "Rol claro",
+                "logrado": "Dice qué rol eligió y lo sostiene",
+                "en_proceso": "El rol se entiende a medias",
+                "a_revisar": "No elige rol"
+              },
+              {
+                "criterio": "Dos argumentos",
+                "logrado": "Escribe dos argumentos distintos",
+                "en_proceso": "Escribe uno solo",
+                "a_revisar": "No argumenta"
+              },
+              {
+                "criterio": "Evidencia del apunte",
+                "logrado": "Usa un dato concreto (cuota única, declaraciones mensuales, factura A o C, crédito fiscal)",
+                "en_proceso": "Menciona las categorías sin un dato concreto",
+                "a_revisar": "No usa evidencia"
+              }
+            ],
+            "propuesta": true
+          },
+          "respuesta_modelo": "Rol: a favor del Monotributo. 1) Es más simple: paga una cuota mensual única que incluye IVA, Ganancias y aportes, y no tiene que presentar declaraciones mensuales. 2) El apunte dice que la factura C es la típica del freelance que recién arranca, y el ejemplo de Juan Pérez muestra que con ella también se le factura a una pyme. Reconozco un costo: un cliente Responsable Inscripto no puede tomar crédito fiscal de la factura C, así que si crezco y trabajo con empresas grandes me convendría pasar a Responsable Inscripto."
+        }
+      },
+      "test_bloque": {
+        "titulo": "Test del bloque C",
+        "instrucciones": "Diez preguntas sobre todo el bloque. Se entrega una sola vez y queda la nota.",
+        "preguntas": [
+          {
+            "pregunta": "¿Cuál de estas decisiones corresponde al área de compras y abastecimiento?",
+            "opciones": [
+              "Cómo atender los reclamos y las garantías",
+              "Cómo organizar el depósito y las entregas",
+              "Qué mensaje usar en la publicidad",
+              "Qué proveedores elegir y cuánto stock mantener"
+            ],
+            "correcta": 3,
+            "explicacion": "Compras y abastecimiento decide proveedores, stock, precios y plazos; las otras son postventa, logística y marketing. Repasá la página 23.",
+            "propuesta": true,
+            "numero": 1
+          },
+          {
+            "pregunta": "¿Por qué el apunte dice que en informática conviene tener stock chico y rotación alta?",
+            "opciones": [
+              "Porque los clientes prefieren comprar online",
+              "Porque los componentes pierden valor rápidamente",
+              "Porque los proveedores no dan cuenta corriente",
+              "Porque el IVA de los componentes es más alto"
+            ],
+            "correcta": 1,
+            "explicacion": "En informática los componentes se desvalorizan rápido, por eso conviene no acumular stock. Repasá la página 23.",
+            "propuesta": true,
+            "numero": 2
+          },
+          {
+            "pregunta": "Un emprendedor consulta estadísticas del INDEC para estudiar su mercado. ¿Qué tipo de información usa?",
+            "opciones": [
+              "Información primaria",
+              "Una entrevista en profundidad",
+              "Información secundaria",
+              "Una observación de campo"
+            ],
+            "correcta": 2,
+            "explicacion": "Las estadísticas oficiales ya existen y las generaron otros: es información secundaria. Repasá la página 24.",
+            "propuesta": true,
+            "numero": 3
+          },
+          {
+            "pregunta": "¿Qué método de investigación muestra que lo que la gente dice que hace y lo que realmente hace muchas veces no coincide?",
+            "opciones": [
+              "La observación",
+              "La encuesta online",
+              "La entrevista en profundidad",
+              "La encuesta telefónica"
+            ],
+            "correcta": 0,
+            "explicacion": "La observación mira cómo se comportan los consumidores en su entorno natural, no lo que dicen. Repasá la página 24.",
+            "propuesta": true,
+            "numero": 4
+          },
+          {
+            "pregunta": "¿Cuál es el primer paso de un proyecto de investigación de mercado?",
+            "opciones": [
+              "Recolectar la información en el campo",
+              "Procesar los datos en planillas",
+              "Presentar las conclusiones en un informe",
+              "Definir el problema: qué queremos saber"
+            ],
+            "correcta": 3,
+            "explicacion": "Antes de planificar o recolectar datos hay que definir exactamente qué se quiere saber. Repasá la página 25.",
+            "propuesta": true,
+            "numero": 5
+          },
+          {
+            "pregunta": "¿En qué era del marketing la consigna era “fabriquen, que se va a vender”?",
+            "opciones": [
+              "Era del producto",
+              "Era de la producción",
+              "Era de la venta",
+              "Era del marketing"
+            ],
+            "correcta": 1,
+            "explicacion": "Hasta los años 30 la demanda superaba a la oferta, y bastaba con producir. Repasá la página 25.",
+            "propuesta": true,
+            "numero": 6
+          },
+          {
+            "pregunta": "Según los conceptos clave del marketing, ¿qué es la demanda?",
+            "opciones": [
+              "Un deseo respaldado por capacidad de pago",
+              "Un estado de carencia que siente una persona",
+              "La forma cultural que toma una necesidad",
+              "El grupo de consumidores al que se apunta"
+            ],
+            "correcta": 0,
+            "explicacion": "La demanda es un deseo que la persona puede pagar; las otras opciones son necesidad, deseo y mercado meta. Repasá la página 26.",
+            "propuesta": true,
+            "numero": 7
+          },
+          {
+            "pregunta": "¿En qué etapa del desarrollo de un producto nuevo se construye el prototipo y se prueba con consumidores reales?",
+            "opciones": [
+              "Filtrado de ideas",
+              "Análisis económico",
+              "Desarrollo y prueba",
+              "Lanzamiento"
+            ],
+            "correcta": 2,
+            "explicacion": "En la etapa 6 se arma el prototipo y se hace un test de mercado en una zona limitada. Repasá la página 27.",
+            "propuesta": true,
+            "numero": 8
+          },
+          {
+            "pregunta": "Un celular sale a un precio alto en su lanzamiento y meses después baja. ¿Qué estrategia de precio es?",
+            "opciones": [
+              "Precio de penetración",
+              "Precio descremado",
+              "Precio psicológico",
+              "Precio por paquete"
+            ],
+            "correcta": 1,
+            "explicacion": "El precio descremado es alto al lanzamiento para los primeros compradores y después baja. Repasá la página 29.",
+            "propuesta": true,
+            "numero": 9
+          },
+          {
+            "pregunta": "Una marca de notebooks vende a través de una cadena de electrodomésticos. ¿Qué canal de distribución usa?",
+            "opciones": [
+              "Canal directo",
+              "Canal indirecto largo",
+              "Canal mayorista",
+              "Canal indirecto corto"
+            ],
+            "correcta": 3,
+            "explicacion": "Hay un solo intermediario, el minorista, entre el productor y el consumidor. Repasá la página 29.",
+            "propuesta": true,
+            "numero": 10
+          }
+        ]
+      },
+      "se_desbloquea_con": "b"
+    }
+  ],
+  "reflexion_integradora_opcional": {
+    "origen": "tu Tesis (Relectura)",
+    "consigna": "Formulá una tesis sobre cuál de las 4P del Marketing Mix es la más importante para un emprendimiento de servicios técnicos informáticos. Incluí: (1) tu postura, (2) dos argumentos con ejemplos concretos, (3) un contraargumento posible, y (4) una conclusión bien fundamentada."
+  },
+  "autotest_final": {
+    "titulo": "Autotest final",
+    "instrucciones": "Veinte preguntas de toda la unidad para practicar antes de la prueba final. Te dice al instante si está bien, y podés repetirlo las veces que quieras.",
+    "preguntas": [
+      {
+        "pregunta": "Una empresa tiene un activo de $ 900.000 y un patrimonio neto de $ 300.000. ¿Cuánto es su pasivo?",
+        "opciones": [
+          "$ 600.000",
+          "$ 1.200.000",
+          "$ 300.000",
+          "$ 450.000"
+        ],
+        "correcta": 0,
+        "explicacion": "Como Activo = Pasivo + PN, el pasivo es 900.000 − 300.000 = 600.000. Repasá la página 7.",
+        "propuesta": true,
+        "numero": 1
+      },
+      {
+        "pregunta": "Si en una cuenta el total del Haber es mayor que el total del Debe, ¿qué saldo tiene?",
+        "opciones": [
+          "Saldo deudor",
+          "Saldo neto",
+          "Saldo acreedor",
+          "Saldo fiscal"
+        ],
+        "correcta": 2,
+        "explicacion": "El saldo es la diferencia entre Debe y Haber: si el Haber es mayor, el saldo es acreedor. Repasá la página 9.",
+        "propuesta": true,
+        "numero": 2
+      },
+      {
+        "pregunta": "Al cierre del ejercicio, ¿qué le pasa al patrimonio neto si la empresa tuvo pérdida?",
+        "opciones": [
+          "Aumenta",
+          "Disminuye",
+          "No cambia",
+          "Pasa a ser pasivo"
+        ],
+        "correcta": 1,
+        "explicacion": "Los resultados se incorporan al patrimonio neto: las ganancias lo aumentan y las pérdidas lo disminuyen. Repasá la página 7.",
+        "propuesta": true,
+        "numero": 3
+      },
+      {
+        "pregunta": "¿En qué grupo de cuentas va “Sueldos a pagar”?",
+        "opciones": [
+          "Activo",
+          "Resultado negativo",
+          "Patrimonio neto",
+          "Pasivo"
+        ],
+        "correcta": 3,
+        "explicacion": "Sueldos a pagar es una deuda con terceros; “Sueldos y jornales”, en cambio, es un gasto. Repasá la página 9.",
+        "propuesta": true,
+        "numero": 4
+      },
+      {
+        "pregunta": "¿Qué característica de un buen plan de cuentas permite agregar cuentas nuevas a medida que la empresa crece?",
+        "opciones": [
+          "Que sea sistemático",
+          "Que esté codificado",
+          "Que sea flexible",
+          "Que sea claro"
+        ],
+        "correcta": 2,
+        "explicacion": "Un plan flexible admite cuentas nuevas cuando la empresa crece. Repasá la página 9.",
+        "propuesta": true,
+        "numero": 5
+      },
+      {
+        "pregunta": "¿Cuándo genera intereses una tarjeta de crédito?",
+        "opciones": [
+          "Cuando el titular paga el mínimo o financia",
+          "Cada vez que se usa para comprar",
+          "Cuando el titular paga el total",
+          "Cuando se usa en un solo pago"
+        ],
+        "correcta": 0,
+        "explicacion": "Si el titular paga el total del resumen no hay intereses; si paga el mínimo o financia, sí. Repasá la página 5.",
+        "propuesta": true,
+        "numero": 6
+      },
+      {
+        "pregunta": "¿Qué incluye la cuota mensual única que paga un monotributista?",
+        "opciones": [
+          "Solo el IVA de las ventas que hizo en el mes",
+          "El débito fiscal menos el crédito fiscal del mes",
+          "Las comisiones de las tarjetas que acepta",
+          "IVA, Ganancias y aportes jubilatorios y de obra social"
+        ],
+        "correcta": 3,
+        "explicacion": "El monotributo es un régimen simplificado: una sola cuota reúne impuestos y aportes, sin declaraciones mensuales. Repasá la página 5.",
+        "propuesta": true,
+        "numero": 7
+      },
+      {
+        "pregunta": "En un cheque, si el importe escrito en números no coincide con el escrito en letras, ¿cuál vale?",
+        "opciones": [
+          "El importe en números",
+          "El importe en letras",
+          "El más bajo de los dos",
+          "El que decida el banco"
+        ],
+        "correcta": 1,
+        "explicacion": "Ante una discrepancia, prevalece el importe en letras. Repasá la página 22.",
+        "propuesta": true,
+        "numero": 8
+      },
+      {
+        "pregunta": "¿Qué tiene de particular un cheque cruzado?",
+        "opciones": [
+          "Solo se puede depositar, no cobrar en ventanilla",
+          "Tiene una fecha de pago posterior a la emisión",
+          "Lo puede cobrar quien lo lleve al banco",
+          "Solo lo cobra el beneficiario o su endosatario"
+        ],
+        "correcta": 0,
+        "explicacion": "El cheque cruzado tiene dos líneas en diagonal y solo se deposita, por eso es más seguro. Repasá la página 22.",
+        "propuesta": true,
+        "numero": 9
+      },
+      {
+        "pregunta": "¿Para qué operaciones se usa la factura E?",
+        "opciones": [
+          "Para ventas a monotributistas",
+          "Para ventas entre Responsables Inscriptos",
+          "Para exportaciones",
+          "Para nuevos contribuyentes con retenciones"
+        ],
+        "correcta": 2,
+        "explicacion": "La factura E es para exportar y no lleva IVA porque las exportaciones están exentas. Repasá la página 15.",
+        "propuesta": true,
+        "numero": 10
+      },
+      {
+        "pregunta": "¿Por qué en un recibo el importe se escribe también en letras?",
+        "opciones": [
+          "Porque así lo exige el CAE de la factura",
+          "Para poder discriminar el IVA del cobro",
+          "Porque el recibo no lleva importe en números",
+          "Para que nadie pueda agregarle un cero después"
+        ],
+        "correcta": 3,
+        "explicacion": "Escribir el importe en letras evita que alguien lo modifique, por ejemplo agregándole un cero. Repasá la página 21.",
+        "propuesta": true,
+        "numero": 11
+      },
+      {
+        "pregunta": "Si una factura tiene varios renglones, ¿cómo se calcula bien el IVA?",
+        "opciones": [
+          "Se calcula el IVA de cada renglón y se redondea",
+          "Se suman los netos y se calcula el IVA sobre esa suma",
+          "Se calcula el IVA sobre el total que ya tiene IVA",
+          "Se aplica el IVA solo al producto más caro"
+        ],
+        "correcta": 1,
+        "explicacion": "Calcular renglón por renglón hace que la suma no cuadre por redondeos; primero se suman los netos. Repasá la página 14.",
+        "propuesta": true,
+        "numero": 12
+      },
+      {
+        "pregunta": "¿Por qué número se multiplica un precio neto para obtener de una vez el total con IVA del 21 %?",
+        "opciones": [
+          "Por 0,21",
+          "Por 0,1736",
+          "Por 1,21",
+          "Por 1,105"
+        ],
+        "correcta": 2,
+        "explicacion": "Es el método abreviado: neto × 1,21 da directamente el precio total. Repasá la página 11.",
+        "propuesta": true,
+        "numero": 13
+      },
+      {
+        "pregunta": "En la factura B del apunte, ¿con qué dato se identifica a la clienta consumidora final?",
+        "opciones": [
+          "Con su DNI",
+          "Con su CUIT",
+          "Con el CAE",
+          "Con su número de Ingresos Brutos"
+        ],
+        "correcta": 0,
+        "explicacion": "Como es consumidora final, se la identifica con DNI y no con CUIT. Repasá la página 16.",
+        "propuesta": true,
+        "numero": 14
+      },
+      {
+        "pregunta": "¿Qué método fija el precio según lo que el cliente cree que vale el producto y no según su costo?",
+        "opciones": [
+          "El basado en los costos",
+          "El basado en el valor percibido",
+          "El basado en la competencia",
+          "El basado en objetivos"
+        ],
+        "correcta": 1,
+        "explicacion": "El precio por valor percibido permite márgenes altos cuando el cliente percibe mucho valor, como con Apple. Repasá la página 29.",
+        "propuesta": true,
+        "numero": 15
+      },
+      {
+        "pregunta": "Una empresa patrocina un evento de la ciudad para ganarse buena imagen. ¿Qué herramienta de promoción usa?",
+        "opciones": [
+          "Publicidad",
+          "Promoción de ventas",
+          "Venta personal",
+          "Relaciones públicas"
+        ],
+        "correcta": 3,
+        "explicacion": "Las relaciones públicas buscan reputación con prensa, eventos y patrocinios, no con publicidad pagada. Repasá la página 30.",
+        "propuesta": true,
+        "numero": 16
+      },
+      {
+        "pregunta": "Según los ejemplos del apunte, ¿en qué etapa del ciclo de vida están las impresoras matriciales?",
+        "opciones": [
+          "Declinación",
+          "Introducción",
+          "Crecimiento",
+          "Madurez"
+        ],
+        "correcta": 0,
+        "explicacion": "Las impresoras matriciales, los discos rígidos mecánicos hogareños y los DVD son ejemplos de declinación. Repasá la página 28.",
+        "propuesta": true,
+        "numero": 17
+      },
+      {
+        "pregunta": "“Quien compra un taladro no quiere un taladro: quiere un agujero.” ¿A qué nivel del producto se refiere?",
+        "opciones": [
+          "Producto real",
+          "Producto aumentado",
+          "Producto básico",
+          "Producto concepto"
+        ],
+        "correcta": 2,
+        "explicacion": "El producto básico es el beneficio central, lo que el cliente realmente compra. Repasá la página 28.",
+        "propuesta": true,
+        "numero": 18
+      },
+      {
+        "pregunta": "En marketing digital, ¿qué mide la tasa de conversión?",
+        "opciones": [
+          "La cantidad de visitas que recibe el sitio en un período",
+          "Cuánto le cuesta a la empresa conseguir un cliente nuevo",
+          "Las interacciones con el contenido, como likes y comentarios",
+          "El porcentaje de visitantes que compran o hacen la acción esperada"
+        ],
+        "correcta": 3,
+        "explicacion": "La conversión mide cuántos visitantes realmente compran; las otras opciones son tráfico, CPA y engagement. Repasá la página 32.",
+        "propuesta": true,
+        "numero": 19
+      },
+      {
+        "pregunta": "¿Qué es el SEO?",
+        "opciones": [
+          "Pagar publicidad en buscadores, como Google Ads",
+          "Trabajar para aparecer primero en Google sin pagar publicidad",
+          "Enviar newsletters y ofertas por correo electrónico",
+          "Vender en marketplaces sin tener tienda propia"
+        ],
+        "correcta": 1,
+        "explicacion": "El SEO busca los primeros resultados de Google sin pagar; la publicidad pagada en buscadores es el SEM. Repasá la página 32.",
+        "propuesta": true,
+        "numero": 20
+      }
+    ]
+  },
+  "prueba_final": {
+    "titulo": "Prueba final de la unidad",
+    "instrucciones": "Marcá una sola opción por pregunta en la hoja de respuestas. Rellená el círculo completo.",
+    "opciones_por_pregunta": 4,
+    "puntaje_por_pregunta": 1,
+    "clave": "BCCDCAADADBDACB",
+    "preguntas": [
+      {
+        "pregunta": "Una empresa retira $50.000 del banco para tenerlos en caja. ¿Qué tipo de variación patrimonial produce?",
+        "opciones": [
+          "Modificativa positiva: aumenta el patrimonio neto",
+          "Permutativa: cambia la composición del activo pero el PN no varía",
+          "Modificativa negativa: disminuye el patrimonio neto",
+          "No produce ninguna variación patrimonial"
+        ],
+        "correcta": 1,
+        "explicacion": "Es una variación permutativa: Caja sube $50.000 y Banco baja $50.000. El total del activo y el patrimonio neto no cambian. (p. 7-8)",
+        "origen": "tu autotest",
+        "numero": 1
+      },
+      {
+        "pregunta": "¿Qué tipo de factura debe emitir un Responsable Inscripto cuando le vende a otro Responsable Inscripto?",
+        "opciones": [
+          "Factura B, con IVA incluido en el precio",
+          "Factura C, sin IVA",
+          "Factura A, con IVA discriminado",
+          "Factura M, con retenciones especiales"
+        ],
+        "correcta": 2,
+        "explicacion": "La Factura A la emite un RI cuando le vende a otro RI. Discrimina el IVA en una línea aparte, lo que permite al comprador tomarlo como crédito fiscal. (p. 15)",
+        "origen": "tu autotest",
+        "numero": 2
+      },
+      {
+        "pregunta": "¿Cuál es el procedimiento correcto para extraer el IVA del 21% de un precio final (con IVA incluido)?",
+        "opciones": [
+          "Multiplicar el precio total por 0,21",
+          "Multiplicar el precio total por 0,1736",
+          "Dividir el precio total por 1,21",
+          "Dividir el precio total por 0,21"
+        ],
+        "correcta": 2,
+        "explicacion": "El método correcto es dividir el precio total por 1,21. Multiplicar por 0,21 es el error más frecuente: da un resultado incorrecto porque el 21% se aplica sobre el neto, no sobre el total. (p. 12-13)",
+        "origen": "tu autotest",
+        "numero": 3
+      },
+      {
+        "pregunta": "¿Cómo se calcula el IVA que una empresa RI debe pagar al fisco en el mes?",
+        "opciones": [
+          "Suma de todo el IVA cobrado en ventas",
+          "Suma de todo el IVA pagado en compras",
+          "Promedio entre el IVA cobrado y el IVA pagado",
+          "Débito fiscal menos crédito fiscal"
+        ],
+        "correcta": 3,
+        "explicacion": "El IVA a pagar al fisco es Débito Fiscal (IVA cobrado en ventas) menos Crédito Fiscal (IVA pagado en compras). Solo se paga impuesto sobre el valor agregado por la empresa. (p. 5, 13)",
+        "origen": "tu autotest",
+        "numero": 4
+      },
+      {
+        "pregunta": "¿Qué documento se emite cuando hay una devolución de mercadería o un descuento posterior a la facturación?",
+        "opciones": [
+          "Una nueva factura que reemplaza a la original",
+          "Un remito de devolución",
+          "Una Nota de Crédito",
+          "Una Nota de Débito"
+        ],
+        "correcta": 2,
+        "explicacion": "La Nota de Crédito disminuye la deuda del comprador. Se emite ante devoluciones de mercadería, descuentos posteriores o errores de facturación a favor del cliente. (p. 3, 20)",
+        "origen": "tu autotest",
+        "numero": 5
+      },
+      {
+        "pregunta": "Una empresa tiene un Activo de $1.000.000 y un Pasivo de $600.000. ¿Cuánto es su Patrimonio Neto?",
+        "opciones": [
+          "$400.000",
+          "$600.000",
+          "$1.600.000",
+          "$200.000"
+        ],
+        "correcta": 0,
+        "explicacion": "Patrimonio Neto = Activo − Pasivo = $1.000.000 − $600.000 = $400.000. Es lo que verdaderamente les pertenece a los dueños. (p. 7)",
+        "origen": "tu autotest",
+        "numero": 6
+      },
+      {
+        "pregunta": "¿Cuál de las 4P del Marketing Mix es la única que genera ingresos?",
+        "opciones": [
+          "Precio",
+          "Plaza",
+          "Promoción",
+          "Producto"
+        ],
+        "correcta": 0,
+        "explicacion": "El Precio es la única P que genera ingresos; las demás (Producto, Plaza y Promoción) generan costos. Por eso es una decisión tan clave. (p. 29)",
+        "origen": "tu autotest",
+        "numero": 7
+      },
+      {
+        "pregunta": "¿Qué técnica de investigación de mercado consiste en una reunión guiada de 6 a 10 personas para discutir un tema?",
+        "opciones": [
+          "Encuesta online",
+          "Entrevista en profundidad",
+          "Observación",
+          "Focus group (grupo focal)"
+        ],
+        "correcta": 3,
+        "explicacion": "El focus group reúne a 6-10 personas guiadas por un moderador para conversar sobre un tema. Permite ver opiniones, reacciones e interacciones. Muy útil para testear nuevos productos o publicidades. (p. 24)",
+        "origen": "tu autotest",
+        "numero": 8
+      },
+      {
+        "pregunta": "¿En qué etapa del ciclo de vida del producto se estabilizan las ventas, hay mucha competencia y los precios bajan?",
+        "opciones": [
+          "Madurez",
+          "Crecimiento",
+          "Introducción",
+          "Declinación"
+        ],
+        "correcta": 0,
+        "explicacion": "La etapa de Madurez es cuando el mercado está saturado, las ventas se estabilizan, la competencia es intensa y los precios caen. Es la etapa más larga de un producto exitoso. (p. 27)",
+        "origen": "tu autotest",
+        "numero": 9
+      },
+      {
+        "pregunta": "Según el apunte, ¿qué incluye el 'producto aumentado' de un servicio técnico informático?",
+        "opciones": [
+          "Solo el diagnóstico de la falla y la reparación técnica",
+          "El diagnóstico más el presupuesto previo",
+          "La reparación más los repuestos instalados",
+          "Garantía de 30 días, soporte por WhatsApp y retiro/entrega a domicilio"
+        ],
+        "correcta": 3,
+        "explicacion": "El producto aumentado es todo lo que rodea al producto básico y le agrega valor: garantía, instalación, soporte técnico posventa, retiro a domicilio. Es lo que diferencia un servicio 'común' de uno realmente bueno. (p. 28)",
+        "origen": "tu autotest",
+        "numero": 10
+      },
+      {
+        "pregunta": "¿Cuál de estas cuentas pertenece al Activo?",
+        "opciones": [
+          "Proveedores",
+          "Deudores por ventas",
+          "Capital",
+          "Intereses pagados"
+        ],
+        "correcta": 1,
+        "explicacion": "Deudores por ventas es un derecho de la empresa; Proveedores es pasivo, Capital es PN e Intereses pagados es gasto. Repasá la página 9.",
+        "origen": "nueva",
+        "propuesta": true,
+        "numero": 11
+      },
+      {
+        "pregunta": "Una empresa compra mercadería a un proveedor en cuenta corriente por $ 100.000. ¿Qué pasa con su patrimonio neto?",
+        "opciones": [
+          "Aumenta, porque entra mercadería al activo",
+          "Disminuye, porque aparece una deuda nueva",
+          "Aumenta, porque disminuye el pasivo",
+          "No cambia: suben el activo y el pasivo por igual"
+        ],
+        "correcta": 3,
+        "explicacion": "Aumentan Mercaderías y Proveedores en $ 100.000: es una variación permutativa. Repasá la página 8.",
+        "origen": "nueva",
+        "propuesta": true,
+        "numero": 12
+      },
+      {
+        "pregunta": "¿Quién emite el recibo cuando se cancela una deuda?",
+        "opciones": [
+          "Quien recibe el dinero, el vendedor o acreedor",
+          "Quien paga la deuda, el comprador o deudor",
+          "El banco del comprador que hace el pago",
+          "ARCA, para validar la operación de cobro"
+        ],
+        "correcta": 0,
+        "explicacion": "El recibo lo emite quien cobra y se lo entrega a quien paga, como prueba de que se canceló la deuda. Repasá la página 21.",
+        "origen": "nueva",
+        "propuesta": true,
+        "numero": 13
+      },
+      {
+        "pregunta": "¿Qué herramienta del mix promocional es comunicación pagada e impersonal, que llega a mucha gente pero sin diálogo?",
+        "opciones": [
+          "Venta personal",
+          "Marketing directo",
+          "Publicidad",
+          "Relaciones públicas"
+        ],
+        "correcta": 2,
+        "explicacion": "La publicidad llega a mucha gente por TV, radio o internet, pero es de “ida”: no hay diálogo. Repasá la página 30.",
+        "origen": "nueva",
+        "propuesta": true,
+        "numero": 14
+      },
+      {
+        "pregunta": "En el caso “TecnoVT a Domicilio”, ¿qué posicionamiento busca la empresa?",
+        "opciones": [
+          "Ser el servicio técnico más barato de la ciudad",
+          "Ser el servicio que llega rápido y soluciona en el momento",
+          "Ser el único con taller propio en el centro",
+          "Ser el que más repuestos vende por internet"
+        ],
+        "correcta": 1,
+        "explicacion": "Su promesa es respuesta en menos de 24 horas y resolución en la primera visita en el 80 % de los casos. Repasá la página 31.",
+        "origen": "nueva",
+        "propuesta": true,
+        "numero": 15
+      }
+    ]
+  },
+  "repaso_vf_en_linea": [
+    {
+      "texto": "Una variación permutativa no modifica el patrimonio neto: solo cambia la composición interna del activo o la relación activo-pasivo.",
+      "correcto": true,
+      "explicacion": "Verdadero. Las variaciones permutativas mueven cosas de lugar pero no alteran el patrimonio neto. El PN solo cambia con las variaciones modificativas. (p. 7-8)"
+    },
+    {
+      "texto": "Para sacar el IVA de un precio final con IVA incluido, hay que multiplicar ese precio por 0,21.",
+      "correcto": false,
+      "explicacion": "Falso. Ese es el error más frecuente del apunte. La operación correcta es dividir el precio total por 1,21. Multiplicar por 0,21 da un resultado incorrecto. (p. 12-13)"
+    },
+    {
+      "texto": "La Factura A discrimina el IVA y el comprador Responsable Inscripto puede tomarlo como crédito fiscal.",
+      "correcto": true,
+      "explicacion": "Verdadero. Esa es la característica central de la Factura A: el IVA aparece en una línea aparte y el RI comprador puede deducirlo de su declaración mensual. (p. 15-17)"
+    },
+    {
+      "texto": "El marketing se reduce a la publicidad: hacer marketing es hacer publicidad.",
+      "correcto": false,
+      "explicacion": "Falso. La publicidad es solo una herramienta de la P de Promoción. El marketing incluye diseño del producto, fijación de precios, canales de distribución y mucho más. (p. 25)"
+    },
+    {
+      "texto": "El descuento comercial siempre se aplica sobre el precio neto, antes de calcular el IVA.",
+      "correcto": true,
+      "explicacion": "Verdadero. Si se aplica el descuento sobre el precio total con IVA, el impuesto queda mal calculado y el cliente termina pagando más de lo que corresponde. (p. 13-14)"
+    }
+  ],
+  "senales": {
+    "conceptos_clave": [
+      {
+        "emoji": "📂",
+        "termino": "Fuentes de registración",
+        "color": "#6366F1",
+        "definicion": "Documentos, papeles o constancias que dan origen y respaldan las anotaciones contables de una empresa. Sin documento, la operación no se registra.",
+        "importancia": "Son la base de todo el sistema contable: sin ellas no hay registro, ni control, ni cumplimiento impositivo posible."
+      },
+      {
+        "emoji": "⚖️",
+        "termino": "Ecuación contable",
+        "color": "#3B82F6",
+        "definicion": "Activo = Pasivo + Patrimonio Neto. Esta igualdad fundamental se cumple siempre en cualquier empresa y en cualquier momento.",
+        "importancia": "Es el principio central de la contabilidad: cualquier operación bien registrada mantiene este equilibrio intacto."
+      },
+      {
+        "emoji": "🧮",
+        "termino": "IVA y su cálculo",
+        "color": "#10B981",
+        "definicion": "Para agregar IVA del 21%: multiplicar el neto por 1,21. Para extraerlo de un precio final: dividir el total por 1,21. El IVA a pagar al fisco es débito fiscal menos crédito fiscal.",
+        "importancia": "Calcular mal el IVA genera errores impositivos graves. Saber operarlo correctamente es una competencia básica para cualquier trabajo administrativo o emprendimiento."
+      },
+      {
+        "emoji": "📣",
+        "termino": "Marketing Mix (4P)",
+        "color": "#EC4899",
+        "definicion": "Conjunto de decisiones sobre Producto, Precio, Plaza y Promoción que deben ser coherentes entre sí para responder a las necesidades del mercado meta.",
+        "importancia": "Las 4P son el marco para diseñar cualquier estrategia comercial. La clave es que no son decisiones independientes: todas deben contar la misma historia."
+      }
+    ],
+    "semaforo_conceptos": [
+      {
+        "emoji": "📂",
+        "termino": "Fuentes de registración"
+      },
+      {
+        "emoji": "⚖️",
+        "termino": "Patrimonio y ecuación contable"
+      },
+      {
+        "emoji": "🧮",
+        "termino": "IVA: agregar y extraer"
+      },
+      {
+        "emoji": "🧾",
+        "termino": "Tipos de factura A, B y C"
+      },
+      {
+        "emoji": "📣",
+        "termino": "Marketing Mix 4P"
+      }
+    ],
+    "postits_conceptos": [
+      "Débito fiscal",
+      "Variación permutativa",
+      "Ciclo de vida del producto",
+      "Posicionamiento"
+    ]
+  },
+  "sabias": {
+    "flip_cards": [
+      {
+        "emoji": "🧾",
+        "color": "#6366F1",
+        "frente": "En Argentina, casi todas las facturas hoy son electrónicas y llevan un código llamado CAE",
+        "dorso": "El CAE (Código de Autorización Electrónico) es el número que ARCA (ex AFIP) le asigna a cada factura electrónica al validarla. Sin CAE, la factura no es válida. Esto permite al fisco conocer en tiempo real las operaciones de todas las empresas del país, un salto enorme respecto de los formularios en papel de hace 20 años."
+      },
+      {
+        "emoji": "💳",
+        "color": "#10B981",
+        "frente": "Cuando pagás con tarjeta de crédito, el comercio no recibe el 100% del dinero ni en el acto",
+        "dorso": "El adquirente (Prisma, Payway, etc.) le cobra al comercio una comisión del 1% al 3% por cada operación, más impuestos. Y el dinero de crédito puede tardar 18-20 días hábiles en acreditarse. Por eso algunos comercios prefieren efectivo o transferencia; pero la tarjeta trae más clientes y menos riesgo de robo."
+      },
+      {
+        "emoji": "💡",
+        "color": "#EC4899",
+        "frente": "Cuando alguien compra un taladro, no quiere un taladro: quiere un agujero",
+        "dorso": "Esta frase del apunte resume la esencia del marketing: el cliente no compra el objeto, compra el beneficio que le da. Quien entiende esto diseña mejores productos y los comunica mejor. Un servicio técnico informático no vende 'formateos' o 'cambios de pasta térmica': vende 'tener la PC funcionando rápido y sin volver a traerla'."
+      }
+    ],
+    "linea_de_tiempo": [
+      {
+        "emoji": "🏭",
+        "year": "Hasta años 30",
+        "text": "Era de la Producción: 'fabriquen, que se va a vender'. La demanda superaba a la oferta. Henry Ford: 'del color que quieras, siempre que sea negro'."
+      },
+      {
+        "emoji": "⭐",
+        "year": "Años 30-50",
+        "text": "Era del Producto: empezó a importar la calidad. 'Si hacen el mejor producto, los clientes lo van a comprar'."
+      },
+      {
+        "emoji": "📢",
+        "year": "Años 50-70",
+        "text": "Era de la Venta: más oferta que demanda. 'Hay que vender agresivamente lo que producimos'. Aparecen los vendedores puerta a puerta."
+      },
+      {
+        "emoji": "🎯",
+        "year": "Años 70 - hoy",
+        "text": "Era del Marketing: 'primero entendamos qué necesita el cliente, después produzcamos'. Foco en el consumidor."
+      },
+      {
+        "emoji": "📱",
+        "year": "Hoy",
+        "text": "Era Digital / Relacional: relaciones a largo plazo, personalización, experiencias. Las marcas hablan con sus clientes uno a uno gracias a la tecnología."
+      }
+    ],
+    "encuesta": {
+      "pregunta": "¿Qué área de esta unidad te parece más útil para tu futuro laboral?",
+      "opciones": [
+        {
+          "emoji": "🧾",
+          "text": "Saber completar facturas y calcular IVA correctamente",
+          "votos_iniciales": 38
+        },
+        {
+          "emoji": "⚖️",
+          "text": "Entender el patrimonio y la contabilidad básica",
+          "votos_iniciales": 22
+        },
+        {
+          "emoji": "📣",
+          "text": "Diseñar una estrategia de marketing para mi propio emprendimiento",
+          "votos_iniciales": 45
+        }
+      ]
+    }
+  },
+  "cruces": {
+    "consigna_general": "Elegí un tema de cada bloque y preparalo para explicárselo a un compañero con ejemplos del mundo real. Podés usar cuadro comparativo, esquema, mini exposición o infografía.",
+    "bloques": [
+      {
+        "id": "a",
+        "emoji": "📂",
+        "titulo": "BLOQUE A: Registración, patrimonio y cuentas",
+        "color": "#6366F1",
+        "temas_sugeridos": [
+          "Diferencia entre fuentes internas y externas con ejemplos reales",
+          "Documentos negociables vs. no negociables: qué son y para qué sirven",
+          "La ecuación contable y por qué siempre debe cuadrar",
+          "Variaciones permutativas vs. modificativas con ejemplos propios",
+          "Cómo funciona el plan de cuentas en un sistema informático contable"
+        ],
+        "placeholder": "Escribí acá el tema que elegiste, el ejemplo que vas a usar y cómo lo explicarías..."
+      },
+      {
+        "id": "b",
+        "emoji": "🧮",
+        "titulo": "BLOQUE B: IVA y llenado de documentos",
+        "color": "#10B981",
+        "temas_sugeridos": [
+          "Por qué no se puede sacar el IVA multiplicando el total por 0,21",
+          "Diferencias entre factura A, B y C: cuándo emite cada una y qué incluye",
+          "Cómo se arma correctamente una factura A con descuento e IVA",
+          "Notas de crédito y débito: cuándo se emite cada una y qué efecto tiene",
+          "El cheque diferido como herramienta de pago entre empresas"
+        ],
+        "placeholder": "Escribí acá el tema que elegiste, el ejemplo que vas a usar y cómo lo explicarías..."
+      },
+      {
+        "id": "c",
+        "emoji": "📣",
+        "titulo": "BLOQUE C: Gestión y marketing",
+        "color": "#EC4899",
+        "temas_sugeridos": [
+          "Las 4 funciones de la gestión comercial aplicadas a un servicio técnico informático",
+          "Información primaria vs. secundaria: cómo investigar el mercado con poco presupuesto",
+          "El ciclo de vida del producto aplicado a tecnologías reales (SSDs, DVDs, impresoras)",
+          "Diseñar el Marketing Mix completo para un emprendimiento tecnológico propio",
+          "Marketing digital de bajo costo: estrategia básica para un negocio de barrio"
+        ],
+        "placeholder": "Escribí acá el tema que elegiste, el ejemplo que vas a usar y cómo lo explicarías..."
+      }
+    ]
+  },
+  "cierre": {
+    "glosario": [
+      {
+        "emoji": "📂",
+        "termino": "Fuente de registración",
+        "categoria": "Documentos",
+        "definicion": "Documento, papel o constancia que da origen y respalda una anotación contable. Sin documento, la operación no se registra."
+      },
+      {
+        "emoji": "🧾",
+        "termino": "Factura",
+        "categoria": "Documentos",
+        "definicion": "Documento por excelencia de la compraventa. Detalla qué se vendió, cantidades, precios e impuestos. Puede ser A, B, C, M o E según las categorías frente al IVA del vendedor y el comprador."
+      },
+      {
+        "emoji": "⬇️",
+        "termino": "Nota de crédito",
+        "categoria": "Documentos",
+        "definicion": "Documento que disminuye una deuda. Se emite ante devoluciones de mercadería, descuentos posteriores o errores de facturación a favor del comprador."
+      },
+      {
+        "emoji": "⬆️",
+        "termino": "Nota de débito",
+        "categoria": "Documentos",
+        "definicion": "Documento que aumenta una deuda. Se emite por intereses por mora, gastos no incluidos en la factura original o errores a favor del vendedor."
+      },
+      {
+        "emoji": "⚖️",
+        "termino": "Ecuación contable",
+        "categoria": "Contabilidad",
+        "definicion": "Activo = Pasivo + Patrimonio Neto. Igualdad fundamental que se cumple siempre."
+      },
+      {
+        "emoji": "🔄",
+        "termino": "Variación permutativa",
+        "categoria": "Contabilidad",
+        "definicion": "Cambio en la composición del patrimonio que no modifica el patrimonio neto. Las cosas cambian de lugar pero el total no varía."
+      },
+      {
+        "emoji": "📉",
+        "termino": "Variación modificativa",
+        "categoria": "Contabilidad",
+        "definicion": "Cambio que modifica el patrimonio neto: positiva (lo aumenta, como una venta) o negativa (lo disminuye, como un gasto)."
+      },
+      {
+        "emoji": "🧮",
+        "termino": "Débito fiscal",
+        "categoria": "IVA",
+        "definicion": "IVA que la empresa cobra a sus clientes en las ventas. Se declara mensualmente ante ARCA."
+      },
+      {
+        "emoji": "🏦",
+        "termino": "Crédito fiscal",
+        "categoria": "IVA",
+        "definicion": "IVA que la empresa paga a sus proveedores en las compras. Se descuenta del débito fiscal para calcular el IVA a pagar al fisco."
+      },
+      {
+        "emoji": "🎯",
+        "termino": "Posicionamiento",
+        "categoria": "Marketing",
+        "definicion": "El lugar que ocupa una marca o producto en la mente del consumidor en relación con la competencia."
+      },
+      {
+        "emoji": "📦",
+        "termino": "Producto aumentado",
+        "categoria": "Marketing",
+        "definicion": "Todo lo que rodea al producto básico y le agrega valor: garantía, instalación, soporte técnico, financiación, servicio posventa."
+      },
+      {
+        "emoji": "📊",
+        "termino": "Ciclo de vida del producto",
+        "categoria": "Marketing",
+        "definicion": "Las cuatro etapas por las que pasa todo producto: Introducción, Crecimiento, Madurez y Declinación."
+      }
+    ],
+    "recursos": [
+      {
+        "tipo": "🎬 Video",
+        "title": "Cómo se hace una factura electrónica en ARCA/AFIP - Tutorial",
+        "desc": "Tutorial paso a paso para emitir una factura electrónica desde el portal de ARCA, con código CAE incluido.",
+        "nivel": "Introductorio",
+        "color": "#10B981"
+      },
+      {
+        "tipo": "🌐 Web",
+        "title": "ARCA (ex AFIP) - Portal de Monotributistas",
+        "desc": "Portal oficial para consultar categorías, facturación electrónica y vencimientos del monotributo.",
+        "nivel": "Introductorio",
+        "color": "#6366F1"
+      },
+      {
+        "tipo": "🎬 Video",
+        "title": "Ciclo de vida del producto con ejemplos reales - Canal de Marketing",
+        "desc": "Video que explica las cuatro etapas del ciclo de vida con ejemplos de productos tecnológicos reales.",
+        "nivel": "Introductorio",
+        "color": "#EC4899"
+      },
+      {
+        "tipo": "📄 Artículo",
+        "title": "Las 4P del Marketing Mix - Philip Kotler explicado",
+        "desc": "Artículo de referencia para profundizar en Producto, Precio, Plaza y Promoción con casos de estudio.",
+        "nivel": "Intermedio",
+        "color": "#F59E0B"
+      },
+      {
+        "tipo": "📖 Libro",
+        "title": "Fundamentos de Marketing - Kotler y Armstrong",
+        "desc": "El libro de referencia mundial sobre marketing. Cubre investigación de mercado, segmentación, 4P y marketing digital.",
+        "nivel": "Avanzado",
+        "color": "#3B82F6"
+      }
+    ]
+  }
+}
