@@ -68,6 +68,14 @@ input[type=text].ancho{width:100%}
 function esc(t){return String(t==null?"":t).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;")}
 function norm(t){return String(t||"").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/[^a-z0-9 ]/g,"").trim()}
 function rng(seed){var h=2166136261;for(var i=0;i<seed.length;i++){h^=seed.charCodeAt(i);h=Math.imul(h,16777619)}return function(){h+=0x6D2B79F5;var t=h;t=Math.imul(t^t>>>15,t|1);t^=t+Math.imul(t^t>>>7,t|61);return((t^t>>>14)>>>0)/4294967296}}
+// mezcla buscando que no quede casi en orden: como mucho un elemento en su lugar, como mucho un par de vecinos seguidos (1,2 o 2,1) y nunca al revés
+function mezclarBien(arr,seed,puntaje){if(arr.length<2)return arr.slice();var r=rng(seed),mejor=null,mp=Infinity;
+  puntaje=puntaje||function(a){var fijos=0,vec=0,rev=true;for(var i=0;i<a.length;i++){var o=arr.indexOf(a[i]);if(o===i)fijos++;if(o!==a.length-1-i)rev=false;if(i>0&&Math.abs(o-arr.indexOf(a[i-1]))===1)vec++}return Math.max(0,fijos-1)*2+Math.max(0,vec-1)+(rev&&a.length>2?5:0)};
+  for(var k=0;k<400;k++){var a=arr.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(r()*(i+1));var x=a[i];a[i]=a[j];a[j]=x}var p=puntaje(a);if(p<mp){mp=p;mejor=a}if(p===0)break}return mejor}
+// verdadero o falso: que no alternen V F V F ni haya tres iguales seguidos
+function puntajeVF(arr){return function(a){var v=a.map(function(f){return f.correcto?"V":"F"}).join(""),p=0;
+  if(v.length>=3&&/^(VF)+V?$|^(FV)+F?$/.test(v))p+=3;p+=(v.match(/VVV|FFF/g)||[]).length*2;a.forEach(function(f,i){if(arr.indexOf(f)===i)p+=1});return p}}
+function semilla(nid,key){return D.id+"-"+nid+"-"+key+"-"+norm(S&&S.nombre)}
 function mezclar(arr,seed){var a=arr.slice(),r=rng(seed);for(var k=0;k<10;k++){for(var i=a.length-1;i>0;i--){var j=Math.floor(r()*(i+1));var x=a[i];a[i]=a[j];a[j]=x}if(JSON.stringify(a)!==JSON.stringify(arr)||a.length<2)break}return a}
 var L="ABCD";
 var ICON={n1_ordenar_cronologicamente:["⇅","#6366F1","Ordenar en el tiempo"],n2_clasificador:["▤","#0EA5E9","Clasificar"],n3_completar_mapa:["✎","#8B5CF6","Completar"],n4_verdadero_falso:["✔","#10B981","Verdadero o falso"],n5_relacionar_columnas:["⇄","#F59E0B","Relacionar columnas"],n6_palabra_intrusa:["⊘","#EF4444","Palabra intrusa"],n8_causa_efecto:["→","#14B8A6","Causa y efecto"],n9_ordenar_proceso:["↻","#EC4899","Ordenar el proceso"],autochequeo:["✓","#22C55E","Autochequeo"],defini:["✍","#7C3AED","Definí con tus palabras"],comparador:["⚖","#2563EB","Comparar"],reflexion:["✦","#DB2777","Reflexión"],prueba:["★","#F59E0B","Prueba final"],test:["◆","#0891B2","Test del bloque"],autotest:["↺","#16A34A","Autotest final"]};
@@ -135,7 +143,7 @@ function vNucleo(nid){var n=D.nucleos.find(function(x){return x.id===nid}),info=
 function sel(k,opts){return '<select data-k="'+k+'"><option value="">–</option>'+opts.map(function(o){return '<option>'+o+'</option>'}).join("")+'</select>'}
 function actividad(nid,key,a){var pre=nid+"_"+key,sem=D.id+"-"+nid+"-"+key,h=titulo(key,a.paginas_referencia);
   if(key==="n1_ordenar_cronologicamente"||key==="n9_ordenar_proceso"){
-    var items=key==="n1_ordenar_cronologicamente"?a.items:a.pasos_en_orden_correcto,mez=mezclar(items,sem),nums=items.map(function(_,i){return String(i+1)});
+    var items=key==="n1_ordenar_cronologicamente"?a.orden_correcto.map(function(id){return a.items.find(function(x){return x.id===id})}):a.pasos_en_orden_correcto,mez=mezclarBien(items,semilla(nid,key)),nums=items.map(function(_,i){return String(i+1)});
     h+='<p class="consigna">'+esc(a.consigna||"Ordená.")+' Elegí 1, 2, 3… para cada uno.</p><table>'+mez.map(function(it){return '<tr><td style="width:70px">'+sel(pre+"_"+it.id,nums)+'</td><td>'+esc(it.text)+'</td></tr>'}).join("")+'</table>'}
   else if(key==="n2_clasificador"){
     h+='<p class="consigna">'+esc(a.consigna)+'</p><table><tr><th>Afirmación</th>'+a.categorias.map(function(c){return '<th>'+esc(c.name)+'</th>'}).join("")+'</tr>'+
@@ -143,14 +151,14 @@ function actividad(nid,key,a){var pre=nid+"_"+key,sem=D.id+"-"+nid+"-"+key,h=tit
   else if(key==="n3_completar_mapa"){
     h+='<p class="consigna">Completá con la palabra que falta.</p>'+a.blanks.map(function(b){return '<p>'+esc(b.texto_antes)+' <input type="text" data-k="'+pre+"_"+b.id+'" placeholder="'+esc(b.pista||"")+'"></p>'}).join("")}
   else if(key==="n4_verdadero_falso"){
-    h+='<p class="consigna">Marcá verdadero o falso.</p>'+a.afirmaciones.map(function(f,i){return '<div class="opc" style="cursor:default">'+esc(f.texto)+'<br><label><input type="radio" name="'+pre+"_"+i+'" data-k="'+pre+"_"+i+'" value="V"> Verdadero</label> <label><input type="radio" name="'+pre+"_"+i+'" data-k="'+pre+"_"+i+'" value="F"> Falso</label></div>'}).join("")}
+    h+='<p class="consigna">Marcá verdadero o falso.</p>'+mezclarBien(a.afirmaciones,semilla(nid,key),puntajeVF(a.afirmaciones)).map(function(f){var i=a.afirmaciones.indexOf(f);return '<div class="opc" style="cursor:default">'+esc(f.texto)+'<br><label><input type="radio" name="'+pre+"_"+i+'" data-k="'+pre+"_"+i+'" value="V"> Verdadero</label> <label><input type="radio" name="'+pre+"_"+i+'" data-k="'+pre+"_"+i+'" value="F"> Falso</label></div>'}).join("")}
   else if(key==="n5_relacionar_columnas"){
-    var der=mezclar(a.pares.map(function(_,i){return i}),sem),letras=der.map(function(_,j){return L[j]});
+    var der=mezclarBien(a.pares.map(function(_,i){return i}),semilla(nid,key)),letras=der.map(function(_,j){return L[j]});
     h+='<p class="consigna">Elegí la letra de la descripción que corresponde.</p><table>'+a.pares.map(function(p,i){return '<tr><td>'+(i+1)+'. '+esc(p.izquierda)+'</td><td style="width:70px">'+sel(pre+"_"+i,letras)+'</td><td>'+L[i]+'. '+esc(a.pares[der[i]].derecha)+'</td></tr>'}).join("")+'</table>'}
   else if(key==="n6_palabra_intrusa"){
     h+='<p class="consigna">Elegí la palabra que no corresponde al grupo.</p>'+a.grupos.map(function(g,gi){return '<div class="intrusa" style="margin:6px 0"><b>'+esc(g.pregunta)+'</b><br>'+g.palabras.map(function(w,wi){return '<button type="button" data-g="'+pre+"_"+gi+'" data-v="'+wi+'" onclick="elegirIntrusa(this)">'+esc(w.text)+'</button>'}).join("")+'</div>'}).join("")}
   else if(key==="n8_causa_efecto"){
-    var ef=mezclar(a.efectos,sem),ns=a.causas.map(function(_,i){return String(i+1)});
+    var ef=mezclarBien(a.efectos.slice().sort(function(x,y){var cx=a.causas.findIndex(function(c){return c.id===x.causa_id}),cy=a.causas.findIndex(function(c){return c.id===y.causa_id});return cx-cy}),semilla(nid,key)),ns=a.causas.map(function(_,i){return String(i+1)});
     h+='<p class="consigna">Elegí el número de la causa de cada efecto.</p><table><tr><th>Causas</th><th>Nº</th><th>Efectos</th></tr>'+a.causas.map(function(c,i){return '<tr><td>'+(i+1)+'. '+esc(c.text)+'</td><td style="width:70px">'+sel(pre+"_"+ef[i].id,ns)+'</td><td>'+esc(ef[i].text)+'</td></tr>'}).join("")+'</table>'}
   return h+'<div class="fb" id="fb_'+pre+'"></div>'}
 
@@ -176,7 +184,7 @@ function corregirNucleo(nid){var n=D.nucleos.find(function(x){return x.id===nid}
     else if(key==="n2_clasificador"){a.items.forEach(function(it){var b=S.resp[pre+"_"+it.id]===String(it.categoria_correcta);t++;if(b)c++;var r=document.querySelector('[name="'+pre+"_"+it.id+'"]');if(r)marcar(r.closest("tr").cells[0],b)})}
     else if(key==="n3_completar_mapa"){a.blanks.forEach(function(bk){var b=norm(S.resp[pre+"_"+bk.id])===norm(bk.respuesta_correcta);t++;if(b)c++;marcar(q(pre+"_"+bk.id),b)})}
     else if(key==="n4_verdadero_falso"){a.afirmaciones.forEach(function(f,i){var b=S.resp[pre+"_"+i]===(f.correcto?"V":"F");t++;if(b)c++;var r=document.querySelector('[name="'+pre+"_"+i+'"]');if(r)marcar(r.closest(".opc"),b)})}
-    else if(key==="n5_relacionar_columnas"){var der=mezclar(a.pares.map(function(_,i){return i}),sem);a.pares.forEach(function(_,i){var b=S.resp[pre+"_"+i]===L[der.indexOf(i)];t++;if(b)c++;marcar(q(pre+"_"+i),b)})}
+    else if(key==="n5_relacionar_columnas"){var der=mezclarBien(a.pares.map(function(_,i){return i}),semilla(nid,key));a.pares.forEach(function(_,i){var b=S.resp[pre+"_"+i]===L[der.indexOf(i)];t++;if(b)c++;marcar(q(pre+"_"+i),b)})}
     else if(key==="n6_palabra_intrusa"){a.grupos.forEach(function(g,gi){var ix=g.palabras.findIndex(function(w){return w.es_intrusa}),b=S.resp[pre+"_"+gi]===String(ix);t++;if(b)c++;var s=document.querySelector('[data-g="'+pre+"_"+gi+'"].sel');if(s)marcar(s,b)})}
     else if(key==="n8_causa_efecto"){var idx={};a.causas.forEach(function(cz,i){idx[cz.id]=String(i+1)});a.efectos.forEach(function(e){var b=S.resp[pre+"_"+e.id]===idx[e.causa_id];t++;if(b)c++;marcar(q(pre+"_"+e.id),b)})}
     ok+=c;tot+=t;var fb=document.getElementById("fb_"+pre);if(fb)fb.innerHTML='<b>'+c+'/'+t+'</b> correctas';});
