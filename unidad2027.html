@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+<script src="campus-db.js"></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Campus Cuaderno Vivo · prueba 2027</title>
@@ -96,7 +97,8 @@ th{color:#6B7280;font-size:12px;text-transform:uppercase;letter-spacing:.5px}
       var clave = inp.value.trim().toLowerCase(), rol = null;
       try {
         var r = await fetch("/api/login", {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify({clave: clave})});
-        if (r.status !== 503 && r.status !== 404) { var j = await r.json().catch(function(){ return {}; }); rol = j.ok ? j.rol : null; }
+        if (r.status !== 503 && r.status !== 404) { var j = await r.json().catch(function(){ return {}; }); rol = j.ok ? j.rol : null;
+          if (j.token) sessionStorage.setItem("campus_token_docente", JSON.stringify({token: j.token, exp: Date.now() + 12 * 3600 * 1000})); }
         else { var h = await hash(clave); rol = h === HASHES[0] ? "docente" : h === HASHES[1] ? "alumno" : null; } // claves todavía no cargadas en Vercel
       } catch (e) { rol = null; }
       if (rol) {

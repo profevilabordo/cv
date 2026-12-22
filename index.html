@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+<script src="campus-db.js"></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Campus Cuaderno Vivo</title>
@@ -698,7 +699,9 @@ async function hashClave(string) {
 async function validarClave(clave){
   try{
     var r = await fetch("/api/login", {method:"POST", headers:{"Content-Type":"application/json"}, body: JSON.stringify({clave: clave})});
-    if(r.status !== 503 && r.status !== 404){ var j = await r.json().catch(function(){ return {}; }); return j.ok ? j.rol : null; }
+    if(r.status !== 503 && r.status !== 404){ var j = await r.json().catch(function(){ return {}; });
+      if(j.token) sessionStorage.setItem("campus_token_docente", JSON.stringify({token: j.token, exp: Date.now() + 12 * 3600 * 1000}));
+      return j.ok ? j.rol : null; }
   }catch(e){ return null; }
   var h = await hashClave(clave);
   return h === "5817ae4948371f9b6b7d94615c0704e6a13ba5a773938351ebd832d0fcdbdf2f" ? "docente" : h === "afcf1117d0035e556f4b1a57453516cd247feb68ab616e780199637821d7172a" ? "alumno" : null;
