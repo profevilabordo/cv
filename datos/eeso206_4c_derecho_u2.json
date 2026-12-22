@@ -1,1672 +1,2945 @@
 {
-  "id": "eeso206_4c_derecho_u2",
-  "materia": "Derecho",
-  "unidad": 2,
-  "titulo": "El Código Civil y los Actos Jurídicos",
-  "emoji": "📜",
-  "color_primario": "#DC2626",
-  "color_secundario": "#EA580C",
-
-  "umbral": {
-    "preguntas_disparadoras": [
-      {
-        "emoji": "🏛️",
-        "texto": "¿Sabías que cada vez que firmás un contrato, hacés una donación o redactás un testamento estás realizando un 'acto jurídico'? ¿Qué otros actos de tu vida cotidiana podrían serlo?",
-        "pista": "El Código Civil regula todas esas situaciones. Conocerlo es entender las reglas del juego de la vida legal..."
-      },
-      {
-        "emoji": "👤",
-        "texto": "Una empresa como Mercado Libre tiene derechos y obligaciones igual que una persona. ¿Por qué? ¿En qué se diferencia de una persona humana ante la ley?",
-        "pista": "La distinción entre persona física y jurídica es clave para entender quién puede actuar legalmente y cómo..."
-      },
-      {
-        "emoji": "⚠️",
-        "texto": "Si alguien te firma un contrato bajo amenaza o engaño, ¿ese contrato es válido? ¿Qué pasa con la voluntad de esa persona?",
-        "pista": "Los vicios de la voluntad (error, dolo, violencia) pueden hacer que un acto jurídico sea inválido..."
-      }
-    ],
-    "situaciones_conecta": [
-      {
-        "emoji": "🏠",
-        "label": "Vi cómo un familiar firmó la escritura de una casa ante un escribano"
-      },
-      {
-        "emoji": "📋",
-        "label": "Firmé un contrato de alquiler o un acuerdo entre particulares"
-      },
-      {
-        "emoji": "👶",
-        "label": "Me preguntaron si los menores de 18 pueden firmar contratos por sí solos"
-      },
-      {
-        "emoji": "🚗",
-        "label": "Vi noticias sobre accidentes donde alguien tuvo que indemnizar a otro"
-      }
-    ],
-    "termometro_pregunta": "¿Qué tanto sabés sobre el Código Civil y los actos jurídicos en Argentina?"
-  },
-
-  "mapa": {
-    "ruta_paradas": [
-      {
-        "id": 1,
-        "emoji": "📜",
-        "title": "Historia del Código Civil",
-        "desc": "Vélez Sarsfield, reformas de 1968 y unificación de 2015 (Ley 26.994)",
-        "color": "#DC2626"
-      },
-      {
-        "id": 2,
-        "emoji": "👤",
-        "title": "Personas físicas y jurídicas",
-        "desc": "Concepto, atributos, capacidad, incapacidad, tutela y curatela",
-        "color": "#B91C1C"
-      },
-      {
-        "id": 3,
-        "emoji": "⚡",
-        "title": "Hechos y actos jurídicos",
-        "desc": "Clasificación, voluntad, elementos esenciales y diferencias clave",
-        "color": "#EA580C"
-      },
-      {
-        "id": 4,
-        "emoji": "📄",
-        "title": "Instrumentos públicos y privados",
-        "desc": "Características, valor probatorio y cuándo usar cada uno",
-        "color": "#C2410C"
-      },
-      {
-        "id": 5,
-        "emoji": "⚖️",
-        "title": "Responsabilidad civil",
-        "desc": "Daño, antijuridicidad, causalidad, factor de atribución y reparación",
-        "color": "#9A3412"
-      }
-    ],
-
-    "panoramica_bloques": [
-      {
-        "id": "a",
-        "emoji": "📜",
-        "title": "BLOQUE A",
-        "subtitle": "El Código y las Personas",
-        "color": "#DC2626",
-        "items": [
-          "Historia: Vélez Sarsfield (1869), reforma 1968, unificación 2015",
-          "Estructura del CCyC: 6 libros, 2.671 artículos",
-          "Persona humana: inicio desde la concepción",
-          "Persona jurídica: pública, privada e internacional",
-          "Atributos: nombre, capacidad, domicilio, estado civil, patrimonio",
-          "Domicilio real, legal y especial",
-          "Capacidad de derecho y capacidad de hecho"
-        ]
-      },
-      {
-        "id": "b",
-        "emoji": "🛡️",
-        "title": "BLOQUE B",
-        "subtitle": "Incapacidad, Tutela y Curatela",
-        "color": "#EA580C",
-        "items": [
-          "Incapacidad absoluta (Art. 24 CCyC)",
-          "Capacidad restringida (Art. 32 CCyC)",
-          "Tutela: menores sin patria potestad",
-          "Curatela: adultos declarados incapaces",
-          "Sistema de apoyos: el enfoque moderno",
-          "Revisión periódica de sentencias (cada 3 años)",
-          "Diferencia entre tutela y curatela"
-        ]
-      },
-      {
-        "id": "c",
-        "emoji": "⚖️",
-        "title": "BLOQUE C",
-        "subtitle": "Actos Jurídicos y Responsabilidad",
-        "color": "#9A3412",
-        "items": [
-          "Hechos naturales, humanos, simples y jurídicos",
-          "Hechos voluntarios vs. involuntarios",
-          "Definición y elementos del acto jurídico",
-          "Instrumentos públicos y privados",
-          "Responsabilidad civil: concepto y elementos",
-          "Factores de atribución: subjetivo y objetivo",
-          "Daño patrimonial y extrapatrimonial"
-        ]
-      }
-    ],
-
-    "mapa_mental": {
-      "centro": {
-        "emoji": "📜",
-        "title": "CÓDIGO CIVIL Y COMERCIAL"
-      },
-      "ramas": [
-        {
-          "id": "personas",
-          "emoji": "👤",
-          "title": "Personas",
-          "color": "#DC2626",
-          "items": [
-            "Humana: desde la concepción",
-            "Jurídica: pública, privada, internacional",
-            "Atributos: nombre, domicilio, capacidad",
-            "Incapacidad, tutela y curatela"
-          ]
-        },
-        {
-          "id": "actos",
-          "emoji": "✍️",
-          "title": "Actos Jurídicos",
-          "color": "#EA580C",
-          "items": [
-            "Voluntario + lícito + finalidad jurídica",
-            "Elementos: sujeto, voluntad, objeto, forma",
-            "Instrumentos públicos y privados",
-            "Vicios: error, dolo, violencia"
-          ]
-        },
-        {
-          "id": "hechos",
-          "emoji": "⚡",
-          "title": "Hechos Jurídicos",
-          "color": "#B91C1C",
-          "items": [
-            "Naturales vs. humanos",
-            "Simples vs. jurídicos",
-            "Voluntarios vs. involuntarios",
-            "Consecuencias: inmediatas, mediatas, casuales"
-          ]
-        },
-        {
-          "id": "responsabilidad",
-          "emoji": "⚖️",
-          "title": "Responsabilidad Civil",
-          "color": "#9A3412",
-          "items": [
-            "Antijuridicidad + daño + causalidad + atribución",
-            "Subjetiva: dolo o culpa",
-            "Objetiva: sin necesidad de culpa",
-            "Reparación integral del daño"
-          ]
-        }
-      ]
-    }
-  },
-
-  "nucleo_a": {
-    "bloque_info": {
-      "id": "a",
-      "emoji": "📜",
-      "titulo": "BLOQUE A: El Código Civil y las Personas",
-      "color": "#DC2626",
-      "paginas": [2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
-    },
-
-    "n1_ordenar_cronologicamente": {
-      "consigna": "Ordená los hitos históricos del Código Civil argentino desde el más antiguo al más reciente:",
-      "paginas_referencia": "2-3",
-      "items": [
-        {
-          "id": 0,
-          "emoji": "📜",
-          "text": "Sanción del Código Civil original por Vélez Sarsfield (4.051 artículos)"
-        },
-        {
-          "id": 1,
-          "emoji": "✏️",
-          "text": "Reforma parcial — Ley 17.711: cambios en familia, responsabilidad civil y contratos"
-        },
-        {
-          "id": 2,
-          "emoji": "📋",
-          "text": "Proyectos de unificación civil-comercial en el Congreso"
-        },
-        {
-          "id": 3,
-          "emoji": "🆕",
-          "text": "Sanción del Código Civil y Comercial unificado — Ley 26.994 (2.671 artículos)"
-        }
-      ],
-      "orden_correcto": [0, 1, 2, 3]
-    },
-
-    "n2_clasificador": {
-      "consigna": "Clasificá cada ejemplo según corresponda a Persona Humana o Persona Jurídica:",
-      "paginas_referencia": "6",
-      "categorias": [
-        {
-          "name": "Persona Humana",
-          "emoji": "👤",
-          "color": "#DC2626"
-        },
-        {
-          "name": "Persona Jurídica",
-          "emoji": "🏢",
-          "color": "#EA580C"
-        }
-      ],
-      "items": [
-        {
-          "id": 0,
-          "text": "Una S.A. (Sociedad Anónima) que compra un inmueble",
-          "categoria_correcta": 1
-        },
-        {
-          "id": 1,
-          "text": "Un recién nacido que hereda bienes de sus abuelos",
-          "categoria_correcta": 0
-        },
-        {
-          "id": 2,
-          "text": "El Estado Nacional que dicta una ley",
-          "categoria_correcta": 1
-        },
-        {
-          "id": 3,
-          "text": "Una persona que firma un contrato de alquiler",
-          "categoria_correcta": 0
-        },
-        {
-          "id": 4,
-          "text": "Una ONG que recibe donaciones para fines sociales",
-          "categoria_correcta": 1
-        },
-        {
-          "id": 5,
-          "text": "Un adolescente de 16 años que trabaja con autorización",
-          "categoria_correcta": 0
-        }
-      ]
-    },
-
-    "n3_completar_mapa": {
-      "paginas_referencia": "3-10",
-      "blanks": [
-        {
-          "id": "b1",
-          "texto_antes": "La existencia de la persona humana comienza con la",
-          "respuesta_correcta": "concepción",
-          "pista": "C_________"
-        },
-        {
-          "id": "b2",
-          "texto_antes": "La capacidad plena de hecho se adquiere con la mayoría de edad, que en Argentina es a los",
-          "respuesta_correcta": "18 años",
-          "pista": "__ años"
-        },
-        {
-          "id": "b3",
-          "texto_antes": "El lugar donde la ley presume que una persona reside sin admitir prueba en contrario se llama domicilio",
-          "respuesta_correcta": "legal",
-          "pista": "L____"
-        }
-      ]
-    },
-
-    "n4_verdadero_falso": {
-      "paginas_referencia": "6-11",
-      "afirmaciones": [
-        {
-          "texto": "Una persona jurídica tiene existencia física igual que una persona humana",
-          "correcto": false,
-          "explicacion": "Falso. Las personas jurídicas son entes abstractos creados por la ley, sin existencia física. Su personalidad se adquiere con la inscripción en registros públicos, no con el nacimiento."
-        },
-        {
-          "texto": "El apellido de los hijos de matrimonio puede ser el de uno de los progenitores o el compuesto de ambos",
-          "correcto": true,
-          "explicacion": "Verdadero. El CCyC otorga mayor flexibilidad: los progenitores pueden elegir el apellido de uno de ellos o el compuesto de ambos en el orden que decidan para el primer hijo, y esa elección rige para todos los hijos comunes."
-        },
-        {
-          "texto": "El domicilio real puede cambiarse libremente sin necesidad de autorización judicial",
-          "correcto": true,
-          "explicacion": "Verdadero. El domicilio real es voluntario y puede modificarse con la sola mudanza efectiva. No requiere ningún trámite judicial ni administrativo para su cambio."
-        }
-      ]
-    },
-
-    "n5_relacionar_columnas": {
-      "paginas_referencia": "7-10",
-      "pares": [
-        {
-          "izquierda": "Nombre",
-          "derecha": "Prenombre y apellido para identificación de la persona",
-          "emoji": "🪪"
-        },
-        {
-          "izquierda": "Capacidad",
-          "derecha": "Aptitud para adquirir derechos y contraer obligaciones",
-          "emoji": "⚖️"
-        },
-        {
-          "izquierda": "Domicilio",
-          "derecha": "Lugar de residencia para efectos legales",
-          "emoji": "🏠"
-        },
-        {
-          "izquierda": "Patrimonio",
-          "derecha": "Conjunto de bienes y derechos de valor económico",
-          "emoji": "💰"
-        }
-      ]
-    },
-
-    "n6_palabra_intrusa": {
-      "consigna": "Encontrá la palabra intrusa en cada grupo",
-      "paginas_referencia": "6-10",
-      "grupos": [
-        {
-          "id": 0,
-          "emoji": "👤",
-          "pregunta": "¿Cuál NO es un atributo de la persona humana según el CCyC?",
-          "paginas": "7",
-          "palabras": [
-            {
-              "text": "Nombre",
-              "es_intrusa": false
-            },
-            {
-              "text": "Domicilio",
-              "es_intrusa": false
-            },
-            {
-              "text": "Número de CUIT",
-              "es_intrusa": true
-            },
-            {
-              "text": "Estado civil",
-              "es_intrusa": false
-            }
-          ],
-          "explicacion": "El número de CUIT no es un atributo de la persona humana. Los atributos son: nombre, capacidad, domicilio, estado civil y patrimonio. El CUIT es un identificador fiscal, no un atributo jurídico."
-        },
-        {
-          "id": 1,
-          "emoji": "🏛️",
-          "pregunta": "¿Cuál NO es una persona jurídica de derecho público?",
-          "paginas": "16-17",
-          "palabras": [
-            {
-              "text": "Estado Nacional",
-              "es_intrusa": false
-            },
-            {
-              "text": "Municipio de Venado Tuerto",
-              "es_intrusa": false
-            },
-            {
-              "text": "Sociedad Anónima",
-              "es_intrusa": true
-            },
-            {
-              "text": "Iglesia Católica",
-              "es_intrusa": false
-            }
-          ],
-          "explicacion": "La Sociedad Anónima es una persona jurídica de derecho privado, creada por particulares con fines económicos. Las personas jurídicas de derecho público son el Estado Nacional, provincias, municipios, entidades autárquicas y la Iglesia Católica."
-        }
-      ]
-    },
-
-    "n7_defini_con_tus_palabras": {
-      "paginas_referencia": "6-11",
-      "conceptos": [
-        {
-          "termino": "Persona jurídica",
-          "pista": "¿Cómo se llama el ente creado por la ley que tiene derechos y obligaciones propias, aunque no sea un ser humano?",
-          "palabras_clave": ["ente", "abstracto", "ley", "capacidad", "derechos", "obligaciones", "inscripción", "miembros"]
-        },
-        {
-          "termino": "Capacidad de derecho",
-          "pista": "¿Cómo se llama la aptitud que toda persona tiene para ser titular de derechos y obligaciones desde su concepción?",
-          "palabras_clave": ["titular", "derechos", "obligaciones", "aptitud", "concepción", "goce", "inherente"]
-        },
-        {
-          "termino": "Domicilio especial",
-          "pista": "¿Qué tipo de domicilio eligen las partes para un acto jurídico determinado, como un contrato?",
-          "palabras_clave": ["elegir", "contrato", "relación", "limitado", "acto", "procesal", "contractual", "específico"]
-        }
-      ]
-    },
-
-    "n8_causa_efecto": {
-      "paginas_referencia": "6-11",
-      "causas": [
-        {
-          "id": 0,
-          "emoji": "👶",
-          "text": "Una persona concibe un hijo"
-        },
-        {
-          "id": 1,
-          "emoji": "📋",
-          "text": "Un grupo de personas constituye una S.R.L. e inscribe el estatuto"
-        },
-        {
-          "id": 2,
-          "emoji": "🏠",
-          "text": "Una persona se muda efectivamente a otra ciudad"
-        },
-        {
-          "id": 3,
-          "emoji": "📅",
-          "text": "Una persona cumple 18 años"
-        }
-      ],
-      "efectos": [
-        {
-          "id": 0,
-          "causa_id": 0,
-          "emoji": "🛡️",
-          "text": "El concebido adquiere protección legal como persona humana desde ese momento"
-        },
-        {
-          "id": 1,
-          "causa_id": 1,
-          "emoji": "🏢",
-          "text": "La S.R.L. adquiere personalidad jurídica propia, independiente de sus socios"
-        },
-        {
-          "id": 2,
-          "causa_id": 2,
-          "emoji": "📍",
-          "text": "Su domicilio real cambia sin necesidad de ningún trámite judicial"
-        },
-        {
-          "id": 3,
-          "causa_id": 3,
-          "emoji": "✅",
-          "text": "Adquiere capacidad de hecho plena para realizar actos jurídicos por sí misma"
-        }
-      ]
-    },
-
-    "n9_ordenar_proceso": {
-      "consigna": "Ordená los pasos para que una asociación civil obtenga personería jurídica:",
-      "paginas_referencia": "18",
-      "pasos_en_orden_correcto": [
-        {
-          "id": 0,
-          "emoji": "🤝",
-          "text": "Un grupo de personas decide constituir una asociación civil con fines específicos"
-        },
-        {
-          "id": 1,
-          "emoji": "📝",
-          "text": "Redactan el estatuto con los objetivos, nombre y reglas de funcionamiento"
-        },
-        {
-          "id": 2,
-          "emoji": "📋",
-          "text": "Presentan la documentación ante la autoridad de registro (IGJ u organismo provincial)"
-        },
-        {
-          "id": 3,
-          "emoji": "🔍",
-          "text": "El organismo evalúa si cumple los requisitos legales"
-        },
-        {
-          "id": 4,
-          "emoji": "✅",
-          "text": "Se otorga la personería jurídica y la asociación puede actuar legalmente"
-        }
-      ]
-    },
-
-    "n10_comparador": {
-      "paginas_referencia": "6",
-      "concepto_a": {
-        "nombre": "Persona Humana",
-        "emoji": "👤",
-        "color": "#DC2626"
-      },
-      "concepto_b": {
-        "nombre": "Persona Jurídica",
-        "emoji": "🏢",
-        "color": "#EA580C"
-      }
-    }
-  },
-
-  "nucleo_b": {
-    "bloque_info": {
-      "id": "b",
-      "emoji": "🛡️",
-      "titulo": "BLOQUE B: Incapacidad, Tutela y Curatela",
-      "color": "#EA580C",
-      "paginas": [11, 12, 13, 14, 15]
-    },
-
-    "n1_ordenar_cronologicamente": {
-      "consigna": "Ordená las etapas de la vida según la capacidad jurídica que corresponde a cada una:",
-      "paginas_referencia": "11-13",
-      "items": [
-        {
-          "id": 0,
-          "emoji": "👶",
-          "text": "Personas por nacer: incapacidad absoluta desde la concepción (Art. 24 CCyC)"
-        },
-        {
-          "id": 1,
-          "emoji": "🧒",
-          "text": "Niños hasta 13 años: incapacidad absoluta, representados por padres o tutores"
-        },
-        {
-          "id": 2,
-          "emoji": "🧑",
-          "text": "Adolescentes 13-18 años: capacidad restringida con capacidad progresiva"
-        },
-        {
-          "id": 3,
-          "emoji": "👩",
-          "text": "Mayores de 18 años: capacidad de hecho plena (salvo sentencia judicial)"
-        }
-      ],
-      "orden_correcto": [0, 1, 2, 3]
-    },
-
-    "n2_clasificador": {
-      "consigna": "Clasificá cada situación según corresponda a Tutela o Curatela:",
-      "paginas_referencia": "13-14",
-      "categorias": [
-        {
-          "name": "Tutela",
-          "emoji": "👦",
-          "color": "#EA580C"
-        },
-        {
-          "name": "Curatela",
-          "emoji": "🧑‍⚕️",
-          "color": "#9A3412"
-        }
-      ],
-      "items": [
-        {
-          "id": 0,
-          "text": "Se aplica a menores de edad sin patria potestad",
-          "categoria_correcta": 0
-        },
-        {
-          "id": 1,
-          "text": "Se aplica a adultos declarados incapaces por sentencia judicial",
-          "categoria_correcta": 1
-        },
-        {
-          "id": 2,
-          "text": "Termina cuando el tutelado cumple 18 años",
-          "categoria_correcta": 0
-        },
-        {
-          "id": 3,
-          "text": "El curador puede actuar como representante total o solo como sistema de apoyo",
-          "categoria_correcta": 1
-        },
-        {
-          "id": 4,
-          "text": "El tutor siempre implica representación legal en todos los actos",
-          "categoria_correcta": 0
-        },
-        {
-          "id": 5,
-          "text": "Puede aplicarse a personas con discapacidad por alteración mental permanente",
-          "categoria_correcta": 1
-        }
-      ]
-    },
-
-    "n3_completar_mapa": {
-      "paginas_referencia": "11-15",
-      "blanks": [
-        {
-          "id": "b1",
-          "texto_antes": "Las sentencias que restringen la capacidad deben revisarse periódicamente, con un máximo de cada",
-          "respuesta_correcta": "3 años",
-          "pista": "_ años"
-        },
-        {
-          "id": "b2",
-          "texto_antes": "Los 'apoyos' son personas o instituciones que promueven la autonomía y facilitan la comunicación y la manifestación de voluntad, según el Art.",
-          "respuesta_correcta": "43 CCyC",
-          "pista": "__ CCyC"
-        },
-        {
-          "id": "b3",
-          "texto_antes": "La tutela es para menores; la curatela es para",
-          "respuesta_correcta": "adultos",
-          "pista": "A_____"
-        }
-      ]
-    },
-
-    "n4_verdadero_falso": {
-      "paginas_referencia": "11-15",
-      "afirmaciones": [
-        {
-          "texto": "La incapacidad jurídica tiene como finalidad castigar a la persona que la padece",
-          "correcto": false,
-          "explicacion": "Falso. La incapacidad tiene un fin esencialmente protectorio: salvaguardar los intereses y el bienestar de quienes no pueden valerse plenamente. No es un concepto punitivo sino de protección."
-        },
-        {
-          "texto": "El sistema de apoyos busca que la persona tome sus propias decisiones, siendo la restricción de capacidad una medida excepcional",
-          "correcto": true,
-          "explicacion": "Verdadero. El CCyC, alineado con la Convención sobre los Derechos de las Personas con Discapacidad, prioriza la autonomía personal. La restricción de capacidad es siempre la medida menos restrictiva posible."
-        },
-        {
-          "texto": "Un tutor puede ser cualquier persona que lo desee, sin importar su idoneidad o vínculo con el menor",
-          "correcto": false,
-          "explicacion": "Falso. El tutor generalmente es designado por los padres en testamento o escritura pública, o en su defecto por el juez. Se prioriza el vínculo afectivo y la idoneidad del tutor (Arts. 106, 107, 109 CCyC)."
-        }
-      ]
-    },
-
-    "n5_relacionar_columnas": {
-      "paginas_referencia": "11-15",
-      "pares": [
-        {
-          "izquierda": "Incapacidad absoluta",
-          "derecha": "Imposibilidad total de realizar actos jurídicos válidos por sí mismo",
-          "emoji": "🚫"
-        },
-        {
-          "izquierda": "Capacidad restringida",
-          "derecha": "Restricción solo para ciertos actos; conserva capacidad para los demás",
-          "emoji": "⚠️"
-        },
-        {
-          "izquierda": "Tutela",
-          "derecha": "Protección legal para menores sin patria potestad",
-          "emoji": "👦"
-        },
-        {
-          "izquierda": "Sistema de apoyos",
-          "derecha": "Mecanismo moderno que asiste sin reemplazar la voluntad de la persona",
-          "emoji": "🤝"
-        }
-      ]
-    },
-
-    "n6_palabra_intrusa": {
-      "consigna": "Encontrá el elemento que NO corresponde en cada grupo",
-      "paginas_referencia": "12-15",
-      "grupos": [
-        {
-          "id": 0,
-          "emoji": "🚫",
-          "pregunta": "¿Cuál NO es una causa de incapacidad de ejercicio?",
-          "paginas": "12-13",
-          "palabras": [
-            {
-              "text": "Minoría de edad",
-              "es_intrusa": false
-            },
-            {
-              "text": "Alteración mental grave y permanente",
-              "es_intrusa": false
-            },
-            {
-              "text": "Ser extranjero no residente",
-              "es_intrusa": true
-            },
-            {
-              "text": "Adicciones que impiden el ejercicio de la voluntad",
-              "es_intrusa": false
-            }
-          ],
-          "explicacion": "Ser extranjero no residente no causa incapacidad de ejercicio en Argentina. Las causas son: minoría de edad, alteración mental grave y permanente, y adicciones que impiden el pleno ejercicio de la voluntad."
-        },
-        {
-          "id": 1,
-          "emoji": "👦",
-          "pregunta": "¿Cuál NO es una responsabilidad del tutor?",
-          "paginas": "14",
-          "palabras": [
-            {
-              "text": "Representar al menor en actos jurídicos",
-              "es_intrusa": false
-            },
-            {
-              "text": "Administrar los bienes del menor",
-              "es_intrusa": false
-            },
-            {
-              "text": "Elegir libremente el destino del patrimonio sin rendir cuentas",
-              "es_intrusa": true
-            },
-            {
-              "text": "Velar por la educación, salud y bienestar del tutelado",
-              "es_intrusa": false
-            }
-          ],
-          "explicacion": "El tutor NO puede disponer del patrimonio sin rendir cuentas. Debe rendir cuentas periódicamente ante el juez (Arts. 120, 126 CCyC). Administra los bienes pero con supervisión judicial."
-        }
-      ]
-    },
-
-    "n7_defini_con_tus_palabras": {
-      "paginas_referencia": "12-15",
-      "conceptos": [
-        {
-          "termino": "Tutela",
-          "pista": "¿Cómo se llama la institución legal que protege a los menores de edad que no tienen padres que ejerzan la patria potestad?",
-          "palabras_clave": ["menor", "edad", "protección", "representación", "bienes", "patria potestad", "tutor", "juez"]
-        },
-        {
-          "termino": "Curatela",
-          "pista": "¿Qué institución protege a adultos declarados incapaces por sentencia judicial, asignándoles un curador?",
-          "palabras_clave": ["adulto", "incapaz", "sentencia", "curador", "apoyo", "representación", "bienes", "autonomía"]
-        },
-        {
-          "termino": "Sistema de apoyos",
-          "pista": "¿Cómo se llama el mecanismo moderno del CCyC que ayuda a las personas con discapacidad a tomar sus propias decisiones sin reemplazar su voluntad?",
-          "palabras_clave": ["autonomía", "comunicación", "voluntad", "facilitar", "excepcional", "decisiones", "discapacidad", "apoyos"]
-        }
-      ]
-    },
-
-    "n8_causa_efecto": {
-      "paginas_referencia": "12-15",
-      "causas": [
-        {
-          "id": 0,
-          "emoji": "👶",
-          "text": "Un niño de 10 años queda sin padres y sin familiares que ejerzan la patria potestad"
-        },
-        {
-          "id": 1,
-          "emoji": "🏥",
-          "text": "Un adulto mayor es declarado incapaz por sentencia judicial debido a una alteración mental grave"
-        },
-        {
-          "id": 2,
-          "emoji": "🧑",
-          "text": "Un adolescente de 15 años necesita atención médica no urgente"
-        },
-        {
-          "id": 3,
-          "emoji": "📅",
-          "text": "Han pasado 3 años desde la sentencia que restringió la capacidad de una persona"
-        }
-      ],
-      "efectos": [
-        {
-          "id": 0,
-          "causa_id": 0,
-          "emoji": "👦",
-          "text": "El juez designa un tutor para representarlo y administrar sus bienes"
-        },
-        {
-          "id": 1,
-          "causa_id": 1,
-          "emoji": "🧑‍⚕️",
-          "text": "Se le designa un curador que lo representa o asiste según la sentencia"
-        },
-        {
-          "id": 2,
-          "causa_id": 2,
-          "emoji": "📋",
-          "text": "Requiere consentimiento de sus padres o tutores para el tratamiento"
-        },
-        {
-          "id": 3,
-          "causa_id": 3,
-          "emoji": "🔍",
-          "text": "La sentencia debe revisarse para adecuar el sistema de apoyos a la evolución de la persona"
-        }
-      ]
-    },
-
-    "n9_ordenar_proceso": {
-      "consigna": "Ordená los pasos del proceso judicial para declarar la incapacidad de una persona adulta:",
-      "paginas_referencia": "13-15",
-      "pasos_en_orden_correcto": [
-        {
-          "id": 0,
-          "emoji": "📋",
-          "text": "Se presenta una solicitud ante el juez (por familiar, Ministerio Público u otro legitimado)"
-        },
-        {
-          "id": 1,
-          "emoji": "🔍",
-          "text": "El juez evalúa la situación y ordena pericias médicas y psicológicas"
-        },
-        {
-          "id": 2,
-          "emoji": "🗣️",
-          "text": "La persona afectada es escuchada para expresar su voluntad y preferencias"
-        },
-        {
-          "id": 3,
-          "emoji": "⚖️",
-          "text": "El juez dicta sentencia definiendo límites, apoyos y quiénes serán los apoyos"
-        },
-        {
-          "id": 4,
-          "emoji": "📅",
-          "text": "La sentencia se revisa cada 3 años para ajustarse a la evolución de la persona"
-        }
-      ]
-    },
-
-    "n10_comparador": {
-      "paginas_referencia": "13-14",
-      "concepto_a": {
-        "nombre": "Tutela",
-        "emoji": "👦",
-        "color": "#EA580C"
-      },
-      "concepto_b": {
-        "nombre": "Curatela",
-        "emoji": "🧑‍⚕️",
-        "color": "#9A3412"
-      }
-    }
-  },
-
-  "nucleo_c": {
-    "bloque_info": {
-      "id": "c",
-      "emoji": "⚖️",
-      "titulo": "BLOQUE C: Actos Jurídicos y Responsabilidad Civil",
-      "color": "#9A3412",
-      "paginas": [19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32]
-    },
-
-    "n1_ordenar_cronologicamente": {
-      "consigna": "Ordená la clasificación de los hechos, de la categoría más amplia a la más específica:",
-      "paginas_referencia": "19-21",
-      "items": [
-        {
-          "id": 0,
-          "emoji": "🌍",
-          "text": "Hechos (todo suceso o acontecimiento, natural o humano)"
-        },
-        {
-          "id": 1,
-          "emoji": "👤",
-          "text": "Hechos humanos (producidos por la actividad del hombre)"
-        },
-        {
-          "id": 2,
-          "emoji": "✅",
-          "text": "Hechos voluntarios (con discernimiento, intención y libertad)"
-        },
-        {
-          "id": 3,
-          "emoji": "📜",
-          "text": "Actos lícitos con finalidad jurídica (actos jurídicos)"
-        }
-      ],
-      "orden_correcto": [0, 1, 2, 3]
-    },
-
-    "n2_clasificador": {
-      "consigna": "Clasificá cada ejemplo según sea un Hecho Jurídico o un Acto Jurídico:",
-      "paginas_referencia": "19-22",
-      "categorias": [
-        {
-          "name": "Hecho Jurídico",
-          "emoji": "⚡",
-          "color": "#DC2626"
-        },
-        {
-          "name": "Acto Jurídico",
-          "emoji": "✍️",
-          "color": "#EA580C"
-        }
-      ],
-      "items": [
-        {
-          "id": 0,
-          "text": "El nacimiento de una persona",
-          "categoria_correcta": 0
-        },
-        {
-          "id": 1,
-          "text": "Firmar un contrato de compraventa",
-          "categoria_correcta": 1
-        },
-        {
-          "id": 2,
-          "text": "Un terremoto que destruye una propiedad",
-          "categoria_correcta": 0
-        },
-        {
-          "id": 3,
-          "text": "Otorgar un testamento",
-          "categoria_correcta": 1
-        },
-        {
-          "id": 4,
-          "text": "El fallecimiento de una persona",
-          "categoria_correcta": 0
-        },
-        {
-          "id": 5,
-          "text": "Constituir una sociedad comercial",
-          "categoria_correcta": 1
-        }
-      ]
-    },
-
-    "n3_completar_mapa": {
-      "paginas_referencia": "21-26",
-      "blanks": [
-        {
-          "id": "b1",
-          "texto_antes": "El acto jurídico es el acto voluntario lícito que tiene por fin inmediato la adquisición, modificación o extinción de relaciones o situaciones",
-          "respuesta_correcta": "jurídicas",
-          "pista": "J_______"
-        },
-        {
-          "id": "b2",
-          "texto_antes": "Los instrumentos públicos gozan de fe pública y presunción de",
-          "respuesta_correcta": "autenticidad",
-          "pista": "A___________"
-        },
-        {
-          "id": "b3",
-          "texto_antes": "Para que exista responsabilidad civil, uno de los cuatro requisitos es que la conducta sea la causa directa del daño; esto se llama relación de",
-          "respuesta_correcta": "causalidad",
-          "pista": "C_________"
-        }
-      ]
-    },
-
-    "n4_verdadero_falso": {
-      "paginas_referencia": "19-32",
-      "afirmaciones": [
-        {
-          "texto": "Los hechos involuntarios generan responsabilidad civil para su autor",
-          "correcto": false,
-          "explicacion": "Falso. Los hechos involuntarios (realizados sin discernimiento, intención o libertad) no generan responsabilidad para su autor. La responsabilidad surge de los hechos voluntarios."
-        },
-        {
-          "texto": "Un instrumento privado adquiere plena fuerza probatoria cuando las firmas de las partes son reconocidas o declaradas auténticas",
-          "correcto": true,
-          "explicacion": "Verdadero. Los instrumentos privados (contratos entre particulares, pagarés, etc.) no gozan automáticamente de fe pública. Alcanzan valor probatorio pleno recién cuando las firmas son reconocidas judicialmente o por las partes."
-        },
-        {
-          "texto": "En la responsabilidad civil objetiva, la persona solo responde si actuó con intención de dañar",
-          "correcto": false,
-          "explicacion": "Falso. En la responsabilidad civil objetiva, la persona responde aunque no haya actuado con intención ni descuido. No es necesario probar culpa; basta con el riesgo o vicio de la cosa. Ejemplo: el dueño de un perro responde aunque no haya querido el daño."
-        }
-      ]
-    },
-
-    "n5_relacionar_columnas": {
-      "paginas_referencia": "27-32",
-      "pares": [
-        {
-          "izquierda": "Antijuridicidad",
-          "derecha": "Conducta que viola el deber general de no dañar (Art. 1716 CCyC)",
-          "emoji": "🚫"
-        },
-        {
-          "izquierda": "Daño patrimonial",
-          "derecha": "Perjuicio que afecta bienes económicos de la víctima",
-          "emoji": "💸"
-        },
-        {
-          "izquierda": "Daño extrapatrimonial",
-          "derecha": "Daño moral o afectación espiritual de la persona",
-          "emoji": "💔"
-        },
-        {
-          "izquierda": "Factor de atribución",
-          "derecha": "Fundamento por el cual la ley hace responsable a una persona",
-          "emoji": "⚖️"
-        }
-      ]
-    },
-
-    "n6_palabra_intrusa": {
-      "consigna": "Encontrá el elemento que NO corresponde en cada grupo",
-      "paginas_referencia": "20-32",
-      "grupos": [
-        {
-          "id": 0,
-          "emoji": "✍️",
-          "pregunta": "¿Cuál NO es un elemento esencial del acto jurídico?",
-          "paginas": "21-23",
-          "palabras": [
-            {
-              "text": "Voluntad",
-              "es_intrusa": false
-            },
-            {
-              "text": "Objeto lícito",
-              "es_intrusa": false
-            },
-            {
-              "text": "Registro en AFIP",
-              "es_intrusa": true
-            },
-            {
-              "text": "Finalidad jurídica",
-              "es_intrusa": false
-            }
-          ],
-          "explicacion": "El registro en AFIP no es un elemento esencial del acto jurídico. Los elementos esenciales son: sujeto (voluntad), objeto y finalidad jurídica. El registro fiscal puede ser un requisito tributario, pero no define la validez jurídica del acto."
-        },
-        {
-          "id": 1,
-          "emoji": "⚖️",
-          "pregunta": "¿Cuál NO es un requisito para que exista responsabilidad civil?",
-          "paginas": "27-32",
-          "palabras": [
-            {
-              "text": "Conducta antijurídica",
-              "es_intrusa": false
-            },
-            {
-              "text": "Daño real",
-              "es_intrusa": false
-            },
-            {
-              "text": "Intención de enriquecerse",
-              "es_intrusa": true
-            },
-            {
-              "text": "Relación de causalidad",
-              "es_intrusa": false
-            }
-          ],
-          "explicacion": "La intención de enriquecerse no es un requisito de la responsabilidad civil. Los cuatro requisitos son: conducta antijurídica, daño, relación de causalidad y factor de atribución. Además, en la responsabilidad objetiva ni siquiera hace falta probar culpa o intención."
-        }
-      ]
-    },
-
-    "n7_defini_con_tus_palabras": {
-      "paginas_referencia": "19-32",
-      "conceptos": [
-        {
-          "termino": "Acto jurídico",
-          "pista": "¿Cómo se define el acto voluntario, lícito, que tiene como fin inmediato crear, modificar o extinguir derechos?",
-          "palabras_clave": ["voluntario", "lícito", "finalidad", "derechos", "modificar", "extinguir", "adquirir", "relaciones"]
-        },
-        {
-          "termino": "Instrumento público",
-          "pista": "¿Cómo se llama el documento autorizado por un funcionario público que goza de fe pública y presunción de autenticidad?",
-          "palabras_clave": ["funcionario", "público", "fe pública", "autenticidad", "escritura", "notarial", "solemnidades", "fehaciente"]
-        },
-        {
-          "termino": "Responsabilidad civil",
-          "pista": "¿Cómo se llama la obligación de reparar un daño causado a otra persona, basada en el principio de no dañar a otro?",
-          "palabras_clave": ["reparar", "daño", "obligación", "indemnizar", "víctima", "antijurídico", "causado", "perjuicio"]
-        }
-      ]
-    },
-
-    "n8_causa_efecto": {
-      "paginas_referencia": "19-32",
-      "causas": [
-        {
-          "id": 0,
-          "emoji": "😤",
-          "text": "Alguien firma un contrato bajo amenaza de violencia física"
-        },
-        {
-          "id": 1,
-          "emoji": "🐕",
-          "text": "Un perro muerde a un transeúnte en la vía pública"
-        },
-        {
-          "id": 2,
-          "emoji": "🏠",
-          "text": "Dos personas acuerdan vender un inmueble ante un escribano"
-        },
-        {
-          "id": 3,
-          "emoji": "🚗",
-          "text": "Un conductor ebrio atropella a un peatón"
-        }
-      ],
-      "efectos": [
-        {
-          "id": 0,
-          "causa_id": 0,
-          "emoji": "❌",
-          "text": "El acto es anulable por vicio de la voluntad (violencia): falta libertad"
-        },
-        {
-          "id": 1,
-          "causa_id": 1,
-          "emoji": "⚖️",
-          "text": "El dueño del perro responde por responsabilidad objetiva aunque no haya querido el daño"
-        },
-        {
-          "id": 2,
-          "causa_id": 2,
-          "emoji": "📜",
-          "text": "Se otorga una escritura pública (instrumento público) con fe pública y fecha cierta"
-        },
-        {
-          "id": 3,
-          "causa_id": 3,
-          "emoji": "⚠️",
-          "text": "Genera responsabilidad penal (castigo) Y civil (indemnización a la víctima) simultáneamente"
-        }
-      ]
-    },
-
-    "n9_ordenar_proceso": {
-      "consigna": "Ordená los pasos para determinar si existe responsabilidad civil en un caso concreto:",
-      "paginas_referencia": "27-32",
-      "pasos_en_orden_correcto": [
-        {
-          "id": 0,
-          "emoji": "🔍",
-          "text": "Identificar si existió una conducta antijurídica (se violó el deber de no dañar)"
-        },
-        {
-          "id": 1,
-          "emoji": "💔",
-          "text": "Verificar que exista un daño real (patrimonial o extrapatrimonial)"
-        },
-        {
-          "id": 2,
-          "emoji": "🔗",
-          "text": "Establecer la relación de causalidad: ¿la conducta fue la causa directa del daño?"
-        },
-        {
-          "id": 3,
-          "emoji": "⚖️",
-          "text": "Determinar el factor de atribución: ¿hubo dolo, culpa o aplica responsabilidad objetiva?"
-        },
-        {
-          "id": 4,
-          "emoji": "💰",
-          "text": "Si se cumplen los cuatro requisitos, surge la obligación de indemnizar"
-        }
-      ]
-    },
-
-    "n10_comparador": {
-      "paginas_referencia": "24-26",
-      "concepto_a": {
-        "nombre": "Instrumento Público",
-        "emoji": "🏛️",
-        "color": "#DC2626"
-      },
-      "concepto_b": {
-        "nombre": "Instrumento Privado",
-        "emoji": "📝",
-        "color": "#EA580C"
-      }
-    }
-  },
-
-  "senales": {
-    "conceptos_clave": [
-      {
-        "emoji": "👤",
-        "termino": "Persona jurídica",
-        "color": "#DC2626",
-        "definicion": "Ente abstracto creado por la ley para lograr fines específicos, con capacidad para ejercer derechos y contraer obligaciones de forma independiente de sus miembros. Se clasifican en públicas, privadas e internacionales.",
-        "importancia": "Sin entender la persona jurídica, no podés comprender cómo funcionan las empresas, el Estado o las ONGs. Ellas 'actúan' legalmente igual que una persona humana."
-      },
-      {
-        "emoji": "⚖️",
-        "termino": "Capacidad jurídica",
-        "color": "#EA580C",
-        "definicion": "Aptitud de una persona para ser titular de derechos (capacidad de derecho) y para ejercerlos por sí misma (capacidad de hecho). La plena capacidad de hecho se adquiere a los 18 años.",
-        "importancia": "Determina quién puede actuar por sí solo y quién necesita representación. Es fundamental para saber si un contrato que firmaste o te hicieron firmar es válido."
-      },
-      {
-        "emoji": "✍️",
-        "termino": "Acto jurídico",
-        "color": "#B91C1C",
-        "definicion": "Acto voluntario lícito que tiene por fin inmediato la adquisición, modificación o extinción de relaciones jurídicas. Sus elementos son: sujeto, voluntad, objeto y finalidad jurídica.",
-        "importancia": "Todo contrato, testamento, donación o constitución de sociedad es un acto jurídico. Conocer sus elementos te permite saber cuándo un acto es válido y cuándo puede impugnarse."
-      },
-      {
-        "emoji": "🔨",
-        "termino": "Responsabilidad civil",
-        "color": "#9A3412",
-        "definicion": "Obligación de reparar un daño causado a otra persona. Requiere: conducta antijurídica, daño, relación de causalidad y factor de atribución. Puede ser subjetiva (con culpa) u objetiva (sin necesidad de culpa).",
-        "importancia": "Regula las consecuencias de causar daño. Saber cuándo debés indemnizar y cuándo tenés derecho a ser indemnizado es esencial para la vida cotidiana y profesional."
-      }
-    ],
-    "semaforo_conceptos": [
-      {
-        "emoji": "📜",
-        "termino": "Código Civil y Comercial"
-      },
-      {
-        "emoji": "👤",
-        "termino": "Persona jurídica"
-      },
-      {
-        "emoji": "✍️",
-        "termino": "Acto jurídico"
-      },
-      {
-        "emoji": "🏛️",
-        "termino": "Instrumento público"
-      },
-      {
-        "emoji": "⚖️",
-        "termino": "Responsabilidad civil"
-      }
-    ],
-    "postits_conceptos": [
-      "Persona jurídica",
-      "Acto jurídico",
-      "Instrumento público",
-      "Responsabilidad civil"
+ "formato": "cuaderno-vivo-2027",
+ "version_formato": 1,
+ "estado": "PRUEBA - revisar lo marcado como propuesta",
+ "id": "eeso206_4c_derecho_u2",
+ "escuela": "EESO N°206",
+ "curso": "4° C",
+ "materia": "Derecho",
+ "unidad": 2,
+ "titulo": "El Código Civil y los Actos Jurídicos",
+ "emoji": "📜",
+ "color_primario": "#DC2626",
+ "color_secundario": "#EA580C",
+ "pdf_teoria": "pdfs/eeso206_4c_derecho_u2.pdf",
+ "secciones": {
+  "papel": [
+   "umbral",
+   "mapa",
+   "nucleos",
+   "prueba_final",
+   "cierre"
+  ],
+  "en_linea": [
+   "umbral",
+   "mapa",
+   "nucleos",
+   "senales",
+   "sabias",
+   "cruces",
+   "emocional",
+   "autotest_final",
+   "prueba_final",
+   "cierre"
+  ],
+  "anexo_papel_opcional": [
+   "senales",
+   "sabias",
+   "cruces"
+  ]
+ },
+ "umbral": {
+  "preguntas_disparadoras": [
+   {
+    "emoji": "🏛️",
+    "texto": "¿Sabías que cada vez que firmás un contrato, hacés una donación o redactás un testamento estás realizando un 'acto jurídico'? ¿Qué otros actos de tu vida cotidiana podrían serlo?",
+    "pista": "El Código Civil regula todas esas situaciones. Conocerlo es entender las reglas del juego de la vida legal..."
+   },
+   {
+    "emoji": "👤",
+    "texto": "Una empresa como Mercado Libre tiene derechos y obligaciones igual que una persona. ¿Por qué? ¿En qué se diferencia de una persona humana ante la ley?",
+    "pista": "La distinción entre persona física y jurídica es clave para entender quién puede actuar legalmente y cómo..."
+   },
+   {
+    "emoji": "⚠️",
+    "texto": "Si alguien te firma un contrato bajo amenaza o engaño, ¿ese contrato es válido? ¿Qué pasa con la voluntad de esa persona?",
+    "pista": "Los vicios de la voluntad (error, dolo, violencia) pueden hacer que un acto jurídico sea inválido..."
+   }
+  ],
+  "situaciones_conecta": [
+   {
+    "emoji": "🏠",
+    "label": "Vi cómo un familiar firmó la escritura de una casa ante un escribano"
+   },
+   {
+    "emoji": "📋",
+    "label": "Firmé un contrato de alquiler o un acuerdo entre particulares"
+   },
+   {
+    "emoji": "👶",
+    "label": "Me preguntaron si los menores de 18 pueden firmar contratos por sí solos"
+   },
+   {
+    "emoji": "🚗",
+    "label": "Vi noticias sobre accidentes donde alguien tuvo que indemnizar a otro"
+   }
+  ],
+  "termometro_pregunta": "¿Qué tanto sabés sobre el Código Civil y los actos jurídicos en Argentina?"
+ },
+ "mapa": {
+  "ruta_paradas": [
+   {
+    "id": 1,
+    "emoji": "📜",
+    "title": "Historia del Código Civil",
+    "desc": "Vélez Sarsfield, reformas de 1968 y unificación de 2015 (Ley 26.994)",
+    "color": "#DC2626"
+   },
+   {
+    "id": 2,
+    "emoji": "👤",
+    "title": "Personas físicas y jurídicas",
+    "desc": "Concepto, atributos, capacidad, incapacidad, tutela y curatela",
+    "color": "#B91C1C"
+   },
+   {
+    "id": 3,
+    "emoji": "⚡",
+    "title": "Hechos y actos jurídicos",
+    "desc": "Clasificación, voluntad, elementos esenciales y diferencias clave",
+    "color": "#EA580C"
+   },
+   {
+    "id": 4,
+    "emoji": "📄",
+    "title": "Instrumentos públicos y privados",
+    "desc": "Características, valor probatorio y cuándo usar cada uno",
+    "color": "#C2410C"
+   },
+   {
+    "id": 5,
+    "emoji": "⚖️",
+    "title": "Responsabilidad civil",
+    "desc": "Daño, antijuridicidad, causalidad, factor de atribución y reparación",
+    "color": "#9A3412"
+   }
+  ],
+  "panoramica_bloques": [
+   {
+    "id": "a",
+    "emoji": "📜",
+    "title": "BLOQUE A",
+    "subtitle": "El Código y las Personas",
+    "color": "#DC2626",
+    "items": [
+     "Historia: Vélez Sarsfield (1869), reforma 1968, unificación 2015",
+     "Estructura del CCyC: 6 libros, 2.671 artículos",
+     "Persona humana: inicio desde la concepción",
+     "Persona jurídica: pública, privada e internacional",
+     "Atributos: nombre, capacidad, domicilio, estado civil, patrimonio",
+     "Domicilio real, legal y especial",
+     "Capacidad de derecho y capacidad de hecho"
     ]
-  },
-
-  "sabias": {
-    "flip_cards": [
-      {
-        "emoji": "📚",
-        "color": "#DC2626",
-        "frente": "Vélez Sarsfield redactó el Código Civil original en solo 5 años",
-        "dorso": "Dalmacio Vélez Sarsfield, jurista cordobés nacido en 1800, redactó el primer Código Civil argentino entre 1864 y 1869. Lo hizo prácticamente solo, con una biblioteca personal de miles de libros y sin computadoras ni equipos. El Código original tenía 4.051 artículos y rigió Argentina por más de 140 años hasta la reforma de 2015."
-      },
-      {
-        "emoji": "🐾",
-        "color": "#EA580C",
-        "frente": "El dueño de un perro responde legalmente aunque no haya hecho nada malo",
-        "dorso": "La responsabilidad civil objetiva del CCyC establece que el dueño de un animal responde por los daños que cause, aunque haya tomado todos los cuidados del caso. No es necesario probar culpa. Lo mismo aplica para accidentes con automotores u objetos que generan riesgo. El principio: quien pone en circulación un riesgo, responde por sus consecuencias."
-      },
-      {
-        "emoji": "👶",
-        "color": "#9A3412",
-        "frente": "Una persona puede heredar bienes antes de nacer",
-        "dorso": "El CCyC establece que la persona humana existe desde la concepción. Esto significa que un concebido pero no nacido puede ser beneficiario de una herencia o donación, siempre que nazca con vida. Si nace muerto, esos bienes vuelven al patrimonio original como si nunca los hubiera recibido. Esta protección del concebido es un principio fundamental del derecho civil argentino."
-      }
-    ],
-    "linea_de_tiempo": [
-      {
-        "emoji": "📜",
-        "year": "1869",
-        "text": "Vélez Sarsfield redacta el Código Civil original con 4.051 artículos, inspirado en códigos europeos y latinoamericanos"
-      },
-      {
-        "emoji": "✏️",
-        "year": "1968",
-        "text": "Ley 17.711: primera reforma sustancial, con cambios en familia, responsabilidad civil y contratos"
-      },
-      {
-        "emoji": "🔄",
-        "year": "1995-2011",
-        "text": "Varios proyectos de unificación civil-comercial son debatidos sin llegar a sancionarse"
-      },
-      {
-        "emoji": "🆕",
-        "year": "2015",
-        "text": "Ley 26.994: se aprueba el Código Civil y Comercial unificado con 2.671 artículos, vigente desde agosto de 2015"
-      }
-    ],
-    "encuesta": {
-      "pregunta": "¿Cuál de estos temas te parece más importante para tu vida cotidiana?",
-      "opciones": [
-        {
-          "emoji": "✍️",
-          "text": "Saber cuándo un contrato es válido o puede anularse",
-          "votos_iniciales": 45
-        },
-        {
-          "emoji": "⚖️",
-          "text": "Entender cuándo y cómo se puede reclamar una indemnización",
-          "votos_iniciales": 38
-        },
-        {
-          "emoji": "👤",
-          "text": "Conocer los derechos de menores e incapaces ante la ley",
-          "votos_iniciales": 27
-        }
-      ]
-    }
-  },
-
-  "cruces": {
-    "consigna_general": "Elegí un tema de cada bloque que te haya interesado y preparalo para explicárselo a un compañero. Podés usar esquemas, dibujos, ejemplos... ¡lo que quieras!",
-    "bloques": [
-      {
-        "id": "a",
-        "emoji": "📜",
-        "titulo": "BLOQUE A: El Código y las Personas",
-        "color": "#DC2626",
-        "temas_sugeridos": [
-          "Por qué se unificó el Código Civil y Comercial en 2015 y qué cambió",
-          "Diferencias entre persona humana y persona jurídica con ejemplos reales",
-          "Los cinco atributos de la persona humana y para qué sirve cada uno",
-          "Tipos de domicilio: real, legal y especial — cuándo aplica cada uno",
-          "Diferencia entre capacidad de derecho y capacidad de hecho",
-          "Cómo se adquiere la personería jurídica y para qué sirve"
-        ],
-        "placeholder": "Escribí acá el tema que elegiste y cómo lo vas a explicar..."
-      },
-      {
-        "id": "b",
-        "emoji": "🛡️",
-        "titulo": "BLOQUE B: Incapacidad, Tutela y Curatela",
-        "color": "#EA580C",
-        "temas_sugeridos": [
-          "Diferencia entre incapacidad absoluta y capacidad restringida",
-          "La tutela: quién la ejerce, cuándo termina y cuáles son las responsabilidades",
-          "La curatela: cómo se diferencia de la tutela y para qué sirve",
-          "El sistema de apoyos: la visión moderna de la discapacidad y la autonomía",
-          "Por qué la incapacidad protege y no castiga",
-          "Qué pasa con un menor de 13 años que quiere celebrar un contrato"
-        ],
-        "placeholder": "Escribí acá el tema que elegiste y cómo lo vas a explicar..."
-      },
-      {
-        "id": "c",
-        "emoji": "⚖️",
-        "titulo": "BLOQUE C: Actos Jurídicos y Responsabilidad Civil",
-        "color": "#9A3412",
-        "temas_sugeridos": [
-          "Clasificación de los hechos: naturales, humanos, simples, jurídicos",
-          "Diferencia entre hecho jurídico y acto jurídico con ejemplos",
-          "Los elementos del acto jurídico: voluntad, objeto y finalidad",
-          "Instrumento público vs. instrumento privado: cuándo usar cada uno",
-          "Los cuatro requisitos para que exista responsabilidad civil",
-          "Diferencia entre responsabilidad subjetiva y objetiva con ejemplos prácticos"
-        ],
-        "placeholder": "Escribí acá el tema que elegiste y cómo lo vas a explicar..."
-      }
+   },
+   {
+    "id": "b",
+    "emoji": "🛡️",
+    "title": "BLOQUE B",
+    "subtitle": "Incapacidad, Tutela y Curatela",
+    "color": "#EA580C",
+    "items": [
+     "Incapacidad absoluta (Art. 24 CCyC)",
+     "Capacidad restringida (Art. 32 CCyC)",
+     "Tutela: menores sin patria potestad",
+     "Curatela: adultos declarados incapaces",
+     "Sistema de apoyos: el enfoque moderno",
+     "Revisión periódica de sentencias (cada 3 años)",
+     "Diferencia entre tutela y curatela"
     ]
-  },
-
-  "relectura": {
-    "tribunal": {
-      "titulo_debate": "¿Debería la mayoría de edad legal bajarse a 16 años en Argentina?",
-      "contexto": "Actualmente la capacidad de hecho plena se adquiere a los 18 años. Sin embargo, los adolescentes de 16 y 17 años ya tienen capacidad progresiva en muchos aspectos (trabajo, decisiones médicas). Hay quienes argumentan que en la práctica ya actúan como adultos. ¿Debería la ley reflejar esa realidad?",
-      "roles": [
-        {
-          "id": "fiscal",
-          "emoji": "🟢",
-          "label": "A favor de bajarla a 16",
-          "desc": "Argumentá por qué los adolescentes de 16 años ya tienen madurez suficiente para la capacidad plena: trabajan, votan en elecciones, toman decisiones médicas y asumen responsabilidades reales",
-          "color": "#10B981"
-        },
-        {
-          "id": "defensa",
-          "emoji": "🔴",
-          "label": "En contra de bajarla",
-          "desc": "Argumentá por qué mantener los 18 años protege a los adolescentes de decisiones precipitadas, contratos abusivos o situaciones que no pueden dimensionar plenamente a esa edad",
-          "color": "#DC2626"
-        },
-        {
-          "id": "juez",
-          "emoji": "⚖️",
-          "label": "Posición equilibrada",
-          "desc": "Proponé un sistema intermedio: ¿qué actos deberían poder hacer solos a los 16 y cuáles deberían seguir requiriendo asistencia de adultos?",
-          "color": "#EA580C"
-        }
-      ]
+   },
+   {
+    "id": "c",
+    "emoji": "⚖️",
+    "title": "BLOQUE C",
+    "subtitle": "Actos Jurídicos y Responsabilidad",
+    "color": "#9A3412",
+    "items": [
+     "Hechos naturales, humanos, simples y jurídicos",
+     "Hechos voluntarios vs. involuntarios",
+     "Definición y elementos del acto jurídico",
+     "Instrumentos públicos y privados",
+     "Responsabilidad civil: concepto y elementos",
+     "Factores de atribución: subjetivo y objetivo",
+     "Daño patrimonial y extrapatrimonial"
+    ]
+   }
+  ],
+  "mapa_mental": {
+   "centro": {
+    "emoji": "📜",
+    "title": "CÓDIGO CIVIL Y COMERCIAL"
+   },
+   "ramas": [
+    {
+     "id": "personas",
+     "emoji": "👤",
+     "title": "Personas",
+     "color": "#DC2626",
+     "items": [
+      "Humana: desde la concepción",
+      "Jurídica: pública, privada, internacional",
+      "Atributos: nombre, domicilio, capacidad",
+      "Incapacidad, tutela y curatela"
+     ]
     },
-    "tesis": {
-      "consigna": "Formulá una tesis sobre la responsabilidad civil objetiva en la Argentina contemporánea. Incluí: (1) Tu tesis principal, (2) Dos ejemplos concretos que la apoyen, (3) Dos objeciones posibles al sistema, (4) Una conclusión que defienda tu postura sobre si el sistema actual protege adecuadamente a las víctimas."
+    {
+     "id": "actos",
+     "emoji": "✍️",
+     "title": "Actos Jurídicos",
+     "color": "#EA580C",
+     "items": [
+      "Voluntario + lícito + finalidad jurídica",
+      "Elementos: sujeto, voluntad, objeto, forma",
+      "Instrumentos públicos y privados",
+      "Vicios: error, dolo, violencia"
+     ]
     },
-    "critica": {
-      "consigna": "Analizá críticamente el sistema de tutela y curatela tradicional vs. el sistema moderno de apoyos: ¿Qué visión de la discapacidad tiene cada uno? ¿Cuál respeta más la dignidad de la persona? ¿Qué limitaciones tiene el sistema de apoyos en la práctica? ¿Qué cambiarías para hacerlo más efectivo?"
+    {
+     "id": "hechos",
+     "emoji": "⚡",
+     "title": "Hechos Jurídicos",
+     "color": "#B91C1C",
+     "items": [
+      "Naturales vs. humanos",
+      "Simples vs. jurídicos",
+      "Voluntarios vs. involuntarios",
+      "Consecuencias: inmediatas, mediatas, casuales"
+     ]
+    },
+    {
+     "id": "responsabilidad",
+     "emoji": "⚖️",
+     "title": "Responsabilidad Civil",
+     "color": "#9A3412",
+     "items": [
+      "Antijuridicidad + daño + causalidad + atribución",
+      "Subjetiva: dolo o culpa",
+      "Objetiva: sin necesidad de culpa",
+      "Reparación integral del daño"
+     ]
     }
-  },
-
-  "autotest": {
-    "banco_respuestas_docente": [
-      "1. B - La Ley 26.994 unificó el Código Civil y Comercial, vigente desde agosto de 2015 (p. 2-3)",
-      "2. C - Prenombre y apellido, capacidad, domicilio, estado civil y patrimonio (p. 7)",
-      "3. A - Desde la concepción, adquiriendo protección legal integral (p. 6-7)",
-      "4. B - Domicilio especial: las partes lo eligen para un acto o relación jurídica determinada (p. 10)",
-      "5. C - Toda persona humana goza de capacidad de derecho desde su concepción, sin distinción alguna (p. 11)",
-      "6. A - Tutela: para menores sin patria potestad; curatela: para adultos declarados incapaces (p. 13-14)",
-      "7. B - Máximo cada 3 años, para adecuar el sistema de apoyos a la evolución de la persona (p. 15)",
-      "8. C - Acto jurídico: la persona actúa CON intención de producir efectos jurídicos (p. 22)",
-      "9. A - Instrumento público: intervención de funcionario público, fecha cierta, presunción de autenticidad (p. 24)",
-      "10. B - Los cuatro requisitos son: conducta antijurídica, daño, relación de causalidad y factor de atribución (p. 31)",
-      "11. VERDADERO - La persona humana existe desde la concepción (p. 6-7)",
-      "12. FALSO - Los hechos involuntarios no generan responsabilidad para su autor (p. 20)",
-      "13. VERDADERO - El instrumento privado requiere reconocimiento de firmas para plena eficacia probatoria (p. 25)",
-      "14. FALSO - En la responsabilidad objetiva no es necesario probar culpa ni intención (p. 28-32)",
-      "15. VERDADERO - El sistema de apoyos busca la medida menos restrictiva y prioriza la autonomía personal (p. 15)"
-    ],
-    "preguntas": [
-      {
-        "pregunta": "¿Qué ley unificó el Código Civil y Comercial argentino, vigente desde 2015?",
-        "opciones": [
-          "Ley 17.711",
-          "Ley 26.994",
-          "Ley 20.744",
-          "Ley 24.013"
-        ],
-        "correcta": 1,
-        "explicacion": "La Ley 26.994 sancionó el Código Civil y Comercial de la Nación, unificando la normativa civil y comercial en un único cuerpo legal con 2.671 artículos, vigente desde agosto de 2015. Revisá las páginas 2-3."
-      },
-      {
-        "pregunta": "¿Cuáles son los cinco atributos de la persona humana según el CCyC?",
-        "opciones": [
-          "Nombre, DNI, domicilio, trabajo y salud",
-          "Nombre, edad, domicilio, religión y nacionalidad",
-          "Nombre, capacidad, domicilio, estado civil y patrimonio",
-          "Nombre, apellido, CUIL, domicilio y estado civil"
-        ],
-        "correcta": 2,
-        "explicacion": "Los cinco atributos de la persona humana son: nombre (prenombre y apellido), capacidad (aptitud jurídica), domicilio (ubicación legal), estado civil (situación jurídica familiar) y patrimonio (bienes de valor económico). Más en la página 7."
-      },
-      {
-        "pregunta": "¿Desde cuándo existe legalmente la persona humana según el Código Civil y Comercial?",
-        "opciones": [
-          "Desde la concepción, adquiriendo protección legal integral",
-          "Desde el nacimiento con vida",
-          "Desde la inscripción en el Registro Civil",
-          "Desde los 18 años de edad"
-        ],
-        "correcta": 0,
-        "explicacion": "El CCyC establece que la existencia de la persona humana comienza con la concepción. Desde ese momento es titular de derechos fundamentales, aunque su ejercicio pleno esté supeditado al nacimiento con vida. Revisá las páginas 6-7."
-      },
-      {
-        "pregunta": "¿Qué tipo de domicilio eligen las partes para un contrato específico?",
-        "opciones": [
-          "Domicilio real",
-          "Domicilio especial",
-          "Domicilio legal",
-          "Domicilio fiscal"
-        ],
-        "correcta": 1,
-        "explicacion": "El domicilio especial es el que las partes eligen para un acto o relación jurídica determinada. Su efecto es limitado a esa relación específica y puede ser contractual o procesal. Revisá la página 10."
-      },
-      {
-        "pregunta": "¿Desde cuándo existe la capacidad de derecho en las personas humanas?",
-        "opciones": [
-          "Desde los 18 años de edad",
-          "Desde el nacimiento con vida",
-          "Desde la concepción, sin distinción alguna",
-          "Desde la mayoría de edad judicial"
-        ],
-        "correcta": 2,
-        "explicacion": "Toda persona humana goza de capacidad de derecho (aptitud para ser titular de derechos y obligaciones) desde su concepción, sin distinción alguna. Es diferente a la capacidad de hecho, que se adquiere plenamente a los 18 años. Ver página 11."
-      },
-      {
-        "pregunta": "¿Cuál es la diferencia principal entre tutela y curatela?",
-        "opciones": [
-          "La tutela protege adultos; la curatela protege menores",
-          "La tutela protege menores sin patria potestad; la curatela protege adultos declarados incapaces",
-          "Son lo mismo pero con diferente nombre según la edad del juez",
-          "La tutela es voluntaria; la curatela siempre es obligatoria"
-        ],
-        "correcta": 1,
-        "explicacion": "La tutela es para menores de edad que no están bajo patria potestad. La curatela se aplica a adultos que han sido declarados incapaces o con capacidad restringida por sentencia judicial. Ambas implican protección, pero para personas en situaciones distintas. Ver páginas 13-14."
-      },
-      {
-        "pregunta": "¿Con qué frecuencia máxima deben revisarse las sentencias que restringen la capacidad?",
-        "opciones": [
-          "Cada 5 años",
-          "Cada 10 años",
-          "Cada 3 años, según el Art. 40 CCyC",
-          "Solo cuando la persona lo solicite"
-        ],
-        "correcta": 2,
-        "explicacion": "El Art. 40 CCyC establece que las sentencias que restringen la capacidad deben revisarse periódicamente con un máximo de cada 3 años, para adecuar el sistema de apoyos a la evolución de la persona. Revisá la página 15."
-      },
-      {
-        "pregunta": "¿Cuál es la diferencia clave entre un hecho jurídico y un acto jurídico?",
-        "opciones": [
-          "El hecho jurídico siempre lo produce la naturaleza; el acto jurídico, el hombre",
-          "El hecho jurídico produce efectos sin que haya intención; el acto jurídico implica voluntad de producir esos efectos",
-          "El acto jurídico no tiene consecuencias legales; el hecho jurídico sí",
-          "No hay diferencia: son sinónimos en el derecho argentino"
-        ],
-        "correcta": 1,
-        "explicacion": "La diferencia clave es la intención: el hecho jurídico produce efectos jurídicos aunque no haya intención (ej: nacimiento, muerte, accidente). El acto jurídico implica que la persona actúa CON intención de producir esos efectos (ej: contrato, testamento, donación). Ver página 22."
-      },
-      {
-        "pregunta": "¿Cuál de estas es una característica exclusiva del instrumento público?",
-        "opciones": [
-          "Intervención de funcionario público competente y presunción de autenticidad",
-          "Puede ser redactado por cualquiera de las partes libremente",
-          "Solo vale entre las partes firmantes, no frente a terceros",
-          "No necesita firma ni fecha para tener validez"
-        ],
-        "correcta": 0,
-        "explicacion": "El instrumento público se caracteriza por la intervención de un funcionario público competente (escribano, juez, oficial de registro civil), fecha cierta, presunción de autenticidad y cumplimiento de solemnidades legales. Goza de fe pública, a diferencia del privado. Ver página 24."
-      },
-      {
-        "pregunta": "¿Cuáles son los cuatro requisitos para que exista responsabilidad civil?",
-        "opciones": [
-          "Intención, daño, testigos y documentación",
-          "Conducta antijurídica, daño, relación de causalidad y factor de atribución",
-          "Culpa, dolo, perjuicio y juicio previo",
-          "Contrato previo, incumplimiento, daño e indemnización acordada"
-        ],
-        "correcta": 1,
-        "explicacion": "Para que exista responsabilidad civil deben concurrir los cuatro requisitos: (1) conducta antijurídica, (2) daño real, (3) relación de causalidad entre la conducta y el daño, y (4) factor de atribución (dolo, culpa o responsabilidad objetiva). Si falta alguno, no hay obligación de indemnizar. Ver página 31."
-      }
-    ],
-    "verdadero_falso": [
-      {
-        "texto": "La existencia de la persona humana comienza desde la concepción, según el Código Civil y Comercial",
-        "correcto": true,
-        "explicacion": "VERDADERO. El CCyC establece que la persona humana existe desde la concepción, siendo titular de derechos fundamentales desde ese momento. Su ejercicio pleno está supeditado al nacimiento con vida, pero la protección legal comienza antes. Repasá las páginas 6-7."
-      },
-      {
-        "texto": "Los hechos involuntarios generan responsabilidad civil para su autor",
-        "correcto": false,
-        "explicacion": "FALSO. Los hechos involuntarios (realizados sin discernimiento, intención o libertad, como los actos de una persona bajo violencia o un demente) no generan responsabilidad para su autor. La responsabilidad civil surge de los hechos voluntarios. Revisá la página 20."
-      },
-      {
-        "texto": "Un instrumento privado entre particulares requiere reconocimiento de firmas para tener plena eficacia probatoria",
-        "correcto": true,
-        "explicacion": "VERDADERO. A diferencia del instrumento público (que goza de fe pública automáticamente), el instrumento privado adquiere valor probatorio pleno solo cuando las firmas de las partes son reconocidas judicialmente o declaradas auténticas. Revisá la página 25."
-      },
-      {
-        "texto": "En la responsabilidad civil objetiva es necesario probar que la persona actuó con intención de dañar",
-        "correcto": false,
-        "explicacion": "FALSO. En la responsabilidad objetiva no se necesita probar culpa ni intención. La persona responde aunque no haya actuado con dolo ni descuido. Ejemplo: el dueño de un perro que muerde responde aunque haya tomado todos los cuidados. Ver páginas 28-32."
-      },
-      {
-        "texto": "El sistema de apoyos del CCyC busca la medida menos restrictiva de la capacidad, priorizando la autonomía de la persona",
-        "correcto": true,
-        "explicacion": "VERDADERO. El CCyC, alineado con la Convención sobre los Derechos de las Personas con Discapacidad, establece que el sistema de apoyos busca que la persona tome sus propias decisiones. La restricción de la capacidad es una medida excepcional, siempre la menos restrictiva posible. Revisá la página 15."
-      }
-    ]
-  },
-
-  "cierre": {
-    "glosario": [
-      {
-        "emoji": "📜",
-        "termino": "Código Civil y Comercial (CCyC)",
-        "categoria": "Fuente del derecho",
-        "definicion": "Ley 26.994, vigente desde agosto de 2015. Unifica la normativa civil y comercial argentina en 2.671 artículos organizados en 6 libros. Reemplazó al Código Civil de Vélez Sarsfield (1869)."
-      },
-      {
-        "emoji": "👤",
-        "termino": "Persona humana",
-        "categoria": "Sujeto de derecho",
-        "definicion": "Individuo con existencia real y tangible. Su personalidad jurídica se inicia desde la concepción. Posee cinco atributos: nombre, capacidad, domicilio, estado civil y patrimonio."
-      },
-      {
-        "emoji": "🏢",
-        "termino": "Persona jurídica",
-        "categoria": "Sujeto de derecho",
-        "definicion": "Ente abstracto creado por la ley para lograr fines específicos. Adquiere personalidad jurídica con la inscripción en registros públicos. Se clasifica en pública, privada e internacional."
-      },
-      {
-        "emoji": "⚖️",
-        "termino": "Capacidad de derecho",
-        "categoria": "Atributo",
-        "definicion": "Aptitud para ser titular de derechos y obligaciones. Toda persona humana la tiene desde su concepción, sin distinción. La ley puede establecer incapacidades relativas y específicas."
-      },
-      {
-        "emoji": "✋",
-        "termino": "Capacidad de hecho",
-        "categoria": "Atributo",
-        "definicion": "Aptitud para ejercer por sí misma los derechos y cumplir las obligaciones de forma autónoma. Se adquiere plenamente a los 18 años. Puede estar restringida por sentencia judicial."
-      },
-      {
-        "emoji": "👦",
-        "termino": "Tutela",
-        "categoria": "Protección jurídica",
-        "definicion": "Institución legal para proteger la persona y bienes de un menor de edad sin patria potestad (Art. 104 CCyC). El tutor representa al menor en actos jurídicos y administra sus bienes."
-      },
-      {
-        "emoji": "🧑‍⚕️",
-        "termino": "Curatela",
-        "categoria": "Protección jurídica",
-        "definicion": "Institución para proteger a adultos declarados incapaces por sentencia judicial (Art. 138 CCyC). El curador puede actuar como representante total o como sistema de apoyo según la sentencia."
-      },
-      {
-        "emoji": "✍️",
-        "termino": "Acto jurídico",
-        "categoria": "Actos y hechos",
-        "definicion": "Acto voluntario lícito que tiene por fin inmediato la adquisición, modificación o extinción de relaciones o situaciones jurídicas. Requiere: sujeto capaz, voluntad no viciada, objeto lícito y finalidad jurídica."
-      },
-      {
-        "emoji": "🏛️",
-        "termino": "Instrumento público",
-        "categoria": "Formas",
-        "definicion": "Documento autorizado por funcionario público en ejercicio de sus funciones. Goza de fe pública y presunción de autenticidad solo desvirtualizable judicialmente. Ej: escrituras, actas notariales, documentos del Registro Civil."
-      },
-      {
-        "emoji": "⚖️",
-        "termino": "Responsabilidad civil",
-        "categoria": "Obligaciones",
-        "definicion": "Obligación de reparar un daño causado a otra persona. Requiere: conducta antijurídica, daño, relación de causalidad y factor de atribución. Puede ser subjetiva (dolo/culpa) u objetiva (sin necesidad de culpa)."
-      }
-    ],
-    "recursos": [
-      {
-        "tipo": "🌐 Web",
-        "title": "InfoLEG — Código Civil y Comercial completo",
-        "desc": "Texto oficial y actualizado del CCyC disponible en el portal del Ministerio de Justicia. Podés buscar cualquier artículo mencionado en la unidad",
-        "nivel": "Todos los niveles",
-        "color": "#DC2626"
-      },
-      {
-        "tipo": "📖 Libro",
-        "title": "Manual de Derecho Civil — Ricardo Lorenzetti",
-        "desc": "El principal comentarista del CCyC de 2015, ex presidente de la Corte Suprema. Sus manuales son la referencia académica más usada para entender la reforma",
-        "nivel": "Avanzado",
-        "color": "#EA580C"
-      },
-      {
-        "tipo": "🌐 Web",
-        "title": "Argentina.gob.ar — Trámites y derechos civiles",
-        "desc": "Portal oficial con información sobre domicilio, nombres, registros y otros temas del CCyC aplicados a trámites reales de la vida cotidiana",
-        "nivel": "Introductorio",
-        "color": "#B91C1C"
-      },
-      {
-        "tipo": "🎬 Video",
-        "title": "Canal de YouTube del Ministerio de Justicia — Explicaciones del CCyC",
-        "desc": "Videos institucionales explicando los cambios más importantes del Código Civil y Comercial en lenguaje accesible para no especialistas",
-        "nivel": "Introductorio",
-        "color": "#9A3412"
-      },
-      {
-        "tipo": "📄 Artículo",
-        "title": "CIJ — Centro de Información Judicial (cij.gov.ar)",
-        "desc": "Acceso a fallos judiciales reales. Podés buscar casos de responsabilidad civil, tutela, curatela o actos jurídicos para ver cómo se aplican en la práctica",
-        "nivel": "Avanzado",
-        "color": "#7F1D1D"
-      }
-    ]
+   ]
   }
+ },
+ "nucleos": [
+  {
+   "id": "a",
+   "bloque_info": {
+    "id": "a",
+    "emoji": "📜",
+    "titulo": "BLOQUE A: El Código Civil y las Personas",
+    "color": "#DC2626",
+    "paginas": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ]
+   },
+   "actividades": {
+    "n1_ordenar_cronologicamente": {
+     "consigna": "Ordená los hitos históricos del Código Civil argentino desde el más antiguo al más reciente:",
+     "paginas_referencia": "2-3",
+     "items": [
+      {
+       "id": 0,
+       "emoji": "📜",
+       "text": "Sanción del Código Civil original por Vélez Sarsfield (4.051 artículos)"
+      },
+      {
+       "id": 1,
+       "emoji": "✏️",
+       "text": "Reforma parcial — Ley 17.711: cambios en familia, responsabilidad civil y contratos"
+      },
+      {
+       "id": 2,
+       "emoji": "📋",
+       "text": "Proyectos de unificación civil-comercial en el Congreso"
+      },
+      {
+       "id": 3,
+       "emoji": "🆕",
+       "text": "Sanción del Código Civil y Comercial unificado — Ley 26.994 (2.671 artículos)"
+      }
+     ],
+     "orden_correcto": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    "n2_clasificador": {
+     "consigna": "Clasificá cada ejemplo según corresponda a Persona Humana o Persona Jurídica:",
+     "paginas_referencia": "6",
+     "categorias": [
+      {
+       "name": "Persona Humana",
+       "emoji": "👤",
+       "color": "#DC2626"
+      },
+      {
+       "name": "Persona Jurídica",
+       "emoji": "🏢",
+       "color": "#EA580C"
+      }
+     ],
+     "items": [
+      {
+       "id": 0,
+       "text": "Una S.A. (Sociedad Anónima) que compra un inmueble",
+       "categoria_correcta": 1
+      },
+      {
+       "id": 1,
+       "text": "Un recién nacido que hereda bienes de sus abuelos",
+       "categoria_correcta": 0
+      },
+      {
+       "id": 2,
+       "text": "El Estado Nacional que dicta una ley",
+       "categoria_correcta": 1
+      },
+      {
+       "id": 3,
+       "text": "Una persona que firma un contrato de alquiler",
+       "categoria_correcta": 0
+      },
+      {
+       "id": 4,
+       "text": "Una ONG que recibe donaciones para fines sociales",
+       "categoria_correcta": 1
+      },
+      {
+       "id": 5,
+       "text": "Un adolescente de 16 años que trabaja con autorización",
+       "categoria_correcta": 0
+      }
+     ]
+    },
+    "n3_completar_mapa": {
+     "paginas_referencia": "3-10",
+     "blanks": [
+      {
+       "id": "b1",
+       "texto_antes": "La existencia de la persona humana comienza con la",
+       "respuesta_correcta": "concepción",
+       "pista": "C_________"
+      },
+      {
+       "id": "b2",
+       "texto_antes": "La capacidad plena de hecho se adquiere con la mayoría de edad, que en Argentina es a los",
+       "respuesta_correcta": "18 años",
+       "pista": "__ años"
+      },
+      {
+       "id": "b3",
+       "texto_antes": "El lugar donde la ley presume que una persona reside sin admitir prueba en contrario se llama domicilio",
+       "respuesta_correcta": "legal",
+       "pista": "L____"
+      }
+     ]
+    },
+    "n4_verdadero_falso": {
+     "paginas_referencia": "6-11",
+     "afirmaciones": [
+      {
+       "texto": "Una persona jurídica tiene existencia física igual que una persona humana",
+       "correcto": false,
+       "explicacion": "Falso. Las personas jurídicas son entes abstractos creados por la ley, sin existencia física. Su personalidad se adquiere con la inscripción en registros públicos, no con el nacimiento."
+      },
+      {
+       "texto": "El apellido de los hijos de matrimonio puede ser el de uno de los progenitores o el compuesto de ambos",
+       "correcto": true,
+       "explicacion": "Verdadero. El CCyC otorga mayor flexibilidad: los progenitores pueden elegir el apellido de uno de ellos o el compuesto de ambos en el orden que decidan para el primer hijo, y esa elección rige para todos los hijos comunes."
+      },
+      {
+       "texto": "El domicilio real puede cambiarse libremente sin necesidad de autorización judicial",
+       "correcto": true,
+       "explicacion": "Verdadero. El domicilio real es voluntario y puede modificarse con la sola mudanza efectiva. No requiere ningún trámite judicial ni administrativo para su cambio."
+      }
+     ]
+    },
+    "n5_relacionar_columnas": {
+     "paginas_referencia": "7-10",
+     "pares": [
+      {
+       "izquierda": "Nombre",
+       "derecha": "Prenombre y apellido para identificación de la persona",
+       "emoji": "🪪"
+      },
+      {
+       "izquierda": "Capacidad",
+       "derecha": "Aptitud para adquirir derechos y contraer obligaciones",
+       "emoji": "⚖️"
+      },
+      {
+       "izquierda": "Domicilio",
+       "derecha": "Lugar de residencia para efectos legales",
+       "emoji": "🏠"
+      },
+      {
+       "izquierda": "Patrimonio",
+       "derecha": "Conjunto de bienes y derechos de valor económico",
+       "emoji": "💰"
+      }
+     ]
+    },
+    "n6_palabra_intrusa": {
+     "consigna": "Encontrá la palabra intrusa en cada grupo",
+     "paginas_referencia": "6-10",
+     "grupos": [
+      {
+       "id": 0,
+       "emoji": "👤",
+       "pregunta": "¿Cuál NO es un atributo de la persona humana según el CCyC?",
+       "paginas": "7",
+       "palabras": [
+        {
+         "text": "Nombre",
+         "es_intrusa": false
+        },
+        {
+         "text": "Domicilio",
+         "es_intrusa": false
+        },
+        {
+         "text": "Número de CUIT",
+         "es_intrusa": true
+        },
+        {
+         "text": "Estado civil",
+         "es_intrusa": false
+        }
+       ],
+       "explicacion": "El número de CUIT no es un atributo de la persona humana. Los atributos son: nombre, capacidad, domicilio, estado civil y patrimonio. El CUIT es un identificador fiscal, no un atributo jurídico."
+      },
+      {
+       "id": 1,
+       "emoji": "🏛️",
+       "pregunta": "¿Cuál NO es una persona jurídica de derecho público?",
+       "paginas": "16-17",
+       "palabras": [
+        {
+         "text": "Estado Nacional",
+         "es_intrusa": false
+        },
+        {
+         "text": "Municipio de Venado Tuerto",
+         "es_intrusa": false
+        },
+        {
+         "text": "Sociedad Anónima",
+         "es_intrusa": true
+        },
+        {
+         "text": "Iglesia Católica",
+         "es_intrusa": false
+        }
+       ],
+       "explicacion": "La Sociedad Anónima es una persona jurídica de derecho privado, creada por particulares con fines económicos. Las personas jurídicas de derecho público son el Estado Nacional, provincias, municipios, entidades autárquicas y la Iglesia Católica."
+      }
+     ]
+    },
+    "n8_causa_efecto": {
+     "paginas_referencia": "6-11",
+     "causas": [
+      {
+       "id": 0,
+       "emoji": "👶",
+       "text": "Una persona concibe un hijo"
+      },
+      {
+       "id": 1,
+       "emoji": "📋",
+       "text": "Un grupo de personas constituye una S.R.L. e inscribe el estatuto"
+      },
+      {
+       "id": 2,
+       "emoji": "🏠",
+       "text": "Una persona se muda efectivamente a otra ciudad"
+      },
+      {
+       "id": 3,
+       "emoji": "📅",
+       "text": "Una persona cumple 18 años"
+      }
+     ],
+     "efectos": [
+      {
+       "id": 0,
+       "causa_id": 0,
+       "emoji": "🛡️",
+       "text": "El concebido adquiere protección legal como persona humana desde ese momento"
+      },
+      {
+       "id": 1,
+       "causa_id": 1,
+       "emoji": "🏢",
+       "text": "La S.R.L. adquiere personalidad jurídica propia, independiente de sus socios"
+      },
+      {
+       "id": 2,
+       "causa_id": 2,
+       "emoji": "📍",
+       "text": "Su domicilio real cambia sin necesidad de ningún trámite judicial"
+      },
+      {
+       "id": 3,
+       "causa_id": 3,
+       "emoji": "✅",
+       "text": "Adquiere capacidad de hecho plena para realizar actos jurídicos por sí misma"
+      }
+     ]
+    },
+    "n9_ordenar_proceso": {
+     "consigna": "Ordená los pasos para que una asociación civil obtenga personería jurídica:",
+     "paginas_referencia": "18",
+     "pasos_en_orden_correcto": [
+      {
+       "id": 0,
+       "emoji": "🤝",
+       "text": "Un grupo de personas decide constituir una asociación civil con fines específicos"
+      },
+      {
+       "id": 1,
+       "emoji": "📝",
+       "text": "Redactan el estatuto con los objetivos, nombre y reglas de funcionamiento"
+      },
+      {
+       "id": 2,
+       "emoji": "📋",
+       "text": "Presentan la documentación ante la autoridad de registro (IGJ u organismo provincial)"
+      },
+      {
+       "id": 3,
+       "emoji": "🔍",
+       "text": "El organismo evalúa si cumple los requisitos legales"
+      },
+      {
+       "id": 4,
+       "emoji": "✅",
+       "text": "Se otorga la personería jurídica y la asociación puede actuar legalmente"
+      }
+     ]
+    }
+   },
+   "autochequeo": [
+    {
+     "pregunta": "¿Quién redactó el primer Código Civil argentino?",
+     "opciones": [
+      "Juan Bautista Alberdi",
+      "Dalmacio Vélez Sarsfield",
+      "Domingo F. Sarmiento",
+      "Manuel Belgrano"
+     ],
+     "correcta": 1,
+     "explicacion": "El jurista cordobés Dalmacio Vélez Sarsfield redactó el Código Civil original, sancionado en 1869. Repasá la página 2.",
+     "propuesta": true
+    },
+    {
+     "pregunta": "¿Cuál de estos es un ejemplo de persona jurídica?",
+     "opciones": [
+      "Un bebé recién nacido inscripto en el Registro Civil",
+      "Una vecina que alquila su departamento",
+      "Un comerciante que vende ropa en su local",
+      "Un club de barrio organizado como asociación civil"
+     ],
+     "correcta": 3,
+     "explicacion": "Las asociaciones civiles, como los clubes, son personas jurídicas: entes creados por la ley, distintos de sus miembros. Repasá la página 6.",
+     "propuesta": true
+    },
+    {
+     "pregunta": "¿Qué es el domicilio real de una persona?",
+     "opciones": [
+      "El lugar donde reside habitualmente con intención de quedarse",
+      "El lugar que la ley le fija por su función o cargo",
+      "El lugar que elige solo para cumplir un contrato",
+      "La dirección de la escuela o del trabajo al que va"
+     ],
+     "correcta": 0,
+     "explicacion": "El domicilio real se forma con la residencia física en un lugar y la intención de permanecer en él. Repasá la página 10.",
+     "propuesta": true
+    }
+   ],
+   "reflexion": {
+    "defini_con_tus_palabras": {
+     "paginas_referencia": "6-11",
+     "conceptos": [
+      {
+       "termino": "Persona jurídica",
+       "pista": "¿Cómo se llama el ente creado por la ley que tiene derechos y obligaciones propias, aunque no sea un ser humano?",
+       "palabras_clave": [
+        "ente",
+        "abstracto",
+        "ley",
+        "capacidad",
+        "derechos",
+        "obligaciones",
+        "inscripción",
+        "miembros"
+       ],
+       "respuesta_modelo": "Es un ente abstracto creado por la ley para lograr fines específicos, que puede adquirir derechos y contraer obligaciones en forma independiente de sus miembros. Adquiere su personalidad al inscribirse en un registro público, como la Inspección General de Justicia.",
+       "respuesta_modelo_propuesta": true
+      },
+      {
+       "termino": "Capacidad de derecho",
+       "pista": "¿Cómo se llama la aptitud que toda persona tiene para ser titular de derechos y obligaciones desde su concepción?",
+       "palabras_clave": [
+        "titular",
+        "derechos",
+        "obligaciones",
+        "aptitud",
+        "concepción",
+        "goce",
+        "inherente"
+       ],
+       "respuesta_modelo": "Es la aptitud para ser titular de derechos y obligaciones, también llamada capacidad de goce. Toda persona humana la tiene desde su concepción, aunque la ley puede fijar incapacidades de derecho puntuales para proteger a terceros.",
+       "respuesta_modelo_propuesta": true
+      },
+      {
+       "termino": "Domicilio especial",
+       "pista": "¿Qué tipo de domicilio eligen las partes para un acto jurídico determinado, como un contrato?",
+       "palabras_clave": [
+        "elegir",
+        "contrato",
+        "relación",
+        "limitado",
+        "acto",
+        "procesal",
+        "contractual",
+        "específico"
+       ],
+       "respuesta_modelo": "Es el domicilio que las partes eligen para un acto o una relación jurídica determinada, por ejemplo un contrato. Solo vale para esa relación y puede ser contractual o procesal.",
+       "respuesta_modelo_propuesta": true
+      }
+     ]
+    },
+    "comparador": {
+     "paginas_referencia": "6",
+     "concepto_a": {
+      "nombre": "Persona Humana",
+      "emoji": "👤",
+      "color": "#DC2626"
+     },
+     "concepto_b": {
+      "nombre": "Persona Jurídica",
+      "emoji": "🏢",
+      "color": "#EA580C"
+     },
+     "respuesta_modelo": {
+      "similitudes": [
+       "Las dos son sujetos de derecho: pueden adquirir derechos y contraer obligaciones",
+       "Las dos pueden ser propietarias, contratar y responder ante la ley"
+      ],
+      "diferencias_a": [
+       "Tiene existencia real y física",
+       "Su existencia comienza con la concepción"
+      ],
+      "diferencias_b": [
+       "Su existencia es legal, no física: es un ente creado por la ley",
+       "Adquiere personalidad al inscribirse en un registro público"
+      ]
+     },
+     "respuesta_modelo_propuesta": true
+    },
+    "pregunta": {
+     "titulo": "El Código en tu vida diaria",
+     "origen": "nueva",
+     "consigna": "El apunte dice que el Código Civil y Comercial afecta directamente la vida cotidiana de todas las personas. Explicá cómo te alcanza a vos lo que estudiaste en el Bloque A. Usá al menos dos conceptos del bloque (persona humana, nombre, domicilio, capacidad de derecho o capacidad de hecho) y un ejemplo de tu vida cotidiana.",
+     "lineas_papel": 8,
+     "rubrica": {
+      "niveles": [
+       "Logrado",
+       "En proceso",
+       "A revisar"
+      ],
+      "puntaje_por_nivel": [
+       2,
+       1,
+       0
+      ],
+      "criterios": [
+       {
+        "criterio": "Usa conceptos del bloque",
+        "logrado": "Usa dos o más conceptos y los explica bien",
+        "en_proceso": "Nombra un concepto o los usa sin explicarlos",
+        "a_revisar": "No usa conceptos del bloque"
+       },
+       {
+        "criterio": "Da un ejemplo propio",
+        "logrado": "El ejemplo es de su vida y se relaciona con los conceptos",
+        "en_proceso": "Da un ejemplo pero no lo relaciona",
+        "a_revisar": "No da ejemplo"
+       },
+       {
+        "criterio": "Explica con sus palabras",
+        "logrado": "Explica la idea con sus palabras y con razones",
+        "en_proceso": "Explica a medias o sin razones",
+        "a_revisar": "Copia frases del apunte"
+       }
+      ],
+      "propuesta": true
+     },
+     "respuesta_modelo": "Soy una persona humana y tengo atributos que me identifican. Mi nombre y mi apellido están en mi partida de nacimiento y me diferencian de los demás. Mi domicilio real es la casa donde vivo con intención de quedarme, y ahí me llegan, por ejemplo, las notificaciones de un trámite. Tengo capacidad de derecho desde la concepción, pero la capacidad de hecho plena se adquiere a los 18 años: por eso, para algunos trámites todavía necesito que firme una persona adulta."
+    }
+   },
+   "test_bloque": {
+    "titulo": "Test del bloque A",
+    "instrucciones": "Diez preguntas sobre todo el bloque. Se entrega una sola vez y queda la nota.",
+    "preguntas": [
+     {
+      "pregunta": "¿En qué año se sancionó el Código Civil original de Vélez Sarsfield?",
+      "opciones": [
+       "1810",
+       "1853",
+       "1869",
+       "1968"
+      ],
+      "correcta": 2,
+      "explicacion": "El Código Civil original se sancionó en 1869; en 1968 llegó la reforma de la Ley 17.711. Repasá la página 2.",
+      "propuesta": true,
+      "numero": 1
+     },
+     {
+      "pregunta": "¿Qué ley introdujo en 1968 la reforma parcial del Código Civil?",
+      "opciones": [
+       "Ley 17.711",
+       "Ley 26.994",
+       "Ley 20.744",
+       "Ley 23.515"
+      ],
+      "correcta": 0,
+      "explicacion": "La Ley 17.711 modificó temas de familia, responsabilidad civil y contratos. La Ley 26.994 es la de la unificación de 2015. Repasá la página 2.",
+      "propuesta": true,
+      "numero": 2
+     },
+     {
+      "pregunta": "¿Cuántos artículos tiene el Código Civil y Comercial unificado?",
+      "opciones": [
+       "4.051",
+       "1.881",
+       "723",
+       "2.671"
+      ],
+      "correcta": 3,
+      "explicacion": "El código unificado tiene 2.671 artículos; el Código de Vélez tenía 4.051. Repasá la página 2.",
+      "propuesta": true,
+      "numero": 3
+     },
+     {
+      "pregunta": "¿En qué libro del Código se regulan el matrimonio, la adopción y la responsabilidad parental?",
+      "opciones": [
+       "Derechos Reales",
+       "Relaciones de Familia",
+       "Derechos Personales",
+       "Parte General"
+      ],
+      "correcta": 1,
+      "explicacion": "El libro de Relaciones de Familia (arts. 401-723) regula el matrimonio, las uniones convivenciales, la filiación, la adopción y la responsabilidad parental. Repasá la página 4.",
+      "propuesta": true,
+      "numero": 4
+     },
+     {
+      "pregunta": "Dos vecinos discuten quién es el dueño de un terreno y si existe una servidumbre de paso. ¿Qué libro del Código regula ese tema?",
+      "opciones": [
+       "Relaciones de Familia",
+       "Derechos Reales",
+       "Derechos Personales",
+       "Transmisión por causa de muerte"
+      ],
+      "correcta": 1,
+      "explicacion": "El libro de Derechos Reales regula la posesión, el dominio, el condominio, el usufructo y las servidumbres. Repasá la página 4.",
+      "propuesta": true,
+      "numero": 5
+     },
+     {
+      "pregunta": "¿Qué significa que las personas sean sujetos de derecho?",
+      "opciones": [
+       "Que siempre necesitan un abogado para actuar",
+       "Que están inscriptas en el Registro de Comercio",
+       "Que solo tienen deberes frente al Estado",
+       "Que son capaces de adquirir derechos y contraer obligaciones"
+      ],
+      "correcta": 3,
+      "explicacion": "Ser sujeto de derecho es ser capaz de adquirir derechos y contraer obligaciones, para participar en la vida jurídica. Repasá la página 6.",
+      "propuesta": true,
+      "numero": 6
+     },
+     {
+      "pregunta": "¿Cómo adquiere su personalidad una persona jurídica?",
+      "opciones": [
+       "Con su inscripción en un registro público, como la Inspección General de Justicia",
+       "Desde la concepción de la persona que la funda",
+       "Cuando el primer socio cumple la mayoría de edad",
+       "Cuando sus miembros abren una cuenta en un banco"
+      ],
+      "correcta": 0,
+      "explicacion": "Las personas jurídicas adquieren personalidad a partir de su inscripción en registros públicos. Repasá la página 6.",
+      "propuesta": true,
+      "numero": 7
+     },
+     {
+      "pregunta": "Una familia quiere anotar a su bebé con cuatro prenombres. ¿Qué dicen las reglas del apunte?",
+      "opciones": [
+       "Se puede, si los dos padres están de acuerdo",
+       "No se puede: el máximo es de dos prenombres",
+       "No se puede: el máximo es de tres prenombres",
+       "Se puede, si uno de ellos es un nombre aborigen"
+      ],
+      "correcta": 2,
+      "explicacion": "Una de las reglas del prenombre es que no se pueden inscribir más de tres. Repasá la página 7.",
+      "propuesta": true,
+      "numero": 8
+     },
+     {
+      "pregunta": "En un matrimonio, los padres eligen el apellido compuesto de ambos para el primer hijo. ¿Qué pasa con los hijos siguientes?",
+      "opciones": [
+       "Cada hijo puede llevar un apellido distinto",
+       "Llevan solamente el apellido del padre",
+       "Eligen su apellido al cumplir 18 años",
+       "Llevan el mismo apellido elegido para el primer hijo"
+      ],
+      "correcta": 3,
+      "explicacion": "La elección que se hace para el primogénito rige para todos los hijos comunes. Repasá la página 8.",
+      "propuesta": true,
+      "numero": 9
+     },
+     {
+      "pregunta": "¿Cuál de estas personas tiene domicilio legal, según el apunte?",
+      "opciones": [
+       "Una persona que se muda a otra ciudad para estudiar",
+       "Un militar en servicio activo",
+       "Dos empresas que fijan una dirección en un contrato",
+       "Un comerciante que alquila un local en el centro"
+      ],
+      "correcta": 1,
+      "explicacion": "El domicilio legal lo presume la ley para ciertas personas por su función, como los funcionarios públicos y los militares en servicio activo. Repasá la página 10.",
+      "propuesta": true,
+      "numero": 10
+     }
+    ]
+   },
+   "se_desbloquea_con": null,
+   "orden_papel": {
+    "n1_ordenar_cronologicamente": [
+     1,
+     3,
+     2,
+     0
+    ],
+    "n9_ordenar_proceso": [
+     4,
+     1,
+     3,
+     2,
+     0
+    ],
+    "n4_verdadero_falso": [
+     1,
+     2,
+     0
+    ],
+    "n5_relacionar_columnas": [
+     0,
+     3,
+     1,
+     2
+    ],
+    "n8_causa_efecto": [
+     1,
+     3,
+     2,
+     0
+    ]
+   }
+  },
+  {
+   "id": "b",
+   "bloque_info": {
+    "id": "b",
+    "emoji": "🛡️",
+    "titulo": "BLOQUE B: Incapacidad, Tutela y Curatela",
+    "color": "#EA580C",
+    "paginas": [
+     11,
+     12,
+     13,
+     14,
+     15
+    ]
+   },
+   "actividades": {
+    "n1_ordenar_cronologicamente": {
+     "consigna": "Ordená las etapas de la vida según la capacidad jurídica que corresponde a cada una:",
+     "paginas_referencia": "11-13",
+     "items": [
+      {
+       "id": 0,
+       "emoji": "👶",
+       "text": "Personas por nacer: incapacidad absoluta desde la concepción (Art. 24 CCyC)"
+      },
+      {
+       "id": 1,
+       "emoji": "🧒",
+       "text": "Niños hasta 13 años: incapacidad absoluta, representados por padres o tutores"
+      },
+      {
+       "id": 2,
+       "emoji": "🧑",
+       "text": "Adolescentes 13-18 años: capacidad restringida con capacidad progresiva"
+      },
+      {
+       "id": 3,
+       "emoji": "👩",
+       "text": "Mayores de 18 años: capacidad de hecho plena (salvo sentencia judicial)"
+      }
+     ],
+     "orden_correcto": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    "n2_clasificador": {
+     "consigna": "Clasificá cada situación según corresponda a Tutela o Curatela:",
+     "paginas_referencia": "13-14",
+     "categorias": [
+      {
+       "name": "Tutela",
+       "emoji": "👦",
+       "color": "#EA580C"
+      },
+      {
+       "name": "Curatela",
+       "emoji": "🧑‍⚕️",
+       "color": "#9A3412"
+      }
+     ],
+     "items": [
+      {
+       "id": 0,
+       "text": "Se aplica a menores de edad sin patria potestad",
+       "categoria_correcta": 0
+      },
+      {
+       "id": 1,
+       "text": "Se aplica a adultos declarados incapaces por sentencia judicial",
+       "categoria_correcta": 1
+      },
+      {
+       "id": 2,
+       "text": "Termina cuando el tutelado cumple 18 años",
+       "categoria_correcta": 0
+      },
+      {
+       "id": 3,
+       "text": "El curador puede actuar como representante total o solo como sistema de apoyo",
+       "categoria_correcta": 1
+      },
+      {
+       "id": 4,
+       "text": "El tutor siempre implica representación legal en todos los actos",
+       "categoria_correcta": 0
+      },
+      {
+       "id": 5,
+       "text": "Puede aplicarse a personas con discapacidad por alteración mental permanente",
+       "categoria_correcta": 1
+      }
+     ]
+    },
+    "n3_completar_mapa": {
+     "paginas_referencia": "11-15",
+     "blanks": [
+      {
+       "id": "b1",
+       "texto_antes": "Las sentencias que restringen la capacidad deben revisarse periódicamente, con un máximo de cada",
+       "respuesta_correcta": "3 años",
+       "pista": "_ años"
+      },
+      {
+       "id": "b2",
+       "texto_antes": "Los 'apoyos' son personas o instituciones que promueven la autonomía y facilitan la comunicación y la manifestación de voluntad, según el Art.",
+       "respuesta_correcta": "43 CCyC",
+       "pista": "__ CCyC"
+      },
+      {
+       "id": "b3",
+       "texto_antes": "La tutela es para menores; la curatela es para",
+       "respuesta_correcta": "adultos",
+       "pista": "A_____"
+      }
+     ]
+    },
+    "n4_verdadero_falso": {
+     "paginas_referencia": "11-15",
+     "afirmaciones": [
+      {
+       "texto": "La incapacidad jurídica tiene como finalidad castigar a la persona que la padece",
+       "correcto": false,
+       "explicacion": "Falso. La incapacidad tiene un fin esencialmente protectorio: salvaguardar los intereses y el bienestar de quienes no pueden valerse plenamente. No es un concepto punitivo sino de protección."
+      },
+      {
+       "texto": "El sistema de apoyos busca que la persona tome sus propias decisiones, siendo la restricción de capacidad una medida excepcional",
+       "correcto": true,
+       "explicacion": "Verdadero. El CCyC, alineado con la Convención sobre los Derechos de las Personas con Discapacidad, prioriza la autonomía personal. La restricción de capacidad es siempre la medida menos restrictiva posible."
+      },
+      {
+       "texto": "Un tutor puede ser cualquier persona que lo desee, sin importar su idoneidad o vínculo con el menor",
+       "correcto": false,
+       "explicacion": "Falso. El tutor generalmente es designado por los padres en testamento o escritura pública, o en su defecto por el juez. Se prioriza el vínculo afectivo y la idoneidad del tutor (Arts. 106, 107, 109 CCyC)."
+      }
+     ]
+    },
+    "n5_relacionar_columnas": {
+     "paginas_referencia": "11-15",
+     "pares": [
+      {
+       "izquierda": "Incapacidad absoluta",
+       "derecha": "Imposibilidad total de realizar actos jurídicos válidos por sí mismo",
+       "emoji": "🚫"
+      },
+      {
+       "izquierda": "Capacidad restringida",
+       "derecha": "Restricción solo para ciertos actos; conserva capacidad para los demás",
+       "emoji": "⚠️"
+      },
+      {
+       "izquierda": "Tutela",
+       "derecha": "Protección legal para menores sin patria potestad",
+       "emoji": "👦"
+      },
+      {
+       "izquierda": "Sistema de apoyos",
+       "derecha": "Mecanismo moderno que asiste sin reemplazar la voluntad de la persona",
+       "emoji": "🤝"
+      }
+     ]
+    },
+    "n6_palabra_intrusa": {
+     "consigna": "Encontrá el elemento que NO corresponde en cada grupo",
+     "paginas_referencia": "12-15",
+     "grupos": [
+      {
+       "id": 0,
+       "emoji": "🚫",
+       "pregunta": "¿Cuál NO es una causa de incapacidad de ejercicio?",
+       "paginas": "12-13",
+       "palabras": [
+        {
+         "text": "Minoría de edad",
+         "es_intrusa": false
+        },
+        {
+         "text": "Alteración mental grave y permanente",
+         "es_intrusa": false
+        },
+        {
+         "text": "Ser extranjero no residente",
+         "es_intrusa": true
+        },
+        {
+         "text": "Adicciones que impiden el ejercicio de la voluntad",
+         "es_intrusa": false
+        }
+       ],
+       "explicacion": "Ser extranjero no residente no causa incapacidad de ejercicio en Argentina. Las causas son: minoría de edad, alteración mental grave y permanente, y adicciones que impiden el pleno ejercicio de la voluntad."
+      },
+      {
+       "id": 1,
+       "emoji": "👦",
+       "pregunta": "¿Cuál NO es una responsabilidad del tutor?",
+       "paginas": "14",
+       "palabras": [
+        {
+         "text": "Representar al menor en actos jurídicos",
+         "es_intrusa": false
+        },
+        {
+         "text": "Administrar los bienes del menor",
+         "es_intrusa": false
+        },
+        {
+         "text": "Elegir libremente el destino del patrimonio sin rendir cuentas",
+         "es_intrusa": true
+        },
+        {
+         "text": "Velar por la educación, salud y bienestar del tutelado",
+         "es_intrusa": false
+        }
+       ],
+       "explicacion": "El tutor NO puede disponer del patrimonio sin rendir cuentas. Debe rendir cuentas periódicamente ante el juez (Arts. 120, 126 CCyC). Administra los bienes pero con supervisión judicial."
+      }
+     ]
+    },
+    "n8_causa_efecto": {
+     "paginas_referencia": "12-15",
+     "causas": [
+      {
+       "id": 0,
+       "emoji": "👶",
+       "text": "Un niño de 10 años queda sin padres y sin familiares que ejerzan la patria potestad"
+      },
+      {
+       "id": 1,
+       "emoji": "🏥",
+       "text": "Un adulto mayor es declarado incapaz por sentencia judicial debido a una alteración mental grave"
+      },
+      {
+       "id": 2,
+       "emoji": "🧑",
+       "text": "Un adolescente de 15 años necesita atención médica no urgente"
+      },
+      {
+       "id": 3,
+       "emoji": "📅",
+       "text": "Han pasado 3 años desde la sentencia que restringió la capacidad de una persona"
+      }
+     ],
+     "efectos": [
+      {
+       "id": 0,
+       "causa_id": 0,
+       "emoji": "👦",
+       "text": "El juez designa un tutor para representarlo y administrar sus bienes"
+      },
+      {
+       "id": 1,
+       "causa_id": 1,
+       "emoji": "🧑‍⚕️",
+       "text": "Se le designa un curador que lo representa o asiste según la sentencia"
+      },
+      {
+       "id": 2,
+       "causa_id": 2,
+       "emoji": "📋",
+       "text": "Requiere consentimiento de sus padres o tutores para el tratamiento"
+      },
+      {
+       "id": 3,
+       "causa_id": 3,
+       "emoji": "🔍",
+       "text": "La sentencia debe revisarse para adecuar el sistema de apoyos a la evolución de la persona"
+      }
+     ]
+    },
+    "n9_ordenar_proceso": {
+     "consigna": "Ordená los pasos del proceso judicial para declarar la incapacidad de una persona adulta:",
+     "paginas_referencia": "13-15",
+     "pasos_en_orden_correcto": [
+      {
+       "id": 0,
+       "emoji": "📋",
+       "text": "Se presenta una solicitud ante el juez (por familiar, Ministerio Público u otro legitimado)"
+      },
+      {
+       "id": 1,
+       "emoji": "🔍",
+       "text": "El juez evalúa la situación y ordena pericias médicas y psicológicas"
+      },
+      {
+       "id": 2,
+       "emoji": "🗣️",
+       "text": "La persona afectada es escuchada para expresar su voluntad y preferencias"
+      },
+      {
+       "id": 3,
+       "emoji": "⚖️",
+       "text": "El juez dicta sentencia definiendo límites, apoyos y quiénes serán los apoyos"
+      },
+      {
+       "id": 4,
+       "emoji": "📅",
+       "text": "La sentencia se revisa cada 3 años para ajustarse a la evolución de la persona"
+      }
+     ]
+    }
+   },
+   "autochequeo": [
+    {
+     "pregunta": "Según el apunte, ¿qué finalidad tienen las limitaciones a la capacidad?",
+     "opciones": [
+      "Castigar a la persona que no cumple la ley",
+      "Impedir que la persona tenga bienes propios",
+      "Proteger a la persona de abusos o actos perjudiciales",
+      "Quitarle a la persona sus derechos para siempre"
+     ],
+     "correcta": 2,
+     "explicacion": "La incapacidad no es un castigo: tiene una finalidad protectoria y hoy privilegia la autonomía de la persona. Repasá la página 12.",
+     "propuesta": true
+    },
+    {
+     "pregunta": "¿Quiénes pueden ser apoyos de una persona?",
+     "opciones": [
+      "Familiares, amigos o instituciones",
+      "Solamente los jueces de familia",
+      "Solamente abogados matriculados",
+      "Solamente los padres de la persona"
+     ],
+     "correcta": 0,
+     "explicacion": "El apunte dice que los apoyos pueden ser familiares, amigos o instituciones. Repasá la página 15.",
+     "propuesta": true
+    },
+    {
+     "pregunta": "En el caso más común, ¿cuándo termina la tutela?",
+     "opciones": [
+      "Cuando el tutelado cumple 13 años",
+      "Cuando el tutor se muda de ciudad",
+      "Cuando el tutelado termina la secundaria",
+      "Cuando el tutelado cumple 18 años"
+     ],
+     "correcta": 3,
+     "explicacion": "La tutela termina cuando el tutelado alcanza la mayoría de edad, a los 18 años, entre otras causas. Repasá la página 14.",
+     "propuesta": true
+    }
+   ],
+   "reflexion": {
+    "defini_con_tus_palabras": {
+     "paginas_referencia": "12-15",
+     "conceptos": [
+      {
+       "termino": "Tutela",
+       "pista": "¿Cómo se llama la institución legal que protege a los menores de edad que no tienen padres que ejerzan la patria potestad?",
+       "palabras_clave": [
+        "menor",
+        "edad",
+        "protección",
+        "representación",
+        "bienes",
+        "patria potestad",
+        "tutor",
+        "juez"
+       ],
+       "respuesta_modelo": "Es la institución que protege la persona y los bienes de un menor de edad que no está bajo patria potestad. El tutor lo representa en todos los actos, administra sus bienes y rinde cuentas.",
+       "respuesta_modelo_propuesta": true
+      },
+      {
+       "termino": "Curatela",
+       "pista": "¿Qué institución protege a adultos declarados incapaces por sentencia judicial, asignándoles un curador?",
+       "palabras_clave": [
+        "adulto",
+        "incapaz",
+        "sentencia",
+        "curador",
+        "apoyo",
+        "representación",
+        "bienes",
+        "autonomía"
+       ],
+       "respuesta_modelo": "Es la institución que protege a una persona mayor de edad declarada incapaz o con capacidad restringida por sentencia judicial. El curador la representa o la asiste en los actos que la sentencia determine.",
+       "respuesta_modelo_propuesta": true
+      },
+      {
+       "termino": "Sistema de apoyos",
+       "pista": "¿Cómo se llama el mecanismo moderno del CCyC que ayuda a las personas con discapacidad a tomar sus propias decisiones sin reemplazar su voluntad?",
+       "palabras_clave": [
+        "autonomía",
+        "comunicación",
+        "voluntad",
+        "facilitar",
+        "excepcional",
+        "decisiones",
+        "discapacidad",
+        "apoyos"
+       ],
+       "respuesta_modelo": "Es el mecanismo del Código Civil y Comercial que ayuda a la persona a tomar sus propias decisiones, facilitando la comunicación, la comprensión y la manifestación de su voluntad. Es la alternativa moderna a la incapacidad total y busca siempre la medida menos restrictiva.",
+       "respuesta_modelo_propuesta": true
+      }
+     ]
+    },
+    "comparador": {
+     "paginas_referencia": "13-14",
+     "concepto_a": {
+      "nombre": "Tutela",
+      "emoji": "👦",
+      "color": "#EA580C"
+     },
+     "concepto_b": {
+      "nombre": "Curatela",
+      "emoji": "🧑‍⚕️",
+      "color": "#9A3412"
+     },
+     "respuesta_modelo": {
+      "similitudes": [
+       "Las dos protegen la persona y los bienes de quien no puede ejercer plenamente sus derechos",
+       "En las dos hay que administrar bienes y rendir cuentas"
+      ],
+      "diferencias_a": [
+       "Es para menores de edad que no están bajo patria potestad",
+       "Siempre implica representación legal y termina a los 18 años"
+      ],
+      "diferencias_b": [
+       "Es para adultos declarados incapaces o con capacidad restringida por sentencia",
+       "Puede implicar representación o solo asistencia (sistema de apoyo)"
+      ]
+     },
+     "respuesta_modelo_propuesta": true
+    },
+    "pregunta": {
+     "titulo": "¿Tutela y curatela o sistema de apoyos?",
+     "origen": "adaptada de tu Crítica (Relectura)",
+     "consigna": "Leé esta afirmación: “El sistema de apoyos es mejor que la tutela y la curatela tradicionales porque respeta más la dignidad de la persona: la ayuda a decidir en lugar de decidir por ella”. En 8 renglones, escribí una fortaleza de la afirmación, una debilidad o limitación que puede tener el sistema de apoyos en la práctica y tu conclusión: ¿qué cambiarías para que funcione mejor?",
+     "lineas_papel": 8,
+     "rubrica": {
+      "niveles": [
+       "Logrado",
+       "En proceso",
+       "A revisar"
+      ],
+      "puntaje_por_nivel": [
+       2,
+       1,
+       0
+      ],
+      "criterios": [
+       {
+        "criterio": "Fortaleza",
+        "logrado": "Explica una ventaja de los apoyos con datos del apunte (autonomía, medida menos restrictiva, revisión periódica)",
+        "en_proceso": "Nombra una ventaja sin explicarla",
+        "a_revisar": "No la escribe"
+       },
+       {
+        "criterio": "Debilidad",
+        "logrado": "Explica una limitación posible en la práctica y la relaciona con el sistema",
+        "en_proceso": "Nombra una limitación en general",
+        "a_revisar": "No la escribe"
+       },
+       {
+        "criterio": "Conclusión",
+        "logrado": "Toma posición y propone un cambio con una razón",
+        "en_proceso": "Toma posición sin razón o sin propuesta",
+        "a_revisar": "No concluye"
+       }
+      ],
+      "propuesta": true
+     },
+     "respuesta_modelo": "Fortaleza: la tutela y la curatela tradicionales reemplazan a la persona, mientras que los apoyos la ayudan a comunicarse, comprender y expresar su voluntad, y la restricción es la medida menos restrictiva posible y se revisa como máximo cada 3 años. Debilidad: el sistema depende de que haya familiares, amigos o instituciones dispuestos a ser apoyos y de que el juez revise la sentencia a tiempo. Conclusión: estoy de acuerdo con la afirmación, pero haría falta que el Estado ofrezca instituciones de apoyo para quienes no tienen familia que los acompañe."
+    }
+   },
+   "test_bloque": {
+    "titulo": "Test del bloque B",
+    "instrucciones": "Diez preguntas sobre todo el bloque. Se entrega una sola vez y queda la nota.",
+    "preguntas": [
+     {
+      "pregunta": "¿Qué es la capacidad de hecho?",
+      "opciones": [
+       "La aptitud para ser titular de derechos desde la concepción",
+       "La aptitud para ejercer por sí mismo los derechos y cumplir las obligaciones",
+       "El lugar donde la persona recibe sus notificaciones",
+       "El conjunto de bienes y derechos con valor económico"
+      ],
+      "correcta": 1,
+      "explicacion": "La capacidad de hecho o de ejercicio es la aptitud para actuar por uno mismo; ser titular de derechos es la capacidad de derecho. Repasá la página 11.",
+      "propuesta": true,
+      "numero": 1
+     },
+     {
+      "pregunta": "¿Cuál de estos es el ejemplo de incapacidad de derecho que da el apunte?",
+      "opciones": [
+       "Un bebé no puede firmar un contrato de alquiler",
+       "Un adulto no puede cambiar su domicilio real",
+       "Una asociación no puede tener patrimonio propio",
+       "Un juez no puede comprar bienes de un juicio en el que interviene"
+      ],
+      "correcta": 3,
+      "explicacion": "La ley puede fijar incapacidades de derecho específicas para proteger a terceros, como la del juez con los bienes del litigio. Repasá la página 11.",
+      "propuesta": true,
+      "numero": 2
+     },
+     {
+      "pregunta": "¿Qué diferencia hay entre la incapacidad de ejercicio absoluta y la relativa?",
+      "opciones": [
+       "La absoluta impide realizar actos jurídicos; la relativa restringe solo algunos",
+       "La relativa impide realizar actos jurídicos; la absoluta restringe solo algunos",
+       "La absoluta es solo para adultos; la relativa, solo para menores",
+       "La absoluta la decide la familia; la relativa, un juez"
+      ],
+      "correcta": 0,
+      "explicacion": "La incapacidad absoluta es la imposibilidad total de realizar actos jurídicos; la relativa restringe ciertos actos y conserva la capacidad para otros. Repasá la página 12.",
+      "propuesta": true,
+      "numero": 3
+     },
+     {
+      "pregunta": "Según el apunte, ¿cuál de estos es un ejemplo de incapacidad de ejercicio relativa?",
+      "opciones": [
+       "Una persona por nacer, desde la concepción",
+       "Una persona sin ningún modo de expresar su voluntad",
+       "Una persona inhabilitada por prodigalidad",
+       "Un militar en servicio activo"
+      ],
+      "correcta": 2,
+      "explicacion": "El apunte pone como ejemplos de incapacidad relativa a los menores con capacidad progresiva y a las personas inhabilitadas por prodigalidad. Repasá la página 12.",
+      "propuesta": true,
+      "numero": 4
+     },
+     {
+      "pregunta": "¿Cuál de estas causas de incapacidad menciona el apunte?",
+      "opciones": [
+       "Adicciones que impiden el pleno ejercicio de la voluntad",
+       "No tener un trabajo estable ni ingresos propios",
+       "Vivir lejos de la familia o en otra provincia",
+       "No haber terminado la escuela secundaria"
+      ],
+      "correcta": 0,
+      "explicacion": "Las causas son la minoría de edad, la alteración mental grave y permanente, o adicciones que impiden el pleno ejercicio de la voluntad. Repasá la página 12.",
+      "propuesta": true,
+      "numero": 5
+     },
+     {
+      "pregunta": "Según el art. 32, ¿cuándo puede un juez declarar incapaz a una persona adulta?",
+      "opciones": [
+       "Cuando la persona comete un delito grave y es condenada por un juez penal",
+       "Cuando la familia lo pide por escrito, aunque la persona pueda expresar su voluntad",
+       "Cuando la persona gasta su dinero en cosas que a su familia no le gustan",
+       "Cuando no puede interactuar con su entorno ni expresar su voluntad, y los apoyos resultan ineficaces"
+      ],
+      "correcta": 3,
+      "explicacion": "La declaración de incapacidad es para quien está absolutamente imposibilitado de interactuar y expresar su voluntad, y solo si el sistema de apoyos resulta ineficaz. Repasá la página 13.",
+      "propuesta": true,
+      "numero": 6
+     },
+     {
+      "pregunta": "Una persona tiene una sentencia de capacidad restringida solo para vender inmuebles. ¿Qué actos puede hacer por sí misma?",
+      "opciones": [
+       "Ningún acto de la vida civil",
+       "Todos los demás actos de la vida civil",
+       "Solo los actos que su apoyo autorice por escrito",
+       "Solo comprar alimentos y ropa"
+      ],
+      "correcta": 1,
+      "explicacion": "Con capacidad restringida, la persona conserva capacidad para todos los actos, salvo los que la sentencia restringe expresamente. Repasá la página 13.",
+      "propuesta": true,
+      "numero": 7
+     },
+     {
+      "pregunta": "¿Quién designa generalmente al tutor de un menor?",
+      "opciones": [
+       "El propio menor, cuando cumple 13 años",
+       "La escuela a la que asiste el menor",
+       "Los padres, en testamento o escritura pública; en su defecto, el juez",
+       "El Registro Civil, al anotar el nacimiento"
+      ],
+      "correcta": 2,
+      "explicacion": "El tutor suele ser designado por los padres en testamento o escritura pública; si no lo hicieron, lo designa el juez. Repasá la página 14.",
+      "propuesta": true,
+      "numero": 8
+     },
+     {
+      "pregunta": "¿Cuál de estas es una obligación del tutor?",
+      "opciones": [
+       "Cambiarle el apellido al menor",
+       "Elegir libremente la escuela sin consultar a nadie",
+       "Usar los bienes del menor como propios",
+       "Rendir cuentas periódicamente de su administración"
+      ],
+      "correcta": 3,
+      "explicacion": "El tutor representa al menor, administra sus bienes, vela por su educación y salud, y debe rendir cuentas periódicamente. Repasá la página 14.",
+      "propuesta": true,
+      "numero": 9
+     },
+     {
+      "pregunta": "¿Con qué tratado internacional está alineado el sistema de apoyos del Código?",
+      "opciones": [
+       "La Convención sobre los Derechos de las Personas con Discapacidad",
+       "La Convención sobre los Derechos del Niño",
+       "La Declaración Universal de los Derechos Humanos",
+       "La Convención Americana sobre Derechos Humanos"
+      ],
+      "correcta": 0,
+      "explicacion": "El Código introduce los apoyos alineado con la Convención sobre los Derechos de las Personas con Discapacidad. Repasá la página 15.",
+      "propuesta": true,
+      "numero": 10
+     }
+    ]
+   },
+   "se_desbloquea_con": "a",
+   "orden_papel": {
+    "n1_ordenar_cronologicamente": [
+     2,
+     1,
+     3,
+     0
+    ],
+    "n9_ordenar_proceso": [
+     1,
+     3,
+     4,
+     2,
+     0
+    ],
+    "n4_verdadero_falso": [
+     1,
+     2,
+     0
+    ],
+    "n5_relacionar_columnas": [
+     1,
+     3,
+     2,
+     0
+    ],
+    "n8_causa_efecto": [
+     2,
+     0,
+     1,
+     3
+    ]
+   }
+  },
+  {
+   "id": "c",
+   "bloque_info": {
+    "id": "c",
+    "emoji": "⚖️",
+    "titulo": "BLOQUE C: Actos Jurídicos y Responsabilidad Civil",
+    "color": "#9A3412",
+    "paginas": [
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32
+    ]
+   },
+   "actividades": {
+    "n1_ordenar_cronologicamente": {
+     "consigna": "Ordená la clasificación de los hechos, de la categoría más amplia a la más específica:",
+     "paginas_referencia": "19-21",
+     "items": [
+      {
+       "id": 0,
+       "emoji": "🌍",
+       "text": "Hechos (todo suceso o acontecimiento, natural o humano)"
+      },
+      {
+       "id": 1,
+       "emoji": "👤",
+       "text": "Hechos humanos (producidos por la actividad del hombre)"
+      },
+      {
+       "id": 2,
+       "emoji": "✅",
+       "text": "Hechos voluntarios (con discernimiento, intención y libertad)"
+      },
+      {
+       "id": 3,
+       "emoji": "📜",
+       "text": "Actos lícitos con finalidad jurídica (actos jurídicos)"
+      }
+     ],
+     "orden_correcto": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    "n2_clasificador": {
+     "consigna": "Clasificá cada ejemplo según sea un Hecho Jurídico o un Acto Jurídico:",
+     "paginas_referencia": "19-22",
+     "categorias": [
+      {
+       "name": "Hecho Jurídico",
+       "emoji": "⚡",
+       "color": "#DC2626"
+      },
+      {
+       "name": "Acto Jurídico",
+       "emoji": "✍️",
+       "color": "#EA580C"
+      }
+     ],
+     "items": [
+      {
+       "id": 0,
+       "text": "El nacimiento de una persona",
+       "categoria_correcta": 0
+      },
+      {
+       "id": 1,
+       "text": "Firmar un contrato de compraventa",
+       "categoria_correcta": 1
+      },
+      {
+       "id": 2,
+       "text": "Un terremoto que destruye una propiedad",
+       "categoria_correcta": 0
+      },
+      {
+       "id": 3,
+       "text": "Otorgar un testamento",
+       "categoria_correcta": 1
+      },
+      {
+       "id": 4,
+       "text": "El fallecimiento de una persona",
+       "categoria_correcta": 0
+      },
+      {
+       "id": 5,
+       "text": "Constituir una sociedad comercial",
+       "categoria_correcta": 1
+      }
+     ]
+    },
+    "n3_completar_mapa": {
+     "paginas_referencia": "21-26",
+     "blanks": [
+      {
+       "id": "b1",
+       "texto_antes": "El acto jurídico es el acto voluntario lícito que tiene por fin inmediato la adquisición, modificación o extinción de relaciones o situaciones",
+       "respuesta_correcta": "jurídicas",
+       "pista": "J_______"
+      },
+      {
+       "id": "b2",
+       "texto_antes": "Los instrumentos públicos gozan de fe pública y presunción de",
+       "respuesta_correcta": "autenticidad",
+       "pista": "A___________"
+      },
+      {
+       "id": "b3",
+       "texto_antes": "Para que exista responsabilidad civil, uno de los cuatro requisitos es que la conducta sea la causa directa del daño; esto se llama relación de",
+       "respuesta_correcta": "causalidad",
+       "pista": "C_________"
+      }
+     ]
+    },
+    "n4_verdadero_falso": {
+     "paginas_referencia": "19-32",
+     "afirmaciones": [
+      {
+       "texto": "Los hechos involuntarios generan responsabilidad civil para su autor",
+       "correcto": false,
+       "explicacion": "Falso. Los hechos involuntarios (realizados sin discernimiento, intención o libertad) no generan responsabilidad para su autor. La responsabilidad surge de los hechos voluntarios."
+      },
+      {
+       "texto": "Un instrumento privado adquiere plena fuerza probatoria cuando las firmas de las partes son reconocidas o declaradas auténticas",
+       "correcto": true,
+       "explicacion": "Verdadero. Los instrumentos privados (contratos entre particulares, pagarés, etc.) no gozan automáticamente de fe pública. Alcanzan valor probatorio pleno recién cuando las firmas son reconocidas judicialmente o por las partes."
+      },
+      {
+       "texto": "En la responsabilidad civil objetiva, la persona solo responde si actuó con intención de dañar",
+       "correcto": false,
+       "explicacion": "Falso. En la responsabilidad civil objetiva, la persona responde aunque no haya actuado con intención ni descuido. No es necesario probar culpa; basta con el riesgo o vicio de la cosa. Ejemplo: el dueño de un perro responde aunque no haya querido el daño."
+      }
+     ]
+    },
+    "n5_relacionar_columnas": {
+     "paginas_referencia": "27-32",
+     "pares": [
+      {
+       "izquierda": "Antijuridicidad",
+       "derecha": "Conducta que viola el deber general de no dañar (Art. 1716 CCyC)",
+       "emoji": "🚫"
+      },
+      {
+       "izquierda": "Daño patrimonial",
+       "derecha": "Perjuicio que afecta bienes económicos de la víctima",
+       "emoji": "💸"
+      },
+      {
+       "izquierda": "Daño extrapatrimonial",
+       "derecha": "Daño moral o afectación espiritual de la persona",
+       "emoji": "💔"
+      },
+      {
+       "izquierda": "Factor de atribución",
+       "derecha": "Fundamento por el cual la ley hace responsable a una persona",
+       "emoji": "⚖️"
+      }
+     ]
+    },
+    "n6_palabra_intrusa": {
+     "consigna": "Encontrá el elemento que NO corresponde en cada grupo",
+     "paginas_referencia": "20-32",
+     "grupos": [
+      {
+       "id": 0,
+       "emoji": "✍️",
+       "pregunta": "¿Cuál NO es un elemento esencial del acto jurídico?",
+       "paginas": "21-23",
+       "palabras": [
+        {
+         "text": "Voluntad",
+         "es_intrusa": false
+        },
+        {
+         "text": "Objeto lícito",
+         "es_intrusa": false
+        },
+        {
+         "text": "Registro en AFIP",
+         "es_intrusa": true
+        },
+        {
+         "text": "Finalidad jurídica",
+         "es_intrusa": false
+        }
+       ],
+       "explicacion": "El registro en AFIP no es un elemento esencial del acto jurídico. Los elementos esenciales son: sujeto (voluntad), objeto y finalidad jurídica. El registro fiscal puede ser un requisito tributario, pero no define la validez jurídica del acto."
+      },
+      {
+       "id": 1,
+       "emoji": "⚖️",
+       "pregunta": "¿Cuál NO es un requisito para que exista responsabilidad civil?",
+       "paginas": "27-32",
+       "palabras": [
+        {
+         "text": "Conducta antijurídica",
+         "es_intrusa": false
+        },
+        {
+         "text": "Daño real",
+         "es_intrusa": false
+        },
+        {
+         "text": "Intención de enriquecerse",
+         "es_intrusa": true
+        },
+        {
+         "text": "Relación de causalidad",
+         "es_intrusa": false
+        }
+       ],
+       "explicacion": "La intención de enriquecerse no es un requisito de la responsabilidad civil. Los cuatro requisitos son: conducta antijurídica, daño, relación de causalidad y factor de atribución. Además, en la responsabilidad objetiva ni siquiera hace falta probar culpa o intención."
+      }
+     ]
+    },
+    "n8_causa_efecto": {
+     "paginas_referencia": "19-32",
+     "causas": [
+      {
+       "id": 0,
+       "emoji": "😤",
+       "text": "Alguien firma un contrato bajo amenaza de violencia física"
+      },
+      {
+       "id": 1,
+       "emoji": "🐕",
+       "text": "Un perro muerde a un transeúnte en la vía pública"
+      },
+      {
+       "id": 2,
+       "emoji": "🏠",
+       "text": "Dos personas acuerdan vender un inmueble ante un escribano"
+      },
+      {
+       "id": 3,
+       "emoji": "🚗",
+       "text": "Un conductor ebrio atropella a un peatón"
+      }
+     ],
+     "efectos": [
+      {
+       "id": 0,
+       "causa_id": 0,
+       "emoji": "❌",
+       "text": "El acto es anulable por vicio de la voluntad (violencia): falta libertad"
+      },
+      {
+       "id": 1,
+       "causa_id": 1,
+       "emoji": "⚖️",
+       "text": "El dueño del perro responde por responsabilidad objetiva aunque no haya querido el daño"
+      },
+      {
+       "id": 2,
+       "causa_id": 2,
+       "emoji": "📜",
+       "text": "Se otorga una escritura pública (instrumento público) con fe pública y fecha cierta"
+      },
+      {
+       "id": 3,
+       "causa_id": 3,
+       "emoji": "⚠️",
+       "text": "Genera responsabilidad penal (castigo) Y civil (indemnización a la víctima) simultáneamente"
+      }
+     ]
+    },
+    "n9_ordenar_proceso": {
+     "consigna": "Ordená los pasos para determinar si existe responsabilidad civil en un caso concreto:",
+     "paginas_referencia": "27-32",
+     "pasos_en_orden_correcto": [
+      {
+       "id": 0,
+       "emoji": "🔍",
+       "text": "Identificar si existió una conducta antijurídica (se violó el deber de no dañar)"
+      },
+      {
+       "id": 1,
+       "emoji": "💔",
+       "text": "Verificar que exista un daño real (patrimonial o extrapatrimonial)"
+      },
+      {
+       "id": 2,
+       "emoji": "🔗",
+       "text": "Establecer la relación de causalidad: ¿la conducta fue la causa directa del daño?"
+      },
+      {
+       "id": 3,
+       "emoji": "⚖️",
+       "text": "Determinar el factor de atribución: ¿hubo dolo, culpa o aplica responsabilidad objetiva?"
+      },
+      {
+       "id": 4,
+       "emoji": "💰",
+       "text": "Si se cumplen los cuatro requisitos, surge la obligación de indemnizar"
+      }
+     ]
+    }
+   },
+   "autochequeo": [
+    {
+     "pregunta": "¿Cuál de estos es un hecho natural?",
+     "opciones": [
+      "Un terremoto",
+      "Pintar una casa",
+      "Firmar un contrato",
+      "Conducir un automóvil"
+     ],
+     "correcta": 0,
+     "explicacion": "Los hechos naturales los produce la naturaleza, como la lluvia, el terremoto o el eclipse; los otros son hechos humanos. Repasá la página 19.",
+     "propuesta": true
+    },
+    {
+     "pregunta": "¿En qué principio se basa la responsabilidad civil en la Argentina actual?",
+     "opciones": [
+      "Cada uno se cuida solo",
+      "Solo obliga lo que está escrito",
+      "No dañar a otro",
+      "El que contrata siempre paga"
+     ],
+     "correcta": 2,
+     "explicacion": "La responsabilidad civil se basa en el principio de no dañar a otro: quien causa un daño injustificado debe indemnizarlo. Repasá la página 27.",
+     "propuesta": true
+    },
+    {
+     "pregunta": "¿Cuál de estos documentos es un instrumento privado?",
+     "opciones": [
+      "Una escritura pública de compraventa",
+      "Un recibo de pago firmado por las partes",
+      "Una partida de nacimiento del Registro Civil",
+      "Una sentencia judicial"
+     ],
+     "correcta": 1,
+     "explicacion": "Los recibos, pagarés y cheques son instrumentos privados porque los firman las partes sin funcionario público. Repasá la página 25.",
+     "propuesta": true
+    }
+   ],
+   "reflexion": {
+    "defini_con_tus_palabras": {
+     "paginas_referencia": "19-32",
+     "conceptos": [
+      {
+       "termino": "Acto jurídico",
+       "pista": "¿Cómo se define el acto voluntario, lícito, que tiene como fin inmediato crear, modificar o extinguir derechos?",
+       "palabras_clave": [
+        "voluntario",
+        "lícito",
+        "finalidad",
+        "derechos",
+        "modificar",
+        "extinguir",
+        "adquirir",
+        "relaciones"
+       ],
+       "respuesta_modelo": "Es el acto voluntario lícito que tiene por fin inmediato adquirir, modificar o extinguir relaciones o situaciones jurídicas. Para que exista hacen falta voluntariedad, licitud y finalidad jurídica.",
+       "respuesta_modelo_propuesta": true
+      },
+      {
+       "termino": "Instrumento público",
+       "pista": "¿Cómo se llama el documento autorizado por un funcionario público que goza de fe pública y presunción de autenticidad?",
+       "palabras_clave": [
+        "funcionario",
+        "público",
+        "fe pública",
+        "autenticidad",
+        "escritura",
+        "notarial",
+        "solemnidades",
+        "fehaciente"
+       ],
+       "respuesta_modelo": "Es el documento autorizado por un funcionario público en ejercicio de sus funciones, como una escritura pública. Tiene fe pública, fecha cierta y presunción de autenticidad.",
+       "respuesta_modelo_propuesta": true
+      },
+      {
+       "termino": "Responsabilidad civil",
+       "pista": "¿Cómo se llama la obligación de reparar un daño causado a otra persona, basada en el principio de no dañar a otro?",
+       "palabras_clave": [
+        "reparar",
+        "daño",
+        "obligación",
+        "indemnizar",
+        "víctima",
+        "antijurídico",
+        "causado",
+        "perjuicio"
+       ],
+       "respuesta_modelo": "Es la obligación que tiene una persona de reparar el daño que le causó a otra. Se basa en el principio de no dañar a otro: quien causa un daño injustificado debe indemnizarlo.",
+       "respuesta_modelo_propuesta": true
+      }
+     ]
+    },
+    "comparador": {
+     "paginas_referencia": "24-26",
+     "concepto_a": {
+      "nombre": "Instrumento Público",
+      "emoji": "🏛️",
+      "color": "#DC2626"
+     },
+     "concepto_b": {
+      "nombre": "Instrumento Privado",
+      "emoji": "📝",
+      "color": "#EA580C"
+     },
+     "respuesta_modelo": {
+      "similitudes": [
+       "Los dos son documentos que sirven para probar un acto jurídico",
+       "Los dos pueden usarse para contratos, como una compraventa"
+      ],
+      "diferencias_a": [
+       "Interviene un funcionario público y se cumplen solemnidades legales",
+       "Tiene fecha cierta, fe pública y máxima fuerza probatoria"
+      ],
+      "diferencias_b": [
+       "Lo redactan y firman las partes, sin funcionario público",
+       "Necesita reconocimiento de firmas para su plena eficacia, pero es más flexible y económico"
+      ]
+     },
+     "respuesta_modelo_propuesta": true
+    },
+    "pregunta": {
+     "titulo": "Tribunal: ¿mayoría de edad a los 16?",
+     "origen": "adaptada de tu Tribunal (Relectura)",
+     "consigna": "Debate: “La mayoría de edad legal debería bajarse a 16 años en Argentina”. Hoy la capacidad de hecho plena se adquiere a los 18 años, aunque los adolescentes de 16 y 17 ya pueden hacer por sí mismos algunos actos. Elegí un rol: A favor, En contra o Posición equilibrada. Escribí dos argumentos y usá como evidencia algo del apunte (capacidad de hecho, capacidad progresiva, finalidad protectoria de la incapacidad o tutela).",
+     "roles": [
+      {
+       "id": "fiscal",
+       "emoji": "🟢",
+       "label": "A favor de bajarla a 16",
+       "desc": "Argumentá por qué los adolescentes de 16 años ya tienen madurez suficiente para la capacidad plena: trabajan, votan en elecciones, toman decisiones médicas y asumen responsabilidades reales",
+       "color": "#10B981"
+      },
+      {
+       "id": "defensa",
+       "emoji": "🔴",
+       "label": "En contra de bajarla",
+       "desc": "Argumentá por qué mantener los 18 años protege a los adolescentes de decisiones precipitadas, contratos abusivos o situaciones que no pueden dimensionar plenamente a esa edad",
+       "color": "#DC2626"
+      },
+      {
+       "id": "juez",
+       "emoji": "⚖️",
+       "label": "Posición equilibrada",
+       "desc": "Proponé un sistema intermedio: ¿qué actos deberían poder hacer solos a los 16 y cuáles deberían seguir requiriendo asistencia de adultos?",
+       "color": "#EA580C"
+      }
+     ],
+     "lineas_papel": 8,
+     "rubrica": {
+      "niveles": [
+       "Logrado",
+       "En proceso",
+       "A revisar"
+      ],
+      "puntaje_por_nivel": [
+       2,
+       1,
+       0
+      ],
+      "criterios": [
+       {
+        "criterio": "Rol claro",
+        "logrado": "Dice qué rol eligió y lo sostiene en todo el texto",
+        "en_proceso": "El rol se entiende a medias",
+        "a_revisar": "No elige rol"
+       },
+       {
+        "criterio": "Dos argumentos",
+        "logrado": "Escribe dos argumentos distintos y explicados",
+        "en_proceso": "Escribe uno solo o dos parecidos",
+        "a_revisar": "No argumenta"
+       },
+       {
+        "criterio": "Evidencia del apunte",
+        "logrado": "Usa un concepto del apunte y lo explica bien",
+        "en_proceso": "Nombra un concepto sin explicarlo",
+        "a_revisar": "No usa evidencia del apunte"
+       }
+      ],
+      "propuesta": true
+     },
+     "respuesta_modelo": "Rol: en contra. 1) Según el apunte, las limitaciones a la capacidad no son un castigo: tienen una finalidad protectoria, para cuidar a la persona de abusos o de actos que la perjudiquen, como un contrato abusivo. 2) Los adolescentes ya tienen capacidad progresiva para los actos que no implican un riesgo grave, así que la ley ya les da autonomía de a poco sin dejarlos solos en las decisiones más riesgosas. Por eso conviene mantener la capacidad de hecho plena a los 18 años."
+    }
+   },
+   "test_bloque": {
+    "titulo": "Test del bloque C",
+    "instrucciones": "Diez preguntas sobre todo el bloque. Se entrega una sola vez y queda la nota.",
+    "preguntas": [
+     {
+      "pregunta": "¿Qué es un hecho simple?",
+      "opciones": [
+       "Un hecho que crea propiedad, como el nacimiento de un león en un circo",
+       "Un acto voluntario que busca crear o extinguir derechos",
+       "Un hecho que alguien comete con intención de dañar a otro",
+       "Un hecho sin consecuencias jurídicas, como el nacimiento de un león en la selva"
+      ],
+      "correcta": 3,
+      "explicacion": "Los hechos simples no tienen ninguna consecuencia jurídica; el león nacido en un circo, en cambio, genera un derecho de propiedad. Repasá la página 19.",
+      "propuesta": true,
+      "numero": 1
+     },
+     {
+      "pregunta": "Una persona firma un contrato porque la amenazan con violencia. ¿Qué elemento del acto voluntario le falta?",
+      "opciones": [
+       "Discernimiento",
+       "Libertad",
+       "Intención",
+       "Licitud"
+      ],
+      "correcta": 1,
+      "explicacion": "Se actúa libremente cuando no hay coacción; la violencia física o moral transforma el acto en involuntario. Repasá la página 20.",
+      "propuesta": true,
+      "numero": 2
+     },
+     {
+      "pregunta": "Alguien tira al suelo un jarrón de vidrio y el jarrón se rompe. ¿Qué tipo de consecuencia es?",
+      "opciones": [
+       "Mediata",
+       "Casual",
+       "Inmediata",
+       "Remota"
+      ],
+      "correcta": 2,
+      "explicacion": "Las consecuencias inmediatas suceden por una razón natural y lógica, como que una cosa frágil se rompa al caer. Repasá la página 20.",
+      "propuesta": true,
+      "numero": 3
+     },
+     {
+      "pregunta": "Un contrato celebrado con el fin de cometer un robo es un ejemplo de…",
+      "opciones": [
+       "Hecho humano voluntario ilícito",
+       "Hecho humano voluntario lícito",
+       "Hecho natural",
+       "Hecho simple"
+      ],
+      "correcta": 0,
+      "explicacion": "Es voluntario porque se hace con intención, pero ilícito porque no se realiza de acuerdo a la ley. Repasá la página 21.",
+      "propuesta": true,
+      "numero": 4
+     },
+     {
+      "pregunta": "¿Cuáles son los tres requisitos para que exista un acto jurídico?",
+      "opciones": [
+       "Discernimiento, daño y culpa",
+       "Sujeto, funcionario público y sello",
+       "Voluntariedad, licitud y finalidad jurídica",
+       "Capacidad, domicilio y nombre"
+      ],
+      "correcta": 2,
+      "explicacion": "El acto debe ser voluntario, no contrario a la ley y buscar crear, modificar o extinguir derechos. Repasá las páginas 21 y 22.",
+      "propuesta": true,
+      "numero": 5
+     },
+     {
+      "pregunta": "¿Qué pasa con un acto jurídico si la voluntad de quien lo realiza está viciada?",
+      "opciones": [
+       "El acto es anulable",
+       "El acto es válido igual",
+       "El acto se transforma en instrumento público",
+       "El acto genera solo responsabilidad penal"
+      ],
+      "correcta": 0,
+      "explicacion": "La voluntad debe expresarla una persona capaz y no debe estar viciada; si lo está, el acto es anulable. Repasá la página 23.",
+      "propuesta": true,
+      "numero": 6
+     },
+     {
+      "pregunta": "¿Por qué nadie puede vender una plaza pública por un acto jurídico?",
+      "opciones": [
+       "Porque en esa venta no interviene un escribano",
+       "Porque las cosas objeto del acto deben estar en el comercio",
+       "Porque las plazas no tienen domicilio legal",
+       "Porque solo las personas humanas pueden vender"
+      ],
+      "correcta": 1,
+      "explicacion": "Las cosas que son objeto de un acto jurídico deben estar en el comercio y no estar prohibidas; por eso no se puede disponer de una plaza pública. Repasá la página 23.",
+      "propuesta": true,
+      "numero": 7
+     },
+     {
+      "pregunta": "El Código de Vélez distinguía entre delito y cuasidelito. ¿Qué hace el Código Civil y Comercial de 2015?",
+      "opciones": [
+       "Mantiene esa distinción y agrega la culpa",
+       "Elimina la responsabilidad objetiva",
+       "Reemplaza la indemnización por castigos",
+       "Elimina esa distinción y usa un sistema mixto, subjetivo y objetivo"
+      ],
+      "correcta": 3,
+      "explicacion": "El código actual elimina la distinción entre delito y cuasidelito y organiza la responsabilidad en un sistema mixto. Repasá la página 27.",
+      "propuesta": true,
+      "numero": 8
+     },
+     {
+      "pregunta": "Según el art. 1716, ¿cuándo hay antijuridicidad?",
+      "opciones": [
+       "Cuando se viola el deber general de no dañar, aunque ninguna norma prohíba esa conducta",
+       "Solamente cuando una ley prohíbe de manera expresa esa conducta",
+       "Solamente cuando la persona quiso causar el daño a propósito",
+       "Solamente cuando un juez penal condena a la persona"
+      ],
+      "correcta": 0,
+      "explicacion": "No hace falta una norma específica que prohíba la conducta: alcanza con que el daño sea injustificado. Repasá la página 28.",
+      "propuesta": true,
+      "numero": 9
+     },
+     {
+      "pregunta": "Una persona realiza un trabajo técnico sin los conocimientos necesarios y causa un daño. ¿Qué forma de culpa es?",
+      "opciones": [
+       "Negligencia",
+       "Impericia",
+       "Imprudencia",
+       "Dolo"
+      ],
+      "correcta": 1,
+      "explicacion": "La impericia es la falta de conocimientos técnicos, habilidades o experiencia para hacer una actividad de forma adecuada. Repasá la página 30.",
+      "propuesta": true,
+      "numero": 10
+     }
+    ]
+   },
+   "se_desbloquea_con": "b",
+   "orden_papel": {
+    "n1_ordenar_cronologicamente": [
+     1,
+     2,
+     0,
+     3
+    ],
+    "n9_ordenar_proceso": [
+     3,
+     0,
+     4,
+     2,
+     1
+    ],
+    "n4_verdadero_falso": [
+     1,
+     2,
+     0
+    ],
+    "n5_relacionar_columnas": [
+     2,
+     1,
+     3,
+     0
+    ],
+    "n8_causa_efecto": [
+     1,
+     3,
+     0,
+     2
+    ]
+   }
+  }
+ ],
+ "reflexion_integradora_opcional": {
+  "origen": "tu Tesis (Relectura)",
+  "consigna": "Formulá una tesis sobre la responsabilidad civil objetiva en la Argentina contemporánea. Incluí: (1) Tu tesis principal, (2) Dos ejemplos concretos que la apoyen, (3) Dos objeciones posibles al sistema, (4) Una conclusión que defienda tu postura sobre si el sistema actual protege adecuadamente a las víctimas."
+ },
+ "autotest_final": {
+  "titulo": "Autotest final",
+  "instrucciones": "Veinte preguntas de toda la unidad para practicar antes de la prueba final. Te dice al instante si está bien, y podés repetirlo las veces que quieras.",
+  "preguntas": [
+   {
+    "pregunta": "¿Durante cuánto tiempo rigió en la Argentina el Código Civil de Vélez Sarsfield?",
+    "opciones": [
+     "Más de 140 años",
+     "Unos 50 años",
+     "Menos de 100 años",
+     "Más de 200 años"
+    ],
+    "correcta": 0,
+    "explicacion": "El Código de Vélez se sancionó en 1869 y rigió más de 140 años, hasta la unificación de 2015. Repasá la página 2.",
+    "propuesta": true,
+    "numero": 1
+   },
+   {
+    "pregunta": "¿Qué regula el libro de Transmisión de derechos por causa de muerte?",
+    "opciones": [
+     "El matrimonio, la filiación y la adopción",
+     "La posesión, el dominio y el usufructo",
+     "El régimen sucesorio: herencias, testamentos y partición",
+     "Las obligaciones y los contratos de consumo"
+    ],
+    "correcta": 2,
+    "explicacion": "Ese libro regula las sucesiones, la aceptación y renuncia de herencia y la partición (arts. 2277 a 2531). Repasá la página 4.",
+    "propuesta": true,
+    "numero": 2
+   },
+   {
+    "pregunta": "¿En qué parte del Código se ubican la prescripción y la caducidad de derechos?",
+    "opciones": [
+     "Parte General",
+     "Disposiciones Comunes",
+     "Relaciones de Familia",
+     "Derechos Reales"
+    ],
+    "correcta": 1,
+    "explicacion": "Las Disposiciones Comunes (arts. 2532 a 2671) reúnen institutos transversales como la prescripción y la caducidad. Repasá la página 4.",
+    "propuesta": true,
+    "numero": 3
+   },
+   {
+    "pregunta": "En el apunte, ¿cómo se llama también a las personas jurídicas?",
+    "opciones": [
+     "Personas de existencia visible",
+     "Personas de existencia física",
+     "Personas de existencia natural",
+     "Personas de existencia ideal"
+    ],
+    "correcta": 3,
+    "explicacion": "Las personas humanas son de existencia visible y las jurídicas, de existencia ideal. Repasá la página 6.",
+    "propuesta": true,
+    "numero": 4
+   },
+   {
+    "pregunta": "Una persona usó durante muchos años, de forma pública y notoria, un apellido distinto al de su partida. ¿Qué tipo de cambio de apellido puede pedir?",
+    "opciones": [
+     "Rectificación",
+     "Sustitución",
+     "Adición",
+     "Restitución"
+    ],
+    "correcta": 1,
+    "explicacion": "La sustitución procede por motivos fundados, como haber usado un apellido de hecho por muchos años de manera pública y notoria. Repasá la página 9.",
+    "propuesta": true,
+    "numero": 5
+   },
+   {
+    "pregunta": "¿Qué dos elementos forman el domicilio real?",
+    "opciones": [
+     "La residencia física en un lugar y la intención de permanecer allí",
+     "La inscripción en un registro y la firma de un contrato",
+     "La decisión de un juez y la intervención de un escribano",
+     "El lugar de trabajo y la dirección de un familiar"
+    ],
+    "correcta": 0,
+    "explicacion": "El domicilio real se establece por la residencia física en un lugar determinado y la intención de permanecer en él. Repasá la página 10.",
+    "propuesta": true,
+    "numero": 6
+   },
+   {
+    "pregunta": "Según el apunte, ¿cuándo se adquiere en general la capacidad de hecho plena en la Argentina?",
+    "opciones": [
+     "A los 13 años, con la adolescencia",
+     "A los 16 años, con el primer trabajo",
+     "A los 21 años, al terminar los estudios",
+     "A los 18 años, si la persona tiene discernimiento"
+    ],
+    "correcta": 3,
+    "explicacion": "La capacidad de hecho plena se adquiere generalmente con la mayoría de edad, 18 años, siempre que la persona tenga discernimiento. Repasá la página 11.",
+    "propuesta": true,
+    "numero": 7
+   },
+   {
+    "pregunta": "¿Qué implica la incapacidad absoluta en cuanto a la representación?",
+    "opciones": [
+     "Poder hacer todos los actos sola, con un apoyo si lo desea",
+     "Necesitar un apoyo solo para vender inmuebles",
+     "Necesitar un representante legal, como los padres o un tutor, para todos los actos",
+     "Necesitar un escribano para cada acto que realiza"
+    ],
+    "correcta": 2,
+    "explicacion": "La incapacidad absoluta implica la necesidad de un representante legal para todos los actos de la vida civil. Repasá la página 13.",
+    "propuesta": true,
+    "numero": 8
+   },
+   {
+    "pregunta": "Según el art. 43, ¿cuál es la función de los apoyos?",
+    "opciones": [
+     "Decidir en lugar de la persona en todos los actos de su vida",
+     "Administrar los bienes de la persona y quedarse con una parte",
+     "Promover la autonomía y facilitar la comunicación, la comprensión y la manifestación de voluntad",
+     "Controlar a la persona e informar al juez todas las semanas"
+    ],
+    "correcta": 2,
+    "explicacion": "Los apoyos no reemplazan a la persona: la ayudan a comunicarse, comprender y expresar su voluntad. Repasá la página 15.",
+    "propuesta": true,
+    "numero": 9
+   },
+   {
+    "pregunta": "En el proceso judicial, ¿quién define qué actos requieren asistencia y quiénes serán los apoyos?",
+    "opciones": [
+     "Un juez, después de evaluar la situación de la persona",
+     "La familia de la persona, sin intervención judicial",
+     "Un escribano público, en una escritura",
+     "El Registro Civil, al anotar la sentencia"
+    ],
+    "correcta": 0,
+    "explicacion": "El juez evalúa la situación y define los actos que requieren asistencia y quiénes serán los apoyos, respetando la voluntad de la persona. Repasá la página 15.",
+    "propuesta": true,
+    "numero": 10
+   },
+   {
+    "pregunta": "¿Qué se prioriza al designar a un tutor?",
+    "opciones": [
+     "Que sea abogado matriculado",
+     "El vínculo afectivo y la idoneidad",
+     "Que tenga el mismo apellido que el menor",
+     "Que viva en la misma provincia que el juez"
+    ],
+    "correcta": 1,
+    "explicacion": "Al elegir tutor se prioriza el vínculo afectivo con el menor y la idoneidad para cumplir la tarea. Repasá la página 14.",
+    "propuesta": true,
+    "numero": 11
+   },
+   {
+    "pregunta": "¿Qué obligaciones tiene el curador?",
+    "opciones": [
+     "Ninguna: solo acompaña a la persona",
+     "Solamente pagar las deudas de la persona",
+     "Solamente firmar la sentencia del juez",
+     "Las mismas que el tutor, adaptadas a la situación del adulto"
+    ],
+    "correcta": 3,
+    "explicacion": "El curador tiene las mismas obligaciones y facultades que el tutor: velar por la salud y el bienestar, administrar los bienes y rendir cuentas. Repasá la página 14.",
+    "propuesta": true,
+    "numero": 12
+   },
+   {
+    "pregunta": "Según el apunte, ¿qué figura se aplica hoy en muchos casos que antes hubieran llevado a una curatela más restrictiva?",
+    "opciones": [
+     "El sistema de apoyos",
+     "La tutela",
+     "El domicilio legal",
+     "La incapacidad de derecho"
+    ],
+    "correcta": 0,
+    "explicacion": "El sistema de apoyos, más respetuoso de la autonomía, se aplica ahora en muchos casos que antes implicaban una curatela más restrictiva. Repasá la página 15.",
+    "propuesta": true,
+    "numero": 13
+   },
+   {
+    "pregunta": "Un terremoto destruye una cosa y se extingue el derecho de propiedad sobre ella. ¿Qué es ese terremoto para el derecho?",
+    "opciones": [
+     "Un acto jurídico",
+     "Un hecho simple",
+     "Un hecho jurídico natural",
+     "Un hecho humano voluntario"
+    ],
+    "correcta": 2,
+    "explicacion": "Es natural porque no lo produce una persona, y es jurídico porque extingue un derecho. Repasá la página 19.",
+    "propuesta": true,
+    "numero": 14
+   },
+   {
+    "pregunta": "Quien cuida una casa deja la ventana muy abierta, sale a hacer un mandado y entra un ladrón. ¿Qué tipo de consecuencia es el robo para el cuidador?",
+    "opciones": [
+     "Inmediata: sucedió por una razón natural y lógica",
+     "Casual: nunca se le puede atribuir al cuidador",
+     "Simple: no tiene ningún efecto jurídico",
+     "Mediata: hizo falta otro hecho que se sumara al primero"
+    ],
+    "correcta": 3,
+    "explicacion": "Las consecuencias mediatas requieren otro hecho, como la entrada del ladrón; el cuidador puede tener que responder por su negligencia. Repasá la página 20.",
+    "propuesta": true,
+    "numero": 15
+   },
+   {
+    "pregunta": "Siguiendo la interpretación romanística, ¿qué otro nombre recibe el acto jurídico?",
+    "opciones": [
+     "Hecho simple",
+     "Negocio jurídico",
+     "Cuasidelito",
+     "Instrumento privado"
+    ],
+    "correcta": 1,
+    "explicacion": "El acto voluntario lícito que busca crear, modificar o extinguir derechos también se llama negocio jurídico. Repasá la página 21.",
+    "propuesta": true,
+    "numero": 16
+   },
+   {
+    "pregunta": "Juan hace su testamento. ¿Quiénes son los sujetos de ese acto jurídico?",
+    "opciones": [
+     "Juan y sus herederos",
+     "Solamente Juan",
+     "Juan y el escribano",
+     "Juan y el juez"
+    ],
+    "correcta": 1,
+    "explicacion": "En el testamento, el único sujeto o parte del acto es quien lo hace. Repasá la página 23.",
+    "propuesta": true,
+    "numero": 17
+   },
+   {
+    "pregunta": "¿Cuándo es obligatorio usar un instrumento público?",
+    "opciones": [
+     "Cuando la ley lo exige, como en la compraventa de un inmueble",
+     "Siempre que las dos partes sean personas jurídicas",
+     "En todos los contratos de alquiler de vivienda",
+     "Solamente cuando las partes no se conocen"
+    ],
+    "correcta": 0,
+    "explicacion": "Los instrumentos públicos son obligatorios cuando la ley lo exige, por ejemplo en la compraventa de inmuebles o la constitución de sociedades. Repasá la página 26.",
+    "propuesta": true,
+    "numero": 18
+   },
+   {
+    "pregunta": "¿Qué diferencia hay entre el daño patrimonial y el extrapatrimonial?",
+    "opciones": [
+     "El patrimonial es daño moral; el extrapatrimonial afecta bienes económicos",
+     "El patrimonial lo causa una persona; el extrapatrimonial, la naturaleza",
+     "El patrimonial se castiga con prisión; el extrapatrimonial, con una multa",
+     "El patrimonial afecta bienes económicos; el extrapatrimonial es daño moral o espiritual"
+    ],
+    "correcta": 3,
+    "explicacion": "El daño patrimonial afecta bienes económicos y el extrapatrimonial es el daño moral o la afectación espiritual. Repasá la página 28.",
+    "propuesta": true,
+    "numero": 19
+   },
+   {
+    "pregunta": "Un conductor ebrio atropella a un peatón. Según el apunte, ¿qué puede pasarle?",
+    "opciones": [
+     "Solo recibe un castigo penal y no indemniza",
+     "Solo indemniza y no recibe castigo penal",
+     "Puede ser condenado penalmente y además deber indemnizar a la víctima",
+     "Nada, si no tuvo intención de dañar"
+    ],
+    "correcta": 2,
+    "explicacion": "Un mismo hecho puede generar responsabilidad penal, que busca el castigo, y responsabilidad civil, que busca la indemnización. Repasá la página 29.",
+    "propuesta": true,
+    "numero": 20
+   }
+  ]
+ },
+ "prueba_final": {
+  "titulo": "Prueba final de la unidad",
+  "instrucciones": "Marcá una sola opción por pregunta en la hoja de respuestas. Rellená el círculo completo.",
+  "opciones_por_pregunta": 4,
+  "puntaje_por_pregunta": 1,
+  "clave": "BCABCBCBABDACDA",
+  "preguntas": [
+   {
+    "pregunta": "¿Qué ley unificó el Código Civil y Comercial argentino, vigente desde 2015?",
+    "opciones": [
+     "Ley 17.711",
+     "Ley 26.994",
+     "Ley 20.744",
+     "Ley 24.013"
+    ],
+    "correcta": 1,
+    "explicacion": "La Ley 26.994 sancionó el Código Civil y Comercial de la Nación, unificando la normativa civil y comercial en un único cuerpo legal con 2.671 artículos, vigente desde agosto de 2015. Revisá las páginas 2-3.",
+    "origen": "tu autotest",
+    "numero": 1
+   },
+   {
+    "pregunta": "¿Cuáles son los cinco atributos de la persona humana según el CCyC?",
+    "opciones": [
+     "Nombre, DNI, domicilio, trabajo y salud",
+     "Nombre, edad, domicilio, religión y nacionalidad",
+     "Nombre, capacidad, domicilio, estado civil y patrimonio",
+     "Nombre, apellido, CUIL, domicilio y estado civil"
+    ],
+    "correcta": 2,
+    "explicacion": "Los cinco atributos de la persona humana son: nombre (prenombre y apellido), capacidad (aptitud jurídica), domicilio (ubicación legal), estado civil (situación jurídica familiar) y patrimonio (bienes de valor económico). Más en la página 7.",
+    "origen": "tu autotest",
+    "numero": 2
+   },
+   {
+    "pregunta": "¿Desde cuándo existe legalmente la persona humana según el Código Civil y Comercial?",
+    "opciones": [
+     "Desde la concepción, adquiriendo protección legal integral",
+     "Desde el nacimiento con vida",
+     "Desde la inscripción en el Registro Civil",
+     "Desde los 18 años de edad"
+    ],
+    "correcta": 0,
+    "explicacion": "El CCyC establece que la existencia de la persona humana comienza con la concepción. Desde ese momento es titular de derechos fundamentales, aunque su ejercicio pleno esté supeditado al nacimiento con vida. Revisá las páginas 6-7.",
+    "origen": "tu autotest",
+    "numero": 3
+   },
+   {
+    "pregunta": "¿Qué tipo de domicilio eligen las partes para un contrato específico?",
+    "opciones": [
+     "Domicilio real",
+     "Domicilio especial",
+     "Domicilio legal",
+     "Domicilio fiscal"
+    ],
+    "correcta": 1,
+    "explicacion": "El domicilio especial es el que las partes eligen para un acto o relación jurídica determinada. Su efecto es limitado a esa relación específica y puede ser contractual o procesal. Revisá la página 10.",
+    "origen": "tu autotest",
+    "numero": 4
+   },
+   {
+    "pregunta": "¿Desde cuándo existe la capacidad de derecho en las personas humanas?",
+    "opciones": [
+     "Desde los 18 años de edad",
+     "Desde el nacimiento con vida",
+     "Desde la concepción, sin distinción alguna",
+     "Desde la mayoría de edad judicial"
+    ],
+    "correcta": 2,
+    "explicacion": "Toda persona humana goza de capacidad de derecho (aptitud para ser titular de derechos y obligaciones) desde su concepción, sin distinción alguna. Es diferente a la capacidad de hecho, que se adquiere plenamente a los 18 años. Ver página 11.",
+    "origen": "tu autotest",
+    "numero": 5
+   },
+   {
+    "pregunta": "¿Cuál es la diferencia principal entre tutela y curatela?",
+    "opciones": [
+     "La tutela protege adultos; la curatela protege menores",
+     "La tutela protege menores sin patria potestad; la curatela protege adultos declarados incapaces",
+     "Son lo mismo pero con diferente nombre según la edad del juez",
+     "La tutela es voluntaria; la curatela siempre es obligatoria"
+    ],
+    "correcta": 1,
+    "explicacion": "La tutela es para menores de edad que no están bajo patria potestad. La curatela se aplica a adultos que han sido declarados incapaces o con capacidad restringida por sentencia judicial. Ambas implican protección, pero para personas en situaciones distintas. Ver páginas 13-14.",
+    "origen": "tu autotest",
+    "numero": 6
+   },
+   {
+    "pregunta": "¿Con qué frecuencia máxima deben revisarse las sentencias que restringen la capacidad?",
+    "opciones": [
+     "Cada 5 años",
+     "Cada 10 años",
+     "Cada 3 años, según el Art. 40 CCyC",
+     "Solo cuando la persona lo solicite"
+    ],
+    "correcta": 2,
+    "explicacion": "El Art. 40 CCyC establece que las sentencias que restringen la capacidad deben revisarse periódicamente con un máximo de cada 3 años, para adecuar el sistema de apoyos a la evolución de la persona. Revisá la página 15.",
+    "origen": "tu autotest",
+    "numero": 7
+   },
+   {
+    "pregunta": "¿Cuál es la diferencia clave entre un hecho jurídico y un acto jurídico?",
+    "opciones": [
+     "El hecho jurídico siempre lo produce la naturaleza; el acto jurídico, el hombre",
+     "El hecho jurídico produce efectos sin que haya intención; el acto jurídico implica voluntad de producir esos efectos",
+     "El acto jurídico no tiene consecuencias legales; el hecho jurídico sí",
+     "No hay diferencia: son sinónimos en el derecho argentino"
+    ],
+    "correcta": 1,
+    "explicacion": "La diferencia clave es la intención: el hecho jurídico produce efectos jurídicos aunque no haya intención (ej: nacimiento, muerte, accidente). El acto jurídico implica que la persona actúa CON intención de producir esos efectos (ej: contrato, testamento, donación). Ver página 22.",
+    "origen": "tu autotest",
+    "numero": 8
+   },
+   {
+    "pregunta": "¿Cuál de estas es una característica exclusiva del instrumento público?",
+    "opciones": [
+     "Intervención de funcionario público competente y presunción de autenticidad",
+     "Puede ser redactado por cualquiera de las partes libremente",
+     "Solo vale entre las partes firmantes, no frente a terceros",
+     "No necesita firma ni fecha para tener validez"
+    ],
+    "correcta": 0,
+    "explicacion": "El instrumento público se caracteriza por la intervención de un funcionario público competente (escribano, juez, oficial de registro civil), fecha cierta, presunción de autenticidad y cumplimiento de solemnidades legales. Goza de fe pública, a diferencia del privado. Ver página 24.",
+    "origen": "tu autotest",
+    "numero": 9
+   },
+   {
+    "pregunta": "¿Cuáles son los cuatro requisitos para que exista responsabilidad civil?",
+    "opciones": [
+     "Intención, daño, testigos y documentación",
+     "Conducta antijurídica, daño, relación de causalidad y factor de atribución",
+     "Culpa, dolo, perjuicio y juicio previo",
+     "Contrato previo, incumplimiento, daño e indemnización acordada"
+    ],
+    "correcta": 1,
+    "explicacion": "Para que exista responsabilidad civil deben concurrir los cuatro requisitos: (1) conducta antijurídica, (2) daño real, (3) relación de causalidad entre la conducta y el daño, y (4) factor de atribución (dolo, culpa o responsabilidad objetiva). Si falta alguno, no hay obligación de indemnizar. Ver página 31.",
+    "origen": "tu autotest",
+    "numero": 10
+   },
+   {
+    "pregunta": "¿Qué pasa con el apellido de nacimiento de una persona que decide usar el apellido de su cónyuge?",
+    "opciones": [
+     "Se borra de su partida de nacimiento",
+     "Lo pierde si se disuelve el matrimonio",
+     "Se reemplaza por el del cónyuge en el DNI",
+     "Lo conserva: usar el del cónyuge no lo modifica"
+    ],
+    "correcta": 3,
+    "explicacion": "Usar el apellido del cónyuge, con o sin la preposición “de”, no modifica el apellido de nacimiento. Repasá la página 8.",
+    "origen": "nueva",
+    "propuesta": true,
+    "numero": 11
+   },
+   {
+    "pregunta": "¿Cuál de estas reglas sobre el prenombre aparece en el apunte?",
+    "opciones": [
+     "Los apellidos no pueden usarse como prenombres",
+     "Se pueden inscribir hasta cinco prenombres",
+     "Dos hermanos pueden tener los mismos prenombres",
+     "No se permiten nombres de origen aborigen"
+    ],
+    "correcta": 0,
+    "explicacion": "Entre las reglas del prenombre está que los apellidos no pueden usarse como prenombres; los nombres aborígenes sí se permiten. Repasá la página 7.",
+    "origen": "nueva",
+    "propuesta": true,
+    "numero": 12
+   },
+   {
+    "pregunta": "Según el art. 24, ¿cuál de estos casos es de incapacidad absoluta?",
+    "opciones": [
+     "Una persona inhabilitada por prodigalidad",
+     "Una persona con capacidad restringida para vender inmuebles",
+     "Una persona por nacer",
+     "Un adulto que se muda a otra provincia por trabajo"
+    ],
+    "correcta": 2,
+    "explicacion": "El apunte ubica a las personas por nacer entre los casos de incapacidad absoluta, que requieren representación. Repasá la página 13.",
+    "origen": "nueva",
+    "propuesta": true,
+    "numero": 13
+   },
+   {
+    "pregunta": "Un perro muerde a una persona. ¿Qué tipo de responsabilidad tiene el dueño?",
+    "opciones": [
+     "Subjetiva por dolo: responde solo si quiso dañar",
+     "Subjetiva por culpa: responde solo si fue descuidado",
+     "Ninguna: el daño lo causó un animal",
+     "Objetiva: responde aunque no haya querido el daño"
+    ],
+    "correcta": 3,
+    "explicacion": "En la responsabilidad objetiva la ley hace responsable a la persona aunque no tenga culpa, como el dueño del perro. Repasá la página 32.",
+    "origen": "nueva",
+    "propuesta": true,
+    "numero": 14
+   },
+   {
+    "pregunta": "En un caso hay conducta antijurídica, relación de causalidad y factor de atribución, pero nadie sufrió ningún daño. ¿Qué pasa?",
+    "opciones": [
+     "No hay obligación de indemnizar, porque falta el daño",
+     "Hay que indemnizar igual, por la conducta antijurídica",
+     "Hay que indemnizar solo si hubo dolo",
+     "La víctima decide si quiere cobrar o no"
+    ],
+    "correcta": 0,
+    "explicacion": "Deben darse los cuatro elementos: si falta alguno, como el daño, no hay obligación de indemnizar. Repasá la página 32.",
+    "origen": "nueva",
+    "propuesta": true,
+    "numero": 15
+   }
+  ]
+ },
+ "repaso_vf_en_linea": [
+  {
+   "texto": "La existencia de la persona humana comienza desde la concepción, según el Código Civil y Comercial",
+   "correcto": true,
+   "explicacion": "VERDADERO. El CCyC establece que la persona humana existe desde la concepción, siendo titular de derechos fundamentales desde ese momento. Su ejercicio pleno está supeditado al nacimiento con vida, pero la protección legal comienza antes. Repasá las páginas 6-7."
+  },
+  {
+   "texto": "Los hechos involuntarios generan responsabilidad civil para su autor",
+   "correcto": false,
+   "explicacion": "FALSO. Los hechos involuntarios (realizados sin discernimiento, intención o libertad, como los actos de una persona bajo violencia o un demente) no generan responsabilidad para su autor. La responsabilidad civil surge de los hechos voluntarios. Revisá la página 20."
+  },
+  {
+   "texto": "Un instrumento privado entre particulares requiere reconocimiento de firmas para tener plena eficacia probatoria",
+   "correcto": true,
+   "explicacion": "VERDADERO. A diferencia del instrumento público (que goza de fe pública automáticamente), el instrumento privado adquiere valor probatorio pleno solo cuando las firmas de las partes son reconocidas judicialmente o declaradas auténticas. Revisá la página 25."
+  },
+  {
+   "texto": "En la responsabilidad civil objetiva es necesario probar que la persona actuó con intención de dañar",
+   "correcto": false,
+   "explicacion": "FALSO. En la responsabilidad objetiva no se necesita probar culpa ni intención. La persona responde aunque no haya actuado con dolo ni descuido. Ejemplo: el dueño de un perro que muerde responde aunque haya tomado todos los cuidados. Ver páginas 28-32."
+  },
+  {
+   "texto": "El sistema de apoyos del CCyC busca la medida menos restrictiva de la capacidad, priorizando la autonomía de la persona",
+   "correcto": true,
+   "explicacion": "VERDADERO. El CCyC, alineado con la Convención sobre los Derechos de las Personas con Discapacidad, establece que el sistema de apoyos busca que la persona tome sus propias decisiones. La restricción de la capacidad es una medida excepcional, siempre la menos restrictiva posible. Revisá la página 15."
+  }
+ ],
+ "senales": {
+  "conceptos_clave": [
+   {
+    "emoji": "👤",
+    "termino": "Persona jurídica",
+    "color": "#DC2626",
+    "definicion": "Ente abstracto creado por la ley para lograr fines específicos, con capacidad para ejercer derechos y contraer obligaciones de forma independiente de sus miembros. Se clasifican en públicas, privadas e internacionales.",
+    "importancia": "Sin entender la persona jurídica, no podés comprender cómo funcionan las empresas, el Estado o las ONGs. Ellas 'actúan' legalmente igual que una persona humana."
+   },
+   {
+    "emoji": "⚖️",
+    "termino": "Capacidad jurídica",
+    "color": "#EA580C",
+    "definicion": "Aptitud de una persona para ser titular de derechos (capacidad de derecho) y para ejercerlos por sí misma (capacidad de hecho). La plena capacidad de hecho se adquiere a los 18 años.",
+    "importancia": "Determina quién puede actuar por sí solo y quién necesita representación. Es fundamental para saber si un contrato que firmaste o te hicieron firmar es válido."
+   },
+   {
+    "emoji": "✍️",
+    "termino": "Acto jurídico",
+    "color": "#B91C1C",
+    "definicion": "Acto voluntario lícito que tiene por fin inmediato la adquisición, modificación o extinción de relaciones jurídicas. Sus elementos son: sujeto, voluntad, objeto y finalidad jurídica.",
+    "importancia": "Todo contrato, testamento, donación o constitución de sociedad es un acto jurídico. Conocer sus elementos te permite saber cuándo un acto es válido y cuándo puede impugnarse."
+   },
+   {
+    "emoji": "🔨",
+    "termino": "Responsabilidad civil",
+    "color": "#9A3412",
+    "definicion": "Obligación de reparar un daño causado a otra persona. Requiere: conducta antijurídica, daño, relación de causalidad y factor de atribución. Puede ser subjetiva (con culpa) u objetiva (sin necesidad de culpa).",
+    "importancia": "Regula las consecuencias de causar daño. Saber cuándo debés indemnizar y cuándo tenés derecho a ser indemnizado es esencial para la vida cotidiana y profesional."
+   }
+  ],
+  "semaforo_conceptos": [
+   {
+    "emoji": "📜",
+    "termino": "Código Civil y Comercial"
+   },
+   {
+    "emoji": "👤",
+    "termino": "Persona jurídica"
+   },
+   {
+    "emoji": "✍️",
+    "termino": "Acto jurídico"
+   },
+   {
+    "emoji": "🏛️",
+    "termino": "Instrumento público"
+   },
+   {
+    "emoji": "⚖️",
+    "termino": "Responsabilidad civil"
+   }
+  ],
+  "postits_conceptos": [
+   "Persona jurídica",
+   "Acto jurídico",
+   "Instrumento público",
+   "Responsabilidad civil"
+  ]
+ },
+ "sabias": {
+  "flip_cards": [
+   {
+    "emoji": "📚",
+    "color": "#DC2626",
+    "frente": "Vélez Sarsfield redactó el Código Civil original en solo 5 años",
+    "dorso": "Dalmacio Vélez Sarsfield, jurista cordobés nacido en 1800, redactó el primer Código Civil argentino entre 1864 y 1869. Lo hizo prácticamente solo, con una biblioteca personal de miles de libros y sin computadoras ni equipos. El Código original tenía 4.051 artículos y rigió Argentina por más de 140 años hasta la reforma de 2015."
+   },
+   {
+    "emoji": "🐾",
+    "color": "#EA580C",
+    "frente": "El dueño de un perro responde legalmente aunque no haya hecho nada malo",
+    "dorso": "La responsabilidad civil objetiva del CCyC establece que el dueño de un animal responde por los daños que cause, aunque haya tomado todos los cuidados del caso. No es necesario probar culpa. Lo mismo aplica para accidentes con automotores u objetos que generan riesgo. El principio: quien pone en circulación un riesgo, responde por sus consecuencias."
+   },
+   {
+    "emoji": "👶",
+    "color": "#9A3412",
+    "frente": "Una persona puede heredar bienes antes de nacer",
+    "dorso": "El CCyC establece que la persona humana existe desde la concepción. Esto significa que un concebido pero no nacido puede ser beneficiario de una herencia o donación, siempre que nazca con vida. Si nace muerto, esos bienes vuelven al patrimonio original como si nunca los hubiera recibido. Esta protección del concebido es un principio fundamental del derecho civil argentino."
+   }
+  ],
+  "linea_de_tiempo": [
+   {
+    "emoji": "📜",
+    "year": "1869",
+    "text": "Vélez Sarsfield redacta el Código Civil original con 4.051 artículos, inspirado en códigos europeos y latinoamericanos"
+   },
+   {
+    "emoji": "✏️",
+    "year": "1968",
+    "text": "Ley 17.711: primera reforma sustancial, con cambios en familia, responsabilidad civil y contratos"
+   },
+   {
+    "emoji": "🔄",
+    "year": "1995-2011",
+    "text": "Varios proyectos de unificación civil-comercial son debatidos sin llegar a sancionarse"
+   },
+   {
+    "emoji": "🆕",
+    "year": "2015",
+    "text": "Ley 26.994: se aprueba el Código Civil y Comercial unificado con 2.671 artículos, vigente desde agosto de 2015"
+   }
+  ],
+  "encuesta": {
+   "pregunta": "¿Cuál de estos temas te parece más importante para tu vida cotidiana?",
+   "opciones": [
+    {
+     "emoji": "✍️",
+     "text": "Saber cuándo un contrato es válido o puede anularse",
+     "votos_iniciales": 45
+    },
+    {
+     "emoji": "⚖️",
+     "text": "Entender cuándo y cómo se puede reclamar una indemnización",
+     "votos_iniciales": 38
+    },
+    {
+     "emoji": "👤",
+     "text": "Conocer los derechos de menores e incapaces ante la ley",
+     "votos_iniciales": 27
+    }
+   ]
+  }
+ },
+ "cruces": {
+  "consigna_general": "Elegí un tema de cada bloque que te haya interesado y preparalo para explicárselo a un compañero. Podés usar esquemas, dibujos, ejemplos... ¡lo que quieras!",
+  "bloques": [
+   {
+    "id": "a",
+    "emoji": "📜",
+    "titulo": "BLOQUE A: El Código y las Personas",
+    "color": "#DC2626",
+    "temas_sugeridos": [
+     "Por qué se unificó el Código Civil y Comercial en 2015 y qué cambió",
+     "Diferencias entre persona humana y persona jurídica con ejemplos reales",
+     "Los cinco atributos de la persona humana y para qué sirve cada uno",
+     "Tipos de domicilio: real, legal y especial — cuándo aplica cada uno",
+     "Diferencia entre capacidad de derecho y capacidad de hecho",
+     "Cómo se adquiere la personería jurídica y para qué sirve"
+    ],
+    "placeholder": "Escribí acá el tema que elegiste y cómo lo vas a explicar..."
+   },
+   {
+    "id": "b",
+    "emoji": "🛡️",
+    "titulo": "BLOQUE B: Incapacidad, Tutela y Curatela",
+    "color": "#EA580C",
+    "temas_sugeridos": [
+     "Diferencia entre incapacidad absoluta y capacidad restringida",
+     "La tutela: quién la ejerce, cuándo termina y cuáles son las responsabilidades",
+     "La curatela: cómo se diferencia de la tutela y para qué sirve",
+     "El sistema de apoyos: la visión moderna de la discapacidad y la autonomía",
+     "Por qué la incapacidad protege y no castiga",
+     "Qué pasa con un menor de 13 años que quiere celebrar un contrato"
+    ],
+    "placeholder": "Escribí acá el tema que elegiste y cómo lo vas a explicar..."
+   },
+   {
+    "id": "c",
+    "emoji": "⚖️",
+    "titulo": "BLOQUE C: Actos Jurídicos y Responsabilidad Civil",
+    "color": "#9A3412",
+    "temas_sugeridos": [
+     "Clasificación de los hechos: naturales, humanos, simples, jurídicos",
+     "Diferencia entre hecho jurídico y acto jurídico con ejemplos",
+     "Los elementos del acto jurídico: voluntad, objeto y finalidad",
+     "Instrumento público vs. instrumento privado: cuándo usar cada uno",
+     "Los cuatro requisitos para que exista responsabilidad civil",
+     "Diferencia entre responsabilidad subjetiva y objetiva con ejemplos prácticos"
+    ],
+    "placeholder": "Escribí acá el tema que elegiste y cómo lo vas a explicar..."
+   }
+  ]
+ },
+ "cierre": {
+  "glosario": [
+   {
+    "emoji": "📜",
+    "termino": "Código Civil y Comercial (CCyC)",
+    "categoria": "Fuente del derecho",
+    "definicion": "Ley 26.994, vigente desde agosto de 2015. Unifica la normativa civil y comercial argentina en 2.671 artículos organizados en 6 libros. Reemplazó al Código Civil de Vélez Sarsfield (1869)."
+   },
+   {
+    "emoji": "👤",
+    "termino": "Persona humana",
+    "categoria": "Sujeto de derecho",
+    "definicion": "Individuo con existencia real y tangible. Su personalidad jurídica se inicia desde la concepción. Posee cinco atributos: nombre, capacidad, domicilio, estado civil y patrimonio."
+   },
+   {
+    "emoji": "🏢",
+    "termino": "Persona jurídica",
+    "categoria": "Sujeto de derecho",
+    "definicion": "Ente abstracto creado por la ley para lograr fines específicos. Adquiere personalidad jurídica con la inscripción en registros públicos. Se clasifica en pública, privada e internacional."
+   },
+   {
+    "emoji": "⚖️",
+    "termino": "Capacidad de derecho",
+    "categoria": "Atributo",
+    "definicion": "Aptitud para ser titular de derechos y obligaciones. Toda persona humana la tiene desde su concepción, sin distinción. La ley puede establecer incapacidades relativas y específicas."
+   },
+   {
+    "emoji": "✋",
+    "termino": "Capacidad de hecho",
+    "categoria": "Atributo",
+    "definicion": "Aptitud para ejercer por sí misma los derechos y cumplir las obligaciones de forma autónoma. Se adquiere plenamente a los 18 años. Puede estar restringida por sentencia judicial."
+   },
+   {
+    "emoji": "👦",
+    "termino": "Tutela",
+    "categoria": "Protección jurídica",
+    "definicion": "Institución legal para proteger la persona y bienes de un menor de edad sin patria potestad (Art. 104 CCyC). El tutor representa al menor en actos jurídicos y administra sus bienes."
+   },
+   {
+    "emoji": "🧑‍⚕️",
+    "termino": "Curatela",
+    "categoria": "Protección jurídica",
+    "definicion": "Institución para proteger a adultos declarados incapaces por sentencia judicial (Art. 138 CCyC). El curador puede actuar como representante total o como sistema de apoyo según la sentencia."
+   },
+   {
+    "emoji": "✍️",
+    "termino": "Acto jurídico",
+    "categoria": "Actos y hechos",
+    "definicion": "Acto voluntario lícito que tiene por fin inmediato la adquisición, modificación o extinción de relaciones o situaciones jurídicas. Requiere: sujeto capaz, voluntad no viciada, objeto lícito y finalidad jurídica."
+   },
+   {
+    "emoji": "🏛️",
+    "termino": "Instrumento público",
+    "categoria": "Formas",
+    "definicion": "Documento autorizado por funcionario público en ejercicio de sus funciones. Goza de fe pública y presunción de autenticidad solo desvirtualizable judicialmente. Ej: escrituras, actas notariales, documentos del Registro Civil."
+   },
+   {
+    "emoji": "⚖️",
+    "termino": "Responsabilidad civil",
+    "categoria": "Obligaciones",
+    "definicion": "Obligación de reparar un daño causado a otra persona. Requiere: conducta antijurídica, daño, relación de causalidad y factor de atribución. Puede ser subjetiva (dolo/culpa) u objetiva (sin necesidad de culpa)."
+   }
+  ],
+  "recursos": [
+   {
+    "tipo": "🌐 Web",
+    "title": "InfoLEG — Código Civil y Comercial completo",
+    "desc": "Texto oficial y actualizado del CCyC disponible en el portal del Ministerio de Justicia. Podés buscar cualquier artículo mencionado en la unidad",
+    "nivel": "Todos los niveles",
+    "color": "#DC2626"
+   },
+   {
+    "tipo": "📖 Libro",
+    "title": "Manual de Derecho Civil — Ricardo Lorenzetti",
+    "desc": "El principal comentarista del CCyC de 2015, ex presidente de la Corte Suprema. Sus manuales son la referencia académica más usada para entender la reforma",
+    "nivel": "Avanzado",
+    "color": "#EA580C"
+   },
+   {
+    "tipo": "🌐 Web",
+    "title": "Argentina.gob.ar — Trámites y derechos civiles",
+    "desc": "Portal oficial con información sobre domicilio, nombres, registros y otros temas del CCyC aplicados a trámites reales de la vida cotidiana",
+    "nivel": "Introductorio",
+    "color": "#B91C1C"
+   },
+   {
+    "tipo": "🎬 Video",
+    "title": "Canal de YouTube del Ministerio de Justicia — Explicaciones del CCyC",
+    "desc": "Videos institucionales explicando los cambios más importantes del Código Civil y Comercial en lenguaje accesible para no especialistas",
+    "nivel": "Introductorio",
+    "color": "#9A3412"
+   },
+   {
+    "tipo": "📄 Artículo",
+    "title": "CIJ — Centro de Información Judicial (cij.gov.ar)",
+    "desc": "Acceso a fallos judiciales reales. Podés buscar casos de responsabilidad civil, tutela, curatela o actos jurídicos para ver cómo se aplican en la práctica",
+    "nivel": "Avanzado",
+    "color": "#7F1D1D"
+   }
+  ]
+ }
 }

@@ -523,7 +523,7 @@ function isChecked(k){ return localStorage.getItem(FILE_ID + "_c_"+CB+"_"+k) ===
 
 function loadData(){
   var params = new URLSearchParams(window.location.search);
-  var archivo = params.get("datos") || "datos/eetp602_5a_marco_jur_u2.json";
+  var archivo = params.get("datos") || "datos/2026/eetp602_5a_marco_jur_u2.json";
   FILE_ID = archivo.split("/").pop().replace(".json", "");
   CB = parseInt(localStorage.getItem(FILE_ID + "_bloque") || "0");
   

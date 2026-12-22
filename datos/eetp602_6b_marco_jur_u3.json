@@ -1,862 +1,2870 @@
 {
-  "id": "eetp602_6b_marco_jur_u3",
-  "materia": "Marco Jurídico",
-  "unidad": 3,
-  "titulo": "Derecho Laboral y monografía con defensa oral",
-  "emoji": "📜",
-  "color_primario": "#EF4444",
-  "color_secundario": "#F87171",
-
-  "umbral": {
-    "preguntas_disparadoras": [
-      {
-        "emoji": "💼",
-        "texto": "¿Por qué dos personas que hacen exactamente la misma tarea pueden terminar con derechos muy distintos según el papel que firmaron?",
-        "pista": "El derecho laboral mira lo que pasa en los hechos, no lo que dice el título del contrato..."
-      },
-      {
-        "emoji": "🧾",
-        "texto": "Cuando mirás un recibo de sueldo, ¿por qué el número más grande nunca es el que entra a la cuenta?",
-        "pista": "Entre el bruto y el neto hay aportes que van a tu jubilación, a tu obra social y al PAMI..."
-      },
-      {
-        "emoji": "🎤",
-        "texto": "Si tuvieras que sostener oralmente un trabajo propio durante seis minutos y después responder preguntas, ¿qué te costaría más: el contenido o la exposición?",
-        "pista": "La rúbrica de la defensa evalúa las dos cosas, y las dos se entrenan..."
-      }
-    ],
-    "situaciones_conecta": [
-      {"emoji": "📄", "label": "Vi un recibo de sueldo de alguien de mi familia"},
-      {"emoji": "📲", "label": "Conozco a alguien que factura como monotributista o trabaja por plataforma"},
-      {"emoji": "📰", "label": "Escuché hablar de la reforma laboral en las noticias"},
-      {"emoji": "🎓", "label": "Ya expuse oralmente un trabajo frente al curso"}
-    ],
-    "termometro_pregunta": "¿Cuánto sabés hoy sobre tus derechos como trabajador o trabajadora?"
-  },
-
-  "mapa": {
-    "ruta_paradas": [
-      {"id": 0, "emoji": "⚖️", "title": "Principios y contrato", "desc": "El derecho protectorio y los elementos del contrato de trabajo", "color": "#EF4444"},
-      {"id": 1, "emoji": "🤝", "title": "Partes y modalidades", "desc": "Dependencia, autonomía, obligaciones y casas particulares", "color": "#F87171"},
-      {"id": 2, "emoji": "💰", "title": "Remuneración y jornada", "desc": "Salario, aportes, SAC, horas y descansos", "color": "#F59E0B"},
-      {"id": 3, "emoji": "🛡️", "title": "Protección social", "desc": "Asignaciones familiares, ART y Ley 26.485", "color": "#10B981"},
-      {"id": 4, "emoji": "📄", "title": "Extinción y reforma", "desc": "Preaviso, despido, liquidación y Ley 27.802", "color": "#991B1B"}
-    ],
-
-    "panoramica_bloques": [
-      {
-        "id": "a",
-        "emoji": "⚖️",
-        "title": "BLOQUE A",
-        "subtitle": "La relación laboral y el contrato de trabajo",
-        "color": "#EF4444",
-        "items": [
-          "Principios del Derecho del Trabajo y función protectoria",
-          "Contrato de trabajo: concepto, elementos y caracteres",
-          "Clasificación y formas de contratación",
-          "Trabajo dependiente y trabajo independiente",
-          "Derechos y obligaciones de las partes",
-          "Servicio doméstico: Ley 26.844 de casas particulares"
-        ]
-      },
-      {
-        "id": "b",
-        "emoji": "💰",
-        "title": "BLOQUE B",
-        "subtitle": "Remuneración, jornada y protección social",
-        "color": "#F87171",
-        "items": [
-          "La remuneración: concepto, aportes y contribuciones",
-          "Sueldo Anual Complementario (SAC)",
-          "Jornada laboral, descansos y vacaciones",
-          "Asignaciones familiares y Ley 24.714",
-          "Riesgos del trabajo, ART y Ley 24.557",
-          "Ley 26.485 aplicada al ámbito laboral"
-        ]
-      },
-      {
-        "id": "c",
-        "emoji": "📄",
-        "title": "BLOQUE C",
-        "subtitle": "Extinción del contrato, liquidación y marco normativo",
-        "color": "#991B1B",
-        "items": [
-          "Preaviso y formas de extinción del contrato",
-          "El despido y la indemnización del artículo 245",
-          "Liquidación de sueldos y recibo de sueldo",
-          "Régimen de autónomos",
-          "Monotributo y sus categorías",
-          "Ley 20.744 frente a la Ley 27.802 de Modernización Laboral"
-        ]
-      }
-    ],
-
-    "mapa_mental": {
-      "centro": {"emoji": "📜", "title": "DERECHO LABORAL"},
-      "ramas": [
-        {
-          "id": "que",
-          "emoji": "❓",
-          "title": "¿Qué estudiamos?",
-          "color": "#EF4444",
-          "items": ["Principios protectorios", "Contrato de trabajo", "Remuneración y jornada", "Extinción y reforma laboral"]
-        },
-        {
-          "id": "quienes",
-          "emoji": "👥",
-          "title": "¿Quiénes participan?",
-          "color": "#F87171",
-          "items": ["Trabajador y empleador", "Asociaciones profesionales", "El Estado como garante", "ANSES, ART, ARCA y SRT"]
-        },
-        {
-          "id": "como",
-          "emoji": "⚙️",
-          "title": "¿Cómo funciona?",
-          "color": "#F59E0B",
-          "items": ["Normas de orden público", "Registración y recibo de sueldo", "Aportes y contribuciones", "Indemnizaciones y preaviso"]
-        },
-        {
-          "id": "porque",
-          "emoji": "🎯",
-          "title": "¿Por qué es importante?",
-          "color": "#10B981",
-          "items": ["Compensa una desigualdad estructural", "Define tus derechos al salir a trabajar", "Explica las noticias sobre la reforma", "Es el tema de tu monografía y tu defensa"]
-        }
-      ]
-    }
-  },
-
-  "nucleo_a": {
-    "bloque_info": {
-      "id": "A",
-      "emoji": "⚖️",
-      "titulo": "BLOQUE A: La relación laboral y el contrato de trabajo",
-      "color": "#EF4444",
-      "paginas": [3, 4, 5, 6, 7]
+ "formato": "cuaderno-vivo-2027",
+ "version_formato": 1,
+ "estado": "PRUEBA - revisar lo marcado como propuesta",
+ "id": "eetp602_6b_marco_jur_u3",
+ "escuela": "EETP N°602",
+ "curso": "6° B",
+ "materia": "Marco Jurídico",
+ "unidad": 3,
+ "titulo": "Derecho Laboral y monografía con defensa oral",
+ "emoji": "📜",
+ "color_primario": "#EF4444",
+ "color_secundario": "#F87171",
+ "pdf_teoria": "pdfs/eetp602_6b_marco_jur_u3.pdf",
+ "secciones": {
+  "papel": [
+   "umbral",
+   "mapa",
+   "nucleos",
+   "prueba_final",
+   "cierre"
+  ],
+  "en_linea": [
+   "umbral",
+   "mapa",
+   "nucleos",
+   "senales",
+   "sabias",
+   "cruces",
+   "emocional",
+   "autotest_final",
+   "prueba_final",
+   "cierre"
+  ],
+  "anexo_papel_opcional": [
+   "senales",
+   "sabias",
+   "cruces"
+  ]
+ },
+ "umbral": {
+  "preguntas_disparadoras": [
+   {
+    "emoji": "💼",
+    "texto": "¿Por qué dos personas que hacen exactamente la misma tarea pueden terminar con derechos muy distintos según el papel que firmaron?",
+    "pista": "El derecho laboral mira lo que pasa en los hechos, no lo que dice el título del contrato..."
+   },
+   {
+    "emoji": "🧾",
+    "texto": "Cuando mirás un recibo de sueldo, ¿por qué el número más grande nunca es el que entra a la cuenta?",
+    "pista": "Entre el bruto y el neto hay aportes que van a tu jubilación, a tu obra social y al PAMI..."
+   },
+   {
+    "emoji": "🎤",
+    "texto": "Si tuvieras que sostener oralmente un trabajo propio durante seis minutos y después responder preguntas, ¿qué te costaría más: el contenido o la exposición?",
+    "pista": "La rúbrica de la defensa evalúa las dos cosas, y las dos se entrenan..."
+   }
+  ],
+  "situaciones_conecta": [
+   {
+    "emoji": "📄",
+    "label": "Vi un recibo de sueldo de alguien de mi familia"
+   },
+   {
+    "emoji": "📲",
+    "label": "Conozco a alguien que factura como monotributista o trabaja por plataforma"
+   },
+   {
+    "emoji": "📰",
+    "label": "Escuché hablar de la reforma laboral en las noticias"
+   },
+   {
+    "emoji": "🎓",
+    "label": "Ya expuse oralmente un trabajo frente al curso"
+   }
+  ],
+  "termometro_pregunta": "¿Cuánto sabés hoy sobre tus derechos como trabajador o trabajadora?"
+ },
+ "mapa": {
+  "ruta_paradas": [
+   {
+    "id": 0,
+    "emoji": "⚖️",
+    "title": "Principios y contrato",
+    "desc": "El derecho protectorio y los elementos del contrato de trabajo",
+    "color": "#EF4444"
+   },
+   {
+    "id": 1,
+    "emoji": "🤝",
+    "title": "Partes y modalidades",
+    "desc": "Dependencia, autonomía, obligaciones y casas particulares",
+    "color": "#F87171"
+   },
+   {
+    "id": 2,
+    "emoji": "💰",
+    "title": "Remuneración y jornada",
+    "desc": "Salario, aportes, SAC, horas y descansos",
+    "color": "#F59E0B"
+   },
+   {
+    "id": 3,
+    "emoji": "🛡️",
+    "title": "Protección social",
+    "desc": "Asignaciones familiares, ART y Ley 26.485",
+    "color": "#10B981"
+   },
+   {
+    "id": 4,
+    "emoji": "📄",
+    "title": "Extinción y reforma",
+    "desc": "Preaviso, despido, liquidación y Ley 27.802",
+    "color": "#991B1B"
+   }
+  ],
+  "panoramica_bloques": [
+   {
+    "id": "a",
+    "emoji": "⚖️",
+    "title": "BLOQUE A",
+    "subtitle": "La relación laboral y el contrato de trabajo",
+    "color": "#EF4444",
+    "items": [
+     "Principios del Derecho del Trabajo y función protectoria",
+     "Contrato de trabajo: concepto, elementos y caracteres",
+     "Clasificación y formas de contratación",
+     "Trabajo dependiente y trabajo independiente",
+     "Derechos y obligaciones de las partes",
+     "Servicio doméstico: Ley 26.844 de casas particulares"
+    ]
+   },
+   {
+    "id": "b",
+    "emoji": "💰",
+    "title": "BLOQUE B",
+    "subtitle": "Remuneración, jornada y protección social",
+    "color": "#F87171",
+    "items": [
+     "La remuneración: concepto, aportes y contribuciones",
+     "Sueldo Anual Complementario (SAC)",
+     "Jornada laboral, descansos y vacaciones",
+     "Asignaciones familiares y Ley 24.714",
+     "Riesgos del trabajo, ART y Ley 24.557",
+     "Ley 26.485 aplicada al ámbito laboral"
+    ]
+   },
+   {
+    "id": "c",
+    "emoji": "📄",
+    "title": "BLOQUE C",
+    "subtitle": "Extinción del contrato, liquidación y marco normativo",
+    "color": "#991B1B",
+    "items": [
+     "Preaviso y formas de extinción del contrato",
+     "El despido y la indemnización del artículo 245",
+     "Liquidación de sueldos y recibo de sueldo",
+     "Régimen de autónomos",
+     "Monotributo y sus categorías",
+     "Ley 20.744 frente a la Ley 27.802 de Modernización Laboral"
+    ]
+   }
+  ],
+  "mapa_mental": {
+   "centro": {
+    "emoji": "📜",
+    "title": "DERECHO LABORAL"
+   },
+   "ramas": [
+    {
+     "id": "que",
+     "emoji": "❓",
+     "title": "¿Qué estudiamos?",
+     "color": "#EF4444",
+     "items": [
+      "Principios protectorios",
+      "Contrato de trabajo",
+      "Remuneración y jornada",
+      "Extinción y reforma laboral"
+     ]
     },
-
-    "n1_ordenar_cronologicamente": {
-      "consigna": "Ordená la secuencia lógica por la que una prestación de servicios se convierte en un contrato de trabajo protegido por la ley.",
-      "paginas_referencia": "4-6",
-      "items": [
-        {"id": 0, "text": "Una persona física se obliga a realizar actos, ejecutar obras o prestar servicios en favor de otra", "emoji": "🤝"},
-        {"id": 1, "text": "Presta la tarea bajo la dependencia jurídica, técnica y económica del empleador", "emoji": "🧭"},
-        {"id": 2, "text": "El empleador se apropia de los frutos del trabajo y asume los riesgos de la actividad (ajenidad)", "emoji": "🏭"},
-        {"id": 3, "text": "Se paga una remuneración: el contrato es esencialmente oneroso", "emoji": "💵"},
-        {"id": 4, "text": "El empleador debe registrar la relación laboral y entregar el recibo de sueldo", "emoji": "🗂️"}
-      ],
-      "orden_correcto": [0, 1, 2, 3, 4]
+    {
+     "id": "quienes",
+     "emoji": "👥",
+     "title": "¿Quiénes participan?",
+     "color": "#F87171",
+     "items": [
+      "Trabajador y empleador",
+      "Asociaciones profesionales",
+      "El Estado como garante",
+      "ANSES, ART, ARCA y SRT"
+     ]
     },
-
-    "n2_clasificador": {
-      "consigna": "Clasificá cada deber según corresponda a las obligaciones del empleador o a las del trabajador.",
-      "paginas_referencia": "6",
-      "categorias": [
-        {"name": "Obligaciones del empleador", "emoji": "🏢", "color": "#EF4444"},
-        {"name": "Obligaciones del trabajador", "emoji": "👷", "color": "#F59E0B"}
-      ],
-      "items": [
-        {"id": 0, "text": "Pagar la remuneración en tiempo y forma, respetando el salario mínimo, vital y móvil", "categoria_correcta": 0},
-        {"id": 1, "text": "Guardar reserva o secreto de las informaciones a las que accede por su tarea", "categoria_correcta": 1},
-        {"id": 2, "text": "Adoptar medidas de higiene y seguridad y contratar la cobertura de ART", "categoria_correcta": 0},
-        {"id": 3, "text": "Acatar las directivas sobre la forma y las modalidades de la prestación", "categoria_correcta": 1},
-        {"id": 4, "text": "Inscribir la relación laboral en los organismos de la seguridad social y otorgar recibo de sueldo", "categoria_correcta": 0},
-        {"id": 5, "text": "Abstenerse de negociaciones por cuenta propia o ajena que afecten al empleador", "categoria_correcta": 1}
-      ]
-    },
-
-    "n3_completar_mapa": {
-      "paginas_referencia": "3-7",
-      "blanks": [
-        {"id": "b1", "texto_antes": "El principio ________ es el principio rector del Derecho del Trabajo y se traduce en las reglas in dubio pro operario, norma más favorable y condición más beneficiosa.", "respuesta_correcta": "protectorio", "pista": "P__________"},
-        {"id": "b2", "texto_antes": "Cuando prevalece lo que ocurre en los hechos por sobre lo que las partes declararon en un documento, se aplica el principio de primacía de la ________.", "respuesta_correcta": "realidad", "pista": "R_______"},
-        {"id": "b3", "texto_antes": "El Régimen Especial de Contrato de Trabajo para el Personal de Casas Particulares es la Ley N° ________.", "respuesta_correcta": "26.844", "pista": "2_.8__"}
-      ]
-    },
-
-    "n4_verdadero_falso": {
-      "paginas_referencia": "3-7",
-      "afirmaciones": [
-        {"texto": "La Ley de Contrato de Trabajo presume que el contrato se celebró por tiempo indeterminado.", "correcto": true, "explicacion": "Verdadero. Es una aplicación directa del principio de continuidad de la relación laboral: la excepción hay que probarla."},
-        {"texto": "Si no se firmó ningún contrato por escrito, el trabajador no tiene derechos laborales.", "correcto": false, "explicacion": "Falso. Puede existir relación de trabajo aun sin contrato formalmente celebrado, y la ley igualmente reconoce los derechos del trabajador."},
-        {"texto": "El contrato a plazo fijo no puede exceder de cinco años y debe formalizarse por escrito expresando la causa.", "correcto": true, "explicacion": "Verdadero. Además debe preavisarse su finalización con una antelación no menor a un mes ni mayor a dos."},
-        {"texto": "El personal de casas particulares no tiene derecho a aguinaldo ni a vacaciones.", "correcto": false, "explicacion": "Falso. La Ley 26.844 reconoce aguinaldo, vacaciones, licencias, preaviso, indemnización por despido sin causa y cobertura de riesgos del trabajo."}
-      ]
-    },
-
-    "n5_relacionar_columnas": {
-      "paginas_referencia": "3-7",
-      "pares": [
-        {"izquierda": "Principio de irrenunciabilidad", "derecha": "Ningún acuerdo válido puede implicar renunciar a derechos laborales", "emoji": "🔒"},
-        {"izquierda": "Ajenidad", "derecha": "Los frutos y los riesgos de la actividad son del empleador", "emoji": "🏭"},
-        {"izquierda": "Período de prueba", "derecha": "Los primeros tres meses del contrato por tiempo indeterminado", "emoji": "⏳"},
-        {"izquierda": "Ley 26.844", "derecha": "Régimen especial del personal de casas particulares", "emoji": "🏠"}
-      ]
-    },
-
-    "n6_palabra_intrusa": {
-      "paginas_referencia": "3-7",
-      "grupos": [
-        {
-          "id": 0,
-          "emoji": "⚖️",
-          "pregunta": "¿Cuál NO es un principio del Derecho del Trabajo según el apunte?",
-          "paginas": "3",
-          "palabras": [
-            {"text": "Principio protectorio", "es_intrusa": false},
-            {"text": "Principio de irrenunciabilidad", "es_intrusa": false},
-            {"text": "Autonomía absoluta de la voluntad de las partes", "es_intrusa": true},
-            {"text": "Principio de primacía de la realidad", "es_intrusa": false}
-          ],
-          "explicacion": "Es justo lo contrario: el orden público laboral limita la autonomía de la voluntad para que ningún acuerdo baje del piso de derechos."
-        },
-        {
-          "id": 1,
-          "emoji": "📝",
-          "pregunta": "¿Cuál NO es una modalidad de contratación laboral mencionada en el apunte?",
-          "paginas": "4-5",
-          "palabras": [
-            {"text": "Contrato por tiempo indeterminado", "es_intrusa": false},
-            {"text": "Contrato de temporada", "es_intrusa": false},
-            {"text": "Contrato eventual", "es_intrusa": false},
-            {"text": "Contrato de concesión comercial", "es_intrusa": true}
-          ],
-          "explicacion": "La concesión es un contrato comercial, no una modalidad de contratación laboral de la LCT."
-        }
-      ]
-    },
-
-    "n7_defini_con_tus_palabras": {
-      "paginas_referencia": "3-6",
-      "conceptos": [
-        {"termino": "Orden público laboral", "pista": "¿Qué piso de derechos no se puede bajar ni siquiera con el acuerdo del trabajador?", "palabras_clave": ["normas mínimas", "inderogables", "piso de derechos", "consentimiento"]},
-        {"termino": "Subordinación", "pista": "¿En qué tres planos se manifiesta la dependencia del trabajador?", "palabras_clave": ["jurídica", "técnica", "económica", "órdenes"]},
-        {"termino": "Fraude laboral", "pista": "¿Qué pasa cuando se disfraza una relación de dependencia como si fuera trabajo autónomo?", "palabras_clave": ["encubierta", "primacía de la realidad", "sanciones", "indemnización"]}
-      ]
-    },
-
-    "n8_causa_efecto": {
-      "paginas_referencia": "3-7",
-      "causas": [
-        {"id": 0, "text": "El trabajador está en situación de subordinación jurídica, técnica y económica frente al empleador", "emoji": "⚖️"},
-        {"id": 1, "text": "Se firma una locación de servicios, pero en los hechos hay órdenes, horario y herramientas del empleador", "emoji": "🎭"},
-        {"id": 2, "text": "El trabajo en casas particulares fue históricamente un colectivo informal y feminizado", "emoji": "🏠"}
-      ],
-      "efectos": [
-        {"id": 10, "text": "El Derecho del Trabajo nace protectorio, con normas de orden público que las partes no pueden dejar de lado", "emoji": "🛡️", "causa_id": 0},
-        {"id": 11, "text": "Por primacía de la realidad se reconoce judicialmente la relación laboral encubierta", "emoji": "🔍", "causa_id": 1},
-        {"id": 12, "text": "Se dicta la Ley 26.844, con registro propio en AFIP/ARCA y derechos análogos al régimen general", "emoji": "📋", "causa_id": 2}
-      ]
-    },
-
-    "n9_ordenar_proceso": {
-      "consigna": "Ordená el proceso por el cual una relación laboral encubierta termina siendo reconocida como tal.",
-      "paginas_referencia": "5-6",
-      "pasos_en_orden_correcto": [
-        {"id": 0, "text": "Se contrata a la persona como autónoma y se le pide que facture sus servicios", "emoji": "🧾"},
-        {"id": 1, "text": "En los hechos cumple horario, recibe órdenes y usa las herramientas del empleador", "emoji": "🕒"},
-        {"id": 2, "text": "Se comprueba la existencia real de subordinación jurídica, técnica y económica", "emoji": "🔎"},
-        {"id": 3, "text": "Se aplica el principio de primacía de la realidad por sobre la denominación del vínculo", "emoji": "⚖️"},
-        {"id": 4, "text": "Se reconoce la relación laboral encubierta, con sanciones al empleador y consecuencias indemnizatorias", "emoji": "📌"}
-      ]
-    },
-
-    "n10_comparador": {
-      "paginas_referencia": "5-6",
-      "concepto_a": {"nombre": "Trabajo en relación de dependencia", "emoji": "👷", "color": "#EF4444"},
-      "concepto_b": {"nombre": "Trabajo independiente o autónomo", "emoji": "🧑‍💻", "color": "#F59E0B"}
-    }
-  },
-
-  "nucleo_b": {
-    "bloque_info": {
-      "id": "B",
-      "emoji": "💰",
-      "titulo": "BLOQUE B: Remuneración, jornada y protección social",
-      "color": "#F87171",
-      "paginas": [7, 8, 9, 10]
-    },
-
-    "n1_ordenar_cronologicamente": {
-      "consigna": "Ordená cronológicamente los momentos del año laboral en materia de aguinaldo y asignaciones familiares.",
-      "paginas_referencia": "8-9",
-      "items": [
-        {"id": 0, "text": "Comienza el primer semestre del año calendario (enero a junio)", "emoji": "📅"},
-        {"id": 1, "text": "Se abona la asignación por ayuda escolar anual al inicio del ciclo lectivo", "emoji": "🎒"},
-        {"id": 2, "text": "Vence la primera cuota del SAC, el 30 de junio", "emoji": "💵"},
-        {"id": 3, "text": "Comienza el segundo semestre (julio a diciembre)", "emoji": "🔄"},
-        {"id": 4, "text": "Vence la segunda cuota del SAC, el 18 de diciembre", "emoji": "🎁"}
-      ],
-      "orden_correcto": [0, 1, 2, 3, 4]
-    },
-
-    "n2_clasificador": {
-      "consigna": "Clasificá cada concepto según sea un rubro remunerativo o una asignación familiar de la seguridad social.",
-      "paginas_referencia": "7-9",
-      "categorias": [
-        {"name": "Rubro remunerativo", "emoji": "💵", "color": "#F87171"},
-        {"name": "Asignación familiar", "emoji": "👨‍👩‍👧", "color": "#10B981"}
-      ],
-      "items": [
-        {"id": 0, "text": "Sueldo básico del mes", "categoria_correcta": 0},
-        {"id": 1, "text": "Prestación mensual por cada hijo menor de 18 años a cargo", "categoria_correcta": 1},
-        {"id": 2, "text": "Horas extras y comisiones", "categoria_correcta": 0},
-        {"id": 3, "text": "Prestación que se abona desde la concepción hasta el nacimiento", "categoria_correcta": 1},
-        {"id": 4, "text": "Adicionales por antigüedad, título y presentismo", "categoria_correcta": 0},
-        {"id": 5, "text": "Ayuda escolar anual para solventar gastos de escolaridad", "categoria_correcta": 1}
-      ]
-    },
-
-    "n3_completar_mapa": {
-      "paginas_referencia": "7-9",
-      "blanks": [
-        {"id": "b1", "texto_antes": "Cada cuota del SAC equivale al ________ por ciento de la mayor remuneración mensual devengada por todo concepto en el semestre.", "respuesta_correcta": "50", "pista": "5_"},
-        {"id": "b2", "texto_antes": "La jornada nocturna, que se cumple entre las 21 y las 6 horas, tiene un límite de ________ horas.", "respuesta_correcta": "siete", "pista": "S____"},
-        {"id": "b3", "texto_antes": "Las asignaciones familiares se rigen por la Ley N° ________ y las administra la ANSES.", "respuesta_correcta": "24.714", "pista": "2_.7__"}
-      ]
-    },
-
-    "n4_verdadero_falso": {
-      "paginas_referencia": "7-10",
-      "afirmaciones": [
-        {"texto": "Las asignaciones familiares no son remunerativas ni están sujetas a aportes y contribuciones.", "correcto": true, "explicacion": "Verdadero. Son prestaciones de la seguridad social financiadas por el Fondo Nacional de Asignaciones Familiares (FNAF)."},
-        {"texto": "Las contribuciones patronales se descuentan del salario del trabajador.", "correcto": false, "explicacion": "Falso. El empleador las ingresa con fondos propios; lo que se retiene del salario son los aportes del trabajador."},
-        {"texto": "Entre el cese de una jornada y el comienzo de la siguiente debe mediar una pausa no inferior a doce horas.", "correcto": true, "explicacion": "Verdadero. Es el descanso entre jornadas, pensado para preservar la salud psicofísica del trabajador."},
-        {"texto": "La Ley 26.485 solo se aplica al ámbito doméstico y no tiene ninguna implicancia en el trabajo.", "correcto": false, "explicacion": "Falso. Reconoce la violencia laboral como modalidad de violencia de género, en ámbitos de trabajo público o privado."}
-      ]
-    },
-
-    "n5_relacionar_columnas": {
-      "paginas_referencia": "7-10",
-      "pares": [
-        {"izquierda": "Artículo 103 de la LCT", "derecha": "Define la remuneración como la ganancia que percibe el trabajador", "emoji": "💵"},
-        {"izquierda": "Jornada insalubre", "derecha": "Máximo de seis horas diarias y treinta y seis semanales", "emoji": "☣️"},
-        {"izquierda": "Ley 24.557", "derecha": "Cobertura obligatoria de accidentes y enfermedades profesionales", "emoji": "🩹"},
-        {"izquierda": "Violencia laboral (Ley 26.485)", "derecha": "Discriminación y hostigamiento que obstaculizan el empleo de las mujeres", "emoji": "🚫"}
-      ]
-    },
-
-    "n6_palabra_intrusa": {
-      "paginas_referencia": "7-10",
-      "grupos": [
-        {
-          "id": 0,
-          "emoji": "🧾",
-          "pregunta": "¿Cuál NO es un aporte del trabajador sobre la remuneración bruta?",
-          "paginas": "7",
-          "palabras": [
-            {"text": "11 % con destino al SIPA", "es_intrusa": false},
-            {"text": "3 % al INSSJP/PAMI", "es_intrusa": false},
-            {"text": "Aporte al Fondo Nacional de Empleo", "es_intrusa": true},
-            {"text": "3 % a la obra social", "es_intrusa": false}
-          ],
-          "explicacion": "El Fondo Nacional de Empleo se financia con contribuciones patronales, no con aportes retenidos al trabajador."
-        },
-        {
-          "id": 1,
-          "emoji": "🩹",
-          "pregunta": "¿Cuál NO es una contingencia cubierta por el sistema de riesgos del trabajo?",
-          "paginas": "9",
-          "palabras": [
-            {"text": "Accidente de trabajo", "es_intrusa": false},
-            {"text": "Accidente in itinere", "es_intrusa": false},
-            {"text": "Enfermedad profesional del listado del Poder Ejecutivo", "es_intrusa": false},
-            {"text": "Despido sin causa", "es_intrusa": true}
-          ],
-          "explicacion": "El despido sin causa se resuelve con las indemnizaciones de la LCT: no es una contingencia de la Ley 24.557."
-        }
-      ]
-    },
-
-    "n7_defini_con_tus_palabras": {
-      "paginas_referencia": "7-10",
-      "conceptos": [
-        {"termino": "Remuneración", "pista": "¿Qué recibe el trabajador como contraprestación y por qué tiene carácter alimentario?", "palabras_clave": ["contraprestación", "artículo 103", "carácter alimentario", "dinero"]},
-        {"termino": "Sueldo Anual Complementario", "pista": "¿Cómo se calcula y cuándo se paga el aguinaldo?", "palabras_clave": ["50 %", "mejor remuneración", "semestre", "30 de junio", "18 de diciembre"]},
-        {"termino": "Violencia laboral", "pista": "¿Qué conductas obstaculizan el acceso, la permanencia o el ascenso de las mujeres en el trabajo?", "palabras_clave": ["discriminación", "test de embarazo", "hostigamiento", "exclusión laboral"]}
-      ]
-    },
-
-    "n8_causa_efecto": {
-      "paginas_referencia": "7-10",
-      "causas": [
-        {"id": 0, "text": "El empleador no liquida correctamente los aportes y contribuciones", "emoji": "❌"},
-        {"id": 1, "text": "Un trabajador sufre un accidente en el trayecto de su casa al lugar de trabajo", "emoji": "🛵"},
-        {"id": 2, "text": "Una empresa exige test de embarazo o rechaza a una trabajadora por su maternidad", "emoji": "🚫"}
-      ],
-      "efectos": [
-        {"id": 10, "text": "Se pone en riesgo el acceso futuro a la jubilación y a la cobertura de salud", "emoji": "🏥", "causa_id": 0},
-        {"id": 11, "text": "La ART debe cubrirlo como accidente in itinere con prestaciones en especie y dinerarias", "emoji": "🩹", "causa_id": 1},
-        {"id": 12, "text": "Se configura violencia laboral en los términos de la Ley 26.485 y un acto discriminatorio", "emoji": "⚖️", "causa_id": 2}
-      ]
-    },
-
-    "n9_ordenar_proceso": {
-      "consigna": "Ordená el recorrido de un accidente de trabajo dentro del sistema de riesgos laborales.",
-      "paginas_referencia": "9",
-      "pasos_en_orden_correcto": [
-        {"id": 0, "text": "Ocurre un acontecimiento súbito y violento por el hecho o en ocasión del trabajo", "emoji": "⚡"},
-        {"id": 1, "text": "El empleador denuncia el siniestro ante la ART a la que está afiliado", "emoji": "📞"},
-        {"id": 2, "text": "La ART brinda las prestaciones en especie: asistencia médica, farmacéutica y rehabilitación", "emoji": "🏥"},
-        {"id": 3, "text": "Se evalúa la pérdida de capacidad laboral: temporaria o permanente, parcial o total", "emoji": "📋"},
-        {"id": 4, "text": "Se liquidan las prestaciones dinerarias que compensan esa pérdida de capacidad", "emoji": "💵"}
-      ]
-    },
-
-    "n10_comparador": {
-      "paginas_referencia": "7-9",
-      "concepto_a": {"nombre": "Remuneración", "emoji": "💵", "color": "#F87171"},
-      "concepto_b": {"nombre": "Asignación familiar", "emoji": "👨‍👩‍👧", "color": "#10B981"}
-    }
-  },
-
-  "nucleo_c": {
-    "bloque_info": {
-      "id": "C",
-      "emoji": "📄",
-      "titulo": "BLOQUE C: Extinción del contrato, liquidación y marco normativo",
-      "color": "#991B1B",
-      "paginas": [10, 11, 12, 13, 14]
-    },
-
-    "n1_ordenar_cronologicamente": {
-      "consigna": "Ordená la secuencia de un despido sin causa desde la decisión del empleador hasta la liquidación final.",
-      "paginas_referencia": "10-11",
-      "items": [
-        {"id": 0, "text": "El empleador decide extinguir un contrato por tiempo indeterminado", "emoji": "🚪"},
-        {"id": 1, "text": "Notifica el preaviso con la antelación legal: un mes, o dos si la antigüedad es de cinco años o más", "emoji": "✉️"},
-        {"id": 2, "text": "Se produce la extinción del vínculo al vencer el plazo del preaviso", "emoji": "🔚"},
-        {"id": 3, "text": "Se calcula la indemnización por antigüedad del artículo 245 de la LCT", "emoji": "🧮"},
-        {"id": 4, "text": "Se suman los rubros no controvertidos: SAC proporcional, vacaciones no gozadas y salarios pendientes", "emoji": "💵"}
-      ],
-      "orden_correcto": [0, 1, 2, 3, 4]
-    },
-
-    "n2_clasificador": {
-      "consigna": "Clasificá cada rasgo del cuadro comparativo según corresponda a la Ley 20.744 o a la Ley 27.802 de Modernización Laboral.",
-      "paginas_referencia": "12-14",
-      "categorias": [
-        {"name": "Ley 20.744 (LCT)", "emoji": "📕", "color": "#991B1B"},
-        {"name": "Ley 27.802", "emoji": "📘", "color": "#3B82F6"}
-      ],
-      "items": [
-        {"id": 0, "text": "Jornada rígida de 8 horas diarias y 48 semanales, con recargo inmediato de las horas extras", "categoria_correcta": 0},
-        {"id": 1, "text": "Banco de horas: compensar horas trabajadas de más con menor carga horaria en otros períodos", "categoria_correcta": 1},
-        {"id": 2, "text": "Fondo de Autoseguro Laboral (FAL) integrado con aportes patronales periódicos", "categoria_correcta": 1},
-        {"id": 3, "text": "Responsabilidad solidaria amplia del empleador principal por contratistas y subcontratistas (art. 30)", "categoria_correcta": 0},
-        {"id": 4, "text": "Presunción amplia: la prestación de servicios hace presumir la existencia de contrato de trabajo (art. 23)", "categoria_correcta": 0},
-        {"id": 5, "text": "Implementación escalonada por etapas hasta el año 2028", "categoria_correcta": 1}
-      ]
-    },
-
-    "n3_completar_mapa": {
-      "paginas_referencia": "10-13",
-      "blanks": [
-        {"id": "b1", "texto_antes": "La indemnización por antigüedad del artículo ________ de la LCT equivale a un mes de la mejor remuneración normal y habitual por cada año de servicio o fracción mayor de tres meses.", "respuesta_correcta": "245", "pista": "2__"},
-        {"id": "b2", "texto_antes": "El contenido mínimo del recibo de sueldo está regulado por el artículo ________ de la LCT.", "respuesta_correcta": "140", "pista": "1__"},
-        {"id": "b3", "texto_antes": "La Ley 27.802 crea el Fondo de ________ Laboral (FAL), destinado a cubrir total o parcialmente la indemnización por despido.", "respuesta_correcta": "Autoseguro", "pista": "A_________"}
-      ]
-    },
-
-    "n4_verdadero_falso": {
-      "paginas_referencia": "10-14",
-      "afirmaciones": [
-        {"texto": "El despido directo con causa probada no genera derecho a la indemnización por antigüedad.", "correcto": true, "explicacion": "Verdadero. El empleador invoca un incumplimiento grave del trabajador; si logra probarlo, no corresponde esa indemnización."},
-        {"texto": "El recibo de sueldo puede emitirse en un único ejemplar que queda en poder del empleador.", "correcto": false, "explicacion": "Falso. Debe emitirse por duplicado, y un ejemplar queda en poder del trabajador con constancia de su firma."},
-        {"texto": "El monotributista emite factura tipo C y el autónomo inscripto en IVA emite factura A o B.", "correcto": true, "explicacion": "Verdadero. Es una de las diferencias prácticas más visibles entre los dos regímenes."},
-        {"texto": "Según el apunte, la Ley 27.802 deroga el derecho de huelga.", "correcto": false, "explicacion": "Falso. Incorpora restricciones y requisitos procedimentales para ciertas medidas de acción directa en actividades esenciales, sin derogar el derecho de huelga como tal."}
-      ]
-    },
-
-    "n5_relacionar_columnas": {
-      "paginas_referencia": "10-13",
-      "pares": [
-        {"izquierda": "Renuncia del trabajador", "derecha": "Se comunica por despacho telegráfico o notarial y no genera indemnización", "emoji": "✉️"},
-        {"izquierda": "Despido indirecto", "derecha": "El trabajador se considera despedido por un incumplimiento grave del empleador", "emoji": "🚪"},
-        {"izquierda": "Artículo 140 de la LCT", "derecha": "Fija el contenido mínimo obligatorio del recibo de sueldo", "emoji": "🧾"},
-        {"izquierda": "Monotributo", "derecha": "Cuota única mensual que unifica impuesto, aporte jubilatorio y obra social", "emoji": "📑"}
-      ]
-    },
-
-    "n6_palabra_intrusa": {
-      "paginas_referencia": "10-13",
-      "grupos": [
-        {
-          "id": 0,
-          "emoji": "🚪",
-          "pregunta": "¿Cuál NO es una forma de extinción del contrato de trabajo según el apunte?",
-          "paginas": "10-11",
-          "palabras": [
-            {"text": "Renuncia del trabajador", "es_intrusa": false},
-            {"text": "Despido indirecto", "es_intrusa": false},
-            {"text": "Suspensión disciplinaria", "es_intrusa": true},
-            {"text": "Jubilación del trabajador", "es_intrusa": false}
-          ],
-          "explicacion": "La suspensión interrumpe temporalmente la prestación, pero no extingue el contrato de trabajo."
-        },
-        {
-          "id": 1,
-          "emoji": "🧾",
-          "pregunta": "¿Cuál NO integra el contenido obligatorio del recibo de sueldo?",
-          "paginas": "11",
-          "palabras": [
-            {"text": "Nombre, domicilio y CUIT del empleador", "es_intrusa": false},
-            {"text": "Fecha de ingreso y período abonado", "es_intrusa": false},
-            {"text": "Detalle discriminado de aportes y retenciones", "es_intrusa": false},
-            {"text": "Declaración jurada de bienes del trabajador", "es_intrusa": true}
-          ],
-          "explicacion": "El artículo 140 de la LCT no exige ninguna declaración patrimonial del trabajador."
-        }
-      ]
-    },
-
-    "n7_defini_con_tus_palabras": {
-      "paginas_referencia": "10-13",
-      "conceptos": [
-        {"termino": "Preaviso", "pista": "¿Con cuánta anticipación hay que avisar y qué pasa si no se avisa?", "palabras_clave": ["anticipación", "quince días", "un mes", "dos meses", "indemnización sustitutiva"]},
-        {"termino": "Despido indirecto", "pista": "¿Qué puede hacer el trabajador si el empleador incumple gravemente?", "palabras_clave": ["se considera despedido", "incumplimiento grave", "acreditar", "mismas indemnizaciones"]},
-        {"termino": "Monotributo", "pista": "¿Qué unifica el régimen simplificado para pequeños contribuyentes?", "palabras_clave": ["cuota única", "impositivo", "previsional", "obra social", "categorías A a K"]}
-      ]
-    },
-
-    "n8_causa_efecto": {
-      "paginas_referencia": "10-13",
-      "causas": [
-        {"id": 0, "text": "El empleador despide y omite otorgar el preaviso legal", "emoji": "⏰"},
-        {"id": 1, "text": "Un trabajador independiente supera los límites de facturación del monotributo", "emoji": "📈"},
-        {"id": 2, "text": "La Ley 27.802 habilita el banco de horas dentro de topes y plazos regulados", "emoji": "🕒"}
-      ],
-      "efectos": [
-        {"id": 10, "text": "Debe abonar una indemnización sustitutiva equivalente a los salarios del plazo omitido", "emoji": "💸", "causa_id": 0},
-        {"id": 11, "text": "Debe encuadrarse en el régimen general de autónomos, sin tope de facturación y con factura A o B", "emoji": "🧾", "causa_id": 1},
-        {"id": 12, "text": "Las horas trabajadas de más en un período se compensan con menor carga horaria en otro", "emoji": "⚖️", "causa_id": 2}
-      ]
-    },
-
-    "n9_ordenar_proceso": {
-      "consigna": "Ordená los pasos de una liquidación de haberes hasta llegar al recibo de sueldo.",
-      "paginas_referencia": "11",
-      "pasos_en_orden_correcto": [
-        {"id": 0, "text": "Se determina el sueldo básico del período según la categoría del trabajador", "emoji": "📊"},
-        {"id": 1, "text": "Se suman los adicionales, las horas extras y las comisiones para obtener la remuneración bruta", "emoji": "➕"},
-        {"id": 2, "text": "Se aplican los descuentos: 11 % jubilación, 3 % INSSJP y 3 % obra social", "emoji": "➖"},
-        {"id": 3, "text": "Se identifican por separado los conceptos no remunerativos, que no tributan aportes ni contribuciones", "emoji": "🏷️"},
-        {"id": 4, "text": "Se obtiene el neto a cobrar y se emite el recibo por duplicado con la firma del trabajador", "emoji": "🧾"}
-      ]
-    },
-
-    "n10_comparador": {
-      "paginas_referencia": "12-14",
-      "concepto_a": {"nombre": "Ley de Contrato de Trabajo N° 20.744", "emoji": "📕", "color": "#991B1B"},
-      "concepto_b": {"nombre": "Ley 27.802 de Modernización Laboral", "emoji": "📘", "color": "#3B82F6"}
-    }
-  },
-
-  "senales": {
-    "conceptos_clave": [
-      {
-        "termino": "Principio protectorio",
-        "emoji": "🛡️",
-        "color": "#EF4444",
-        "definicion": "Principio rector del Derecho del Trabajo, que se traduce en tres reglas: in dubio pro operario, norma más favorable y condición más beneficiosa.",
-        "importancia": "Explica por qué el derecho laboral no trata a las partes como iguales: nació para compensar una desigualdad estructural."
-      },
-      {
-        "termino": "Contrato de trabajo",
-        "emoji": "📝",
-        "color": "#F87171",
-        "definicion": "Acuerdo por el cual una persona física se obliga a prestar servicios en favor de otra, bajo su dependencia y mediante el pago de una remuneración (art. 21 LCT).",
-        "importancia": "Sus elementos —prestación personal, subordinación, ajenidad y onerosidad— definen quién está protegido por la ley laboral."
-      },
-      {
-        "termino": "Remuneración",
-        "emoji": "💵",
-        "color": "#F59E0B",
-        "definicion": "Contraprestación que percibe el trabajador por el contrato de trabajo; el artículo 103 de la LCT la define como la ganancia que debe percibir.",
-        "importancia": "Tiene carácter alimentario y sobre ella se calculan los aportes del trabajador y las contribuciones del empleador."
-      },
-      {
-        "termino": "Ley 27.802 de Modernización Laboral",
-        "emoji": "📘",
-        "color": "#3B82F6",
-        "definicion": "Norma que modifica el régimen histórico de la Ley 20.744, con un cronograma de implementación escalonado hasta 2028.",
-        "importancia": "No hay régimen dual por fecha de ingreso: rige la ley vigente al momento del hecho relevante, por ejemplo la fecha del despido."
-      }
-    ],
-    "semaforo_conceptos": [
-      "Orden público laboral",
-      "Período de prueba",
+    {
+     "id": "como",
+     "emoji": "⚙️",
+     "title": "¿Cómo funciona?",
+     "color": "#F59E0B",
+     "items": [
+      "Normas de orden público",
+      "Registración y recibo de sueldo",
       "Aportes y contribuciones",
-      "Accidente in itinere",
-      "Fondo de Autoseguro Laboral (FAL)"
-    ],
-    "postits_conceptos": [
-      "Principio protectorio",
-      "Subordinación",
-      "SAC",
-      "Despido sin causa"
-    ]
-  },
-
-  "sabias": {
-    "flip_cards": [
-      {
-        "emoji": "🌐",
-        "frente": "La Organización Internacional del Trabajo se creó en 1919, como parte del Tratado de Versalles, y es el organismo especializado más antiguo del sistema de Naciones Unidas",
-        "dorso": "Es también el único con estructura tripartita: en sus decisiones votan gobiernos, empleadores y trabajadores. Su primer convenio, adoptado ese mismo año, fue justamente el de la jornada de ocho horas en la industria.",
-        "color": "#EF4444"
-      },
-      {
-        "emoji": "🕗",
-        "frente": "La consigna 'ocho horas de trabajo, ocho de recreación y ocho de descanso' fue formulada por el industrial británico Robert Owen en 1817",
-        "dorso": "Tardó más de un siglo en volverse ley en la Argentina: la jornada máxima de 8 horas diarias y 48 semanales se sancionó recién en 1929 con la Ley 11.544, la misma que hoy seguís estudiando en el apunte.",
-        "color": "#F59E0B"
-      },
-      {
-        "emoji": "🎁",
-        "frente": "El aguinaldo se instituyó en la Argentina en diciembre de 1945, por decreto, y fue una de las medidas que desató la movilización del 17 de octubre de ese año",
-        "dorso": "Argentina fue de los primeros países del mundo en volverlo obligatorio para todos los trabajadores en relación de dependencia. Recién en 2015, con la Ley 27.073, se cambió la fecha de la segunda cuota al 18 de diciembre para que llegara antes de las fiestas.",
-        "color": "#10B981"
-      }
-    ],
-
-    "linea_de_tiempo": [
-      {"year": "1919", "text": "Se crea la OIT y adopta su primer convenio: la jornada de ocho horas", "emoji": "🌐"},
-      {"year": "1929", "text": "La Ley 11.544 fija en la Argentina la jornada de 8 horas diarias y 48 semanales", "emoji": "🕗"},
-      {"year": "1945", "text": "Se instituye el aguinaldo (SAC) para los trabajadores en relación de dependencia", "emoji": "🎁"},
-      {"year": "1974", "text": "Se sanciona la Ley de Contrato de Trabajo N° 20.744", "emoji": "📕"},
-      {"year": "2013", "text": "La Ley 26.844 equipara los derechos del personal de casas particulares", "emoji": "🏠"}
-    ],
-
-    "encuesta": {
-      "pregunta": "¿Qué dato te sorprendió más?",
-      "opciones": [
-        {"emoji": "🌐", "text": "Que la OIT sea tripartita y más antigua que la propia ONU", "votos_iniciales": 38},
-        {"emoji": "🕗", "text": "Que la jornada de 8 horas se haya reclamado desde 1817", "votos_iniciales": 45},
-        {"emoji": "🎁", "text": "Que el aguinaldo tenga fecha de nacimiento en 1945", "votos_iniciales": 36}
-      ]
-    }
-  },
-
-  "cruces": {
-    "consigna_general": "Elegí uno de estos temas del apunte y preparate para explicárselo a un compañero o compañera, sin leer. Esto no es un ejercicio suelto: explicarle el tema a otra persona es el mejor ensayo de tu defensa oral, porque te obliga a ordenar las ideas, usar el vocabulario técnico y bancarte las repreguntas. Conviene que elijas un tema del mismo bloque donde cae el subtema de tu monografía, así lo que practicás acá te sirve directamente en la exposición.",
-    "bloques": [
-      {
-        "id": "a",
-        "emoji": "⚖️",
-        "titulo": "BLOQUE A: La relación laboral y el contrato de trabajo",
-        "color": "#EF4444",
-        "temas_sugeridos": [
-          "Explicale por qué el Derecho del Trabajo es protectorio y qué significa que sus normas sean de orden público.",
-          "Enseñale los cuatro elementos esenciales del contrato de trabajo y por qué la subordinación es el que lo distingue.",
-          "Contale las modalidades de contratación y en qué se diferencia el contrato eventual del contrato a plazo fijo.",
-          "Mostrá cómo se reconoce un fraude laboral aplicando el principio de primacía de la realidad.",
-          "Explicale qué cambió la Ley 26.844 para el personal de casas particulares y por qué era necesaria."
-        ],
-        "placeholder": "Escribí acá el tema que elegiste, cómo lo vas a explicar y qué relación tiene con tu subtema de monografía..."
-      },
-      {
-        "id": "b",
-        "emoji": "💰",
-        "titulo": "BLOQUE B: Remuneración, jornada y protección social",
-        "color": "#F87171",
-        "temas_sugeridos": [
-          "Explicale cómo se pasa del sueldo bruto al neto y a dónde va cada porcentaje de aporte.",
-          "Enseñale cómo se calcula el SAC, cuándo vence cada cuota y qué pasa si no trabajó el semestre completo.",
-          "Contale los límites de la jornada laboral, los recargos por horas extras y la escala de vacaciones por antigüedad.",
-          "Mostrá qué son las asignaciones familiares, quién las paga y por qué no son remunerativas.",
-          "Explicale qué cubre una ART, qué es un accidente in itinere y qué obligaciones tiene el empleador."
-        ],
-        "placeholder": "Escribí acá el tema que elegiste, cómo lo vas a explicar y qué relación tiene con tu subtema de monografía..."
-      },
-      {
-        "id": "c",
-        "emoji": "📄",
-        "titulo": "BLOQUE C: Extinción del contrato, liquidación y marco normativo",
-        "color": "#991B1B",
-        "temas_sugeridos": [
-          "Explicale los plazos del preaviso y qué pasa cuando el empleador lo omite.",
-          "Enseñale la diferencia entre despido sin causa, despido con causa y despido indirecto.",
-          "Contale cómo se arma una liquidación de haberes y qué datos no pueden faltar en un recibo de sueldo.",
-          "Mostrá las diferencias concretas entre el régimen de autónomos y el monotributo.",
-          "Explicale tres ejes del cuadro comparativo entre la Ley 20.744 y la Ley 27.802, y por qué no hay régimen dual por fecha de ingreso."
-        ],
-        "placeholder": "Escribí acá el tema que elegiste, cómo lo vas a explicar y qué relación tiene con tu subtema de monografía..."
-      }
-    ]
-  },
-
-  "relectura": {
-    "tribunal": {
-      "titulo_debate": "Modernización laboral: ¿flexibilizar para generar empleo o sostener la protección para no perder derechos?",
-      "contexto": "El cuadro comparativo de las páginas 12 a 14 pone en discusión cambios muy concretos: el Fondo de Autoseguro Laboral en lugar de la indemnización íntegra a cargo del empleador, el banco de horas frente a la jornada rígida de 8 y 48, la presunción del artículo 23 con más exigencia probatoria en plataformas digitales, el recorte de la responsabilidad solidaria del artículo 30 y nuevos requisitos para las medidas de acción directa. Tomá posición usando los ejes del apunte, no opiniones sueltas.",
-      "roles": [
-        {"id": "fiscal", "label": "A favor de la modernización", "emoji": "🔓", "color": "#3B82F6", "desc": "Defendé la flexibilidad: banco de horas, fraccionamiento de vacaciones, componentes salariales variables, registración digital simplificada y previsibilidad del costo indemnizatorio vía FAL."},
-        {"id": "defensa", "label": "A favor de la protección del trabajador", "emoji": "🛡️", "color": "#EF4444", "desc": "Argumentá desde el principio protectorio, la irrenunciabilidad y el orden público laboral: qué se pone en riesgo si se acota la presunción del art. 23 y la solidaridad del art. 30."},
-        {"id": "juez", "label": "Posición equilibrada", "emoji": "⚖️", "color": "#991B1B", "desc": "Buscá una postura que reconozca qué problemas reales intenta resolver la reforma y qué garantías mínimas no deberían tocarse, recordando que rige la ley vigente al momento del hecho relevante."}
-      ]
+      "Indemnizaciones y preaviso"
+     ]
     },
-
-    "tesis": {
-      "consigna": "Etapa 1 de tu monografía: elegí un subtema del banco de diez (principios y función protectoria, contrato de trabajo, derechos y obligaciones de las partes, remuneración y SAC, jornada y descansos, riesgos del trabajo y ART, preaviso y extinción, comparación 20.744 / ley de modernización, asignaciones familiares, o Ley 26.485 en el ámbito laboral) y delimitalo con precisión: con 80 minutos semanales no entra un tema enorme. Escribí tu pregunta guía en una sola oración y, debajo, tu tesis: la respuesta provisoria que vas a defender, con las dos o tres razones que la sostienen. Acordate de que la pregunta guía después tenés que retomarla en el cierre de la defensa oral."
-    },
-
-    "critica": {
-      "consigna": "Anticipá la defensa. Escribí los dos contraargumentos más fuertes que podrían hacerle a tu tesis y cómo los respondés con normativa del apunte. Después redactá cinco preguntas que la docente podría hacerte en los 2 minutos de preguntas: al menos una de definición técnica, una de artículo o ley concreta, una de aplicación a un caso real y una que te obligue a comparar tu subtema con otro del programa. Prepará las respuestas en voz alta, porque la rúbrica evalúa la capacidad de respuesta ante preguntas, el dominio del tema sin leer y la precisión del vocabulario técnico."
+    {
+     "id": "porque",
+     "emoji": "🎯",
+     "title": "¿Por qué es importante?",
+     "color": "#10B981",
+     "items": [
+      "Compensa una desigualdad estructural",
+      "Define tus derechos al salir a trabajar",
+      "Explica las noticias sobre la reforma",
+      "Es el tema de tu monografía y tu defensa"
+     ]
     }
-  },
-
-  "emocional": {},
-
-  "autotest": {
-    "banco_respuestas_docente": [
-      "1. B - El principio protectorio. (p. 3)",
-      "2. D - La subordinación jurídica, técnica y económica. (p. 4)",
-      "3. A - Los primeros tres meses. (p. 5)",
-      "4. C - La Ley N° 26.844. (p. 6)",
-      "5. C - Al 50 % de la mayor remuneración mensual devengada en el semestre. (p. 8)",
-      "6. A - 11 %. (p. 7)",
-      "7. D - 100 %. (p. 8)",
-      "8. B - La Administración Nacional de la Seguridad Social (ANSES). (p. 9)",
-      "9. A - Dos meses. (p. 10)",
-      "10. C - El Fondo de Autoseguro Laboral (FAL). (p. 13)",
-      "11. VERDADERO - Prevalece lo que ocurre en los hechos por sobre lo declarado formalmente. (p. 3 y 5)",
-      "12. FALSO - En el eventual la duración depende del objeto extraordinario; en el plazo fijo, de una fecha cierta. (p. 5)",
-      "13. FALSO - Las asignaciones familiares son no remunerativas y no están sujetas a aportes ni contribuciones. (p. 9)",
-      "14. VERDADERO - El accidente in itinere está cubierto por el sistema de riesgos del trabajo. (p. 9)",
-      "15. FALSO - No hay régimen dual: rige la ley vigente al momento del hecho relevante. (p. 12 y 14)"
-    ],
-
-    "preguntas": [
-      {
-        "pregunta": "¿Cuál es el principio rector del Derecho del Trabajo, del que derivan las reglas in dubio pro operario, norma más favorable y condición más beneficiosa?",
-        "opciones": [
-          "El principio de buena fe",
-          "El principio protectorio",
-          "El principio de razonabilidad",
-          "El principio de continuidad de la relación laboral"
-        ],
-        "correcta": 1,
-        "explicacion": "El principio protectorio busca compensar la desigualdad estructural entre trabajador y empleador. Revisá la página 3."
-      },
-      {
-        "pregunta": "¿Qué elemento distingue al contrato de trabajo frente a otras figuras contractuales?",
-        "opciones": [
-          "La onerosidad",
-          "La forma escrita obligatoria",
-          "El plazo determinado",
-          "La subordinación jurídica, técnica y económica"
-        ],
-        "correcta": 3,
-        "explicacion": "La subordinación se manifiesta en tres planos y es lo que separa al contrato de trabajo de una locación de servicios. Revisá la página 4."
-      },
-      {
-        "pregunta": "¿Cuánto dura el período de prueba en el contrato por tiempo indeterminado?",
-        "opciones": [
-          "Los primeros tres meses",
-          "Los primeros quince días",
-          "Los primeros seis meses",
-          "El primer año"
-        ],
-        "correcta": 0,
-        "explicacion": "Durante esos tres meses cualquiera de las partes puede extinguir la relación sin causa ni indemnización, pero con obligación de preavisar. Revisá la página 5."
-      },
-      {
-        "pregunta": "¿Qué norma regula el régimen especial del personal de casas particulares?",
-        "opciones": [
-          "La Ley N° 20.744",
-          "La Ley N° 24.557",
-          "La Ley N° 26.844",
-          "La Ley N° 24.714"
-        ],
-        "correcta": 2,
-        "explicacion": "La Ley 26.844, reglamentada por el Decreto 467/2014, se aparta parcialmente de la LCT, que se aplica en forma supletoria. Revisá la página 6."
-      },
-      {
-        "pregunta": "¿A cuánto equivale cada cuota del Sueldo Anual Complementario?",
-        "opciones": [
-          "Al 100 % del último sueldo cobrado",
-          "Al promedio de todas las remuneraciones del año",
-          "Al 50 % de la mayor remuneración mensual devengada en el semestre",
-          "Al 25 % de la remuneración bruta anual"
-        ],
-        "correcta": 2,
-        "explicacion": "Se toma la mejor remuneración de cada semestre y se paga el 50 %, con vencimiento el 30 de junio y el 18 de diciembre. Revisá la página 8."
-      },
-      {
-        "pregunta": "¿Qué porcentaje aporta el trabajador con destino al Sistema Integrado Previsional Argentino (SIPA)?",
-        "opciones": ["11 %", "3 %", "17 %", "8 %"],
-        "correcta": 0,
-        "explicacion": "Los aportes del trabajador rondan el 17 % en total: 11 % al SIPA, 3 % al INSSJP/PAMI y 3 % a la obra social. Revisá la página 7."
-      },
-      {
-        "pregunta": "¿Con qué recargo deben abonarse las horas extraordinarias trabajadas un domingo o un feriado?",
-        "opciones": ["25 %", "50 %", "75 %", "100 %"],
-        "correcta": 3,
-        "explicacion": "El recargo es del 50 % en días hábiles y del 100 % los sábados después de las trece horas, domingos y feriados. Revisá la página 8."
-      },
-      {
-        "pregunta": "¿Qué organismo administra el régimen de asignaciones familiares?",
-        "opciones": [
-          "La Aseguradora de Riesgos del Trabajo (ART)",
-          "La Administración Nacional de la Seguridad Social (ANSES)",
-          "La Superintendencia de Riesgos del Trabajo (SRT)",
-          "ARCA, ex AFIP"
-        ],
-        "correcta": 1,
-        "explicacion": "Se financian con el Fondo Nacional de Asignaciones Familiares y las administra la ANSES, en el marco de la Ley 24.714. Revisá la página 9."
-      },
-      {
-        "pregunta": "¿Qué plazo de preaviso debe otorgar el empleador a un trabajador con cinco años o más de antigüedad?",
-        "opciones": [
-          "Dos meses",
-          "Quince días",
-          "Un mes",
-          "Tres meses"
-        ],
-        "correcta": 0,
-        "explicacion": "Quince días durante el período de prueba, un mes si la antigüedad es menor a cinco años y dos meses a partir de los cinco. Revisá la página 10."
-      },
-      {
-        "pregunta": "Según el cuadro comparativo, ¿qué crea la Ley 27.802 para cubrir total o parcialmente la indemnización por despido?",
-        "opciones": [
-          "Un seguro de desempleo obligatorio",
-          "Una ART con cobertura ampliada",
-          "El Fondo de Autoseguro Laboral (FAL)",
-          "Un fondo sindical de garantía"
-        ],
-        "correcta": 2,
-        "explicacion": "El FAL se integra con aportes patronales periódicos y redistribuye parte de las contribuciones previsionales hacia ese fondo. Revisá la página 13."
-      }
-    ],
-
-    "verdadero_falso": [
-      {"texto": "El principio de primacía de la realidad hace prevalecer lo que ocurre en los hechos por sobre lo que las partes declararon en un documento.", "correcto": true, "explicacion": "VERDADERO. Aunque se haya firmado una locación de servicios, si hay subordinación real el derecho reconoce el vínculo laboral. Revisá las páginas 3 y 5."},
-      {"texto": "El contrato eventual y el contrato a plazo fijo son lo mismo, porque en los dos la duración está fijada de antemano en una fecha cierta.", "correcto": false, "explicacion": "FALSO. En el eventual la duración depende del cumplimiento del objeto o resultado extraordinario; solo el plazo fijo tiene fecha cierta. Revisá la página 5."},
-      {"texto": "Las asignaciones familiares son remunerativas y están sujetas a aportes y contribuciones.", "correcto": false, "explicacion": "FALSO. Son prestaciones de la seguridad social, no remunerativas y no sujetas a aportes ni contribuciones. Revisá la página 9."},
-      {"texto": "El accidente ocurrido en el trayecto entre el domicilio del trabajador y su lugar de trabajo está cubierto por el sistema de riesgos del trabajo.", "correcto": true, "explicacion": "VERDADERO. Es el accidente in itinere, siempre que no haya interrupción o alteración del trayecto por causas ajenas al trabajo. Revisá la página 9."},
-      {"texto": "Con la Ley 27.802 conviven en paralelo un 'régimen viejo' y uno 'nuevo' según la fecha de ingreso del trabajador.", "correcto": false, "explicacion": "FALSO. Rige la ley vigente en el momento del hecho jurídicamente relevante, por ejemplo la fecha del despido. Revisá las páginas 12 y 14."}
-    ]
-  },
-
-  "cierre": {
-    "glosario": [
-      {"termino": "Principio protectorio", "emoji": "🛡️", "definicion": "Principio rector del Derecho del Trabajo: in dubio pro operario, norma más favorable y condición más beneficiosa.", "categoria": "Principios"},
-      {"termino": "Orden público laboral", "emoji": "🔒", "definicion": "Normas mínimas e inderogables que ni el trabajador ni el empleador pueden modificar en perjuicio del primero.", "categoria": "Principios"},
-      {"termino": "Subordinación", "emoji": "🧭", "definicion": "Dependencia jurídica, técnica y económica del trabajador respecto del empleador; es el elemento distintivo del contrato de trabajo.", "categoria": "Contrato"},
-      {"termino": "Ajenidad", "emoji": "🏭", "definicion": "Los frutos del trabajo y los riesgos de la actividad pertenecen al empleador y son asumidos por él.", "categoria": "Contrato"},
-      {"termino": "Remuneración", "emoji": "💵", "definicion": "Contraprestación de carácter alimentario que percibe el trabajador; artículo 103 de la LCT.", "categoria": "Remuneración"},
-      {"termino": "Sueldo Anual Complementario", "emoji": "🎁", "definicion": "Aguinaldo: 50 % de la mayor remuneración mensual de cada semestre, con vencimiento el 30 de junio y el 18 de diciembre.", "categoria": "Remuneración"},
-      {"termino": "Preaviso", "emoji": "✉️", "definicion": "Obligación de comunicar con anticipación la decisión de extinguir el contrato; su omisión genera indemnización sustitutiva.", "categoria": "Extinción"},
-      {"termino": "Fondo de Autoseguro Laboral (FAL)", "emoji": "📘", "definicion": "Fondo creado por la Ley 27.802 con aportes patronales periódicos, destinado a cubrir total o parcialmente la indemnización por despido.", "categoria": "Reforma laboral"}
-    ],
-
-    "recursos": [
-      {"tipo": "📋 Rúbrica", "title": "Rúbrica de defensa oral del proyecto (10 criterios × 5 niveles)", "desc": "Preparación, dominio del tema, articulación con el escrito, vocabulario técnico, claridad, comunicación no verbal, manejo del tiempo, recursos de apoyo, respuesta ante preguntas y cierre. Excelente 1 · Muy bueno 0,75 · Bueno 0,50 · Regular 0,25 · Deficiente 0. Máximo 10 puntos, se aprueba con 7, y la nota final pondera 60 % monografía escrita + 40 % defensa oral.", "nivel": "Obligatorio", "color": "#EF4444"},
-      {"tipo": "📐 Guía", "title": "Pautas de formato de la monografía", "desc": "Carátula, índice, introducción con pregunta guía, desarrollo con subtítulos, conclusión y bibliografía. De 4 a 8 páginas sin contar carátula, índice y bibliografía; Arial o Calibri 12 (títulos 14), interlineado 1,5 y márgenes de 2,5 cm; toda cita referenciada y entrega en PDF o Word.", "nivel": "Obligatorio", "color": "#F87171"},
-      {"tipo": "🌐 Web", "title": "InfoLEG (infoleg.gob.ar)", "desc": "Texto oficial y actualizado de la Ley de Contrato de Trabajo N° 20.744, la Ley 11.544, la Ley 24.557, la Ley 24.714 y la Ley 26.485. Fuente normativa de primera mano para la bibliografía.", "nivel": "Intermedio", "color": "#991B1B"},
-      {"tipo": "🌐 Web", "title": "ARCA (ex AFIP) — Monotributo y autónomos", "desc": "Categorías vigentes, parámetros de recategorización, tipos de factura y trámites de inscripción para trabajadores independientes.", "nivel": "Intermedio", "color": "#F59E0B"},
-      {"tipo": "🌐 Web", "title": "argentina.gob.ar/trabajo", "desc": "Información oficial sobre derechos laborales, riesgos del trabajo, registro del personal de casas particulares y canales de denuncia.", "nivel": "Introductorio", "color": "#10B981"}
-    ]
+   ]
   }
+ },
+ "nucleos": [
+  {
+   "id": "a",
+   "bloque_info": {
+    "id": "A",
+    "emoji": "⚖️",
+    "titulo": "BLOQUE A: La relación laboral y el contrato de trabajo",
+    "color": "#EF4444",
+    "paginas": [
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   },
+   "actividades": {
+    "n1_ordenar_cronologicamente": {
+     "consigna": "Ordená la secuencia lógica por la que una prestación de servicios se convierte en un contrato de trabajo protegido por la ley.",
+     "paginas_referencia": "4-6",
+     "items": [
+      {
+       "id": 0,
+       "text": "Una persona física se obliga a realizar actos, ejecutar obras o prestar servicios en favor de otra",
+       "emoji": "🤝"
+      },
+      {
+       "id": 1,
+       "text": "Presta la tarea bajo la dependencia jurídica, técnica y económica del empleador",
+       "emoji": "🧭"
+      },
+      {
+       "id": 2,
+       "text": "El empleador se apropia de los frutos del trabajo y asume los riesgos de la actividad (ajenidad)",
+       "emoji": "🏭"
+      },
+      {
+       "id": 3,
+       "text": "Se paga una remuneración: el contrato es esencialmente oneroso",
+       "emoji": "💵"
+      },
+      {
+       "id": 4,
+       "text": "El empleador debe registrar la relación laboral y entregar el recibo de sueldo",
+       "emoji": "🗂️"
+      }
+     ],
+     "orden_correcto": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "n2_clasificador": {
+     "consigna": "Clasificá cada deber según corresponda a las obligaciones del empleador o a las del trabajador.",
+     "paginas_referencia": "6",
+     "categorias": [
+      {
+       "name": "Obligaciones del empleador",
+       "emoji": "🏢",
+       "color": "#EF4444"
+      },
+      {
+       "name": "Obligaciones del trabajador",
+       "emoji": "👷",
+       "color": "#F59E0B"
+      }
+     ],
+     "items": [
+      {
+       "id": 0,
+       "text": "Pagar la remuneración en tiempo y forma, respetando el salario mínimo, vital y móvil",
+       "categoria_correcta": 0
+      },
+      {
+       "id": 1,
+       "text": "Guardar reserva o secreto de las informaciones a las que accede por su tarea",
+       "categoria_correcta": 1
+      },
+      {
+       "id": 2,
+       "text": "Adoptar medidas de higiene y seguridad y contratar la cobertura de ART",
+       "categoria_correcta": 0
+      },
+      {
+       "id": 3,
+       "text": "Acatar las directivas sobre la forma y las modalidades de la prestación",
+       "categoria_correcta": 1
+      },
+      {
+       "id": 4,
+       "text": "Inscribir la relación laboral en los organismos de la seguridad social y otorgar recibo de sueldo",
+       "categoria_correcta": 0
+      },
+      {
+       "id": 5,
+       "text": "Abstenerse de negociaciones por cuenta propia o ajena que afecten al empleador",
+       "categoria_correcta": 1
+      }
+     ]
+    },
+    "n3_completar_mapa": {
+     "paginas_referencia": "3-7",
+     "blanks": [
+      {
+       "id": "b1",
+       "texto_antes": "El principio ________ es el principio rector del Derecho del Trabajo y se traduce en las reglas in dubio pro operario, norma más favorable y condición más beneficiosa.",
+       "respuesta_correcta": "protectorio",
+       "pista": "P__________"
+      },
+      {
+       "id": "b2",
+       "texto_antes": "Cuando prevalece lo que ocurre en los hechos por sobre lo que las partes declararon en un documento, se aplica el principio de primacía de la ________.",
+       "respuesta_correcta": "realidad",
+       "pista": "R_______"
+      },
+      {
+       "id": "b3",
+       "texto_antes": "El Régimen Especial de Contrato de Trabajo para el Personal de Casas Particulares es la Ley N° ________.",
+       "respuesta_correcta": "26.844",
+       "pista": "2_.8__"
+      }
+     ]
+    },
+    "n4_verdadero_falso": {
+     "paginas_referencia": "3-7",
+     "afirmaciones": [
+      {
+       "texto": "La Ley de Contrato de Trabajo presume que el contrato se celebró por tiempo indeterminado.",
+       "correcto": true,
+       "explicacion": "Verdadero. Es una aplicación directa del principio de continuidad de la relación laboral: la excepción hay que probarla."
+      },
+      {
+       "texto": "Si no se firmó ningún contrato por escrito, el trabajador no tiene derechos laborales.",
+       "correcto": false,
+       "explicacion": "Falso. Puede existir relación de trabajo aun sin contrato formalmente celebrado, y la ley igualmente reconoce los derechos del trabajador."
+      },
+      {
+       "texto": "El contrato a plazo fijo no puede exceder de cinco años y debe formalizarse por escrito expresando la causa.",
+       "correcto": true,
+       "explicacion": "Verdadero. Además debe preavisarse su finalización con una antelación no menor a un mes ni mayor a dos."
+      },
+      {
+       "texto": "El personal de casas particulares no tiene derecho a aguinaldo ni a vacaciones.",
+       "correcto": false,
+       "explicacion": "Falso. La Ley 26.844 reconoce aguinaldo, vacaciones, licencias, preaviso, indemnización por despido sin causa y cobertura de riesgos del trabajo."
+      }
+     ]
+    },
+    "n5_relacionar_columnas": {
+     "paginas_referencia": "3-7",
+     "pares": [
+      {
+       "izquierda": "Principio de irrenunciabilidad",
+       "derecha": "Ningún acuerdo válido puede implicar renunciar a derechos laborales",
+       "emoji": "🔒"
+      },
+      {
+       "izquierda": "Ajenidad",
+       "derecha": "Los frutos y los riesgos de la actividad son del empleador",
+       "emoji": "🏭"
+      },
+      {
+       "izquierda": "Período de prueba",
+       "derecha": "Los primeros tres meses del contrato por tiempo indeterminado",
+       "emoji": "⏳"
+      },
+      {
+       "izquierda": "Ley 26.844",
+       "derecha": "Régimen especial del personal de casas particulares",
+       "emoji": "🏠"
+      }
+     ]
+    },
+    "n6_palabra_intrusa": {
+     "paginas_referencia": "3-7",
+     "grupos": [
+      {
+       "id": 0,
+       "emoji": "⚖️",
+       "pregunta": "¿Cuál NO es un principio del Derecho del Trabajo según el apunte?",
+       "paginas": "3",
+       "palabras": [
+        {
+         "text": "Principio protectorio",
+         "es_intrusa": false
+        },
+        {
+         "text": "Principio de irrenunciabilidad",
+         "es_intrusa": false
+        },
+        {
+         "text": "Autonomía absoluta de la voluntad de las partes",
+         "es_intrusa": true
+        },
+        {
+         "text": "Principio de primacía de la realidad",
+         "es_intrusa": false
+        }
+       ],
+       "explicacion": "Es justo lo contrario: el orden público laboral limita la autonomía de la voluntad para que ningún acuerdo baje del piso de derechos."
+      },
+      {
+       "id": 1,
+       "emoji": "📝",
+       "pregunta": "¿Cuál NO es una modalidad de contratación laboral mencionada en el apunte?",
+       "paginas": "4-5",
+       "palabras": [
+        {
+         "text": "Contrato por tiempo indeterminado",
+         "es_intrusa": false
+        },
+        {
+         "text": "Contrato de temporada",
+         "es_intrusa": false
+        },
+        {
+         "text": "Contrato eventual",
+         "es_intrusa": false
+        },
+        {
+         "text": "Contrato de concesión comercial",
+         "es_intrusa": true
+        }
+       ],
+       "explicacion": "La concesión es un contrato comercial, no una modalidad de contratación laboral de la LCT."
+      }
+     ]
+    },
+    "n8_causa_efecto": {
+     "paginas_referencia": "3-7",
+     "causas": [
+      {
+       "id": 0,
+       "text": "El trabajador está en situación de subordinación jurídica, técnica y económica frente al empleador",
+       "emoji": "⚖️"
+      },
+      {
+       "id": 1,
+       "text": "Se firma una locación de servicios, pero en los hechos hay órdenes, horario y herramientas del empleador",
+       "emoji": "🎭"
+      },
+      {
+       "id": 2,
+       "text": "El trabajo en casas particulares fue históricamente un colectivo informal y feminizado",
+       "emoji": "🏠"
+      }
+     ],
+     "efectos": [
+      {
+       "id": 10,
+       "text": "El Derecho del Trabajo nace protectorio, con normas de orden público que las partes no pueden dejar de lado",
+       "emoji": "🛡️",
+       "causa_id": 0
+      },
+      {
+       "id": 11,
+       "text": "Por primacía de la realidad se reconoce judicialmente la relación laboral encubierta",
+       "emoji": "🔍",
+       "causa_id": 1
+      },
+      {
+       "id": 12,
+       "text": "Se dicta la Ley 26.844, con registro propio en AFIP/ARCA y derechos análogos al régimen general",
+       "emoji": "📋",
+       "causa_id": 2
+      }
+     ]
+    },
+    "n9_ordenar_proceso": {
+     "consigna": "Ordená el proceso por el cual una relación laboral encubierta termina siendo reconocida como tal.",
+     "paginas_referencia": "5-6",
+     "pasos_en_orden_correcto": [
+      {
+       "id": 0,
+       "text": "Se contrata a la persona como autónoma y se le pide que facture sus servicios",
+       "emoji": "🧾"
+      },
+      {
+       "id": 1,
+       "text": "En los hechos cumple horario, recibe órdenes y usa las herramientas del empleador",
+       "emoji": "🕒"
+      },
+      {
+       "id": 2,
+       "text": "Se comprueba la existencia real de subordinación jurídica, técnica y económica",
+       "emoji": "🔎"
+      },
+      {
+       "id": 3,
+       "text": "Se aplica el principio de primacía de la realidad por sobre la denominación del vínculo",
+       "emoji": "⚖️"
+      },
+      {
+       "id": 4,
+       "text": "Se reconoce la relación laboral encubierta, con sanciones al empleador y consecuencias indemnizatorias",
+       "emoji": "📌"
+      }
+     ]
+    }
+   },
+   "autochequeo": [
+    {
+     "pregunta": "¿Qué principio establece que los derechos que la ley le reconoce al trabajador no se pierden aunque él firme un acuerdo para dejarlos de lado?",
+     "opciones": [
+      "El principio de continuidad de la relación",
+      "El principio de razonabilidad",
+      "El principio de irrenunciabilidad",
+      "El principio de buena fe"
+     ],
+     "correcta": 2,
+     "explicacion": "Por la irrenunciabilidad, cualquier acuerdo que implique renunciar a derechos laborales no tiene validez jurídica. Repasá la página 3.",
+     "propuesta": true
+    },
+    {
+     "pregunta": "Según el artículo 21 de la LCT, ¿quién se obliga a trabajar en un contrato de trabajo?",
+     "opciones": [
+      "Una persona física",
+      "Una persona jurídica, como una sociedad",
+      "Una empresa unipersonal inscripta",
+      "Un grupo de personas asociadas"
+     ],
+     "correcta": 0,
+     "explicacion": "El artículo 21 dice que en el contrato de trabajo es una persona física la que se obliga a realizar actos, obras o servicios para otra. Repasá la página 4.",
+     "propuesta": true
+    },
+    {
+     "pregunta": "¿Qué obligación del trabajador le exige guardar reserva o secreto de la información a la que accede y que requiere ese cuidado?",
+     "opciones": [
+      "El deber de no concurrencia",
+      "El deber de fidelidad",
+      "El deber de diligencia y colaboración",
+      "La responsabilidad por daños"
+     ],
+     "correcta": 1,
+     "explicacion": "El deber de fidelidad incluye guardar reserva o secreto de las informaciones que exijan ese comportamiento. Repasá la página 6.",
+     "propuesta": true
+    }
+   ],
+   "reflexion": {
+    "defini_con_tus_palabras": {
+     "paginas_referencia": "3-6",
+     "conceptos": [
+      {
+       "termino": "Orden público laboral",
+       "pista": "¿Qué piso de derechos no se puede bajar ni siquiera con el acuerdo del trabajador?",
+       "palabras_clave": [
+        "normas mínimas",
+        "inderogables",
+        "piso de derechos",
+        "consentimiento"
+       ],
+       "respuesta_modelo": "Es el conjunto de normas mínimas e inderogables que protegen al trabajador y que ni él ni el empleador pueden cambiar en su perjuicio, aunque el trabajador esté de acuerdo. Funciona como un piso de derechos por debajo del cual ningún acuerdo individual puede bajar.",
+       "respuesta_modelo_propuesta": true
+      },
+      {
+       "termino": "Subordinación",
+       "pista": "¿En qué tres planos se manifiesta la dependencia del trabajador?",
+       "palabras_clave": [
+        "jurídica",
+        "técnica",
+        "económica",
+        "órdenes"
+       ],
+       "respuesta_modelo": "Es el elemento que distingue al contrato de trabajo de otras figuras: el trabajador depende del empleador en lo jurídico (acata órdenes y poder disciplinario), en lo técnico (sigue sus pautas) y en lo económico (vive de su sueldo y no asume el riesgo de la actividad).",
+       "respuesta_modelo_propuesta": true
+      },
+      {
+       "termino": "Fraude laboral",
+       "pista": "¿Qué pasa cuando se disfraza una relación de dependencia como si fuera trabajo autónomo?",
+       "palabras_clave": [
+        "encubierta",
+        "primacía de la realidad",
+        "sanciones",
+        "indemnización"
+       ],
+       "respuesta_modelo": "Es presentar una relación de dependencia como si fuera trabajo autónomo, lo que le quita al trabajador derechos irrenunciables. Puede llevar a sanciones al empleador y a que un juez reconozca la relación encubierta con sus indemnizaciones.",
+       "respuesta_modelo_propuesta": true
+      }
+     ]
+    },
+    "comparador": {
+     "paginas_referencia": "5-6",
+     "concepto_a": {
+      "nombre": "Trabajo en relación de dependencia",
+      "emoji": "👷",
+      "color": "#EF4444"
+     },
+     "concepto_b": {
+      "nombre": "Trabajo independiente o autónomo",
+      "emoji": "🧑‍💻",
+      "color": "#F59E0B"
+     },
+     "respuesta_modelo": {
+      "similitudes": [
+       "Las dos son formas de prestar un trabajo personal a cambio de un ingreso",
+       "Las dos tienen un régimen previsional: aportes jubilatorios en un caso, régimen de autónomos o monotributo en el otro"
+      ],
+      "diferencias_a": [
+       "El empleador organiza la tarea, da órdenes, fija horario y lugar, y asume el riesgo económico",
+       "Tiene la protección del Derecho del Trabajo: indemnización, ART, obra social, aguinaldo y vacaciones"
+      ],
+      "diferencias_b": [
+       "La persona organiza su propia actividad y asume el riesgo de su emprendimiento",
+       "Factura por su cuenta como autónomo o monotributista y no tiene la protección del Derecho del Trabajo"
+      ]
+     },
+     "respuesta_modelo_propuesta": true
+    },
+    "pregunta": {
+     "titulo": "¿Trabajo en relación de dependencia o por mi cuenta?",
+     "origen": "nueva",
+     "consigna": "Pensá en alguien que conozcas y que trabaje (un familiar, un vecino o vos en una changa o un trabajo de verano). Con lo que leíste en el Bloque A, explicá si ese trabajo es en relación de dependencia o independiente, y qué derechos tiene o le faltan. Usá al menos dos conceptos del bloque (por ejemplo subordinación, primacía de la realidad, irrenunciabilidad, orden público laboral o fraude laboral) y un ejemplo de tu vida cotidiana.",
+     "lineas_papel": 8,
+     "rubrica": {
+      "niveles": [
+       "Logrado",
+       "En proceso",
+       "A revisar"
+      ],
+      "puntaje_por_nivel": [
+       2,
+       1,
+       0
+      ],
+      "criterios": [
+       {
+        "criterio": "Usa conceptos del bloque",
+        "logrado": "Usa dos o más conceptos y los explica bien",
+        "en_proceso": "Nombra un concepto o los usa sin explicarlos",
+        "a_revisar": "No usa conceptos del bloque"
+       },
+       {
+        "criterio": "Da un ejemplo propio",
+        "logrado": "El ejemplo es de su vida y lo relaciona con los conceptos",
+        "en_proceso": "Da un ejemplo pero no lo relaciona",
+        "a_revisar": "No da ejemplo"
+       },
+       {
+        "criterio": "Justifica su conclusión",
+        "logrado": "Dice si es dependiente o independiente y explica por qué",
+        "en_proceso": "Da una conclusión sin razones claras",
+        "a_revisar": "No llega a una conclusión"
+       }
+      ],
+      "propuesta": true
+     },
+     "respuesta_modelo": "Mi primo trabaja en un local de ropa: tiene horario fijo, recibe órdenes del dueño y usa la caja y los equipos del negocio, o sea que hay subordinación jurídica, técnica y económica. Pero le pidieron que se haga monotributista y facture todos los meses. Por el principio de primacía de la realidad, lo que cuenta es cómo trabaja de verdad, no lo que dice el papel: es una relación de dependencia encubierta, un caso de fraude laboral. Y como los derechos laborales son irrenunciables, le corresponden aguinaldo, vacaciones, ART y obra social aunque haya aceptado facturar."
+    }
+   },
+   "test_bloque": {
+    "titulo": "Test del bloque A",
+    "instrucciones": "Diez preguntas sobre todo el bloque. Se entrega una sola vez y queda la nota.",
+    "preguntas": [
+     {
+      "pregunta": "¿Por qué nació históricamente el Derecho del Trabajo?",
+      "opciones": [
+       "Para asegurar la igualdad formal del contrato civil clásico",
+       "Para compensar la desigualdad entre el trabajador y el empleador",
+       "Para regular el comercio entre fábricas de la Revolución Industrial",
+       "Para que el Estado fijara los precios de los productos"
+      ],
+      "correcta": 1,
+      "explicacion": "Es un derecho protectorio que nació para compensar la desigualdad estructural entre quien ofrece su fuerza de trabajo y quien dispone del capital. Repasá la página 3.",
+      "propuesta": true,
+      "numero": 1
+     },
+     {
+      "pregunta": "Ante dos interpretaciones posibles de una norma laboral, el juez elige la más favorable al trabajador. ¿Qué regla está aplicando?",
+      "opciones": [
+       "La regla de la condición más beneficiosa",
+       "El principio de primacía de la realidad",
+       "El principio de continuidad de la relación",
+       "La regla in dubio pro operario"
+      ],
+      "correcta": 3,
+      "explicacion": "In dubio pro operario significa que, ante duda sobre la interpretación de una norma, se aplica la más favorable al trabajador. Repasá la página 3.",
+      "propuesta": true,
+      "numero": 2
+     },
+     {
+      "pregunta": "La LCT presume que el contrato de trabajo se celebró por tiempo indeterminado. ¿De qué principio es una aplicación directa esa presunción?",
+      "opciones": [
+       "Del principio de continuidad de la relación laboral",
+       "Del principio de buena fe",
+       "Del principio de razonabilidad",
+       "Del principio de no discriminación"
+      ],
+      "correcta": 0,
+      "explicacion": "El apunte dice que esa presunción aplica el principio de continuidad, que privilegia la subsistencia del contrato. Repasá la página 4.",
+      "propuesta": true,
+      "numero": 3
+     },
+     {
+      "pregunta": "¿Qué significa que el contrato de trabajo sea de tracto sucesivo?",
+      "opciones": [
+       "Que se perfecciona con el simple consentimiento de las partes",
+       "Que genera obligaciones recíprocas para las dos partes",
+       "Que se ejecuta a lo largo del tiempo y no se agota en un acto",
+       "Que se celebra por las cualidades personales del trabajador"
+      ],
+      "correcta": 2,
+      "explicacion": "Tracto sucesivo quiere decir que el contrato se cumple en el tiempo y no termina en un único acto. Repasá la página 4.",
+      "propuesta": true,
+      "numero": 4
+     },
+     {
+      "pregunta": "¿Qué elemento esencial del contrato de trabajo indica que los frutos del trabajo y los riesgos de la actividad son del empleador?",
+      "opciones": [
+       "La onerosidad",
+       "La ajenidad",
+       "La prestación personal",
+       "La subordinación técnica"
+      ],
+      "correcta": 1,
+      "explicacion": "Por la ajenidad, el resultado y los riesgos pertenecen al empleador y el trabajador recibe a cambio una remuneración cierta. Repasá la página 4.",
+      "propuesta": true,
+      "numero": 5
+     },
+     {
+      "pregunta": "Una empresa toma a una persona para un servicio extraordinario, ajeno a su giro normal, que termina cuando se cumple ese resultado. ¿Qué contrato corresponde?",
+      "opciones": [
+       "Contrato eventual",
+       "Contrato de temporada",
+       "Contrato a plazo fijo",
+       "Contrato a tiempo parcial"
+      ],
+      "correcta": 0,
+      "explicacion": "El contrato eventual cubre servicios extraordinarios ajenos al giro normal, y su duración depende de cumplir ese objeto. Repasá la página 5.",
+      "propuesta": true,
+      "numero": 6
+     },
+     {
+      "pregunta": "¿Cuál es la duración máxima que puede tener un contrato a plazo fijo?",
+      "opciones": [
+       "Dos años",
+       "Un año",
+       "Diez años",
+       "Cinco años"
+      ],
+      "correcta": 3,
+      "explicacion": "El contrato a plazo fijo no puede exceder de cinco años y debe hacerse por escrito expresando su causa. Repasá la página 5.",
+      "propuesta": true,
+      "numero": 7
+     },
+     {
+      "pregunta": "Un parador de la costa toma al mismo personal cada verano, porque su actividad normal solo funciona en esa época y se repite todos los años. ¿Qué contrato corresponde?",
+      "opciones": [
+       "Contrato eventual",
+       "Contrato a plazo fijo",
+       "Contrato de temporada",
+       "Contrato a tiempo parcial"
+      ],
+      "correcta": 2,
+      "explicacion": "El contrato de temporada se usa para actividades del giro normal que se cumplen solo en ciertas épocas y se repiten en cada ciclo. Repasá la página 5.",
+      "propuesta": true,
+      "numero": 8
+     },
+     {
+      "pregunta": "¿Cuál de estas obligaciones le corresponde al empleador?",
+      "opciones": [
+       "Dar ocupación efectiva según la calificación del trabajador",
+       "No negociar por cuenta propia en perjuicio de la otra parte",
+       "Guardar secreto de la información a la que accede",
+       "Responder por los daños causados por dolo o culpa grave"
+      ],
+      "correcta": 0,
+      "explicacion": "El deber de ocupación efectiva es del empleador; las otras tres opciones son obligaciones del trabajador. Repasá la página 6.",
+      "propuesta": true,
+      "numero": 9
+     },
+     {
+      "pregunta": "Según el apunte, ¿por qué se creó un régimen especial para el personal de casas particulares?",
+      "opciones": [
+       "Para excluirlo por completo de la Ley de Contrato de Trabajo",
+       "Para proteger a un colectivo históricamente informal y feminizado",
+       "Para que el empleador no tenga que pagar aportes ni ART",
+       "Para regular solo a quienes trabajan en empresas de limpieza"
+      ],
+      "correcta": 1,
+      "explicacion": "El régimen busca incorporar a ese colectivo, históricamente informal y feminizado, a los estándares de protección del resto de los trabajadores. Repasá la página 7.",
+      "propuesta": true,
+      "numero": 10
+     }
+    ]
+   },
+   "se_desbloquea_con": null,
+   "orden_papel": {
+    "n1_ordenar_cronologicamente": [
+     4,
+     0,
+     2,
+     1,
+     3
+    ],
+    "n9_ordenar_proceso": [
+     4,
+     1,
+     3,
+     0,
+     2
+    ],
+    "n4_verdadero_falso": [
+     2,
+     0,
+     3,
+     1
+    ],
+    "n5_relacionar_columnas": [
+     1,
+     3,
+     0,
+     2
+    ],
+    "n8_causa_efecto": [
+     11,
+     12,
+     10
+    ]
+   }
+  },
+  {
+   "id": "b",
+   "bloque_info": {
+    "id": "B",
+    "emoji": "💰",
+    "titulo": "BLOQUE B: Remuneración, jornada y protección social",
+    "color": "#F87171",
+    "paginas": [
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   "actividades": {
+    "n1_ordenar_cronologicamente": {
+     "consigna": "Ordená cronológicamente los momentos del año laboral en materia de aguinaldo y asignaciones familiares.",
+     "paginas_referencia": "8-9",
+     "items": [
+      {
+       "id": 0,
+       "text": "Comienza el primer semestre del año calendario (enero a junio)",
+       "emoji": "📅"
+      },
+      {
+       "id": 1,
+       "text": "Se abona la asignación por ayuda escolar anual al inicio del ciclo lectivo",
+       "emoji": "🎒"
+      },
+      {
+       "id": 2,
+       "text": "Vence la primera cuota del SAC, el 30 de junio",
+       "emoji": "💵"
+      },
+      {
+       "id": 3,
+       "text": "Comienza el segundo semestre (julio a diciembre)",
+       "emoji": "🔄"
+      },
+      {
+       "id": 4,
+       "text": "Vence la segunda cuota del SAC, el 18 de diciembre",
+       "emoji": "🎁"
+      }
+     ],
+     "orden_correcto": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "n2_clasificador": {
+     "consigna": "Clasificá cada concepto según sea un rubro remunerativo o una asignación familiar de la seguridad social.",
+     "paginas_referencia": "7-9",
+     "categorias": [
+      {
+       "name": "Rubro remunerativo",
+       "emoji": "💵",
+       "color": "#F87171"
+      },
+      {
+       "name": "Asignación familiar",
+       "emoji": "👨‍👩‍👧",
+       "color": "#10B981"
+      }
+     ],
+     "items": [
+      {
+       "id": 0,
+       "text": "Sueldo básico del mes",
+       "categoria_correcta": 0
+      },
+      {
+       "id": 1,
+       "text": "Prestación mensual por cada hijo menor de 18 años a cargo",
+       "categoria_correcta": 1
+      },
+      {
+       "id": 2,
+       "text": "Horas extras y comisiones",
+       "categoria_correcta": 0
+      },
+      {
+       "id": 3,
+       "text": "Prestación que se abona desde la concepción hasta el nacimiento",
+       "categoria_correcta": 1
+      },
+      {
+       "id": 4,
+       "text": "Adicionales por antigüedad, título y presentismo",
+       "categoria_correcta": 0
+      },
+      {
+       "id": 5,
+       "text": "Ayuda escolar anual para solventar gastos de escolaridad",
+       "categoria_correcta": 1
+      }
+     ]
+    },
+    "n3_completar_mapa": {
+     "paginas_referencia": "7-9",
+     "blanks": [
+      {
+       "id": "b1",
+       "texto_antes": "Cada cuota del SAC equivale al ________ por ciento de la mayor remuneración mensual devengada por todo concepto en el semestre.",
+       "respuesta_correcta": "50",
+       "pista": "5_"
+      },
+      {
+       "id": "b2",
+       "texto_antes": "La jornada nocturna, que se cumple entre las 21 y las 6 horas, tiene un límite de ________ horas.",
+       "respuesta_correcta": "siete",
+       "pista": "S____"
+      },
+      {
+       "id": "b3",
+       "texto_antes": "Las asignaciones familiares se rigen por la Ley N° ________ y las administra la ANSES.",
+       "respuesta_correcta": "24.714",
+       "pista": "2_.7__"
+      }
+     ]
+    },
+    "n4_verdadero_falso": {
+     "paginas_referencia": "7-10",
+     "afirmaciones": [
+      {
+       "texto": "Las asignaciones familiares no son remunerativas ni están sujetas a aportes y contribuciones.",
+       "correcto": true,
+       "explicacion": "Verdadero. Son prestaciones de la seguridad social financiadas por el Fondo Nacional de Asignaciones Familiares (FNAF)."
+      },
+      {
+       "texto": "Las contribuciones patronales se descuentan del salario del trabajador.",
+       "correcto": false,
+       "explicacion": "Falso. El empleador las ingresa con fondos propios; lo que se retiene del salario son los aportes del trabajador."
+      },
+      {
+       "texto": "Entre el cese de una jornada y el comienzo de la siguiente debe mediar una pausa no inferior a doce horas.",
+       "correcto": true,
+       "explicacion": "Verdadero. Es el descanso entre jornadas, pensado para preservar la salud psicofísica del trabajador."
+      },
+      {
+       "texto": "La Ley 26.485 solo se aplica al ámbito doméstico y no tiene ninguna implicancia en el trabajo.",
+       "correcto": false,
+       "explicacion": "Falso. Reconoce la violencia laboral como modalidad de violencia de género, en ámbitos de trabajo público o privado."
+      }
+     ]
+    },
+    "n5_relacionar_columnas": {
+     "paginas_referencia": "7-10",
+     "pares": [
+      {
+       "izquierda": "Artículo 103 de la LCT",
+       "derecha": "Define la remuneración como la ganancia que percibe el trabajador",
+       "emoji": "💵"
+      },
+      {
+       "izquierda": "Jornada insalubre",
+       "derecha": "Máximo de seis horas diarias y treinta y seis semanales",
+       "emoji": "☣️"
+      },
+      {
+       "izquierda": "Ley 24.557",
+       "derecha": "Cobertura obligatoria de accidentes y enfermedades profesionales",
+       "emoji": "🩹"
+      },
+      {
+       "izquierda": "Violencia laboral (Ley 26.485)",
+       "derecha": "Discriminación y hostigamiento que obstaculizan el empleo de las mujeres",
+       "emoji": "🚫"
+      }
+     ]
+    },
+    "n6_palabra_intrusa": {
+     "paginas_referencia": "7-10",
+     "grupos": [
+      {
+       "id": 0,
+       "emoji": "🧾",
+       "pregunta": "¿Cuál NO es un aporte del trabajador sobre la remuneración bruta?",
+       "paginas": "7",
+       "palabras": [
+        {
+         "text": "11 % con destino al SIPA",
+         "es_intrusa": false
+        },
+        {
+         "text": "3 % al INSSJP/PAMI",
+         "es_intrusa": false
+        },
+        {
+         "text": "Aporte al Fondo Nacional de Empleo",
+         "es_intrusa": true
+        },
+        {
+         "text": "3 % a la obra social",
+         "es_intrusa": false
+        }
+       ],
+       "explicacion": "El Fondo Nacional de Empleo se financia con contribuciones patronales, no con aportes retenidos al trabajador."
+      },
+      {
+       "id": 1,
+       "emoji": "🩹",
+       "pregunta": "¿Cuál NO es una contingencia cubierta por el sistema de riesgos del trabajo?",
+       "paginas": "9",
+       "palabras": [
+        {
+         "text": "Accidente de trabajo",
+         "es_intrusa": false
+        },
+        {
+         "text": "Accidente in itinere",
+         "es_intrusa": false
+        },
+        {
+         "text": "Enfermedad profesional del listado del Poder Ejecutivo",
+         "es_intrusa": false
+        },
+        {
+         "text": "Despido sin causa",
+         "es_intrusa": true
+        }
+       ],
+       "explicacion": "El despido sin causa se resuelve con las indemnizaciones de la LCT: no es una contingencia de la Ley 24.557."
+      }
+     ]
+    },
+    "n8_causa_efecto": {
+     "paginas_referencia": "7-10",
+     "causas": [
+      {
+       "id": 0,
+       "text": "El empleador no liquida correctamente los aportes y contribuciones",
+       "emoji": "❌"
+      },
+      {
+       "id": 1,
+       "text": "Un trabajador sufre un accidente en el trayecto de su casa al lugar de trabajo",
+       "emoji": "🛵"
+      },
+      {
+       "id": 2,
+       "text": "Una empresa exige test de embarazo o rechaza a una trabajadora por su maternidad",
+       "emoji": "🚫"
+      }
+     ],
+     "efectos": [
+      {
+       "id": 10,
+       "text": "Se pone en riesgo el acceso futuro a la jubilación y a la cobertura de salud",
+       "emoji": "🏥",
+       "causa_id": 0
+      },
+      {
+       "id": 11,
+       "text": "La ART debe cubrirlo como accidente in itinere con prestaciones en especie y dinerarias",
+       "emoji": "🩹",
+       "causa_id": 1
+      },
+      {
+       "id": 12,
+       "text": "Se configura violencia laboral en los términos de la Ley 26.485 y un acto discriminatorio",
+       "emoji": "⚖️",
+       "causa_id": 2
+      }
+     ]
+    },
+    "n9_ordenar_proceso": {
+     "consigna": "Ordená el recorrido de un accidente de trabajo dentro del sistema de riesgos laborales.",
+     "paginas_referencia": "9",
+     "pasos_en_orden_correcto": [
+      {
+       "id": 0,
+       "text": "Ocurre un acontecimiento súbito y violento por el hecho o en ocasión del trabajo",
+       "emoji": "⚡"
+      },
+      {
+       "id": 1,
+       "text": "El empleador denuncia el siniestro ante la ART a la que está afiliado",
+       "emoji": "📞"
+      },
+      {
+       "id": 2,
+       "text": "La ART brinda las prestaciones en especie: asistencia médica, farmacéutica y rehabilitación",
+       "emoji": "🏥"
+      },
+      {
+       "id": 3,
+       "text": "Se evalúa la pérdida de capacidad laboral: temporaria o permanente, parcial o total",
+       "emoji": "📋"
+      },
+      {
+       "id": 4,
+       "text": "Se liquidan las prestaciones dinerarias que compensan esa pérdida de capacidad",
+       "emoji": "💵"
+      }
+     ]
+    }
+   },
+   "autochequeo": [
+    {
+     "pregunta": "¿Con qué nombre se conoce comúnmente al Sueldo Anual Complementario?",
+     "opciones": [
+      "Presentismo",
+      "Aguinaldo",
+      "Ayuda escolar",
+      "Plus por antigüedad"
+     ],
+     "correcta": 1,
+     "explicacion": "El SAC es lo que en la vida cotidiana llamamos aguinaldo. Repasá la página 8.",
+     "propuesta": true
+    },
+    {
+     "pregunta": "¿Cuál es el límite de la jornada nocturna, la que se cumple entre las 21 y las 6 horas?",
+     "opciones": [
+      "Seis horas",
+      "Ocho horas",
+      "Nueve horas",
+      "Siete horas"
+     ],
+     "correcta": 3,
+     "explicacion": "La jornada nocturna tiene un límite de siete horas, una menos que la jornada diaria común. Repasá la página 8.",
+     "propuesta": true
+    },
+    {
+     "pregunta": "¿Quiénes brindan la cobertura obligatoria de los accidentes de trabajo y las enfermedades profesionales?",
+     "opciones": [
+      "Las Aseguradoras de Riesgos del Trabajo (ART)",
+      "Las obras sociales de cada sindicato",
+      "La ANSES, con fondos del FNAF",
+      "El INSSJP, conocido como PAMI"
+     ],
+     "correcta": 0,
+     "explicacion": "La Ley 24.557 pone esa cobertura a cargo de las ART o de empleadores autoasegurados. Repasá la página 9.",
+     "propuesta": true
+    }
+   ],
+   "reflexion": {
+    "defini_con_tus_palabras": {
+     "paginas_referencia": "7-10",
+     "conceptos": [
+      {
+       "termino": "Remuneración",
+       "pista": "¿Qué recibe el trabajador como contraprestación y por qué tiene carácter alimentario?",
+       "palabras_clave": [
+        "contraprestación",
+        "artículo 103",
+        "carácter alimentario",
+        "dinero"
+       ],
+       "respuesta_modelo": "Es la contraprestación que recibe el trabajador por el contrato de trabajo; el artículo 103 de la LCT la define como la ganancia que debe percibir en virtud de ese contrato. Tiene carácter alimentario, goza de protección especial y se paga en dinero.",
+       "respuesta_modelo_propuesta": true
+      },
+      {
+       "termino": "Sueldo Anual Complementario",
+       "pista": "¿Cómo se calcula y cuándo se paga el aguinaldo?",
+       "palabras_clave": [
+        "50 %",
+        "mejor remuneración",
+        "semestre",
+        "30 de junio",
+        "18 de diciembre"
+       ],
+       "respuesta_modelo": "Es el aguinaldo: una suma igual al 50 % de la mayor remuneración mensual de cada semestre, que se paga en dos cuotas con vencimiento el 30 de junio y el 18 de diciembre. Si no se trabajó todo el semestre, se paga en proporción al tiempo trabajado.",
+       "respuesta_modelo_propuesta": true
+      },
+      {
+       "termino": "Violencia laboral",
+       "pista": "¿Qué conductas obstaculizan el acceso, la permanencia o el ascenso de las mujeres en el trabajo?",
+       "palabras_clave": [
+        "discriminación",
+        "test de embarazo",
+        "hostigamiento",
+        "exclusión laboral"
+       ],
+       "respuesta_modelo": "Según la Ley 26.485, es la que discrimina a las mujeres en el trabajo público o privado y les obstaculiza el acceso, el ascenso o la permanencia, por ejemplo exigiendo requisitos de estado civil, maternidad, edad, apariencia o un test de embarazo. También lo es el hostigamiento psicológico sistemático contra una trabajadora para lograr que se vaya.",
+       "respuesta_modelo_propuesta": true
+      }
+     ]
+    },
+    "comparador": {
+     "paginas_referencia": "7-9",
+     "concepto_a": {
+      "nombre": "Remuneración",
+      "emoji": "💵",
+      "color": "#F87171"
+     },
+     "concepto_b": {
+      "nombre": "Asignación familiar",
+      "emoji": "👨‍👩‍👧",
+      "color": "#10B981"
+     },
+     "respuesta_modelo": {
+      "similitudes": [
+       "Las dos son sumas de dinero que recibe el trabajador en relación de dependencia",
+       "Las dos están reguladas por ley: la remuneración por la LCT (art. 103) y las asignaciones por la Ley 24.714"
+      ],
+      "diferencias_a": [
+       "Es la contraprestación por el trabajo y la paga el empleador",
+       "Es remunerativa: sobre ella se calculan los aportes y las contribuciones"
+      ],
+      "diferencias_b": [
+       "Es una prestación de la seguridad social para contingencias familiares (hijo, nacimiento, matrimonio, ayuda escolar)",
+       "No es remunerativa ni está sujeta a aportes; la financia el FNAF y la administra la ANSES"
+      ]
+     },
+     "respuesta_modelo_propuesta": true
+    },
+    "pregunta": {
+     "titulo": "Preparo mi defensa oral",
+     "origen": "adaptada de tu Crítica (Relectura)",
+     "consigna": "Elegí el subtema de tu monografía o uno del banco de subtemas de la unidad. En 8 renglones escribí: una fortaleza de tu postura, con una norma o dato del apunte que la respalde; una debilidad, es decir, el contraargumento más fuerte que te podría hacer la docente, y cómo lo responderías; y una conclusión breve. Usá al menos dos términos técnicos de la materia.",
+     "lineas_papel": 8,
+     "rubrica": {
+      "niveles": [
+       "Logrado",
+       "En proceso",
+       "A revisar"
+      ],
+      "puntaje_por_nivel": [
+       2,
+       1,
+       0
+      ],
+      "criterios": [
+       {
+        "criterio": "Fortaleza con respaldo",
+        "logrado": "Plantea una fortaleza y la apoya en una norma o dato del apunte",
+        "en_proceso": "Plantea una fortaleza sin respaldo del apunte",
+        "a_revisar": "No plantea una fortaleza"
+       },
+       {
+        "criterio": "Debilidad y respuesta",
+        "logrado": "Reconoce un contraargumento fuerte y lo responde con fundamento",
+        "en_proceso": "Nombra una debilidad pero no la responde",
+        "a_revisar": "No reconoce ninguna debilidad"
+       },
+       {
+        "criterio": "Conclusión y vocabulario técnico",
+        "logrado": "Cierra con una conclusión clara y usa bien dos o más términos técnicos",
+        "en_proceso": "La conclusión es vaga o usa un solo término técnico",
+        "a_revisar": "No concluye ni usa vocabulario técnico"
+       }
+      ],
+      "propuesta": true
+     },
+     "respuesta_modelo": "Subtema: la remuneración y los aportes. Mi postura es que los aportes protegen al trabajador. Fortaleza: según el apunte, de la correcta liquidación de aportes y contribuciones depende el acceso futuro a la jubilación y a la obra social; el 11 % va al SIPA, el 3 % al PAMI y el 3 % a la obra social. Debilidad: me pueden decir que el trabajador cobra cerca de un 17 % menos en mano. Respondería que esos aportes no se pierden, porque financian su propia cobertura, y que las contribuciones patronales las paga el empleador sin descontarlas del sueldo. Conclusión: el neto es menor, pero el trabajador queda protegido hoy y en el futuro."
+    }
+   },
+   "test_bloque": {
+    "titulo": "Test del bloque B",
+    "instrucciones": "Diez preguntas sobre todo el bloque. Se entrega una sola vez y queda la nota.",
+    "preguntas": [
+     {
+      "pregunta": "¿Cuál de estas es una protección especial que tiene la remuneración, según el apunte?",
+      "opciones": [
+       "La exención total de aportes",
+       "El pago obligatorio en especie",
+       "La inembargabilidad parcial",
+       "La libre reducción por acuerdo"
+      ],
+      "correcta": 2,
+      "explicacion": "La remuneración tiene carácter alimentario y por eso goza de inembargabilidad parcial, privilegios e intangibilidad. Repasá la página 7.",
+      "propuesta": true,
+      "numero": 1
+     },
+     {
+      "pregunta": "¿Cuál es la diferencia entre aportes y contribuciones?",
+      "opciones": [
+       "Los aportes se retienen al trabajador y las contribuciones las paga el empleador",
+       "Los aportes los paga el empleador y las contribuciones salen del sueldo",
+       "Los aportes van a la obra social y las contribuciones a la jubilación",
+       "Los aportes son voluntarios y las contribuciones son obligatorias"
+      ],
+      "correcta": 0,
+      "explicacion": "Los aportes se descuentan del sueldo del trabajador, mientras que las contribuciones el empleador las ingresa con fondos propios. Repasá la página 7.",
+      "propuesta": true,
+      "numero": 2
+     },
+     {
+      "pregunta": "¿Aproximadamente qué porcentaje de la remuneración bruta suman en total los aportes del trabajador?",
+      "opciones": [
+       "11 %",
+       "3 %",
+       "27 %",
+       "17 %"
+      ],
+      "correcta": 3,
+      "explicacion": "Los aportes suman cerca del 17 %: 11 % al SIPA, 3 % al INSSJP (PAMI) y 3 % a la obra social. Repasá la página 7.",
+      "propuesta": true,
+      "numero": 3
+     },
+     {
+      "pregunta": "Lucía empezó a trabajar el 1 de abril y su mejor sueldo del primer semestre fue de $600.000. ¿Cuánto le corresponde de SAC proporcional en junio?",
+      "opciones": [
+       "$300.000",
+       "$150.000",
+       "$100.000",
+       "$50.000"
+      ],
+      "correcta": 1,
+      "explicacion": "Con la fórmula (mejor remuneración ÷ 12) × meses trabajados: 600.000 ÷ 12 × 3 (abril, mayo y junio) da $150.000. Repasá la página 8.",
+      "propuesta": true,
+      "numero": 4
+     },
+     {
+      "pregunta": "¿Cuándo vence la segunda cuota del SAC?",
+      "opciones": [
+       "El 18 de diciembre",
+       "El 31 de diciembre",
+       "El 30 de junio",
+       "El 15 de enero"
+      ],
+      "correcta": 0,
+      "explicacion": "La segunda cuota vence el 18 de diciembre y se calcula sobre la mejor remuneración de julio a diciembre. Repasá la página 8.",
+      "propuesta": true,
+      "numero": 5
+     },
+     {
+      "pregunta": "¿Cuál es el límite diario de la jornada en tareas declaradas insalubres?",
+      "opciones": [
+       "Siete horas",
+       "Ocho horas",
+       "Seis horas",
+       "Cuatro horas"
+      ],
+      "correcta": 2,
+      "explicacion": "La jornada insalubre no puede exceder de seis horas diarias ni de treinta y seis semanales. Repasá la página 8.",
+      "propuesta": true,
+      "numero": 6
+     },
+     {
+      "pregunta": "Una trabajadora tiene 12 años de antigüedad. ¿Cuántos días corridos de vacaciones le corresponden?",
+      "opciones": [
+       "Veintiún días",
+       "Veintiocho días",
+       "Catorce días",
+       "Treinta y cinco días"
+      ],
+      "correcta": 1,
+      "explicacion": "Con más de diez y hasta veinte años de antigüedad corresponden veintiocho días corridos. Repasá la página 8.",
+      "propuesta": true,
+      "numero": 7
+     },
+     {
+      "pregunta": "¿Cuál de estas asignaciones familiares es de pago único?",
+      "opciones": [
+       "La asignación por hijo",
+       "La asignación prenatal",
+       "La asignación por hijo con discapacidad",
+       "La asignación por matrimonio"
+      ],
+      "correcta": 3,
+      "explicacion": "Las asignaciones por nacimiento, adopción y matrimonio se pagan una sola vez ante cada evento. Repasá la página 9.",
+      "propuesta": true,
+      "numero": 8
+     },
+     {
+      "pregunta": "Un operario se corta la mano con una máquina mientras trabaja en la fábrica. ¿Qué contingencia es?",
+      "opciones": [
+       "Un accidente in itinere",
+       "Una enfermedad profesional",
+       "Un accidente de trabajo",
+       "Una contingencia familiar"
+      ],
+      "correcta": 2,
+      "explicacion": "Es un accidente de trabajo porque es un hecho súbito y violento ocurrido por el hecho o en ocasión del trabajo. Repasá la página 9.",
+      "propuesta": true,
+      "numero": 9
+     },
+     {
+      "pregunta": "Según la Ley 26.485, ¿cuál de estas conductas es violencia laboral?",
+      "opciones": [
+       "Exigir un test de embarazo para contratar a una postulante",
+       "Fijar el mismo horario de trabajo para todo el personal",
+       "Pedir que la tarea se haga según las pautas técnicas",
+       "Pagar el aguinaldo en dos cuotas por semestre"
+      ],
+      "correcta": 0,
+      "explicacion": "La ley considera violencia laboral exigir requisitos como un test de embarazo para acceder al empleo. Repasá la página 10.",
+      "propuesta": true,
+      "numero": 10
+     }
+    ]
+   },
+   "se_desbloquea_con": "a",
+   "orden_papel": {
+    "n1_ordenar_cronologicamente": [
+     2,
+     0,
+     3,
+     4,
+     1
+    ],
+    "n9_ordenar_proceso": [
+     3,
+     2,
+     0,
+     4,
+     1
+    ],
+    "n4_verdadero_falso": [
+     1,
+     3,
+     0,
+     2
+    ],
+    "n5_relacionar_columnas": [
+     1,
+     3,
+     2,
+     0
+    ],
+    "n8_causa_efecto": [
+     12,
+     10,
+     11
+    ]
+   }
+  },
+  {
+   "id": "c",
+   "bloque_info": {
+    "id": "C",
+    "emoji": "📄",
+    "titulo": "BLOQUE C: Extinción del contrato, liquidación y marco normativo",
+    "color": "#991B1B",
+    "paginas": [
+     10,
+     11,
+     12,
+     13,
+     14
+    ]
+   },
+   "actividades": {
+    "n1_ordenar_cronologicamente": {
+     "consigna": "Ordená la secuencia de un despido sin causa desde la decisión del empleador hasta la liquidación final.",
+     "paginas_referencia": "10-11",
+     "items": [
+      {
+       "id": 0,
+       "text": "El empleador decide extinguir un contrato por tiempo indeterminado",
+       "emoji": "🚪"
+      },
+      {
+       "id": 1,
+       "text": "Notifica el preaviso con la antelación legal: un mes, o dos si la antigüedad es de cinco años o más",
+       "emoji": "✉️"
+      },
+      {
+       "id": 2,
+       "text": "Se produce la extinción del vínculo al vencer el plazo del preaviso",
+       "emoji": "🔚"
+      },
+      {
+       "id": 3,
+       "text": "Se calcula la indemnización por antigüedad del artículo 245 de la LCT",
+       "emoji": "🧮"
+      },
+      {
+       "id": 4,
+       "text": "Se suman los rubros no controvertidos: SAC proporcional, vacaciones no gozadas y salarios pendientes",
+       "emoji": "💵"
+      }
+     ],
+     "orden_correcto": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "n2_clasificador": {
+     "consigna": "Clasificá cada rasgo del cuadro comparativo según corresponda a la Ley 20.744 o a la Ley 27.802 de Modernización Laboral.",
+     "paginas_referencia": "12-14",
+     "categorias": [
+      {
+       "name": "Ley 20.744 (LCT)",
+       "emoji": "📕",
+       "color": "#991B1B"
+      },
+      {
+       "name": "Ley 27.802",
+       "emoji": "📘",
+       "color": "#3B82F6"
+      }
+     ],
+     "items": [
+      {
+       "id": 0,
+       "text": "Jornada rígida de 8 horas diarias y 48 semanales, con recargo inmediato de las horas extras",
+       "categoria_correcta": 0
+      },
+      {
+       "id": 1,
+       "text": "Banco de horas: compensar horas trabajadas de más con menor carga horaria en otros períodos",
+       "categoria_correcta": 1
+      },
+      {
+       "id": 2,
+       "text": "Fondo de Autoseguro Laboral (FAL) integrado con aportes patronales periódicos",
+       "categoria_correcta": 1
+      },
+      {
+       "id": 3,
+       "text": "Responsabilidad solidaria amplia del empleador principal por contratistas y subcontratistas (art. 30)",
+       "categoria_correcta": 0
+      },
+      {
+       "id": 4,
+       "text": "Presunción amplia: la prestación de servicios hace presumir la existencia de contrato de trabajo (art. 23)",
+       "categoria_correcta": 0
+      },
+      {
+       "id": 5,
+       "text": "Implementación escalonada por etapas hasta el año 2028",
+       "categoria_correcta": 1
+      }
+     ]
+    },
+    "n3_completar_mapa": {
+     "paginas_referencia": "10-13",
+     "blanks": [
+      {
+       "id": "b1",
+       "texto_antes": "La indemnización por antigüedad del artículo ________ de la LCT equivale a un mes de la mejor remuneración normal y habitual por cada año de servicio o fracción mayor de tres meses.",
+       "respuesta_correcta": "245",
+       "pista": "2__"
+      },
+      {
+       "id": "b2",
+       "texto_antes": "El contenido mínimo del recibo de sueldo está regulado por el artículo ________ de la LCT.",
+       "respuesta_correcta": "140",
+       "pista": "1__"
+      },
+      {
+       "id": "b3",
+       "texto_antes": "La Ley 27.802 crea el Fondo de ________ Laboral (FAL), destinado a cubrir total o parcialmente la indemnización por despido.",
+       "respuesta_correcta": "Autoseguro",
+       "pista": "A_________"
+      }
+     ]
+    },
+    "n4_verdadero_falso": {
+     "paginas_referencia": "10-14",
+     "afirmaciones": [
+      {
+       "texto": "El despido directo con causa probada no genera derecho a la indemnización por antigüedad.",
+       "correcto": true,
+       "explicacion": "Verdadero. El empleador invoca un incumplimiento grave del trabajador; si logra probarlo, no corresponde esa indemnización."
+      },
+      {
+       "texto": "El recibo de sueldo puede emitirse en un único ejemplar que queda en poder del empleador.",
+       "correcto": false,
+       "explicacion": "Falso. Debe emitirse por duplicado, y un ejemplar queda en poder del trabajador con constancia de su firma."
+      },
+      {
+       "texto": "El monotributista emite factura tipo C y el autónomo inscripto en IVA emite factura A o B.",
+       "correcto": true,
+       "explicacion": "Verdadero. Es una de las diferencias prácticas más visibles entre los dos regímenes."
+      },
+      {
+       "texto": "Según el apunte, la Ley 27.802 deroga el derecho de huelga.",
+       "correcto": false,
+       "explicacion": "Falso. Incorpora restricciones y requisitos procedimentales para ciertas medidas de acción directa en actividades esenciales, sin derogar el derecho de huelga como tal."
+      }
+     ]
+    },
+    "n5_relacionar_columnas": {
+     "paginas_referencia": "10-13",
+     "pares": [
+      {
+       "izquierda": "Renuncia del trabajador",
+       "derecha": "Se comunica por despacho telegráfico o notarial y no genera indemnización",
+       "emoji": "✉️"
+      },
+      {
+       "izquierda": "Despido indirecto",
+       "derecha": "El trabajador se considera despedido por un incumplimiento grave del empleador",
+       "emoji": "🚪"
+      },
+      {
+       "izquierda": "Artículo 140 de la LCT",
+       "derecha": "Fija el contenido mínimo obligatorio del recibo de sueldo",
+       "emoji": "🧾"
+      },
+      {
+       "izquierda": "Monotributo",
+       "derecha": "Cuota única mensual que unifica impuesto, aporte jubilatorio y obra social",
+       "emoji": "📑"
+      }
+     ]
+    },
+    "n6_palabra_intrusa": {
+     "paginas_referencia": "10-13",
+     "grupos": [
+      {
+       "id": 0,
+       "emoji": "🚪",
+       "pregunta": "¿Cuál NO es una forma de extinción del contrato de trabajo según el apunte?",
+       "paginas": "10-11",
+       "palabras": [
+        {
+         "text": "Renuncia del trabajador",
+         "es_intrusa": false
+        },
+        {
+         "text": "Despido indirecto",
+         "es_intrusa": false
+        },
+        {
+         "text": "Suspensión disciplinaria",
+         "es_intrusa": true
+        },
+        {
+         "text": "Jubilación del trabajador",
+         "es_intrusa": false
+        }
+       ],
+       "explicacion": "La suspensión interrumpe temporalmente la prestación, pero no extingue el contrato de trabajo."
+      },
+      {
+       "id": 1,
+       "emoji": "🧾",
+       "pregunta": "¿Cuál NO integra el contenido obligatorio del recibo de sueldo?",
+       "paginas": "11",
+       "palabras": [
+        {
+         "text": "Nombre, domicilio y CUIT del empleador",
+         "es_intrusa": false
+        },
+        {
+         "text": "Fecha de ingreso y período abonado",
+         "es_intrusa": false
+        },
+        {
+         "text": "Detalle discriminado de aportes y retenciones",
+         "es_intrusa": false
+        },
+        {
+         "text": "Declaración jurada de bienes del trabajador",
+         "es_intrusa": true
+        }
+       ],
+       "explicacion": "El artículo 140 de la LCT no exige ninguna declaración patrimonial del trabajador."
+      }
+     ]
+    },
+    "n8_causa_efecto": {
+     "paginas_referencia": "10-13",
+     "causas": [
+      {
+       "id": 0,
+       "text": "El empleador despide y omite otorgar el preaviso legal",
+       "emoji": "⏰"
+      },
+      {
+       "id": 1,
+       "text": "Un trabajador independiente supera los límites de facturación del monotributo",
+       "emoji": "📈"
+      },
+      {
+       "id": 2,
+       "text": "La Ley 27.802 habilita el banco de horas dentro de topes y plazos regulados",
+       "emoji": "🕒"
+      }
+     ],
+     "efectos": [
+      {
+       "id": 10,
+       "text": "Debe abonar una indemnización sustitutiva equivalente a los salarios del plazo omitido",
+       "emoji": "💸",
+       "causa_id": 0
+      },
+      {
+       "id": 11,
+       "text": "Debe encuadrarse en el régimen general de autónomos, sin tope de facturación y con factura A o B",
+       "emoji": "🧾",
+       "causa_id": 1
+      },
+      {
+       "id": 12,
+       "text": "Las horas trabajadas de más en un período se compensan con menor carga horaria en otro",
+       "emoji": "⚖️",
+       "causa_id": 2
+      }
+     ]
+    },
+    "n9_ordenar_proceso": {
+     "consigna": "Ordená los pasos de una liquidación de haberes hasta llegar al recibo de sueldo.",
+     "paginas_referencia": "11",
+     "pasos_en_orden_correcto": [
+      {
+       "id": 0,
+       "text": "Se determina el sueldo básico del período según la categoría del trabajador",
+       "emoji": "📊"
+      },
+      {
+       "id": 1,
+       "text": "Se suman los adicionales, las horas extras y las comisiones para obtener la remuneración bruta",
+       "emoji": "➕"
+      },
+      {
+       "id": 2,
+       "text": "Se aplican los descuentos: 11 % jubilación, 3 % INSSJP y 3 % obra social",
+       "emoji": "➖"
+      },
+      {
+       "id": 3,
+       "text": "Se identifican por separado los conceptos no remunerativos, que no tributan aportes ni contribuciones",
+       "emoji": "🏷️"
+      },
+      {
+       "id": 4,
+       "text": "Se obtiene el neto a cobrar y se emite el recibo por duplicado con la firma del trabajador",
+       "emoji": "🧾"
+      }
+     ]
+    }
+   },
+   "autochequeo": [
+    {
+     "pregunta": "¿Qué tipo de factura emite el monotributista?",
+     "opciones": [
+      "Factura tipo A",
+      "Factura tipo B",
+      "Factura tipo A o B",
+      "Factura tipo C"
+     ],
+     "correcta": 3,
+     "explicacion": "El monotributista emite factura tipo C; la A o la B corresponden al autónomo inscripto en IVA. Repasá la página 12.",
+     "propuesta": true
+    },
+    {
+     "pregunta": "¿La renuncia del trabajador le da derecho a cobrar una indemnización?",
+     "opciones": [
+      "Sí, la misma que el despido sin causa",
+      "Sí, pero la mitad de la que le correspondería",
+      "No, la renuncia no genera indemnización",
+      "Solo si tiene cinco años de antigüedad o más"
+     ],
+     "correcta": 2,
+     "explicacion": "El apunte aclara que la renuncia del trabajador no genera derecho a indemnización. Repasá la página 10.",
+     "propuesta": true
+    },
+    {
+     "pregunta": "¿Qué artículo de la LCT regula el contenido mínimo del recibo de sueldo?",
+     "opciones": [
+      "El artículo 140",
+      "El artículo 245",
+      "El artículo 103",
+      "El artículo 21"
+     ],
+     "correcta": 0,
+     "explicacion": "El contenido mínimo del recibo de sueldo está regulado por el artículo 140 de la LCT. Repasá la página 11.",
+     "propuesta": true
+    }
+   ],
+   "reflexion": {
+    "defini_con_tus_palabras": {
+     "paginas_referencia": "10-13",
+     "conceptos": [
+      {
+       "termino": "Preaviso",
+       "pista": "¿Con cuánta anticipación hay que avisar y qué pasa si no se avisa?",
+       "palabras_clave": [
+        "anticipación",
+        "quince días",
+        "un mes",
+        "dos meses",
+        "indemnización sustitutiva"
+       ],
+       "respuesta_modelo": "Es la obligación de avisarle a la otra parte, con cierta anticipación, que se va a terminar el contrato por tiempo indeterminado, para que pueda prever el fin del vínculo. Si no se da, hay que pagar una indemnización sustitutiva igual a los salarios del plazo omitido.",
+       "respuesta_modelo_propuesta": true
+      },
+      {
+       "termino": "Despido indirecto",
+       "pista": "¿Qué puede hacer el trabajador si el empleador incumple gravemente?",
+       "palabras_clave": [
+        "se considera despedido",
+        "incumplimiento grave",
+        "acreditar",
+        "mismas indemnizaciones"
+       ],
+       "respuesta_modelo": "Es cuando el trabajador se considera despedido por un incumplimiento grave del empleador que impide seguir la relación. Si prueba esa causa, le corresponden las mismas indemnizaciones que en el despido sin causa.",
+       "respuesta_modelo_propuesta": true
+      },
+      {
+       "termino": "Monotributo",
+       "pista": "¿Qué unifica el régimen simplificado para pequeños contribuyentes?",
+       "palabras_clave": [
+        "cuota única",
+        "impositivo",
+        "previsional",
+        "obra social",
+        "categorías A a K"
+       ],
+       "respuesta_modelo": "Es el Régimen Simplificado para Pequeños Contribuyentes, que junta en una cuota mensual el componente impositivo (en lugar de Ganancias e IVA) y el previsional (jubilación y obra social). Se organiza en categorías de la A a la K según los ingresos brutos anuales y otros parámetros.",
+       "respuesta_modelo_propuesta": true
+      }
+     ]
+    },
+    "comparador": {
+     "paginas_referencia": "12-14",
+     "concepto_a": {
+      "nombre": "Ley de Contrato de Trabajo N° 20.744",
+      "emoji": "📕",
+      "color": "#991B1B"
+     },
+     "concepto_b": {
+      "nombre": "Ley 27.802 de Modernización Laboral",
+      "emoji": "📘",
+      "color": "#3B82F6"
+     },
+     "respuesta_modelo": {
+      "similitudes": [
+       "Las dos regulan el trabajo en relación de dependencia",
+       "Las dos mantienen la base de la indemnización del artículo 245 y la obligación de registrar la relación"
+      ],
+      "diferencias_a": [
+       "La indemnización por despido la paga íntegramente el empleador al momento del despido",
+       "Jornada rígida de 8 horas diarias y 48 semanales, con horas extras pagadas con recargo en cada período"
+      ],
+      "diferencias_b": [
+       "Crea el Fondo de Autoseguro Laboral (FAL) para cubrir total o parcialmente la indemnización",
+       "Introduce jornada flexible y banco de horas para compensar horas de más con menos horas en otros períodos"
+      ]
+     },
+     "respuesta_modelo_propuesta": true
+    },
+    "pregunta": {
+     "titulo": "Tribunal: ¿flexibilizar o proteger?",
+     "origen": "adaptada de tu Tribunal (Relectura)",
+     "consigna": "Debate: “Modernización laboral: ¿flexibilizar para generar empleo o sostener la protección para no perder derechos?”. Mirá el cuadro comparativo entre la LCT y la Ley 27.802 (páginas 12 a 14): Fondo de Autoseguro Laboral, banco de horas, presunción del artículo 23, responsabilidad solidaria del artículo 30 y requisitos para las medidas de acción directa. Elegí un rol: a favor de la modernización, a favor de la protección del trabajador o posición equilibrada. Escribí dos argumentos y apoyá cada uno con un eje del cuadro, no con opiniones sueltas.",
+     "roles": [
+      {
+       "id": "fiscal",
+       "label": "A favor de la modernización",
+       "emoji": "🔓",
+       "color": "#3B82F6",
+       "desc": "Defendé la flexibilidad: banco de horas, fraccionamiento de vacaciones, componentes salariales variables, registración digital simplificada y previsibilidad del costo indemnizatorio vía FAL."
+      },
+      {
+       "id": "defensa",
+       "label": "A favor de la protección del trabajador",
+       "emoji": "🛡️",
+       "color": "#EF4444",
+       "desc": "Argumentá desde el principio protectorio, la irrenunciabilidad y el orden público laboral: qué se pone en riesgo si se acota la presunción del art. 23 y la solidaridad del art. 30."
+      },
+      {
+       "id": "juez",
+       "label": "Posición equilibrada",
+       "emoji": "⚖️",
+       "color": "#991B1B",
+       "desc": "Buscá una postura que reconozca qué problemas reales intenta resolver la reforma y qué garantías mínimas no deberían tocarse, recordando que rige la ley vigente al momento del hecho relevante."
+      }
+     ],
+     "lineas_papel": 8,
+     "rubrica": {
+      "niveles": [
+       "Logrado",
+       "En proceso",
+       "A revisar"
+      ],
+      "puntaje_por_nivel": [
+       2,
+       1,
+       0
+      ],
+      "criterios": [
+       {
+        "criterio": "Rol claro",
+        "logrado": "Dice qué rol eligió y lo sostiene en todo el texto",
+        "en_proceso": "El rol se entiende a medias o cambia en el camino",
+        "a_revisar": "No elige rol"
+       },
+       {
+        "criterio": "Dos argumentos",
+        "logrado": "Escribe dos argumentos distintos y bien explicados",
+        "en_proceso": "Escribe uno solo o dos que dicen lo mismo",
+        "a_revisar": "No argumenta"
+       },
+       {
+        "criterio": "Evidencia del cuadro comparativo",
+        "logrado": "Cada argumento usa un eje concreto del cuadro (FAL, banco de horas, art. 23, art. 30, huelga)",
+        "en_proceso": "Menciona la reforma sin un eje concreto",
+        "a_revisar": "No usa evidencia del apunte"
+       }
+      ],
+      "propuesta": true
+     },
+     "respuesta_modelo": "Rol: a favor de la protección del trabajador. 1) La Ley 27.802 acota la presunción del artículo 23 y exige más prueba en plataformas digitales; eso va contra la idea de primacía de la realidad, porque el trabajador va a tener que demostrar más para que se reconozca su relación de dependencia. 2) Con la LCT la indemnización la paga entera el empleador; con la reforma, el FAL la cubre total o parcialmente con parte de las contribuciones que iban al sistema previsional, es decir, se usan fondos de la seguridad social para bajarle al empleador el costo directo del despido. Aun así, acepto la registración digital, porque el cuadro aclara que no cambia la obligación de registrar."
+    }
+   },
+   "test_bloque": {
+    "titulo": "Test del bloque C",
+    "instrucciones": "Diez preguntas sobre todo el bloque. Se entrega una sola vez y queda la nota.",
+    "preguntas": [
+     {
+      "pregunta": "Según el apunte, ¿cuánto preaviso debe dar el trabajador que decide terminar el contrato?",
+      "opciones": [
+       "Quince días, si tiene menos de cinco años",
+       "Dos meses, si tiene más de cinco años",
+       "No tiene que dar ningún preaviso",
+       "Un mes, sin importar su antigüedad"
+      ],
+      "correcta": 3,
+      "explicacion": "Para el trabajador el plazo de preaviso es de un mes, con independencia de su antigüedad. Repasá la página 10.",
+      "propuesta": true,
+      "numero": 1
+     },
+     {
+      "pregunta": "¿Qué consecuencia tiene no dar el preaviso?",
+      "opciones": [
+       "Reincorporar de inmediato al trabajador despedido",
+       "Pagar una indemnización sustitutiva por el plazo omitido",
+       "Pagar una multa que se deposita en la ANSES",
+       "Perder el derecho a las vacaciones no gozadas"
+      ],
+      "correcta": 1,
+      "explicacion": "Omitir el preaviso obliga a pagar una indemnización sustitutiva equivalente a los salarios del plazo no avisado. Repasá la página 10.",
+      "propuesta": true,
+      "numero": 2
+     },
+     {
+      "pregunta": "Un empleador despide a un trabajador por un incumplimiento grave y logra probar esa causa. ¿Qué pasa con la indemnización por antigüedad?",
+      "opciones": [
+       "No corresponde pagarla",
+       "Corresponde la del artículo 245 completa",
+       "Corresponde el doble de la indemnización",
+       "Corresponde solo con cinco años de antigüedad"
+      ],
+      "correcta": 0,
+      "explicacion": "En el despido con causa, si la causa es probada, no hay derecho a indemnización por antigüedad. Repasá la página 10.",
+      "propuesta": true,
+      "numero": 3
+     },
+     {
+      "pregunta": "Para calcular la indemnización del artículo 245, ¿qué se cuenta como un año más de servicio?",
+      "opciones": [
+       "Toda fracción mayor de seis meses",
+       "Solo los años completos trabajados",
+       "Toda fracción mayor de tres meses",
+       "Toda fracción mayor de un mes"
+      ],
+      "correcta": 2,
+      "explicacion": "Se toma un mes de la mejor remuneración por cada año de servicio o fracción mayor de tres meses. Repasá la página 11.",
+      "propuesta": true,
+      "numero": 4
+     },
+     {
+      "pregunta": "Además de la indemnización por antigüedad, ¿qué rubro puede sumarse en un despido sin causa?",
+      "opciones": [
+       "La asignación por ayuda escolar anual",
+       "El reintegro de los aportes jubilatorios",
+       "Una contribución al Fondo Nacional de Empleo",
+       "La integración del mes de despido"
+      ],
+      "correcta": 3,
+      "explicacion": "A la indemnización por antigüedad se suman, según el caso, el preaviso, la integración del mes de despido y los rubros adeudados. Repasá la página 11.",
+      "propuesta": true,
+      "numero": 5
+     },
+     {
+      "pregunta": "¿Cómo se obtiene el sueldo neto en una liquidación de haberes?",
+      "opciones": [
+       "Restando los descuentos a la remuneración bruta",
+       "Sumando las contribuciones patronales al básico",
+       "Restando las asignaciones familiares al básico",
+       "Sumando los aportes a la remuneración bruta"
+      ],
+      "correcta": 0,
+      "explicacion": "A los conceptos remunerativos (la remuneración bruta) se les restan los descuentos, y eso da el neto a cobrar. Repasá la página 11.",
+      "propuesta": true,
+      "numero": 6
+     },
+     {
+      "pregunta": "¿Qué dato del empleador tiene que figurar obligatoriamente en el recibo de sueldo?",
+      "opciones": [
+       "Su número de cuenta bancaria",
+       "Su CUIT y su domicilio",
+       "La cantidad total de empleados",
+       "Su facturación del último año"
+      ],
+      "correcta": 1,
+      "explicacion": "El recibo debe incluir nombre o razón social, domicilio y CUIT del empleador. Repasá la página 11.",
+      "propuesta": true,
+      "numero": 7
+     },
+     {
+      "pregunta": "¿De qué depende la categoría en la que se ubica un monotributista?",
+      "opciones": [
+       "De la cantidad de años que lleva en su actividad",
+       "De su edad y de la provincia donde vive",
+       "De sus ingresos brutos anuales, la superficie, la energía y los alquileres",
+       "De la profesión u oficio que figura en su título"
+      ],
+      "correcta": 2,
+      "explicacion": "Las categorías de la A a la K se fijan según ingresos brutos anuales, superficie afectada, energía consumida y alquileres, entre otros. Repasá la página 12.",
+      "propuesta": true,
+      "numero": 8
+     },
+     {
+      "pregunta": "Un electricista factura cada vez más y supera los límites de facturación del monotributo. ¿Qué régimen le corresponde?",
+      "opciones": [
+       "El monotributo social",
+       "El régimen general de autónomos",
+       "La relación de dependencia",
+       "El monotributo agropecuario"
+      ],
+      "correcta": 1,
+      "explicacion": "Quien supera los límites del monotributo suele pasar al régimen de autónomos, que no tiene tope de facturación. Repasá la página 12.",
+      "propuesta": true,
+      "numero": 9
+     },
+     {
+      "pregunta": "Según el cuadro comparativo, ¿qué cambia la Ley 27.802 respecto de las vacaciones?",
+      "opciones": [
+       "Elimina las vacaciones pagas en los contratos nuevos",
+       "Reduce las vacaciones a catorce días para todos",
+       "Obliga a tomarlas siempre en un único período",
+       "Amplía la posibilidad de fraccionarlas por acuerdo, con límites"
+      ],
+      "correcta": 3,
+      "explicacion": "La Ley 27.802 amplía el fraccionamiento del período vacacional por acuerdo entre las partes, dentro de ciertos límites. Repasá la página 13.",
+      "propuesta": true,
+      "numero": 10
+     }
+    ]
+   },
+   "se_desbloquea_con": "b",
+   "orden_papel": {
+    "n1_ordenar_cronologicamente": [
+     0,
+     3,
+     1,
+     4,
+     2
+    ],
+    "n9_ordenar_proceso": [
+     1,
+     3,
+     4,
+     2,
+     0
+    ],
+    "n4_verdadero_falso": [
+     2,
+     0,
+     3,
+     1
+    ],
+    "n5_relacionar_columnas": [
+     3,
+     0,
+     2,
+     1
+    ],
+    "n8_causa_efecto": [
+     11,
+     10,
+     12
+    ]
+   }
+  }
+ ],
+ "reflexion_integradora_opcional": {
+  "origen": "tu Tesis (Relectura)",
+  "consigna": "Etapa 1 de tu monografía: elegí un subtema del banco de diez (principios y función protectoria, contrato de trabajo, derechos y obligaciones de las partes, remuneración y SAC, jornada y descansos, riesgos del trabajo y ART, preaviso y extinción, comparación 20.744 / ley de modernización, asignaciones familiares, o Ley 26.485 en el ámbito laboral) y delimitalo con precisión: con 80 minutos semanales no entra un tema enorme. Escribí tu pregunta guía en una sola oración y, debajo, tu tesis: la respuesta provisoria que vas a defender, con las dos o tres razones que la sostienen. Acordate de que la pregunta guía después tenés que retomarla en el cierre de la defensa oral."
+ },
+ "autotest_final": {
+  "titulo": "Autotest final",
+  "instrucciones": "Veinte preguntas de toda la unidad para practicar antes de la prueba final. Te dice al instante si está bien, y podés repetirlo las veces que quieras.",
+  "preguntas": [
+   {
+    "pregunta": "Una persona firmó un contrato de locación de servicios, pero cumple horario, recibe órdenes y usa las herramientas del empleador. ¿Qué principio permite reconocer que trabaja en relación de dependencia?",
+    "opciones": [
+     "El principio de primacía de la realidad",
+     "El principio de razonabilidad",
+     "El principio de buena fe",
+     "El principio de continuidad de la relación"
+    ],
+    "correcta": 0,
+    "explicacion": "La primacía de la realidad hace valer lo que pasa en los hechos, y en este caso los hechos muestran un vínculo subordinado. Repasá la página 3.",
+    "propuesta": true,
+    "numero": 1
+   },
+   {
+    "pregunta": "¿Qué principio exige que el empleador use su poder de dirección con racionalidad y proporcionalidad?",
+    "opciones": [
+     "El principio de buena fe",
+     "El principio de no discriminación",
+     "El principio de razonabilidad",
+     "El principio de irrenunciabilidad"
+    ],
+    "correcta": 2,
+    "explicacion": "El principio de razonabilidad busca evitar el ejercicio abusivo de las facultades del empleador. Repasá la página 3.",
+    "propuesta": true,
+    "numero": 2
+   },
+   {
+    "pregunta": "¿Qué significa que el contrato de trabajo sea consensual?",
+    "opciones": [
+     "Que debe firmarse ante escribano para ser válido",
+     "Que se perfecciona con el consentimiento, sin formalidades",
+     "Que genera obligaciones solo para el empleador",
+     "Que se celebra por las cualidades del trabajador"
+    ],
+    "correcta": 1,
+    "explicacion": "Es consensual porque basta el simple consentimiento para que sea válido, sin perjuicio de las exigencias de registración. Repasá la página 4.",
+    "propuesta": true,
+    "numero": 3
+   },
+   {
+    "pregunta": "Según el apunte, ¿qué diferencia hay entre contrato de trabajo y relación de trabajo?",
+    "opciones": [
+     "La relación de trabajo exige siempre un contrato escrito previo",
+     "El contrato no requiere remuneración y la relación sí",
+     "Solo el contrato firmado le genera derechos al trabajador",
+     "Puede haber relación de trabajo aunque no se haya firmado un contrato"
+    ],
+    "correcta": 3,
+    "explicacion": "Puede existir relación de trabajo sin un contrato celebrado formalmente, y la ley igual reconoce los derechos del trabajador. Repasá la página 4.",
+    "propuesta": true,
+    "numero": 4
+   },
+   {
+    "pregunta": "¿Con cuánta anticipación debe preavisarse el final de un contrato a plazo fijo de más de un mes?",
+    "opciones": [
+     "No menos de quince días ni más de un mes",
+     "Exactamente tres meses antes del final",
+     "No menos de un mes ni más de dos",
+     "No menos de dos meses ni más de tres"
+    ],
+    "correcta": 2,
+    "explicacion": "El fin del contrato a plazo fijo se preavisa con no menos de un mes ni más de dos, salvo que el plazo sea inferior a un mes. Repasá la página 5.",
+    "propuesta": true,
+    "numero": 5
+   },
+   {
+    "pregunta": "¿Ante qué organismo se inscribe el trabajador independiente?",
+    "opciones": [
+     "Ante la AFIP (actual ARCA)",
+     "Ante la ANSES, en el FNAF",
+     "Ante la Superintendencia de Riesgos",
+     "Ante el sindicato de su actividad"
+    ],
+    "correcta": 0,
+    "explicacion": "El trabajador independiente se inscribe ante la AFIP (actual ARCA) como autónomo o como monotributista. Repasá la página 5.",
+    "propuesta": true,
+    "numero": 6
+   },
+   {
+    "pregunta": "¿Qué deber del trabajador consiste en no ejecutar negociaciones por cuenta propia o ajena que afecten los intereses del empleador, salvo que este lo autorice?",
+    "opciones": [
+     "El deber de diligencia y colaboración",
+     "El deber de ocupación efectiva",
+     "La responsabilidad por daños",
+     "El deber de no concurrencia"
+    ],
+    "correcta": 3,
+    "explicacion": "Ese es el deber de no concurrencia; la ocupación efectiva, además, es una obligación del empleador. Repasá la página 6.",
+    "propuesta": true,
+    "numero": 7
+   },
+   {
+    "pregunta": "Según el apunte, ¿qué puede integrar la remuneración?",
+    "opciones": [
+     "Solamente el sueldo básico que fija el convenio",
+     "El básico, adicionales, comisiones y horas extras, entre otros",
+     "El sueldo básico más las asignaciones familiares",
+     "Las contribuciones patronales y los aportes"
+    ],
+    "correcta": 1,
+    "explicacion": "La remuneración puede integrarse con sueldo básico, adicionales convencionales, comisiones, horas extras y otros rubros remunerativos. Repasá la página 7.",
+    "propuesta": true,
+    "numero": 8
+   },
+   {
+    "pregunta": "¿Para qué la ley pone límites máximos a la jornada de trabajo?",
+    "opciones": [
+     "Para aumentar la producción de cada empresa",
+     "Para preservar la salud psicofísica del trabajador",
+     "Para reducir los aportes a la seguridad social",
+     "Para fijar el monto del aguinaldo de cada año"
+    ],
+    "correcta": 1,
+    "explicacion": "La Ley 11.544 y la LCT fijan límites máximos destinados a preservar la salud psicofísica del trabajador. Repasá la página 8.",
+    "propuesta": true,
+    "numero": 9
+   },
+   {
+    "pregunta": "Un empleado hace horas extras un martes, día hábil. ¿Con qué recargo se le pagan?",
+    "opciones": [
+     "100 %",
+     "25 %",
+     "50 %",
+     "75 %"
+    ],
+    "correcta": 2,
+    "explicacion": "Las horas extraordinarias en días hábiles se pagan con un recargo del 50 %. Repasá la página 8.",
+    "propuesta": true,
+    "numero": 10
+   },
+   {
+    "pregunta": "¿Cuánto descanso mínimo debe haber entre el fin de una jornada y el comienzo de la siguiente?",
+    "opciones": [
+     "Doce horas",
+     "Ocho horas",
+     "Diez horas",
+     "Veinticuatro horas"
+    ],
+    "correcta": 0,
+    "explicacion": "Entre el cese de una jornada y el comienzo de la siguiente debe haber una pausa no inferior a doce horas. Repasá la página 8.",
+    "propuesta": true,
+    "numero": 11
+   },
+   {
+    "pregunta": "¿Qué organismo controla el sistema de riesgos del trabajo?",
+    "opciones": [
+     "La Administración Nacional de la Seguridad Social",
+     "La AFIP, hoy llamada ARCA",
+     "El Instituto Nacional de Servicios Sociales (PAMI)",
+     "La Superintendencia de Riesgos del Trabajo (SRT)"
+    ],
+    "correcta": 3,
+    "explicacion": "La SRT es el organismo de contralor del sistema de riesgos del trabajo. Repasá la página 9.",
+    "propuesta": true,
+    "numero": 12
+   },
+   {
+    "pregunta": "¿Cuál de estas es una prestación en especie del sistema de riesgos del trabajo?",
+    "opciones": [
+     "La rehabilitación y la recalificación profesional",
+     "La pensión por fallecimiento a los derechohabientes",
+     "La compensación por pérdida de capacidad laboral",
+     "La asignación por ayuda escolar anual"
+    ],
+    "correcta": 0,
+    "explicacion": "Las prestaciones en especie son asistencia médica, prótesis, rehabilitación y recalificación; las dinerarias compensan la pérdida de capacidad. Repasá la página 9.",
+    "propuesta": true,
+    "numero": 13
+   },
+   {
+    "pregunta": "Según el apunte, ¿qué puede pedir una trabajadora víctima de violencia de género?",
+    "opciones": [
+     "Una licencia sin goce de haberes por un año",
+     "Cambios de horario o de lugar de trabajo, sin perder derechos",
+     "Pasar al régimen de trabajo autónomo",
+     "Que se suspendan los aportes de su sueldo"
+    ],
+    "correcta": 1,
+    "explicacion": "La normativa complementaria le permite pedir cambios de horario o de lugar y justificar inasistencias sin perder derechos laborales. Repasá la página 10.",
+    "propuesta": true,
+    "numero": 14
+   },
+   {
+    "pregunta": "¿Cuál es el plazo de preaviso durante el período de prueba?",
+    "opciones": [
+     "Un mes",
+     "Dos meses",
+     "Siete días",
+     "Quince días"
+    ],
+    "correcta": 3,
+    "explicacion": "Durante el período de prueba, el plazo legal de preaviso es de quince días. Repasá la página 10.",
+    "propuesta": true,
+    "numero": 15
+   },
+   {
+    "pregunta": "¿Qué diferencia al despido directo sin causa del despido indirecto?",
+    "opciones": [
+     "En el directo no hay indemnización; en el indirecto siempre la hay",
+     "En el directo decide el trabajador; en el indirecto decide el empleador",
+     "En el directo decide el empleador; en el indirecto el trabajador se considera despedido",
+     "En el directo hay preaviso; en el indirecto se pierde la antigüedad"
+    ],
+    "correcta": 2,
+    "explicacion": "En el despido indirecto es el trabajador quien se considera despedido por un incumplimiento grave del empleador. Repasá la página 11.",
+    "propuesta": true,
+    "numero": 16
+   },
+   {
+    "pregunta": "¿Qué unifica la cuota mensual del monotributo?",
+    "opciones": [
+     "El IVA y la cuota sindical",
+     "Las contribuciones patronales y la ART",
+     "El componente impositivo y el previsional",
+     "Ganancias y las asignaciones familiares"
+    ],
+    "correcta": 2,
+    "explicacion": "El monotributo junta en una cuota el componente impositivo (en lugar de Ganancias e IVA) y el previsional (jubilación y obra social). Repasá la página 12.",
+    "propuesta": true,
+    "numero": 17
+   },
+   {
+    "pregunta": "¿A quiénes está destinado el monotributo social?",
+    "opciones": [
+     "A pequeños productores rurales",
+     "A profesionales que emiten factura A",
+     "A quienes superan el tope de la categoría K",
+     "A personas en situación de vulnerabilidad económica"
+    ],
+    "correcta": 3,
+    "explicacion": "El monotributo social es para personas en situación de vulnerabilidad económica; el agropecuario es para pequeños productores rurales. Repasá la página 12.",
+    "propuesta": true,
+    "numero": 18
+   },
+   {
+    "pregunta": "Según el cuadro comparativo, ¿qué cambia la Ley 27.802 en la registración laboral?",
+    "opciones": [
+     "Elimina la obligación de registrar en las PyMEs",
+     "La simplifica y digitaliza, sin quitar la obligación de registrar",
+     "Vuelve obligatorios los libros en papel del artículo 52",
+     "Pasa la obligación de registrar al trabajador"
+    ],
+    "correcta": 1,
+    "explicacion": "La ley promueve registros más simples y digitales, sin alterar la obligación sustantiva de registrar la relación. Repasá la página 13.",
+    "propuesta": true,
+    "numero": 19
+   },
+   {
+    "pregunta": "Según el cuadro comparativo, ¿qué cambia la Ley 27.802 en la actividad sindical y la huelga?",
+    "opciones": [
+     "Suma requisitos para ciertas medidas en actividades esenciales",
+     "Deroga el derecho de huelga en todas las actividades",
+     "Elimina la tutela sindical de la Ley 23.551",
+     "Prohíbe las medidas de acción directa en las PyMEs"
+    ],
+    "correcta": 0,
+    "explicacion": "Incorpora restricciones y requisitos para ciertas medidas de acción directa en actividades esenciales, sin derogar el derecho de huelga. Repasá la página 14.",
+    "propuesta": true,
+    "numero": 20
+   }
+  ]
+ },
+ "prueba_final": {
+  "titulo": "Prueba final de la unidad",
+  "instrucciones": "Marcá una sola opción por pregunta en la hoja de respuestas. Rellená el círculo completo.",
+  "opciones_por_pregunta": 4,
+  "puntaje_por_pregunta": 1,
+  "clave": "BDACCADBACDBCBD",
+  "preguntas": [
+   {
+    "pregunta": "¿Cuál es el principio rector del Derecho del Trabajo, del que derivan las reglas in dubio pro operario, norma más favorable y condición más beneficiosa?",
+    "opciones": [
+     "El principio de buena fe",
+     "El principio protectorio",
+     "El principio de razonabilidad",
+     "El principio de continuidad de la relación laboral"
+    ],
+    "correcta": 1,
+    "explicacion": "El principio protectorio busca compensar la desigualdad estructural entre trabajador y empleador. Revisá la página 3.",
+    "origen": "tu autotest",
+    "numero": 1
+   },
+   {
+    "pregunta": "¿Qué elemento distingue al contrato de trabajo frente a otras figuras contractuales?",
+    "opciones": [
+     "La onerosidad",
+     "La forma escrita obligatoria",
+     "El plazo determinado",
+     "La subordinación jurídica, técnica y económica"
+    ],
+    "correcta": 3,
+    "explicacion": "La subordinación se manifiesta en tres planos y es lo que separa al contrato de trabajo de una locación de servicios. Revisá la página 4.",
+    "origen": "tu autotest",
+    "numero": 2
+   },
+   {
+    "pregunta": "¿Cuánto dura el período de prueba en el contrato por tiempo indeterminado?",
+    "opciones": [
+     "Los primeros tres meses",
+     "Los primeros quince días",
+     "Los primeros seis meses",
+     "El primer año"
+    ],
+    "correcta": 0,
+    "explicacion": "Durante esos tres meses cualquiera de las partes puede extinguir la relación sin causa ni indemnización, pero con obligación de preavisar. Revisá la página 5.",
+    "origen": "tu autotest",
+    "numero": 3
+   },
+   {
+    "pregunta": "¿Qué norma regula el régimen especial del personal de casas particulares?",
+    "opciones": [
+     "La Ley N° 20.744",
+     "La Ley N° 24.557",
+     "La Ley N° 26.844",
+     "La Ley N° 24.714"
+    ],
+    "correcta": 2,
+    "explicacion": "La Ley 26.844, reglamentada por el Decreto 467/2014, se aparta parcialmente de la LCT, que se aplica en forma supletoria. Revisá la página 6.",
+    "origen": "tu autotest",
+    "numero": 4
+   },
+   {
+    "pregunta": "¿A cuánto equivale cada cuota del Sueldo Anual Complementario?",
+    "opciones": [
+     "Al 100 % del último sueldo cobrado",
+     "Al promedio de todas las remuneraciones del año",
+     "Al 50 % de la mayor remuneración mensual devengada en el semestre",
+     "Al 25 % de la remuneración bruta anual"
+    ],
+    "correcta": 2,
+    "explicacion": "Se toma la mejor remuneración de cada semestre y se paga el 50 %, con vencimiento el 30 de junio y el 18 de diciembre. Revisá la página 8.",
+    "origen": "tu autotest",
+    "numero": 5
+   },
+   {
+    "pregunta": "¿Qué porcentaje aporta el trabajador con destino al Sistema Integrado Previsional Argentino (SIPA)?",
+    "opciones": [
+     "11 %",
+     "3 %",
+     "17 %",
+     "8 %"
+    ],
+    "correcta": 0,
+    "explicacion": "Los aportes del trabajador rondan el 17 % en total: 11 % al SIPA, 3 % al INSSJP/PAMI y 3 % a la obra social. Revisá la página 7.",
+    "origen": "tu autotest",
+    "numero": 6
+   },
+   {
+    "pregunta": "¿Con qué recargo deben abonarse las horas extraordinarias trabajadas un domingo o un feriado?",
+    "opciones": [
+     "25 %",
+     "50 %",
+     "75 %",
+     "100 %"
+    ],
+    "correcta": 3,
+    "explicacion": "El recargo es del 50 % en días hábiles y del 100 % los sábados después de las trece horas, domingos y feriados. Revisá la página 8.",
+    "origen": "tu autotest",
+    "numero": 7
+   },
+   {
+    "pregunta": "¿Qué organismo administra el régimen de asignaciones familiares?",
+    "opciones": [
+     "La Aseguradora de Riesgos del Trabajo (ART)",
+     "La Administración Nacional de la Seguridad Social (ANSES)",
+     "La Superintendencia de Riesgos del Trabajo (SRT)",
+     "ARCA, ex AFIP"
+    ],
+    "correcta": 1,
+    "explicacion": "Se financian con el Fondo Nacional de Asignaciones Familiares y las administra la ANSES, en el marco de la Ley 24.714. Revisá la página 9.",
+    "origen": "tu autotest",
+    "numero": 8
+   },
+   {
+    "pregunta": "¿Qué plazo de preaviso debe otorgar el empleador a un trabajador con cinco años o más de antigüedad?",
+    "opciones": [
+     "Dos meses",
+     "Quince días",
+     "Un mes",
+     "Tres meses"
+    ],
+    "correcta": 0,
+    "explicacion": "Quince días durante el período de prueba, un mes si la antigüedad es menor a cinco años y dos meses a partir de los cinco. Revisá la página 10.",
+    "origen": "tu autotest",
+    "numero": 9
+   },
+   {
+    "pregunta": "Según el cuadro comparativo, ¿qué crea la Ley 27.802 para cubrir total o parcialmente la indemnización por despido?",
+    "opciones": [
+     "Un seguro de desempleo obligatorio",
+     "Una ART con cobertura ampliada",
+     "El Fondo de Autoseguro Laboral (FAL)",
+     "Un fondo sindical de garantía"
+    ],
+    "correcta": 2,
+    "explicacion": "El FAL se integra con aportes patronales periódicos y redistribuye parte de las contribuciones previsionales hacia ese fondo. Revisá la página 13.",
+    "origen": "tu autotest",
+    "numero": 10
+   },
+   {
+    "pregunta": "¿Cuál de estos derechos tiene el trabajador en relación de dependencia y no el trabajador autónomo?",
+    "opciones": [
+     "Emitir factura tipo C por su cuenta",
+     "Elegir su propia categoría de renta",
+     "Organizar su propio horario de trabajo",
+     "La cobertura de ART y el aguinaldo"
+    ],
+    "correcta": 3,
+    "explicacion": "El trabajador dependiente goza de la protección del Derecho del Trabajo, que incluye ART, aguinaldo, vacaciones e indemnizaciones. Repasá la página 5.",
+    "origen": "nueva",
+    "propuesta": true,
+    "numero": 11
+   },
+   {
+    "pregunta": "La onerosidad hace presumir que todo trabajo es remunerado. ¿Qué excepciones menciona el apunte?",
+    "opciones": [
+     "El trabajo realizado durante el período de prueba",
+     "El trabajo benévolo, familiar o de aprendizaje sin dependencia",
+     "Las tareas de temporada fuera de la época del año",
+     "Las horas extras trabajadas en días hábiles"
+    ],
+    "correcta": 1,
+    "explicacion": "El trabajo se presume remunerado, salvo excepciones como el trabajo benévolo, familiar o de aprendizaje sin relación de dependencia. Repasá la página 4.",
+    "origen": "nueva",
+    "propuesta": true,
+    "numero": 12
+   },
+   {
+    "pregunta": "¿Qué asignación familiar se cobra al inicio del ciclo lectivo?",
+    "opciones": [
+     "La asignación prenatal",
+     "La asignación por nacimiento",
+     "La asignación por ayuda escolar anual",
+     "La asignación por maternidad"
+    ],
+    "correcta": 2,
+    "explicacion": "La ayuda escolar anual se paga al comenzar las clases para cubrir gastos de escolaridad. Repasá la página 9.",
+    "origen": "nueva",
+    "propuesta": true,
+    "numero": 13
+   },
+   {
+    "pregunta": "¿Qué descuentos deben aparecer detallados en el recibo de sueldo?",
+    "opciones": [
+     "Las contribuciones al Fondo Nacional de Empleo",
+     "Aportes jubilatorios, obra social y cuota sindical",
+     "La cuota mensual del monotributo del empleador",
+     "Lo que paga el empleador a su ART"
+    ],
+    "correcta": 1,
+    "explicacion": "El recibo debe discriminar los aportes jubilatorios, la obra social, la cuota sindical y las demás retenciones al trabajador. Repasá la página 11.",
+    "origen": "nueva",
+    "propuesta": true,
+    "numero": 14
+   },
+   {
+    "pregunta": "Según el cuadro comparativo, ¿qué hace la Ley 27.802 con la responsabilidad solidaria del artículo 30 en la subcontratación?",
+    "opciones": [
+     "La extiende a todos los proveedores del empleador principal",
+     "La elimina por completo en cualquier subcontratación",
+     "La traslada a los trabajadores de los contratistas",
+     "La acota a cesión de establecimiento o actividad propia del giro"
+    ],
+    "correcta": 3,
+    "explicacion": "La reforma acota la responsabilidad solidaria a la cesión de establecimiento o a la actividad normal y específica del negocio, con requisitos más definidos. Repasá la página 13.",
+    "origen": "nueva",
+    "propuesta": true,
+    "numero": 15
+   }
+  ]
+ },
+ "repaso_vf_en_linea": [
+  {
+   "texto": "El principio de primacía de la realidad hace prevalecer lo que ocurre en los hechos por sobre lo que las partes declararon en un documento.",
+   "correcto": true,
+   "explicacion": "VERDADERO. Aunque se haya firmado una locación de servicios, si hay subordinación real el derecho reconoce el vínculo laboral. Revisá las páginas 3 y 5."
+  },
+  {
+   "texto": "El contrato eventual y el contrato a plazo fijo son lo mismo, porque en los dos la duración está fijada de antemano en una fecha cierta.",
+   "correcto": false,
+   "explicacion": "FALSO. En el eventual la duración depende del cumplimiento del objeto o resultado extraordinario; solo el plazo fijo tiene fecha cierta. Revisá la página 5."
+  },
+  {
+   "texto": "Las asignaciones familiares son remunerativas y están sujetas a aportes y contribuciones.",
+   "correcto": false,
+   "explicacion": "FALSO. Son prestaciones de la seguridad social, no remunerativas y no sujetas a aportes ni contribuciones. Revisá la página 9."
+  },
+  {
+   "texto": "El accidente ocurrido en el trayecto entre el domicilio del trabajador y su lugar de trabajo está cubierto por el sistema de riesgos del trabajo.",
+   "correcto": true,
+   "explicacion": "VERDADERO. Es el accidente in itinere, siempre que no haya interrupción o alteración del trayecto por causas ajenas al trabajo. Revisá la página 9."
+  },
+  {
+   "texto": "Con la Ley 27.802 conviven en paralelo un 'régimen viejo' y uno 'nuevo' según la fecha de ingreso del trabajador.",
+   "correcto": false,
+   "explicacion": "FALSO. Rige la ley vigente en el momento del hecho jurídicamente relevante, por ejemplo la fecha del despido. Revisá las páginas 12 y 14."
+  }
+ ],
+ "senales": {
+  "conceptos_clave": [
+   {
+    "termino": "Principio protectorio",
+    "emoji": "🛡️",
+    "color": "#EF4444",
+    "definicion": "Principio rector del Derecho del Trabajo, que se traduce en tres reglas: in dubio pro operario, norma más favorable y condición más beneficiosa.",
+    "importancia": "Explica por qué el derecho laboral no trata a las partes como iguales: nació para compensar una desigualdad estructural."
+   },
+   {
+    "termino": "Contrato de trabajo",
+    "emoji": "📝",
+    "color": "#F87171",
+    "definicion": "Acuerdo por el cual una persona física se obliga a prestar servicios en favor de otra, bajo su dependencia y mediante el pago de una remuneración (art. 21 LCT).",
+    "importancia": "Sus elementos —prestación personal, subordinación, ajenidad y onerosidad— definen quién está protegido por la ley laboral."
+   },
+   {
+    "termino": "Remuneración",
+    "emoji": "💵",
+    "color": "#F59E0B",
+    "definicion": "Contraprestación que percibe el trabajador por el contrato de trabajo; el artículo 103 de la LCT la define como la ganancia que debe percibir.",
+    "importancia": "Tiene carácter alimentario y sobre ella se calculan los aportes del trabajador y las contribuciones del empleador."
+   },
+   {
+    "termino": "Ley 27.802 de Modernización Laboral",
+    "emoji": "📘",
+    "color": "#3B82F6",
+    "definicion": "Norma que modifica el régimen histórico de la Ley 20.744, con un cronograma de implementación escalonado hasta 2028.",
+    "importancia": "No hay régimen dual por fecha de ingreso: rige la ley vigente al momento del hecho relevante, por ejemplo la fecha del despido."
+   }
+  ],
+  "semaforo_conceptos": [
+   "Orden público laboral",
+   "Período de prueba",
+   "Aportes y contribuciones",
+   "Accidente in itinere",
+   "Fondo de Autoseguro Laboral (FAL)"
+  ],
+  "postits_conceptos": [
+   "Principio protectorio",
+   "Subordinación",
+   "SAC",
+   "Despido sin causa"
+  ]
+ },
+ "sabias": {
+  "flip_cards": [
+   {
+    "emoji": "🌐",
+    "frente": "La Organización Internacional del Trabajo se creó en 1919, como parte del Tratado de Versalles, y es el organismo especializado más antiguo del sistema de Naciones Unidas",
+    "dorso": "Es también el único con estructura tripartita: en sus decisiones votan gobiernos, empleadores y trabajadores. Su primer convenio, adoptado ese mismo año, fue justamente el de la jornada de ocho horas en la industria.",
+    "color": "#EF4444"
+   },
+   {
+    "emoji": "🕗",
+    "frente": "La consigna 'ocho horas de trabajo, ocho de recreación y ocho de descanso' fue formulada por el industrial británico Robert Owen en 1817",
+    "dorso": "Tardó más de un siglo en volverse ley en la Argentina: la jornada máxima de 8 horas diarias y 48 semanales se sancionó recién en 1929 con la Ley 11.544, la misma que hoy seguís estudiando en el apunte.",
+    "color": "#F59E0B"
+   },
+   {
+    "emoji": "🎁",
+    "frente": "El aguinaldo se instituyó en la Argentina en diciembre de 1945, por decreto, y fue una de las medidas que desató la movilización del 17 de octubre de ese año",
+    "dorso": "Argentina fue de los primeros países del mundo en volverlo obligatorio para todos los trabajadores en relación de dependencia. Recién en 2015, con la Ley 27.073, se cambió la fecha de la segunda cuota al 18 de diciembre para que llegara antes de las fiestas.",
+    "color": "#10B981"
+   }
+  ],
+  "linea_de_tiempo": [
+   {
+    "year": "1919",
+    "text": "Se crea la OIT y adopta su primer convenio: la jornada de ocho horas",
+    "emoji": "🌐"
+   },
+   {
+    "year": "1929",
+    "text": "La Ley 11.544 fija en la Argentina la jornada de 8 horas diarias y 48 semanales",
+    "emoji": "🕗"
+   },
+   {
+    "year": "1945",
+    "text": "Se instituye el aguinaldo (SAC) para los trabajadores en relación de dependencia",
+    "emoji": "🎁"
+   },
+   {
+    "year": "1974",
+    "text": "Se sanciona la Ley de Contrato de Trabajo N° 20.744",
+    "emoji": "📕"
+   },
+   {
+    "year": "2013",
+    "text": "La Ley 26.844 equipara los derechos del personal de casas particulares",
+    "emoji": "🏠"
+   }
+  ],
+  "encuesta": {
+   "pregunta": "¿Qué dato te sorprendió más?",
+   "opciones": [
+    {
+     "emoji": "🌐",
+     "text": "Que la OIT sea tripartita y más antigua que la propia ONU",
+     "votos_iniciales": 38
+    },
+    {
+     "emoji": "🕗",
+     "text": "Que la jornada de 8 horas se haya reclamado desde 1817",
+     "votos_iniciales": 45
+    },
+    {
+     "emoji": "🎁",
+     "text": "Que el aguinaldo tenga fecha de nacimiento en 1945",
+     "votos_iniciales": 36
+    }
+   ]
+  }
+ },
+ "cruces": {
+  "consigna_general": "Elegí uno de estos temas del apunte y preparate para explicárselo a un compañero o compañera, sin leer. Esto no es un ejercicio suelto: explicarle el tema a otra persona es el mejor ensayo de tu defensa oral, porque te obliga a ordenar las ideas, usar el vocabulario técnico y bancarte las repreguntas. Conviene que elijas un tema del mismo bloque donde cae el subtema de tu monografía, así lo que practicás acá te sirve directamente en la exposición.",
+  "bloques": [
+   {
+    "id": "a",
+    "emoji": "⚖️",
+    "titulo": "BLOQUE A: La relación laboral y el contrato de trabajo",
+    "color": "#EF4444",
+    "temas_sugeridos": [
+     "Explicale por qué el Derecho del Trabajo es protectorio y qué significa que sus normas sean de orden público.",
+     "Enseñale los cuatro elementos esenciales del contrato de trabajo y por qué la subordinación es el que lo distingue.",
+     "Contale las modalidades de contratación y en qué se diferencia el contrato eventual del contrato a plazo fijo.",
+     "Mostrá cómo se reconoce un fraude laboral aplicando el principio de primacía de la realidad.",
+     "Explicale qué cambió la Ley 26.844 para el personal de casas particulares y por qué era necesaria."
+    ],
+    "placeholder": "Escribí acá el tema que elegiste, cómo lo vas a explicar y qué relación tiene con tu subtema de monografía..."
+   },
+   {
+    "id": "b",
+    "emoji": "💰",
+    "titulo": "BLOQUE B: Remuneración, jornada y protección social",
+    "color": "#F87171",
+    "temas_sugeridos": [
+     "Explicale cómo se pasa del sueldo bruto al neto y a dónde va cada porcentaje de aporte.",
+     "Enseñale cómo se calcula el SAC, cuándo vence cada cuota y qué pasa si no trabajó el semestre completo.",
+     "Contale los límites de la jornada laboral, los recargos por horas extras y la escala de vacaciones por antigüedad.",
+     "Mostrá qué son las asignaciones familiares, quién las paga y por qué no son remunerativas.",
+     "Explicale qué cubre una ART, qué es un accidente in itinere y qué obligaciones tiene el empleador."
+    ],
+    "placeholder": "Escribí acá el tema que elegiste, cómo lo vas a explicar y qué relación tiene con tu subtema de monografía..."
+   },
+   {
+    "id": "c",
+    "emoji": "📄",
+    "titulo": "BLOQUE C: Extinción del contrato, liquidación y marco normativo",
+    "color": "#991B1B",
+    "temas_sugeridos": [
+     "Explicale los plazos del preaviso y qué pasa cuando el empleador lo omite.",
+     "Enseñale la diferencia entre despido sin causa, despido con causa y despido indirecto.",
+     "Contale cómo se arma una liquidación de haberes y qué datos no pueden faltar en un recibo de sueldo.",
+     "Mostrá las diferencias concretas entre el régimen de autónomos y el monotributo.",
+     "Explicale tres ejes del cuadro comparativo entre la Ley 20.744 y la Ley 27.802, y por qué no hay régimen dual por fecha de ingreso."
+    ],
+    "placeholder": "Escribí acá el tema que elegiste, cómo lo vas a explicar y qué relación tiene con tu subtema de monografía..."
+   }
+  ]
+ },
+ "cierre": {
+  "glosario": [
+   {
+    "termino": "Principio protectorio",
+    "emoji": "🛡️",
+    "definicion": "Principio rector del Derecho del Trabajo: in dubio pro operario, norma más favorable y condición más beneficiosa.",
+    "categoria": "Principios"
+   },
+   {
+    "termino": "Orden público laboral",
+    "emoji": "🔒",
+    "definicion": "Normas mínimas e inderogables que ni el trabajador ni el empleador pueden modificar en perjuicio del primero.",
+    "categoria": "Principios"
+   },
+   {
+    "termino": "Subordinación",
+    "emoji": "🧭",
+    "definicion": "Dependencia jurídica, técnica y económica del trabajador respecto del empleador; es el elemento distintivo del contrato de trabajo.",
+    "categoria": "Contrato"
+   },
+   {
+    "termino": "Ajenidad",
+    "emoji": "🏭",
+    "definicion": "Los frutos del trabajo y los riesgos de la actividad pertenecen al empleador y son asumidos por él.",
+    "categoria": "Contrato"
+   },
+   {
+    "termino": "Remuneración",
+    "emoji": "💵",
+    "definicion": "Contraprestación de carácter alimentario que percibe el trabajador; artículo 103 de la LCT.",
+    "categoria": "Remuneración"
+   },
+   {
+    "termino": "Sueldo Anual Complementario",
+    "emoji": "🎁",
+    "definicion": "Aguinaldo: 50 % de la mayor remuneración mensual de cada semestre, con vencimiento el 30 de junio y el 18 de diciembre.",
+    "categoria": "Remuneración"
+   },
+   {
+    "termino": "Preaviso",
+    "emoji": "✉️",
+    "definicion": "Obligación de comunicar con anticipación la decisión de extinguir el contrato; su omisión genera indemnización sustitutiva.",
+    "categoria": "Extinción"
+   },
+   {
+    "termino": "Fondo de Autoseguro Laboral (FAL)",
+    "emoji": "📘",
+    "definicion": "Fondo creado por la Ley 27.802 con aportes patronales periódicos, destinado a cubrir total o parcialmente la indemnización por despido.",
+    "categoria": "Reforma laboral"
+   }
+  ],
+  "recursos": [
+   {
+    "tipo": "📋 Rúbrica",
+    "title": "Rúbrica de defensa oral del proyecto (10 criterios × 5 niveles)",
+    "desc": "Preparación, dominio del tema, articulación con el escrito, vocabulario técnico, claridad, comunicación no verbal, manejo del tiempo, recursos de apoyo, respuesta ante preguntas y cierre. Excelente 1 · Muy bueno 0,75 · Bueno 0,50 · Regular 0,25 · Deficiente 0. Máximo 10 puntos, se aprueba con 7, y la nota final pondera 60 % monografía escrita + 40 % defensa oral.",
+    "nivel": "Obligatorio",
+    "color": "#EF4444"
+   },
+   {
+    "tipo": "📐 Guía",
+    "title": "Pautas de formato de la monografía",
+    "desc": "Carátula, índice, introducción con pregunta guía, desarrollo con subtítulos, conclusión y bibliografía. De 4 a 8 páginas sin contar carátula, índice y bibliografía; Arial o Calibri 12 (títulos 14), interlineado 1,5 y márgenes de 2,5 cm; toda cita referenciada y entrega en PDF o Word.",
+    "nivel": "Obligatorio",
+    "color": "#F87171"
+   },
+   {
+    "tipo": "🌐 Web",
+    "title": "InfoLEG (infoleg.gob.ar)",
+    "desc": "Texto oficial y actualizado de la Ley de Contrato de Trabajo N° 20.744, la Ley 11.544, la Ley 24.557, la Ley 24.714 y la Ley 26.485. Fuente normativa de primera mano para la bibliografía.",
+    "nivel": "Intermedio",
+    "color": "#991B1B"
+   },
+   {
+    "tipo": "🌐 Web",
+    "title": "ARCA (ex AFIP) — Monotributo y autónomos",
+    "desc": "Categorías vigentes, parámetros de recategorización, tipos de factura y trámites de inscripción para trabajadores independientes.",
+    "nivel": "Intermedio",
+    "color": "#F59E0B"
+   },
+   {
+    "tipo": "🌐 Web",
+    "title": "argentina.gob.ar/trabajo",
+    "desc": "Información oficial sobre derechos laborales, riesgos del trabajo, registro del personal de casas particulares y canales de denuncia.",
+    "nivel": "Introductorio",
+    "color": "#10B981"
+   }
+  ]
+ }
 }

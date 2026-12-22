@@ -1,1711 +1,2896 @@
 {
-  "id": "eetp602_5a_proc_prod_u2",
-  "materia": "Procesos Productivos",
-  "unidad": "Unidad 2",
-  "titulo": "Diseño, Administración y Planificación · Calidad y Costos Industriales",
-  "emoji": "⚙️",
-  "color_primario": "#3B82F6",
-  "color_secundario": "#1D4ED8",
-  "umbral": {
-    "preguntas_disparadoras": [
-      {
-        "emoji": "🏭",
-        "texto": "¿Alguna vez pensaste cómo sabe una fábrica cuánto producir, cuándo hacerlo y con qué recursos?",
-        "pista": "Pensá en quién toma esas decisiones, cómo se organizan los tiempos y los materiales..."
-      },
-      {
-        "emoji": "📦",
-        "texto": "¿Por qué un producto de mala calidad puede terminar siendo más caro para la empresa que uno bien hecho desde el principio?",
-        "pista": "Pensá en devoluciones, garantías, clientes que no vuelven y reputación dañada..."
-      },
-      {
-        "emoji": "💰",
-        "texto": "¿Cómo sabe una empresa si está ganando o perdiendo dinero con cada producto que fabrica?",
-        "pista": "Mirá qué pasa con los costos fijos, los variables, el precio de venta y la rentabilidad..."
-      }
+ "formato": "cuaderno-vivo-2027",
+ "version_formato": 1,
+ "estado": "PRUEBA - revisar lo marcado como propuesta",
+ "id": "eetp602_5a_proc_prod_u2",
+ "escuela": "EETP N°602",
+ "curso": "5° A",
+ "materia": "Procesos Productivos",
+ "unidad": 2,
+ "titulo": "Diseño, Administración y Planificación · Calidad y Costos Industriales",
+ "emoji": "⚙️",
+ "color_primario": "#3B82F6",
+ "color_secundario": "#1D4ED8",
+ "pdf_teoria": "pdfs/eetp602_5a_proc_prod_u2.pdf",
+ "secciones": {
+  "papel": [
+   "umbral",
+   "mapa",
+   "nucleos",
+   "prueba_final",
+   "cierre"
+  ],
+  "en_linea": [
+   "umbral",
+   "mapa",
+   "nucleos",
+   "senales",
+   "sabias",
+   "cruces",
+   "emocional",
+   "autotest_final",
+   "prueba_final",
+   "cierre"
+  ],
+  "anexo_papel_opcional": [
+   "senales",
+   "sabias",
+   "cruces"
+  ]
+ },
+ "umbral": {
+  "preguntas_disparadoras": [
+   {
+    "emoji": "🏭",
+    "texto": "¿Alguna vez pensaste cómo sabe una fábrica cuánto producir, cuándo hacerlo y con qué recursos?",
+    "pista": "Pensá en quién toma esas decisiones, cómo se organizan los tiempos y los materiales..."
+   },
+   {
+    "emoji": "📦",
+    "texto": "¿Por qué un producto de mala calidad puede terminar siendo más caro para la empresa que uno bien hecho desde el principio?",
+    "pista": "Pensá en devoluciones, garantías, clientes que no vuelven y reputación dañada..."
+   },
+   {
+    "emoji": "💰",
+    "texto": "¿Cómo sabe una empresa si está ganando o perdiendo dinero con cada producto que fabrica?",
+    "pista": "Mirá qué pasa con los costos fijos, los variables, el precio de venta y la rentabilidad..."
+   }
+  ],
+  "situaciones_conecta": [
+   {
+    "emoji": "🗓️",
+    "label": "Planifiqué tareas y prioridades para llegar a tiempo"
+   },
+   {
+    "emoji": "🛠️",
+    "label": "Vi un proceso o taller y pensé cómo se organizaba"
+   },
+   {
+    "emoji": "⭐",
+    "label": "Elegí un producto porque tenía mejor calidad"
+   },
+   {
+    "emoji": "🧾",
+    "label": "Calculé cuánto costaba algo antes de comprarlo o producirlo"
+   }
+  ],
+  "termometro_pregunta": "¿Cuánto sabés sobre cómo se planifica, organiza y controla la producción industrial?"
+ },
+ "mapa": {
+  "ruta_paradas": [
+   {
+    "id": 0,
+    "emoji": "🧠",
+    "title": "Administración de la Producción",
+    "desc": "El cerebro detrás de cómo se fabrican las cosas: planificar, organizar, dirigir y controlar",
+    "color": "#6366F1"
+   },
+   {
+    "id": 1,
+    "emoji": "🗺️",
+    "title": "Planificación Industrial",
+    "desc": "Los tres niveles: estratégico, táctico y operativo",
+    "color": "#3B82F6"
+   },
+   {
+    "id": 2,
+    "emoji": "🏭",
+    "title": "Organización Industrial y Funcional",
+    "desc": "Cómo se estructura la fábrica en espacio y en responsabilidades",
+    "color": "#10B981"
+   },
+   {
+    "id": 3,
+    "emoji": "⭐",
+    "title": "Calidad y Mejora Continua",
+    "desc": "Tipos de calidad, Kaizen, ciclo PDCA y normas IRAM",
+    "color": "#F59E0B"
+   },
+   {
+    "id": 4,
+    "emoji": "💰",
+    "title": "Costos Industriales",
+    "desc": "Fijos, variables, directos, indirectos y su cálculo para decidir mejor",
+    "color": "#EC4899"
+   }
+  ],
+  "panoramica_bloques": [
+   {
+    "id": "a",
+    "emoji": "🧠",
+    "title": "BLOQUE A",
+    "subtitle": "Diseño, Administración y Planificación (páginas 4-6)",
+    "items": [
+     "Administración de la producción",
+     "Las 4 funciones: planificar, organizar, dirigir, controlar",
+     "Las 4 decisiones clave: qué, cuánto, cómo, cuándo producir",
+     "Los 3 niveles de planificación",
+     "Organización industrial y funcional"
     ],
-    "situaciones_conecta": [
-      {
-        "emoji": "🗓️",
-        "label": "Planifiqué tareas y prioridades para llegar a tiempo"
-      },
-      {
-        "emoji": "🛠️",
-        "label": "Vi un proceso o taller y pensé cómo se organizaba"
-      },
-      {
-        "emoji": "⭐",
-        "label": "Elegí un producto porque tenía mejor calidad"
-      },
-      {
-        "emoji": "🧾",
-        "label": "Calculé cuánto costaba algo antes de comprarlo o producirlo"
-      }
+    "color": "#6366F1"
+   },
+   {
+    "id": "b",
+    "emoji": "⭐",
+    "title": "BLOQUE B",
+    "subtitle": "Calidad Industrial (páginas 7-8)",
+    "items": [
+     "Tipos de calidad: diseño, conformidad, servicio",
+     "Características de la calidad",
+     "Mejora continua y Kaizen",
+     "Ciclo PDCA",
+     "Normas IRAM e ISO"
     ],
-    "termometro_pregunta": "¿Cuánto sabés sobre cómo se planifica, organiza y controla la producción industrial?"
-  },
-  "mapa": {
-    "ruta_paradas": [
-      {
-        "id": 0,
-        "emoji": "🧠",
-        "title": "Administración de la Producción",
-        "desc": "El cerebro detrás de cómo se fabrican las cosas: planificar, organizar, dirigir y controlar",
-        "color": "#6366F1"
-      },
-      {
-        "id": 1,
-        "emoji": "🗺️",
-        "title": "Planificación Industrial",
-        "desc": "Los tres niveles: estratégico, táctico y operativo",
-        "color": "#3B82F6"
-      },
-      {
-        "id": 2,
-        "emoji": "🏭",
-        "title": "Organización Industrial y Funcional",
-        "desc": "Cómo se estructura la fábrica en espacio y en responsabilidades",
-        "color": "#10B981"
-      },
-      {
-        "id": 3,
-        "emoji": "⭐",
-        "title": "Calidad y Mejora Continua",
-        "desc": "Tipos de calidad, Kaizen, ciclo PDCA y normas IRAM",
-        "color": "#F59E0B"
-      },
-      {
-        "id": 4,
-        "emoji": "💰",
-        "title": "Costos Industriales",
-        "desc": "Fijos, variables, directos, indirectos y su cálculo para decidir mejor",
-        "color": "#EC4899"
-      }
+    "color": "#10B981"
+   },
+   {
+    "id": "c",
+    "emoji": "💰",
+    "title": "BLOQUE C",
+    "subtitle": "Costos Industriales (páginas 9-13)",
+    "items": [
+     "Tipos de costos: fijos, variables, directos, indirectos",
+     "Fórmulas: costo total y costo unitario",
+     "Ejercicios de clasificación y cálculo",
+     "El rol de la calidad en los costos",
+     "Costos de no calidad: prevención, evaluación, fallas"
     ],
-    "panoramica_bloques": [
-      {
-        "id": "a",
-        "emoji": "🧠",
-        "title": "BLOQUE A",
-        "subtitle": "Diseño, Administración y Planificación (páginas 4-6)",
-        "items": [
-          "Administración de la producción",
-          "Las 4 funciones: planificar, organizar, dirigir, controlar",
-          "Las 4 decisiones clave: qué, cuánto, cómo, cuándo producir",
-          "Los 3 niveles de planificación",
-          "Organización industrial y funcional"
-        ],
-        "color": "#6366F1"
-      },
-      {
-        "id": "b",
-        "emoji": "⭐",
-        "title": "BLOQUE B",
-        "subtitle": "Calidad Industrial (páginas 7-8)",
-        "items": [
-          "Tipos de calidad: diseño, conformidad, servicio",
-          "Características de la calidad",
-          "Mejora continua y Kaizen",
-          "Ciclo PDCA",
-          "Normas IRAM e ISO"
-        ],
-        "color": "#10B981"
-      },
-      {
-        "id": "c",
-        "emoji": "💰",
-        "title": "BLOQUE C",
-        "subtitle": "Costos Industriales (páginas 9-13)",
-        "items": [
-          "Tipos de costos: fijos, variables, directos, indirectos",
-          "Fórmulas: costo total y costo unitario",
-          "Ejercicios de clasificación y cálculo",
-          "El rol de la calidad en los costos",
-          "Costos de no calidad: prevención, evaluación, fallas"
-        ],
-        "color": "#EC4899"
-      }
-    ],
-    "mapa_mental": {
-      "centro": {
-        "emoji": "⚙️",
-        "title": "PROCESOS PRODUCTIVOS U2"
-      },
-      "ramas": [
-        {
-          "id": "administracion",
-          "emoji": "🧠",
-          "title": "Administración",
-          "color": "#6366F1",
-          "items": [
-            "Planificar la producción",
-            "Organizar los recursos",
-            "Dirigir las operaciones",
-            "Controlar los resultados"
-          ]
-        },
-        {
-          "id": "planificacion",
-          "emoji": "🗺️",
-          "title": "Planificación",
-          "color": "#3B82F6",
-          "items": [
-            "Nivel estratégico (largo plazo)",
-            "Nivel táctico (mediano plazo)",
-            "Nivel operativo (día a día)",
-            "Qué, cuánto, cómo y cuándo producir"
-          ]
-        },
-        {
-          "id": "calidad",
-          "emoji": "⭐",
-          "title": "Calidad",
-          "color": "#10B981",
-          "items": [
-            "Calidad de diseño",
-            "Calidad de conformidad",
-            "Calidad de servicio",
-            "Kaizen y ciclo PDCA"
-          ]
-        },
-        {
-          "id": "costos",
-          "emoji": "💰",
-          "title": "Costos Industriales",
-          "color": "#F59E0B",
-          "items": [
-            "Costos fijos e indirectos",
-            "Costos variables y directos",
-            "Costo total = fijos + variables",
-            "Costo unitario = total ÷ cantidad"
-          ]
-        }
-      ]
-    }
-  },
-  "nucleo_a": {
-    "bloque_info": {
-      "id": "a",
-      "emoji": "🧠",
-      "titulo": "BLOQUE A: Diseño, Administración y Planificación",
-      "color": "#6366F1",
-      "paginas": [
-        4,
-        5,
-        6,
-        7
-      ]
+    "color": "#EC4899"
+   }
+  ],
+  "mapa_mental": {
+   "centro": {
+    "emoji": "⚙️",
+    "title": "PROCESOS PRODUCTIVOS U2"
+   },
+   "ramas": [
+    {
+     "id": "administracion",
+     "emoji": "🧠",
+     "title": "Administración",
+     "color": "#6366F1",
+     "items": [
+      "Planificar la producción",
+      "Organizar los recursos",
+      "Dirigir las operaciones",
+      "Controlar los resultados"
+     ]
     },
-    "n1_ordenar_cronologicamente": {
-      "consigna": "Ordená las 4 funciones de la Administración de la Producción según la lógica de gestión de un proceso:",
-      "paginas_referencia": "5",
-      "items": [
-        {
-          "id": 0,
-          "emoji": "📋",
-          "text": "Planificar la producción"
-        },
-        {
-          "id": 1,
-          "emoji": "🗂️",
-          "text": "Organizar los recursos"
-        },
-        {
-          "id": 2,
-          "emoji": "🎯",
-          "text": "Dirigir las operaciones"
-        },
-        {
-          "id": 3,
-          "emoji": "✅",
-          "text": "Controlar los resultados"
-        }
-      ],
-      "orden_correcto": [
-        0,
-        1,
-        2,
-        3
-      ]
+    {
+     "id": "planificacion",
+     "emoji": "🗺️",
+     "title": "Planificación",
+     "color": "#3B82F6",
+     "items": [
+      "Nivel estratégico (largo plazo)",
+      "Nivel táctico (mediano plazo)",
+      "Nivel operativo (día a día)",
+      "Qué, cuánto, cómo y cuándo producir"
+     ]
     },
-    "n2_clasificador": {
-      "consigna": "Clasificá cada decisión según corresponda a la Planificación o a la Organización de la producción:",
-      "paginas_referencia": "5-6",
-      "categorias": [
-        {
-          "name": "Planificación",
-          "emoji": "📋",
-          "color": "#6366F1"
-        },
-        {
-          "name": "Organización",
-          "emoji": "🗂️",
-          "color": "#3B82F6"
-        }
-      ],
-      "items": [
-        {
-          "id": 0,
-          "text": "Definir qué producir y en qué cantidad",
-          "categoria_correcta": 0
-        },
-        {
-          "id": 1,
-          "text": "Distribuir máquinas y herramientas",
-          "categoria_correcta": 1
-        },
-        {
-          "id": 2,
-          "text": "Establecer metas a largo plazo",
-          "categoria_correcta": 0
-        },
-        {
-          "id": 3,
-          "text": "Asignar personas a cada tarea",
-          "categoria_correcta": 1
-        },
-        {
-          "id": 4,
-          "text": "Organizar los cronogramas de producción",
-          "categoria_correcta": 0
-        },
-        {
-          "id": 5,
-          "text": "Distribuir responsabilidades por departamentos",
-          "categoria_correcta": 1
-        }
-      ]
-    },
-    "n3_completar_mapa": {
-      "paginas_referencia": "5-6",
-      "blanks": [
-        {
-          "id": "b1",
-          "texto_antes": "El objetivo principal de la Administración de la Producción es lograr la máxima",
-          "respuesta_correcta": "eficiencia",
-          "pista": "E_________"
-        },
-        {
-          "id": "b2",
-          "texto_antes": "La planificación operativa se ocupa de las acciones del",
-          "respuesta_correcta": "día a día",
-          "pista": "D__ _ D___"
-        },
-        {
-          "id": "b3",
-          "texto_antes": "La planificación estratégica define las metas a",
-          "respuesta_correcta": "largo plazo",
-          "pista": "L_____ P____"
-        }
-      ]
-    },
-    "n4_verdadero_falso": {
-      "paginas_referencia": "4-7",
-      "afirmaciones": [
-        {
-          "texto": "La Administración de la Producción se encarga de coordinar recursos humanos, materiales y tecnológicos.",
-          "correcto": true,
-          "explicacion": "Verdadero. Así se define en el material: coordina todos esos recursos para crear productos o servicios eficientemente."
-        },
-        {
-          "texto": "La planificación táctica se ocupa de las decisiones del día a día, como los turnos de trabajo.",
-          "correcto": false,
-          "explicacion": "Falso. Las decisiones del día a día corresponden a la planificación operativa. La táctica se ocupa del mediano plazo."
-        },
-        {
-          "texto": "La organización industrial se refiere a cómo se distribuyen las tareas entre personas y departamentos.",
-          "correcto": false,
-          "explicacion": "Falso. Esa es la organización funcional. La industrial se refiere al espacio físico: layout, flujos y áreas de trabajo."
-        }
-      ]
-    },
-    "n5_relacionar_columnas": {
-      "paginas_referencia": "5-6",
-      "pares": [
-        {
-          "izquierda": "¿Qué producir?",
-          "derecha": "Definir el producto según la necesidad del mercado",
-          "emoji": "🎁"
-        },
-        {
-          "izquierda": "¿Cuánto producir?",
-          "derecha": "Estimar la demanda y evitar faltantes o excesos",
-          "emoji": "📊"
-        },
-        {
-          "izquierda": "¿Cómo producir?",
-          "derecha": "Elegir métodos, máquinas y recursos más adecuados",
-          "emoji": "🔧"
-        },
-        {
-          "izquierda": "¿Cuándo producir?",
-          "derecha": "Organizar tiempos y prioridades para cumplir plazos",
-          "emoji": "🕐"
-        }
-      ]
-    },
-    "n6_palabra_intrusa": {
-      "paginas_referencia": "5-7",
-      "grupos": [
-        {
-          "id": 0,
-          "emoji": "🧠",
-          "pregunta": "¿Cuál NO es una función de la Administración de la Producción?",
-          "paginas": "5",
-          "palabras": [
-            {
-              "text": "Planificar",
-              "es_intrusa": false
-            },
-            {
-              "text": "Organizar",
-              "es_intrusa": false
-            },
-            {
-              "text": "Controlar",
-              "es_intrusa": false
-            },
-            {
-              "text": "Publicitar",
-              "es_intrusa": true
-            }
-          ],
-          "explicacion": "Publicitar no es una función de la Administración de la Producción. Las cuatro funciones son planificar, organizar, dirigir y controlar."
-        },
-        {
-          "id": 1,
-          "emoji": "🗺️",
-          "pregunta": "¿Cuál NO es un nivel de planificación industrial?",
-          "paginas": "6",
-          "palabras": [
-            {
-              "text": "Estratégica",
-              "es_intrusa": false
-            },
-            {
-              "text": "Táctica",
-              "es_intrusa": false
-            },
-            {
-              "text": "Operativa",
-              "es_intrusa": false
-            },
-            {
-              "text": "Financiera",
-              "es_intrusa": true
-            }
-          ],
-          "explicacion": "El material describe tres niveles: estratégico, táctico y operativo. La planificación financiera no es uno de esos niveles."
-        }
-      ]
-    },
-    "n7_defini_con_tus_palabras": {
-      "paginas_referencia": "4-7",
-      "conceptos": [
-        {
-          "termino": "Administración de la Producción",
-          "pista": "¿Cómo explicarías el rol de 'directora de orquesta' de una fábrica?",
-          "palabras_clave": [
-            "coordinación",
-            "recursos",
-            "eficiencia",
-            "planificar",
-            "controlar",
-            "organizar"
-          ]
-        },
-        {
-          "termino": "Planificación estratégica",
-          "pista": "¿Qué define para el largo plazo y hacia dónde va la empresa?",
-          "palabras_clave": [
-            "largo plazo",
-            "visión",
-            "misión",
-            "objetivos",
-            "metas",
-            "empresa"
-          ]
-        },
-        {
-          "termino": "Organización funcional",
-          "pista": "¿Cómo se reparten las tareas entre personas y departamentos?",
-          "palabras_clave": [
-            "responsabilidades",
-            "departamentos",
-            "roles",
-            "producción",
-            "calidad",
-            "logística"
-          ]
-        }
-      ]
-    },
-    "n8_causa_efecto": {
-      "paginas_referencia": "5-7",
-      "causas": [
-        {
-          "id": 0,
-          "emoji": "📋",
-          "text": "Una empresa no planifica su producción"
-        },
-        {
-          "id": 1,
-          "emoji": "🗂️",
-          "text": "Se organiza bien el espacio físico (layout) de la fábrica"
-        },
-        {
-          "id": 2,
-          "emoji": "✅",
-          "text": "Se controlan los resultados respecto de lo planificado"
-        },
-        {
-          "id": 3,
-          "emoji": "🏭",
-          "text": "La organización industrial y funcional trabajan juntas"
-        }
-      ],
-      "efectos": [
-        {
-          "id": 0,
-          "causa_id": 0,
-          "emoji": "❗",
-          "text": "Se improvisa y no se cumplen plazos ni objetivos"
-        },
-        {
-          "id": 1,
-          "causa_id": 1,
-          "emoji": "🚀",
-          "text": "Mejora el flujo de materiales y la eficiencia de los movimientos"
-        },
-        {
-          "id": 2,
-          "causa_id": 2,
-          "emoji": "🔍",
-          "text": "Se detectan desvíos y se pueden corregir errores a tiempo"
-        },
-        {
-          "id": 3,
-          "causa_id": 3,
-          "emoji": "⚙️",
-          "text": "La fábrica opera como un sistema coordinado y eficiente"
-        }
-      ]
-    },
-    "n9_ordenar_proceso": {
-      "consigna": "Ordená los tres niveles de planificación de mayor alcance temporal a menor:",
-      "paginas_referencia": "6",
-      "pasos_en_orden_correcto": [
-        {
-          "id": 0,
-          "emoji": "🌐",
-          "text": "Planificación Estratégica (largo plazo)"
-        },
-        {
-          "id": 1,
-          "emoji": "📆",
-          "text": "Planificación Táctica (mediano plazo)"
-        },
-        {
-          "id": 2,
-          "emoji": "📅",
-          "text": "Planificación Operativa (día a día)"
-        }
-      ]
-    },
-    "n10_comparador": {
-      "paginas_referencia": "7",
-      "concepto_a": {
-        "nombre": "Organización Industrial",
-        "emoji": "🏭",
-        "color": "#6366F1"
-      },
-      "concepto_b": {
-        "nombre": "Organización Funcional",
-        "emoji": "📋",
-        "color": "#10B981"
-      }
-    }
-  },
-  "nucleo_b": {
-    "bloque_info": {
-      "id": "b",
-      "emoji": "⭐",
-      "titulo": "BLOQUE B: Calidad y Mejora Continua",
-      "color": "#10B981",
-      "paginas": [
-        7,
-        8
-      ]
-    },
-    "n1_ordenar_cronologicamente": {
-      "consigna": "Ordená el ciclo PDCA (mejora continua) en la secuencia correcta:",
-      "paginas_referencia": "8",
-      "items": [
-        {
-          "id": 0,
-          "emoji": "📋",
-          "text": "Planificar (Plan)"
-        },
-        {
-          "id": 1,
-          "emoji": "🔨",
-          "text": "Hacer (Do)"
-        },
-        {
-          "id": 2,
-          "emoji": "🔍",
-          "text": "Verificar (Check)"
-        },
-        {
-          "id": 3,
-          "emoji": "🔄",
-          "text": "Actuar (Act)"
-        }
-      ],
-      "orden_correcto": [
-        0,
-        1,
-        2,
-        3
-      ]
-    },
-    "n2_clasificador": {
-      "consigna": "Clasificá cada característica según corresponda a un tipo de calidad:",
-      "paginas_referencia": "7",
-      "categorias": [
-        {
-          "name": "Calidad de Diseño",
-          "emoji": "✏️",
-          "color": "#6366F1"
-        },
-        {
-          "name": "Calidad de Conformidad",
-          "emoji": "✅",
-          "color": "#10B981"
-        },
-        {
-          "name": "Calidad de Servicio",
-          "emoji": "🤝",
-          "color": "#F59E0B"
-        }
-      ],
-      "items": [
-        {
-          "id": 0,
-          "text": "El producto cumple con las especificaciones planificadas",
-          "categoria_correcta": 1
-        },
-        {
-          "id": 1,
-          "text": "El diseño responde a las necesidades reales del cliente",
-          "categoria_correcta": 0
-        },
-        {
-          "id": 2,
-          "text": "Tiempo de entrega y soporte técnico posventa",
-          "categoria_correcta": 2
-        },
-        {
-          "id": 3,
-          "text": "El producto terminado coincide con lo planificado",
-          "categoria_correcta": 1
-        },
-        {
-          "id": 4,
-          "text": "Atención al cliente después de la compra",
-          "categoria_correcta": 2
-        },
-        {
-          "id": 5,
-          "text": "Concepción del producto antes de fabricarse",
-          "categoria_correcta": 0
-        }
-      ]
-    },
-    "n3_completar_mapa": {
-      "paginas_referencia": "7-8",
-      "blanks": [
-        {
-          "id": "b1",
-          "texto_antes": "Kaizen es una palabra japonesa que significa",
-          "respuesta_correcta": "cambio para mejorar",
-          "pista": "C______ P___ M_____"
-        },
-        {
-          "id": "b2",
-          "texto_antes": "El IRAM es el Instituto Argentino de Normalización y",
-          "respuesta_correcta": "Certificación",
-          "pista": "C_____________"
-        },
-        {
-          "id": "b3",
-          "texto_antes": "La calidad significa cumplir o superar las expectativas del",
-          "respuesta_correcta": "cliente",
-          "pista": "C______"
-        }
-      ]
-    },
-    "n4_verdadero_falso": {
-      "paginas_referencia": "7-8",
-      "afirmaciones": [
-        {
-          "texto": "Kaizen propone grandes cambios radicales para mejorar la producción de golpe.",
-          "correcto": false,
-          "explicacion": "Falso. Kaizen se basa en pequeños cambios constantes aplicados todos los días, no en transformaciones radicales."
-        },
-        {
-          "texto": "Las normas IRAM están conectadas con estándares internacionales como las normas ISO.",
-          "correcto": true,
-          "explicacion": "Verdadero. El material explica que esta conexión permite que productos argentinos compitan en mercados globales."
-        },
-        {
-          "texto": "La calidad de conformidad evalúa si el producto está bien concebido desde el diseño.",
-          "correcto": false,
-          "explicacion": "Falso. Eso corresponde a la calidad de diseño. La conformidad verifica que el producto terminado coincida con las especificaciones planificadas."
-        }
-      ]
-    },
-    "n5_relacionar_columnas": {
-      "paginas_referencia": "7-8",
-      "pares": [
-        {
-          "izquierda": "Durabilidad",
-          "derecha": "Característica de calidad relacionada con la vida útil del producto",
-          "emoji": "🕰️"
-        },
-        {
-          "izquierda": "Kaizen",
-          "derecha": "Filosofía de mejora continua con pequeños cambios diarios",
-          "emoji": "🔄"
-        },
-        {
-          "izquierda": "Normas IRAM",
-          "derecha": "Estándares argentinos de calidad, seguridad y funcionamiento",
-          "emoji": "🇦🇷"
-        },
-        {
-          "izquierda": "Ciclo PDCA",
-          "derecha": "Planificar, Hacer, Verificar, Actuar: base de la mejora continua",
-          "emoji": "🔁"
-        }
-      ]
-    },
-    "n6_palabra_intrusa": {
-      "paginas_referencia": "7-8",
-      "grupos": [
-        {
-          "id": 0,
-          "emoji": "⭐",
-          "pregunta": "¿Cuál NO es una característica de la calidad mencionada en el material?",
-          "paginas": "7",
-          "palabras": [
-            {
-              "text": "Durabilidad",
-              "es_intrusa": false
-            },
-            {
-              "text": "Confiabilidad",
-              "es_intrusa": false
-            },
-            {
-              "text": "Seguridad",
-              "es_intrusa": false
-            },
-            {
-              "text": "Rentabilidad",
-              "es_intrusa": true
-            }
-          ],
-          "explicacion": "Rentabilidad no aparece como característica de la calidad. El material menciona durabilidad, confiabilidad, usabilidad, estética y seguridad."
-        },
-        {
-          "id": 1,
-          "emoji": "🔄",
-          "pregunta": "¿Cuál NO es un principio del concepto Kaizen?",
-          "paginas": "8",
-          "palabras": [
-            {
-              "text": "Eliminar desperdicios",
-              "es_intrusa": false
-            },
-            {
-              "text": "Involucrar a todos los empleados",
-              "es_intrusa": false
-            },
-            {
-              "text": "Optimizar procesos continuamente",
-              "es_intrusa": false
-            },
-            {
-              "text": "Aumentar el inventario de seguridad",
-              "es_intrusa": true
-            }
-          ],
-          "explicacion": "Aumentar el inventario no es un principio Kaizen; al contrario, Kaizen busca eliminar desperdicios, incluido el exceso de inventario."
-        }
-      ]
-    },
-    "n7_defini_con_tus_palabras": {
-      "paginas_referencia": "7-8",
-      "conceptos": [
-        {
-          "termino": "Calidad",
-          "pista": "¿Es solo que algo funcione? ¿Qué más implica para el cliente?",
-          "palabras_clave": [
-            "expectativas",
-            "cliente",
-            "satisfacción",
-            "durabilidad",
-            "confiabilidad",
-            "estándares"
-          ]
-        },
-        {
-          "termino": "Kaizen",
-          "pista": "¿Cómo explicarías la idea japonesa de mejora permanente con pequeños pasos?",
-          "palabras_clave": [
-            "mejora",
-            "continua",
-            "pequeños cambios",
-            "todos los días",
-            "desperdicios",
-            "aprendizaje"
-          ]
-        },
-        {
-          "termino": "Normas IRAM",
-          "pista": "¿Qué garantizan para los productos y servicios en Argentina?",
-          "palabras_clave": [
-            "estándares",
-            "calidad",
-            "seguridad",
-            "normalización",
-            "Argentina",
-            "ISO"
-          ]
-        }
-      ]
-    },
-    "n8_causa_efecto": {
-      "paginas_referencia": "7-8",
-      "causas": [
-        {
-          "id": 0,
-          "emoji": "❌",
-          "text": "Una empresa no invierte en calidad de diseño"
-        },
-        {
-          "id": 1,
-          "emoji": "🔄",
-          "text": "Se aplica el ciclo PDCA en la producción"
-        },
-        {
-          "id": 2,
-          "emoji": "✅",
-          "text": "Se certifica con normas IRAM"
-        },
-        {
-          "id": 3,
-          "emoji": "🌱",
-          "text": "Se implementa Kaizen involucrando a todos los empleados"
-        }
-      ],
-      "efectos": [
-        {
-          "id": 0,
-          "causa_id": 0,
-          "emoji": "💸",
-          "text": "El producto no satisface al cliente y genera costos de fallas"
-        },
-        {
-          "id": 1,
-          "causa_id": 1,
-          "emoji": "📈",
-          "text": "Se detectan problemas y se mejoran procesos de forma continua"
-        },
-        {
-          "id": 2,
-          "causa_id": 2,
-          "emoji": "🌍",
-          "text": "Los productos pueden competir en mercados internacionales"
-        },
-        {
-          "id": 3,
-          "causa_id": 3,
-          "emoji": "🏆",
-          "text": "Se genera una cultura de aprendizaje y mejora permanente"
-        }
-      ]
-    },
-    "n9_ordenar_proceso": {
-      "consigna": "Ordená los tipos de calidad según la secuencia lógica desde la concepción hasta el cliente:",
-      "paginas_referencia": "7",
-      "pasos_en_orden_correcto": [
-        {
-          "id": 0,
-          "emoji": "✏️",
-          "text": "Calidad de Diseño (antes de fabricar)"
-        },
-        {
-          "id": 1,
-          "emoji": "🏭",
-          "text": "Calidad de Conformidad (durante la fabricación)"
-        },
-        {
-          "id": 2,
-          "emoji": "🤝",
-          "text": "Calidad de Servicio (después de la entrega)"
-        }
-      ]
-    },
-    "n10_comparador": {
-      "paginas_referencia": "7-8",
-      "concepto_a": {
-        "nombre": "Calidad de Diseño",
-        "emoji": "✏️",
-        "color": "#6366F1"
-      },
-      "concepto_b": {
-        "nombre": "Calidad de Conformidad",
-        "emoji": "✅",
-        "color": "#10B981"
-      }
-    }
-  },
-  "nucleo_c": {
-    "bloque_info": {
-      "id": "c",
-      "emoji": "💰",
-      "titulo": "BLOQUE C: Costos Industriales",
-      "color": "#EC4899",
-      "paginas": [
-        9,
-        10,
-        11,
-        12,
-        13
-      ]
-    },
-    "n1_ordenar_cronologicamente": {
-      "consigna": "Ordená las categorías de costos de no calidad de menor a mayor impacto económico para la empresa:",
-      "paginas_referencia": "13",
-      "items": [
-        {
-          "id": 0,
-          "emoji": "🛡️",
-          "text": "Prevención"
-        },
-        {
-          "id": 1,
-          "emoji": "🔍",
-          "text": "Evaluación"
-        },
-        {
-          "id": 2,
-          "emoji": "🔧",
-          "text": "Fallas internas"
-        },
-        {
-          "id": 3,
-          "emoji": "💥",
-          "text": "Fallas externas"
-        }
-      ],
-      "orden_correcto": [
-        0,
-        1,
-        2,
-        3
-      ]
-    },
-    "n2_clasificador": {
-      "consigna": "Clasificá cada costo según sea fijo o variable:",
-      "paginas_referencia": "9-11",
-      "categorias": [
-        {
-          "name": "Costo Fijo",
-          "emoji": "📌",
-          "color": "#6366F1"
-        },
-        {
-          "name": "Costo Variable",
-          "emoji": "📈",
-          "color": "#EC4899"
-        }
-      ],
-      "items": [
-        {
-          "id": 0,
-          "text": "Alquiler del local",
-          "categoria_correcta": 0
-        },
-        {
-          "id": 1,
-          "text": "Tela e hilos por prenda",
-          "categoria_correcta": 1
-        },
-        {
-          "id": 2,
-          "text": "Sueldo del gerente",
-          "categoria_correcta": 0
-        },
-        {
-          "id": 3,
-          "text": "Mano de obra de costura",
-          "categoria_correcta": 1
-        },
-        {
-          "id": 4,
-          "text": "Seguro de maquinaria",
-          "categoria_correcta": 0
-        },
-        {
-          "id": 5,
-          "text": "Materia prima usada por unidad",
-          "categoria_correcta": 1
-        }
-      ]
-    },
-    "n3_completar_mapa": {
-      "paginas_referencia": "9-12",
-      "blanks": [
-        {
-          "id": "b1",
-          "texto_antes": "El Costo Total se calcula sumando los costos fijos más los costos",
-          "respuesta_correcta": "variables",
-          "pista": "V________"
-        },
-        {
-          "id": "b2",
-          "texto_antes": "El Costo Unitario se obtiene dividiendo el Costo Total por la cantidad",
-          "respuesta_correcta": "producida",
-          "pista": "P________"
-        },
-        {
-          "id": "b3",
-          "texto_antes": "Las fallas externas son hasta 10 veces más costosas que la",
-          "respuesta_correcta": "prevención",
-          "pista": "P_________"
-        }
-      ]
-    },
-    "n4_verdadero_falso": {
-      "paginas_referencia": "9-13",
-      "afirmaciones": [
-        {
-          "texto": "Los costos fijos siempre son indirectos.",
-          "correcto": false,
-          "explicacion": "Falso. Un costo puede ser fijo y directo al mismo tiempo; por ejemplo, el sueldo de un operario asignado exclusivamente a una línea de producción."
-        },
-        {
-          "texto": "Si producimos más unidades, los costos variables totales aumentan.",
-          "correcto": true,
-          "explicacion": "Verdadero. Los costos variables dependen del volumen de producción: a mayor producción, mayor gasto en materia prima, mano de obra, etc."
-        },
-        {
-          "texto": "La calidad es un gasto que encarece la producción sin beneficio real.",
-          "correcto": false,
-          "explicacion": "Falso. El material afirma que la calidad NO es un gasto sino una inversión, porque evita costos mucho mayores en fallas y pérdida de clientes."
-        }
-      ]
-    },
-    "n5_relacionar_columnas": {
-      "paginas_referencia": "9-11",
-      "pares": [
-        {
-          "izquierda": "Tela e hilos (fábrica de remeras)",
-          "derecha": "Variable y Directo",
-          "emoji": "👕"
-        },
-        {
-          "izquierda": "Alquiler de la fábrica",
-          "derecha": "Fijo e Indirecto",
-          "emoji": "🏭"
-        },
-        {
-          "izquierda": "Mano de obra de costura",
-          "derecha": "Variable y Directo",
-          "emoji": "🧵"
-        },
-        {
-          "izquierda": "Sueldo del supervisor",
-          "derecha": "Fijo e Indirecto",
-          "emoji": "👔"
-        }
-      ]
-    },
-    "n6_palabra_intrusa": {
-      "paginas_referencia": "9-13",
-      "grupos": [
-        {
-          "id": 0,
-          "emoji": "💰",
-          "pregunta": "¿Cuál NO es un tipo de costo industrial según el material?",
-          "paginas": "9",
-          "palabras": [
-            {
-              "text": "Fijo",
-              "es_intrusa": false
-            },
-            {
-              "text": "Variable",
-              "es_intrusa": false
-            },
-            {
-              "text": "Directo",
-              "es_intrusa": false
-            },
-            {
-              "text": "Impositivo",
-              "es_intrusa": true
-            }
-          ],
-          "explicacion": "El material clasifica los costos en fijos, variables, directos e indirectos. 'Impositivo' no es una de las categorías trabajadas."
-        },
-        {
-          "id": 1,
-          "emoji": "🔍",
-          "pregunta": "¿Cuál NO es una categoría de costos de no calidad?",
-          "paginas": "13",
-          "palabras": [
-            {
-              "text": "Prevención",
-              "es_intrusa": false
-            },
-            {
-              "text": "Evaluación",
-              "es_intrusa": false
-            },
-            {
-              "text": "Fallas internas",
-              "es_intrusa": false
-            },
-            {
-              "text": "Amortización",
-              "es_intrusa": true
-            }
-          ],
-          "explicacion": "Las cuatro categorías de costos de no calidad son: prevención, evaluación, fallas internas y fallas externas. Amortización no forma parte de ese esquema."
-        }
-      ]
-    },
-    "n7_defini_con_tus_palabras": {
-      "paginas_referencia": "9-12",
-      "conceptos": [
-        {
-          "termino": "Costo fijo",
-          "pista": "¿Qué pasa con este costo si la fábrica produce 10 o 1000 unidades?",
-          "palabras_clave": [
-            "constante",
-            "producción",
-            "alquiler",
-            "sueldos",
-            "no varía",
-            "independiente"
-          ]
-        },
-        {
-          "termino": "Costo directo",
-          "pista": "¿Qué caracteriza a un costo que se puede asignar a cada unidad producida?",
-          "palabras_clave": [
-            "asignar",
-            "unidad",
-            "materia prima",
-            "mano de obra",
-            "identificable",
-            "producto"
-          ]
-        },
-        {
-          "termino": "Costo unitario",
-          "pista": "¿Cómo se calcula cuánto cuesta fabricar una sola unidad?",
-          "palabras_clave": [
-            "dividir",
-            "total",
-            "cantidad",
-            "unidad",
-            "precio",
-            "rentabilidad"
-          ]
-        }
-      ]
-    },
-    "n8_causa_efecto": {
-      "paginas_referencia": "9-13",
-      "causas": [
-        {
-          "id": 0,
-          "emoji": "📈",
-          "text": "Una empresa aumenta su volumen de producción"
-        },
-        {
-          "id": 1,
-          "emoji": "❌",
-          "text": "Una empresa desconoce sus costos reales"
-        },
-        {
-          "id": 2,
-          "emoji": "🛡️",
-          "text": "Se invierte en prevención y control de calidad"
-        },
-        {
-          "id": 3,
-          "emoji": "💥",
-          "text": "Un producto defectuoso llega al cliente"
-        }
-      ],
-      "efectos": [
-        {
-          "id": 0,
-          "causa_id": 0,
-          "emoji": "💸",
-          "text": "Aumentan los costos variables totales"
-        },
-        {
-          "id": 1,
-          "causa_id": 1,
-          "emoji": "⚠️",
-          "text": "Puede estar vendiendo a pérdida sin saberlo"
-        },
-        {
-          "id": 2,
-          "causa_id": 2,
-          "emoji": "✅",
-          "text": "Se reducen errores y se evitan fallas externas costosas"
-        },
-        {
-          "id": 3,
-          "causa_id": 3,
-          "emoji": "💔",
-          "text": "Genera devoluciones, pérdida de clientes y reputación dañada"
-        }
-      ]
-    },
-    "n9_ordenar_proceso": {
-      "consigna": "Ordená los pasos para calcular si un negocio es rentable:",
-      "paginas_referencia": "12",
-      "pasos_en_orden_correcto": [
-        {
-          "id": 0,
-          "emoji": "📌",
-          "text": "Identificar los costos fijos"
-        },
-        {
-          "id": 1,
-          "emoji": "📈",
-          "text": "Calcular los costos variables totales"
-        },
-        {
-          "id": 2,
-          "emoji": "➕",
-          "text": "Sumar para obtener el Costo Total"
-        },
-        {
-          "id": 3,
-          "emoji": "➗",
-          "text": "Dividir por la cantidad producida para el Costo Unitario"
-        },
-        {
-          "id": 4,
-          "emoji": "💡",
-          "text": "Comparar con el precio de venta para evaluar rentabilidad"
-        }
-      ]
-    },
-    "n10_comparador": {
-      "paginas_referencia": "9-11",
-      "concepto_a": {
-        "nombre": "Costo Fijo",
-        "emoji": "📌",
-        "color": "#6366F1"
-      },
-      "concepto_b": {
-        "nombre": "Costo Variable",
-        "emoji": "📈",
-        "color": "#EC4899"
-      }
-    }
-  },
-  "cierre": {
-    "glosario": [
-      {
-        "emoji": "🧠",
-        "termino": "Administración de la Producción",
-        "categoria": "Concepto base",
-        "definicion": "Conjunto de funciones (planificar, organizar, dirigir y controlar) para lograr la máxima eficiencia en la fabricación de bienes o servicios."
-      },
-      {
-        "emoji": "🗺️",
-        "termino": "Planificación estratégica",
-        "categoria": "Planificación",
-        "definicion": "Nivel de planificación de largo plazo que define la visión, misión y objetivos generales de la empresa."
-      },
-      {
-        "emoji": "🏭",
-        "termino": "Organización industrial",
-        "categoria": "Organización",
-        "definicion": "Estructura física de la fábrica: distribución del espacio, layout de máquinas y flujos de materiales."
-      },
-      {
-        "emoji": "📋",
-        "termino": "Organización funcional",
-        "categoria": "Organización",
-        "definicion": "División de tareas y responsabilidades entre departamentos como Producción, Calidad, Logística y Administración."
-      },
-      {
-        "emoji": "⭐",
-        "termino": "Calidad",
-        "categoria": "Calidad",
-        "definicion": "Cumplir o superar las expectativas del cliente en cuanto a durabilidad, confiabilidad, usabilidad, estética y seguridad."
-      },
-      {
-        "emoji": "🔄",
-        "termino": "Kaizen",
-        "categoria": "Mejora continua",
-        "definicion": "Filosofía japonesa de mejora continua basada en pequeños cambios constantes que involucran a todos los empleados y eliminan desperdicios."
-      },
-      {
-        "emoji": "🔁",
-        "termino": "Ciclo PDCA",
-        "categoria": "Mejora continua",
-        "definicion": "Ciclo de mejora continua compuesto por Planificar (Plan), Hacer (Do), Verificar (Check) y Actuar (Act)."
-      },
-      {
-        "emoji": "📌",
-        "termino": "Costo fijo",
-        "categoria": "Costos",
-        "definicion": "Costo que no varía con el volumen de producción; se paga igual independientemente de cuánto se produce."
-      },
-      {
-        "emoji": "📈",
-        "termino": "Costo variable",
-        "categoria": "Costos",
-        "definicion": "Costo que aumenta o disminuye según la cantidad producida; como la materia prima y la mano de obra directa."
-      },
-      {
-        "emoji": "🎯",
-        "termino": "Costo directo",
-        "categoria": "Costos",
-        "definicion": "Costo que puede asignarse directamente a cada unidad producida, como la tela en una remera o la madera en un mueble."
-      },
-      {
-        "emoji": "🏛️",
-        "termino": "Costo indirecto",
-        "categoria": "Costos",
-        "definicion": "Costo que no puede asignarse a una sola unidad producida, como el alquiler de la fábrica o el sueldo del supervisor general."
-      },
-      {
-        "emoji": "🇦🇷",
-        "termino": "Normas IRAM",
-        "categoria": "Normalización",
-        "definicion": "Estándares argentinos de calidad, seguridad y funcionamiento establecidos por el Instituto Argentino de Normalización y Certificación, conectados con las normas ISO internacionales."
-      }
-    ],
-    "recursos": [
-      {
-        "tipo": "🎬 Video",
-        "title": "¿Qué es la Administración de la Producción? - Canal de Economía y Negocios",
-        "desc": "Video introductorio sobre las funciones de la administración de la producción y cómo se coordinan los recursos en una fábrica.",
-        "nivel": "Introductorio",
-        "color": "#EC4899"
-      },
-      {
-        "tipo": "🎬 Video",
-        "title": "Kaizen y mejora continua explicados - YouTube Educativo",
-        "desc": "Video que explica el concepto Kaizen, el ciclo PDCA y cómo se aplica la mejora continua en empresas reales.",
-        "nivel": "Introductorio",
-        "color": "#10B981"
-      },
-      {
-        "tipo": "🌐 Web",
-        "title": "IRAM - Instituto Argentino de Normalización y Certificación",
-        "desc": "Sitio oficial del IRAM donde se pueden consultar las normas argentinas de calidad y su vinculación con estándares ISO.",
-        "nivel": "Intermedio",
-        "color": "#3B82F6"
-      },
-      {
-        "tipo": "📄 Artículo",
-        "title": "Costos industriales: fijos, variables, directos e indirectos",
-        "desc": "Artículo de referencia para profundizar en la clasificación de costos, con ejemplos de empresas industriales reales.",
-        "nivel": "Intermedio",
-        "color": "#F59E0B"
-      },
-      {
-        "tipo": "📖 Libro",
-        "title": "Administración de Operaciones - Heizer y Render",
-        "desc": "Libro clásico de referencia sobre planificación, calidad, costos y gestión de la producción industrial.",
-        "nivel": "Avanzado",
-        "color": "#6366F1"
-      }
-    ]
-  },
-  "senales": {
-    "conceptos_clave": [
-      {
-        "emoji": "🧠",
-        "termino": "Administración de la Producción",
-        "color": "#6366F1",
-        "definicion": "Conjunto de funciones (planificar, organizar, dirigir y controlar) para lograr la máxima eficiencia en la fabricación de bienes o servicios, coordinando recursos humanos, materiales y tecnológicos.",
-        "importancia": "Es la idea central del capítulo 1: sin ella, la fábrica improvisa; con ella, cada decisión está orientada a un objetivo claro."
-      },
-      {
-        "emoji": "🗺️",
-        "termino": "Planificación Industrial",
-        "color": "#3B82F6",
-        "definicion": "Proceso de definir qué, cómo, cuándo y cuánto producir, en tres niveles: estratégico (largo plazo), táctico (mediano plazo) y operativo (día a día).",
-        "importancia": "Sin planificación, una empresa no puede cumplir con sus clientes ni usar bien sus recursos."
-      },
-      {
-        "emoji": "⭐",
-        "termino": "Calidad Industrial",
-        "color": "#10B981",
-        "definicion": "Capacidad de un producto o servicio de cumplir o superar las expectativas del cliente, evaluada en diseño, conformidad y servicio posventa.",
-        "importancia": "Invertir en calidad es más barato que pagar las consecuencias de los errores: devoluciones, pérdida de clientes y reputación dañada."
-      },
-      {
-        "emoji": "💰",
-        "termino": "Costos Industriales",
-        "color": "#EC4899",
-        "definicion": "Todos los gastos necesarios para fabricar un producto, clasificados como fijos o variables, y directos o indirectos.",
-        "importancia": "Sin conocer los costos, una empresa puede estar vendiendo a pérdida sin saberlo. Son la base para fijar precios y evaluar rentabilidad."
-      }
-    ],
-    "semaforo_conceptos": [
-      {
-        "emoji": "🧠",
-        "termino": "Administración de la Producción"
-      },
-      {
-        "emoji": "🗺️",
-        "termino": "Niveles de planificación"
-      },
-      {
-        "emoji": "⭐",
-        "termino": "Tipos de calidad"
-      },
-      {
-        "emoji": "🔄",
-        "termino": "Kaizen y PDCA"
-      },
-      {
-        "emoji": "💰",
-        "termino": "Costos fijos y variables"
-      }
-    ],
-    "postits_conceptos": [
-      "Eficiencia",
+    {
+     "id": "calidad",
+     "emoji": "⭐",
+     "title": "Calidad",
+     "color": "#10B981",
+     "items": [
+      "Calidad de diseño",
       "Calidad de conformidad",
-      "Costo unitario",
-      "Fallas externas"
-    ]
-  },
-  "relectura": {
-    "tribunal": {
-      "titulo_debate": "¿Es la calidad siempre una inversión rentable, o a veces conviene aceptar cierto nivel de error para reducir costos?",
-      "contexto": "La unidad plantea que la calidad NO es un gasto sino una inversión, y que las fallas externas pueden costar hasta 10 veces más que la prevención. El debate es pensar si siempre vale la pena invertir al máximo en calidad, o si en ciertos contextos un nivel de error aceptable es más eficiente.",
-      "roles": [
-        {
-          "id": "fiscal",
-          "emoji": "⭐",
-          "label": "A favor de invertir en calidad",
-          "desc": "Defendé que la prevención y el control de calidad siempre ahorran más dinero del que cuestan, y que los errores siempre dañan la reputación.",
-          "color": "#10B981"
-        },
-        {
-          "id": "defensa",
-          "emoji": "💰",
-          "label": "A favor de aceptar cierto margen de error",
-          "desc": "Defendé que en producción masiva o de bajo costo, controlar cada unidad puede ser más caro que asumir una tasa de fallas pequeña.",
-          "color": "#EC4899"
-        },
-        {
-          "id": "juez",
-          "emoji": "⚖️",
-          "label": "Posición equilibrada",
-          "desc": "Proponé cómo una empresa podría encontrar el punto óptimo entre inversión en calidad y control de costos según el tipo de producto.",
-          "color": "#6366F1"
-        }
-      ]
+      "Calidad de servicio",
+      "Kaizen y ciclo PDCA"
+     ]
     },
-    "tesis": {
-      "consigna": "Formulá una tesis sobre cuál es la función más importante de la Administración de la Producción y por qué. Incluí: (1) tu postura, (2) dos argumentos a favor con ejemplos concretos, (3) un contraargumento posible, y (4) una conclusión bien fundamentada."
-    },
-    "critica": {
-      "consigna": "Analizá críticamente la unidad: ¿qué tensiones encontrás entre planificar bien, mantener calidad y reducir costos? ¿Siempre se puede lograr las tres cosas a la vez? ¿Qué decisiones te parecieron más difíciles de tomar como si fueras el responsable de una fábrica?"
+    {
+     "id": "costos",
+     "emoji": "💰",
+     "title": "Costos Industriales",
+     "color": "#F59E0B",
+     "items": [
+      "Costos fijos e indirectos",
+      "Costos variables y directos",
+      "Costo total = fijos + variables",
+      "Costo unitario = total ÷ cantidad"
+     ]
     }
-  },
-  "cruces": {
-    "consigna_general": "Elegí un tema de cada bloque y preparalo para explicárselo a un compañero con ejemplos del mundo real. Podés usar cuadro comparativo, esquema, mini exposición o infografía.",
-    "bloques": [
-      {
-        "id": "a",
-        "emoji": "🧠",
-        "titulo": "BLOQUE A: Administración y Planificación",
-        "color": "#6366F1",
-        "temas_sugeridos": [
-          "Las 4 funciones de la Administración de la Producción",
-          "Las 4 decisiones clave: qué, cuánto, cómo y cuándo producir",
-          "Diferencias entre planificación estratégica, táctica y operativa",
-          "Organización industrial vs. organización funcional",
-          "Por qué una fábrica que no planifica improvisa y pierde eficiencia"
-        ],
-        "placeholder": "Escribí acá el tema que elegiste, el ejemplo que vas a usar y cómo lo explicarías..."
-      },
-      {
-        "id": "b",
-        "emoji": "⭐",
-        "titulo": "BLOQUE B: Calidad y Mejora Continua",
-        "color": "#10B981",
-        "temas_sugeridos": [
-          "Diferencia entre calidad de diseño, de conformidad y de servicio",
-          "Kaizen: pequeños cambios que generan grandes mejoras",
-          "El ciclo PDCA y cómo se aplica en una fábrica real",
-          "Normas IRAM y su conexión con el mercado internacional",
-          "Por qué la calidad es una inversión y no un gasto"
-        ],
-        "placeholder": "Escribí acá el tema que elegiste, el ejemplo que vas a usar y cómo lo explicarías..."
-      },
-      {
-        "id": "c",
-        "emoji": "💰",
-        "titulo": "BLOQUE C: Costos Industriales",
-        "color": "#EC4899",
-        "temas_sugeridos": [
-          "Clasificación de costos: fijos, variables, directos e indirectos",
-          "Cómo calcular el costo total y el costo unitario",
-          "Ejemplo completo de la fábrica de remeras o de zapatillas",
-          "Las 4 categorías de costos de no calidad",
-          "Por qué una empresa puede estar vendiendo a pérdida sin saberlo"
-        ],
-        "placeholder": "Escribí acá el tema que elegiste, el ejemplo que vas a usar y cómo lo explicarías..."
-      }
-    ]
-  },
-  "autotest": {
-    "banco_respuestas_docente": [
-      "1. B - Lograr la máxima eficiencia con los recursos disponibles (p. 5)",
-      "2. C - Planificación estratégica (p. 6)",
-      "3. C - Cómo se estructura físicamente el espacio: layout, flujos y áreas (p. 7)",
-      "4. B - Calidad de conformidad (p. 7)",
-      "5. C - Cambio para mejorar (p. 8)",
-      "6. D - Fijo e indirecto (p. 9, 11)",
-      "7. C - Costo Total ÷ Cantidad Producida (p. 12)",
-      "8. B - Porque evita costos mucho mayores por fallas, devoluciones y pérdida de clientes (p. 12-13)",
-      "9. D - Fallas externas (p. 13)",
-      "10. C - IRAM (p. 8)",
-      "11. VERDADERO - Una buena administración anticipa, organiza y controla cada paso (p. 6)",
-      "12. FALSO - La tela es variable y directa, no fija e indirecta (p. 10-11)",
-      "13. VERDADERO - La planificación táctica cubre mediano plazo con recursos y cronogramas (p. 6)",
-      "14. FALSO - El ciclo PDCA es Planificar, Hacer, Verificar y Actuar (p. 8)",
-      "15. VERDADERO - Sin conocer los costos se puede fijar un precio menor al costo total (p. 9)"
-    ],
-    "preguntas": [
-      {
-        "pregunta": "¿Cuál es el objetivo principal de la Administración de la Producción?",
-        "opciones": [
-          "Aumentar los precios para maximizar ganancias",
-          "Lograr la máxima eficiencia con los recursos disponibles",
-          "Eliminar la mano de obra del proceso productivo",
-          "Reducir la calidad para bajar costos"
-        ],
-        "correcta": 1,
-        "explicacion": "El material define que la Administración de la Producción busca la máxima eficiencia con los recursos disponibles para satisfacer la demanda del mercado. (p. 5)"
-      },
-      {
-        "pregunta": "¿Qué tipo de planificación se ocupa de las metas a largo plazo, la visión y misión de la empresa?",
-        "opciones": [
-          "Planificación operativa",
-          "Planificación táctica",
-          "Planificación estratégica",
-          "Planificación funcional"
-        ],
-        "correcta": 2,
-        "explicacion": "La planificación estratégica define metas a largo plazo, la visión, la misión y los objetivos generales del negocio. (p. 6)"
-      },
-      {
-        "pregunta": "¿A qué se refiere la organización industrial de una fábrica?",
-        "opciones": [
-          "Cómo se dividen las tareas entre departamentos",
-          "Cómo se distribuyen los sueldos entre los empleados",
-          "Cómo se estructura físicamente el espacio: layout, flujos y áreas",
-          "Cómo se definen los objetivos del negocio"
-        ],
-        "correcta": 2,
-        "explicacion": "La organización industrial se refiere a la estructura física: disposición de máquinas, flujos de materiales y distribución de áreas de trabajo. (p. 7)"
-      },
-      {
-        "pregunta": "¿Qué tipo de calidad verifica que el producto terminado coincida con las especificaciones planificadas?",
-        "opciones": [
-          "Calidad de diseño",
-          "Calidad de conformidad",
-          "Calidad de servicio",
-          "Calidad de prevención"
-        ],
-        "correcta": 1,
-        "explicacion": "La calidad de conformidad verifica que el producto fabricado coincida exactamente con las especificaciones planificadas. (p. 7)"
-      },
-      {
-        "pregunta": "¿Qué significa Kaizen?",
-        "opciones": [
-          "Control estadístico de calidad",
-          "Sistema de producción en masa japonés",
-          "Cambio para mejorar",
-          "Norma internacional de certificación"
-        ],
-        "correcta": 2,
-        "explicacion": "Kaizen es una palabra japonesa que significa 'cambio para mejorar', basado en pequeños cambios constantes aplicados todos los días. (p. 8)"
-      },
-      {
-        "pregunta": "Una fábrica de remeras paga $80.000 de alquiler mensual produzca 10 o 1000 remeras. ¿Cómo se clasifica ese costo?",
-        "opciones": [
-          "Variable y directo",
-          "Variable e indirecto",
-          "Fijo y directo",
-          "Fijo e indirecto"
-        ],
-        "correcta": 3,
-        "explicacion": "El alquiler es fijo porque no cambia con el volumen de producción, e indirecto porque no se puede asignar a una sola remera. (p. 9, 11)"
-      },
-      {
-        "pregunta": "¿Cuál es la fórmula del Costo Unitario?",
-        "opciones": [
-          "Costos Fijos + Costos Variables",
-          "Costo Total × Cantidad Producida",
-          "Costo Total ÷ Cantidad Producida",
-          "Costos Variables ÷ Costos Fijos"
-        ],
-        "correcta": 2,
-        "explicacion": "El costo unitario se obtiene dividiendo el Costo Total por la cantidad de unidades producidas. Es la base para evaluar rentabilidad. (p. 12)"
-      },
-      {
-        "pregunta": "¿Por qué el material afirma que la calidad NO es un gasto sino una inversión?",
-        "opciones": [
-          "Porque permite cobrar precios más altos",
-          "Porque evita costos mucho mayores por fallas, devoluciones y pérdida de clientes",
-          "Porque reduce el número de empleados necesarios",
-          "Porque elimina la necesidad de planificar"
-        ],
-        "correcta": 1,
-        "explicacion": "Invertir en calidad evita costos de fallas externas (devoluciones, garantías, pérdida de clientes) que pueden ser hasta 10 veces más altos que la prevención. (p. 12-13)"
-      },
-      {
-        "pregunta": "¿Cuál de las siguientes es la categoría más costosa dentro de los costos de no calidad?",
-        "opciones": [
-          "Prevención",
-          "Evaluación",
-          "Fallas internas",
-          "Fallas externas"
-        ],
-        "correcta": 3,
-        "explicacion": "Las fallas externas (garantías, devoluciones, quejas después de la entrega) son hasta 10 veces más costosas que la prevención. (p. 13)"
-      },
-      {
-        "pregunta": "¿Qué organismo argentino establece normas de calidad, seguridad y funcionamiento para productos y servicios?",
-        "opciones": [
-          "ISO",
-          "BCRA",
-          "IRAM",
-          "AFIP"
-        ],
-        "correcta": 2,
-        "explicacion": "El IRAM (Instituto Argentino de Normalización y Certificación) establece el 'sello' de calidad argentino, conectado con estándares internacionales como la ISO. (p. 8)"
-      }
-    ],
-    "verdadero_falso": [
-      {
-        "texto": "Una buena administración de la producción no improvisa: anticipa, organiza y controla cada paso del proceso.",
-        "correcto": true,
-        "explicacion": "Verdadero. Así aparece textualmente en el material como idea para recordar sobre la Administración de la Producción. (p. 6)"
-      },
-      {
-        "texto": "La tela utilizada para fabricar remeras es un costo fijo e indirecto.",
-        "correcto": false,
-        "explicacion": "Falso. La tela es un costo variable (cambia con la cantidad producida) y directo (se puede asignar a cada remera). (p. 10-11)"
-      },
-      {
-        "texto": "La planificación táctica se ocupa de metas a mediano plazo como recursos, presupuestos y cronogramas.",
-        "correcto": true,
-        "explicacion": "Verdadero. El material define la planificación táctica como planes a mediano plazo (meses) que responden a cómo llegar a las metas. (p. 6)"
-      },
-      {
-        "texto": "El ciclo PDCA se compone de Planificar, Dirigir, Crear y Aplicar.",
-        "correcto": false,
-        "explicacion": "Falso. El ciclo PDCA es Planificar (Plan), Hacer (Do), Verificar (Check) y Actuar (Act). (p. 8)"
-      },
-      {
-        "texto": "Una empresa que desconoce sus costos puede estar vendiendo a pérdida sin saberlo.",
-        "correcto": true,
-        "explicacion": "Verdadero. El material lo destaca como advertencia: sin conocer los costos, una empresa puede fijar un precio de venta menor al costo total. (p. 9)"
-      }
-    ]
-  },
-  "sabias": {
-    "flip_cards": [
-      {
-        "emoji": "👕",
-        "color": "#3B82F6",
-        "frente": "Una remera puede costar $300 fabricarla aunque se venda a $400: el margen es más chico de lo que parece",
-        "dorso": "El ejemplo de la unidad muestra que sin sumar bien los costos fijos y variables (alquiler, sueldos, tela, costura), una empresa puede creer que gana más de lo que realmente gana. Conocer el costo unitario es la base para no vender a pérdida."
-      },
-      {
-        "emoji": "🔄",
-        "color": "#10B981",
-        "frente": "Kaizen nació en Japón y hoy se aplica en fábricas, hospitales, escuelas y startups de todo el mundo",
-        "dorso": "La idea de mejorar un poco cada día, eliminar lo que no agrega valor e involucrar a todos los empleados no es solo una técnica industrial: es una filosofía de trabajo. Empresas como Toyota la convirtieron en su ventaja competitiva más duradera."
-      },
-      {
-        "emoji": "💸",
-        "color": "#EC4899",
-        "frente": "Las fallas externas pueden costar hasta 10 veces más que haberlas prevenido",
-        "dorso": "Cuando un producto llega defectuoso al cliente, los costos se multiplican: garantías, devoluciones, tiempo de atención, reputación dañada y clientes que no vuelven. Invertir en control de calidad antes de producir es siempre más barato que reparar el daño después."
-      }
-    ],
-    "linea_de_tiempo": [
-      {
-        "emoji": "🤔",
-        "year": "Sin planificación",
-        "text": "La fábrica improvisa: no sabe cuánto producir, los materiales faltan o sobran, y los plazos no se cumplen."
-      },
-      {
-        "emoji": "📋",
-        "year": "Con planificación operativa",
-        "text": "Las tareas del día están definidas: cada persona sabe qué hace, con qué y cuándo. Se reducen los tiempos muertos."
-      },
-      {
-        "emoji": "📆",
-        "year": "Con planificación táctica",
-        "text": "Los recursos del trimestre están organizados: presupuestos, cronogramas y metas de producción coordinadas."
-      },
-      {
-        "emoji": "🌐",
-        "year": "Con planificación estratégica",
-        "text": "La empresa tiene visión de futuro: sabe hacia dónde va, qué mercados apunta y cómo seguir creciendo."
-      },
-      {
-        "emoji": "🏆",
-        "year": "Con calidad + costos controlados",
-        "text": "Produce bien, al precio justo, satisface al cliente y es rentable. Eso es una producción verdaderamente eficiente."
-      }
-    ],
-    "encuesta": {
-      "pregunta": "¿Qué concepto de esta unidad te parece más importante para una empresa real?",
-      "opciones": [
-        {
-          "emoji": "🧠",
-          "text": "La planificación: sin ella todo es improvisación",
-          "votos_iniciales": 28
-        },
-        {
-          "emoji": "⭐",
-          "text": "La calidad: hacerlo bien desde el principio ahorra mucho",
-          "votos_iniciales": 41
-        },
-        {
-          "emoji": "💰",
-          "text": "Los costos: si no los conocés, podés estar perdiendo sin saberlo",
-          "votos_iniciales": 35
-        }
-      ]
-    }
+   ]
   }
+ },
+ "nucleos": [
+  {
+   "id": "a",
+   "bloque_info": {
+    "id": "a",
+    "emoji": "🧠",
+    "titulo": "BLOQUE A: Diseño, Administración y Planificación",
+    "color": "#6366F1",
+    "paginas": [
+     4,
+     5,
+     6,
+     7
+    ]
+   },
+   "actividades": {
+    "n1_ordenar_cronologicamente": {
+     "consigna": "Ordená las 4 funciones de la Administración de la Producción según la lógica de gestión de un proceso:",
+     "paginas_referencia": "5",
+     "items": [
+      {
+       "id": 0,
+       "emoji": "📋",
+       "text": "Planificar la producción"
+      },
+      {
+       "id": 1,
+       "emoji": "🗂️",
+       "text": "Organizar los recursos"
+      },
+      {
+       "id": 2,
+       "emoji": "🎯",
+       "text": "Dirigir las operaciones"
+      },
+      {
+       "id": 3,
+       "emoji": "✅",
+       "text": "Controlar los resultados"
+      }
+     ],
+     "orden_correcto": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    "n2_clasificador": {
+     "consigna": "Clasificá cada decisión según corresponda a la Planificación o a la Organización de la producción:",
+     "paginas_referencia": "5-6",
+     "categorias": [
+      {
+       "name": "Planificación",
+       "emoji": "📋",
+       "color": "#6366F1"
+      },
+      {
+       "name": "Organización",
+       "emoji": "🗂️",
+       "color": "#3B82F6"
+      }
+     ],
+     "items": [
+      {
+       "id": 0,
+       "text": "Definir qué producir y en qué cantidad",
+       "categoria_correcta": 0
+      },
+      {
+       "id": 1,
+       "text": "Distribuir máquinas y herramientas",
+       "categoria_correcta": 1
+      },
+      {
+       "id": 2,
+       "text": "Establecer metas a largo plazo",
+       "categoria_correcta": 0
+      },
+      {
+       "id": 3,
+       "text": "Asignar personas a cada tarea",
+       "categoria_correcta": 1
+      },
+      {
+       "id": 4,
+       "text": "Organizar los cronogramas de producción",
+       "categoria_correcta": 0
+      },
+      {
+       "id": 5,
+       "text": "Distribuir responsabilidades por departamentos",
+       "categoria_correcta": 1
+      }
+     ]
+    },
+    "n3_completar_mapa": {
+     "paginas_referencia": "5-6",
+     "blanks": [
+      {
+       "id": "b1",
+       "texto_antes": "El objetivo principal de la Administración de la Producción es lograr la máxima",
+       "respuesta_correcta": "eficiencia",
+       "pista": "E_________"
+      },
+      {
+       "id": "b2",
+       "texto_antes": "La planificación operativa se ocupa de las acciones del",
+       "respuesta_correcta": "día a día",
+       "pista": "D__ _ D___"
+      },
+      {
+       "id": "b3",
+       "texto_antes": "La planificación estratégica define las metas a",
+       "respuesta_correcta": "largo plazo",
+       "pista": "L_____ P____"
+      }
+     ]
+    },
+    "n4_verdadero_falso": {
+     "paginas_referencia": "4-7",
+     "afirmaciones": [
+      {
+       "texto": "La Administración de la Producción se encarga de coordinar recursos humanos, materiales y tecnológicos.",
+       "correcto": true,
+       "explicacion": "Verdadero. Así se define en el material: coordina todos esos recursos para crear productos o servicios eficientemente."
+      },
+      {
+       "texto": "La planificación táctica se ocupa de las decisiones del día a día, como los turnos de trabajo.",
+       "correcto": false,
+       "explicacion": "Falso. Las decisiones del día a día corresponden a la planificación operativa. La táctica se ocupa del mediano plazo."
+      },
+      {
+       "texto": "La organización industrial se refiere a cómo se distribuyen las tareas entre personas y departamentos.",
+       "correcto": false,
+       "explicacion": "Falso. Esa es la organización funcional. La industrial se refiere al espacio físico: layout, flujos y áreas de trabajo."
+      }
+     ]
+    },
+    "n5_relacionar_columnas": {
+     "paginas_referencia": "5-6",
+     "pares": [
+      {
+       "izquierda": "¿Qué producir?",
+       "derecha": "Definir el producto según la necesidad del mercado",
+       "emoji": "🎁"
+      },
+      {
+       "izquierda": "¿Cuánto producir?",
+       "derecha": "Estimar la demanda y evitar faltantes o excesos",
+       "emoji": "📊"
+      },
+      {
+       "izquierda": "¿Cómo producir?",
+       "derecha": "Elegir métodos, máquinas y recursos más adecuados",
+       "emoji": "🔧"
+      },
+      {
+       "izquierda": "¿Cuándo producir?",
+       "derecha": "Organizar tiempos y prioridades para cumplir plazos",
+       "emoji": "🕐"
+      }
+     ]
+    },
+    "n6_palabra_intrusa": {
+     "paginas_referencia": "5-7",
+     "grupos": [
+      {
+       "id": 0,
+       "emoji": "🧠",
+       "pregunta": "¿Cuál NO es una función de la Administración de la Producción?",
+       "paginas": "5",
+       "palabras": [
+        {
+         "text": "Planificar",
+         "es_intrusa": false
+        },
+        {
+         "text": "Organizar",
+         "es_intrusa": false
+        },
+        {
+         "text": "Controlar",
+         "es_intrusa": false
+        },
+        {
+         "text": "Publicitar",
+         "es_intrusa": true
+        }
+       ],
+       "explicacion": "Publicitar no es una función de la Administración de la Producción. Las cuatro funciones son planificar, organizar, dirigir y controlar."
+      },
+      {
+       "id": 1,
+       "emoji": "🗺️",
+       "pregunta": "¿Cuál NO es un nivel de planificación industrial?",
+       "paginas": "6",
+       "palabras": [
+        {
+         "text": "Estratégica",
+         "es_intrusa": false
+        },
+        {
+         "text": "Táctica",
+         "es_intrusa": false
+        },
+        {
+         "text": "Operativa",
+         "es_intrusa": false
+        },
+        {
+         "text": "Financiera",
+         "es_intrusa": true
+        }
+       ],
+       "explicacion": "El material describe tres niveles: estratégico, táctico y operativo. La planificación financiera no es uno de esos niveles."
+      }
+     ]
+    },
+    "n8_causa_efecto": {
+     "paginas_referencia": "5-7",
+     "causas": [
+      {
+       "id": 0,
+       "emoji": "📋",
+       "text": "Una empresa no planifica su producción"
+      },
+      {
+       "id": 1,
+       "emoji": "🗂️",
+       "text": "Se organiza bien el espacio físico (layout) de la fábrica"
+      },
+      {
+       "id": 2,
+       "emoji": "✅",
+       "text": "Se controlan los resultados respecto de lo planificado"
+      },
+      {
+       "id": 3,
+       "emoji": "🏭",
+       "text": "La organización industrial y funcional trabajan juntas"
+      }
+     ],
+     "efectos": [
+      {
+       "id": 0,
+       "causa_id": 0,
+       "emoji": "❗",
+       "text": "Se improvisa y no se cumplen plazos ni objetivos"
+      },
+      {
+       "id": 1,
+       "causa_id": 1,
+       "emoji": "🚀",
+       "text": "Mejora el flujo de materiales y la eficiencia de los movimientos"
+      },
+      {
+       "id": 2,
+       "causa_id": 2,
+       "emoji": "🔍",
+       "text": "Se detectan desvíos y se pueden corregir errores a tiempo"
+      },
+      {
+       "id": 3,
+       "causa_id": 3,
+       "emoji": "⚙️",
+       "text": "La fábrica opera como un sistema coordinado y eficiente"
+      }
+     ]
+    },
+    "n9_ordenar_proceso": {
+     "consigna": "Ordená los tres niveles de planificación de mayor alcance temporal a menor:",
+     "paginas_referencia": "6",
+     "pasos_en_orden_correcto": [
+      {
+       "id": 0,
+       "emoji": "🌐",
+       "text": "Planificación Estratégica (largo plazo)"
+      },
+      {
+       "id": 1,
+       "emoji": "📆",
+       "text": "Planificación Táctica (mediano plazo)"
+      },
+      {
+       "id": 2,
+       "emoji": "📅",
+       "text": "Planificación Operativa (día a día)"
+      }
+     ]
+    }
+   },
+   "autochequeo": [
+    {
+     "pregunta": "Según el apunte, ¿con qué se compara a la Administración de la Producción?",
+     "opciones": [
+      "Con la directora de orquesta de una fábrica",
+      "Con el motor que mueve todas las máquinas",
+      "Con el depósito donde se guardan los materiales",
+      "Con la caja donde se cobran las ventas"
+     ],
+     "correcta": 0,
+     "explicacion": "El apunte dice que la Administración de la Producción es como la directora de orquesta: sin ella cada músico tocaría por su cuenta y sería un caos. Repasá la página 5.",
+     "propuesta": true
+    },
+    {
+     "pregunta": "¿Cuáles son los tres niveles de planificación que presenta el apunte?",
+     "opciones": [
+      "Diaria, semanal y mensual",
+      "Industrial, funcional y comercial",
+      "Operativa, táctica y estratégica",
+      "Preventiva, evaluativa y correctiva"
+     ],
+     "correcta": 2,
+     "explicacion": "El apunte presenta tres niveles fundamentales de planificación: operativa (día a día), táctica (meses) y estratégica (años). Repasá la página 6.",
+     "propuesta": true
+    },
+    {
+     "pregunta": "¿Cómo se llama la disposición de máquinas y espacios dentro de una fábrica?",
+     "opciones": [
+      "Kaizen",
+      "Layout",
+      "Cronograma",
+      "Presupuesto"
+     ],
+     "correcta": 1,
+     "explicacion": "La organización industrial incluye el layout, que es la disposición de máquinas y espacios de la fábrica. Repasá la página 7.",
+     "propuesta": true
+    }
+   ],
+   "reflexion": {
+    "defini_con_tus_palabras": {
+     "paginas_referencia": "4-7",
+     "conceptos": [
+      {
+       "termino": "Administración de la Producción",
+       "pista": "¿Cómo explicarías el rol de 'directora de orquesta' de una fábrica?",
+       "palabras_clave": [
+        "coordinación",
+        "recursos",
+        "eficiencia",
+        "planificar",
+        "controlar",
+        "organizar"
+       ],
+       "respuesta_modelo": "Es el «cerebro» detrás de cómo se fabrican las cosas: coordina recursos humanos, materiales y tecnológicos para planificar, organizar, dirigir y controlar la producción. Su objetivo es lograr la máxima eficiencia con los recursos disponibles para satisfacer la demanda del mercado.",
+       "respuesta_modelo_propuesta": true
+      },
+      {
+       "termino": "Planificación estratégica",
+       "pista": "¿Qué define para el largo plazo y hacia dónde va la empresa?",
+       "palabras_clave": [
+        "largo plazo",
+        "visión",
+        "misión",
+        "objetivos",
+        "metas",
+        "empresa"
+       ],
+       "respuesta_modelo": "Es el nivel de planificación de largo plazo (años) que responde ¿qué queremos ser como empresa? Define la visión, la misión y los objetivos generales del negocio.",
+       "respuesta_modelo_propuesta": true
+      },
+      {
+       "termino": "Organización funcional",
+       "pista": "¿Cómo se reparten las tareas entre personas y departamentos?",
+       "palabras_clave": [
+        "responsabilidades",
+        "departamentos",
+        "roles",
+        "producción",
+        "calidad",
+        "logística"
+       ],
+       "respuesta_modelo": "Es la forma en que se dividen las tareas y responsabilidades entre personas y departamentos, como Producción, Calidad, Mantenimiento, Logística y Administración. Cada área tiene su rol específico para que todo funcione.",
+       "respuesta_modelo_propuesta": true
+      }
+     ]
+    },
+    "comparador": {
+     "paginas_referencia": "7",
+     "concepto_a": {
+      "nombre": "Organización Industrial",
+      "emoji": "🏭",
+      "color": "#6366F1"
+     },
+     "concepto_b": {
+      "nombre": "Organización Funcional",
+      "emoji": "📋",
+      "color": "#10B981"
+     },
+     "respuesta_modelo": {
+      "similitudes": [
+       "Son las dos dimensiones de la organización de una fábrica",
+       "Cuando trabajan juntas, la fábrica opera como un sistema coordinado y eficiente"
+      ],
+      "diferencias_a": [
+       "Se ocupa de la estructura física: el layout o disposición de máquinas y espacios",
+       "Ordena los flujos de materiales y el movimiento de productos a lo largo del proceso"
+      ],
+      "diferencias_b": [
+       "Se ocupa de cómo se dividen las tareas y responsabilidades entre personas",
+       "Se organiza por departamentos: Producción, Calidad, Mantenimiento, Logística y Administración"
+      ]
+     },
+     "respuesta_modelo_propuesta": true
+    },
+    "pregunta": {
+     "titulo": "¿Quién dirige la orquesta?",
+     "origen": "nueva",
+     "consigna": "En el Bloque A viste que la Administración de la Producción es como la directora de orquesta de una fábrica. Pensá en algo que se haya organizado en tu vida cotidiana (un cumpleaños, un torneo, una comida familiar o un trabajo en grupo) y explicá cómo se resolvió qué, cuánto, cómo y cuándo hacer. Usá al menos dos conceptos del bloque (funciones de la administración, decisiones clave, niveles de planificación, organización industrial o funcional) y contá qué pasa cuando se improvisa.",
+     "lineas_papel": 8,
+     "rubrica": {
+      "niveles": [
+       "Logrado",
+       "En proceso",
+       "A revisar"
+      ],
+      "puntaje_por_nivel": [
+       2,
+       1,
+       0
+      ],
+      "criterios": [
+       {
+        "criterio": "Usa conceptos del bloque",
+        "logrado": "Usa dos o más conceptos y los explica bien",
+        "en_proceso": "Nombra un concepto o los usa sin explicarlos",
+        "a_revisar": "No usa conceptos del bloque"
+       },
+       {
+        "criterio": "Da un ejemplo propio",
+        "logrado": "El ejemplo es de su vida y se relaciona con las decisiones clave",
+        "en_proceso": "Da un ejemplo pero no lo relaciona",
+        "a_revisar": "No da ejemplo"
+       },
+       {
+        "criterio": "Explica qué pasa al improvisar",
+        "logrado": "Dice qué falla sin planificación y por qué",
+        "en_proceso": "Lo menciona sin explicar",
+        "a_revisar": "No lo trata"
+       }
+      ],
+      "propuesta": true
+     },
+     "respuesta_modelo": "Para el cumpleaños de mi hermano tuvimos que decidir qué comida hacer, cuánta comprar según los invitados, cómo prepararla y cuándo empezar para llegar a tiempo. Mi mamá planificó y organizó los recursos: repartió las tareas y se aseguró de tener todo a mano. El año anterior improvisamos y faltó comida y todo salió tarde, como una fábrica que no planifica y no cumple con sus clientes."
+    }
+   },
+   "test_bloque": {
+    "titulo": "Test del bloque A",
+    "instrucciones": "Diez preguntas sobre todo el bloque. Se entrega una sola vez y queda la nota.",
+    "preguntas": [
+     {
+      "pregunta": "¿Qué tipos de recursos coordina la Administración de la Producción?",
+      "opciones": [
+       "Humanos, materiales y tecnológicos",
+       "Financieros, publicitarios y legales",
+       "Naturales, culturales y políticos",
+       "Comerciales, bancarios y contables"
+      ],
+      "correcta": 0,
+      "explicacion": "La Administración de la Producción coordina recursos humanos, materiales y tecnológicos para fabricar de manera eficiente. Repasá la página 5.",
+      "propuesta": true,
+      "numero": 1
+     },
+     {
+      "pregunta": "¿Qué función de la Administración de la Producción verifica si lo planificado se cumple y detecta desvíos a tiempo?",
+      "opciones": [
+       "Dirigir las operaciones",
+       "Organizar los recursos",
+       "Controlar los resultados",
+       "Planificar la producción"
+      ],
+      "correcta": 2,
+      "explicacion": "Controlar los resultados es verificar si se cumple lo planificado y detectar desvíos a tiempo para corregir errores. Repasá la página 5.",
+      "propuesta": true,
+      "numero": 2
+     },
+     {
+      "pregunta": "El encargado de un taller se asegura de que las herramientas y los materiales estén disponibles justo cuando se necesitan. ¿Qué función cumple?",
+      "opciones": [
+       "Controlar los resultados",
+       "Organizar los recursos",
+       "Planificar la producción",
+       "Dirigir las operaciones"
+      ],
+      "correcta": 1,
+      "explicacion": "Organizar los recursos es distribuir personas, materiales, máquinas y herramientas para que cada elemento esté disponible cuando se lo necesita. Repasá la página 5.",
+      "propuesta": true,
+      "numero": 3
+     },
+     {
+      "pregunta": "Durante el turno, una supervisora coordina las tareas del día para que todos trabajen de forma ordenada y alineada. ¿Qué función cumple?",
+      "opciones": [
+       "Organizar los recursos",
+       "Controlar los resultados",
+       "Planificar la producción",
+       "Dirigir las operaciones"
+      ],
+      "correcta": 3,
+      "explicacion": "Dirigir las operaciones es coordinar las tareas diarias para que el proceso avance sin trabas y todos trabajen alineados. Repasá la página 5.",
+      "propuesta": true,
+      "numero": 4
+     },
+     {
+      "pregunta": "Una fábrica estima la demanda para no quedarse con faltantes ni con excesos de mercadería. ¿Qué decisión clave está tomando?",
+      "opciones": [
+       "¿Qué producir?",
+       "¿Cuánto producir?",
+       "¿Cómo producir?",
+       "¿Cuándo producir?"
+      ],
+      "correcta": 1,
+      "explicacion": "Decidir cuánto producir es estimar la demanda y determinar los volúmenes necesarios para evitar faltantes o excesos. Repasá la página 6.",
+      "propuesta": true,
+      "numero": 5
+     },
+     {
+      "pregunta": "¿Qué se resuelve con la decisión clave «¿Cómo producir?»?",
+      "opciones": [
+       "Qué métodos, máquinas, procesos y recursos usar",
+       "Qué producto ofrecer según la necesidad del mercado",
+       "Qué tiempos, prioridades y secuencias seguir",
+       "Qué volumen fabricar según la demanda estimada"
+      ],
+      "correcta": 0,
+      "explicacion": "Decidir cómo producir es elegir los métodos, máquinas, procesos y recursos más adecuados para fabricar de manera eficiente. Repasá la página 6.",
+      "propuesta": true,
+      "numero": 6
+     },
+     {
+      "pregunta": "Un jefe de planta asigna los turnos de mañana y controla la producción del día. ¿A qué nivel de planificación corresponde?",
+      "opciones": [
+       "Planificación táctica",
+       "Planificación estratégica",
+       "Planificación operativa",
+       "Planificación funcional"
+      ],
+      "correcta": 2,
+      "explicacion": "La planificación operativa abarca las acciones del día a día: tareas concretas, asignación de turnos y control diario. Repasá la página 6.",
+      "propuesta": true,
+      "numero": 7
+     },
+     {
+      "pregunta": "Según el apunte, ¿qué le pasa a una empresa que no planifica?",
+      "opciones": [
+       "Produce más barato porque se ahorra tiempo de reuniones",
+       "Mejora su calidad porque cada uno trabaja a su manera",
+       "Gana más clientes porque se adapta a lo que va surgiendo",
+       "No puede cumplir con sus clientes ni usar bien sus recursos"
+      ],
+      "correcta": 3,
+      "explicacion": "El apunte dice que sin planificación una empresa no puede cumplir con sus clientes ni usar bien sus recursos. Repasá la página 6.",
+      "propuesta": true,
+      "numero": 8
+     },
+     {
+      "pregunta": "¿Qué áreas da el apunte como ejemplo de la organización funcional?",
+      "opciones": [
+       "Producción, Calidad, Mantenimiento, Logística y Administración",
+       "Layout, flujos de materiales y distribución de áreas de trabajo",
+       "Visión, misión y objetivos generales del negocio",
+       "Prevención, evaluación, fallas internas y fallas externas"
+      ],
+      "correcta": 0,
+      "explicacion": "La organización funcional divide tareas y responsabilidades entre departamentos como Producción, Calidad, Mantenimiento, Logística y Administración. Repasá la página 7.",
+      "propuesta": true,
+      "numero": 9
+     },
+     {
+      "pregunta": "Una fábrica cambia de lugar sus máquinas para que los materiales recorran menos distancia. ¿Qué dimensión de la organización está mejorando?",
+      "opciones": [
+       "La organización funcional",
+       "La organización industrial",
+       "La planificación estratégica",
+       "La calidad de servicio"
+      ],
+      "correcta": 1,
+      "explicacion": "Mover máquinas y ordenar los flujos de materiales tiene que ver con la estructura física de la fábrica, que es la organización industrial. Repasá la página 7.",
+      "propuesta": true,
+      "numero": 10
+     }
+    ]
+   },
+   "se_desbloquea_con": null,
+   "orden_papel": {
+    "n1_ordenar_cronologicamente": [
+     1,
+     3,
+     0,
+     2
+    ],
+    "n9_ordenar_proceso": [
+     0,
+     2,
+     1
+    ],
+    "n4_verdadero_falso": [
+     1,
+     2,
+     0
+    ],
+    "n5_relacionar_columnas": [
+     2,
+     1,
+     3,
+     0
+    ],
+    "n8_causa_efecto": [
+     1,
+     3,
+     2,
+     0
+    ]
+   }
+  },
+  {
+   "id": "b",
+   "bloque_info": {
+    "id": "b",
+    "emoji": "⭐",
+    "titulo": "BLOQUE B: Calidad y Mejora Continua",
+    "color": "#10B981",
+    "paginas": [
+     7,
+     8
+    ]
+   },
+   "actividades": {
+    "n1_ordenar_cronologicamente": {
+     "consigna": "Ordená el ciclo PDCA (mejora continua) en la secuencia correcta:",
+     "paginas_referencia": "8",
+     "items": [
+      {
+       "id": 0,
+       "emoji": "📋",
+       "text": "Planificar (Plan)"
+      },
+      {
+       "id": 1,
+       "emoji": "🔨",
+       "text": "Hacer (Do)"
+      },
+      {
+       "id": 2,
+       "emoji": "🔍",
+       "text": "Verificar (Check)"
+      },
+      {
+       "id": 3,
+       "emoji": "🔄",
+       "text": "Actuar (Act)"
+      }
+     ],
+     "orden_correcto": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    "n2_clasificador": {
+     "consigna": "Clasificá cada característica según corresponda a un tipo de calidad:",
+     "paginas_referencia": "7",
+     "categorias": [
+      {
+       "name": "Calidad de Diseño",
+       "emoji": "✏️",
+       "color": "#6366F1"
+      },
+      {
+       "name": "Calidad de Conformidad",
+       "emoji": "✅",
+       "color": "#10B981"
+      },
+      {
+       "name": "Calidad de Servicio",
+       "emoji": "🤝",
+       "color": "#F59E0B"
+      }
+     ],
+     "items": [
+      {
+       "id": 0,
+       "text": "El producto cumple con las especificaciones planificadas",
+       "categoria_correcta": 1
+      },
+      {
+       "id": 1,
+       "text": "El diseño responde a las necesidades reales del cliente",
+       "categoria_correcta": 0
+      },
+      {
+       "id": 2,
+       "text": "Tiempo de entrega y soporte técnico posventa",
+       "categoria_correcta": 2
+      },
+      {
+       "id": 3,
+       "text": "El producto terminado coincide con lo planificado",
+       "categoria_correcta": 1
+      },
+      {
+       "id": 4,
+       "text": "Atención al cliente después de la compra",
+       "categoria_correcta": 2
+      },
+      {
+       "id": 5,
+       "text": "Concepción del producto antes de fabricarse",
+       "categoria_correcta": 0
+      }
+     ]
+    },
+    "n3_completar_mapa": {
+     "paginas_referencia": "7-8",
+     "blanks": [
+      {
+       "id": "b1",
+       "texto_antes": "Kaizen es una palabra japonesa que significa",
+       "respuesta_correcta": "cambio para mejorar",
+       "pista": "C______ P___ M_____"
+      },
+      {
+       "id": "b2",
+       "texto_antes": "El IRAM es el Instituto Argentino de Normalización y",
+       "respuesta_correcta": "Certificación",
+       "pista": "C_____________"
+      },
+      {
+       "id": "b3",
+       "texto_antes": "La calidad significa cumplir o superar las expectativas del",
+       "respuesta_correcta": "cliente",
+       "pista": "C______"
+      }
+     ]
+    },
+    "n4_verdadero_falso": {
+     "paginas_referencia": "7-8",
+     "afirmaciones": [
+      {
+       "texto": "Kaizen propone grandes cambios radicales para mejorar la producción de golpe.",
+       "correcto": false,
+       "explicacion": "Falso. Kaizen se basa en pequeños cambios constantes aplicados todos los días, no en transformaciones radicales."
+      },
+      {
+       "texto": "Las normas IRAM están conectadas con estándares internacionales como las normas ISO.",
+       "correcto": true,
+       "explicacion": "Verdadero. El material explica que esta conexión permite que productos argentinos compitan en mercados globales."
+      },
+      {
+       "texto": "La calidad de conformidad evalúa si el producto está bien concebido desde el diseño.",
+       "correcto": false,
+       "explicacion": "Falso. Eso corresponde a la calidad de diseño. La conformidad verifica que el producto terminado coincida con las especificaciones planificadas."
+      }
+     ]
+    },
+    "n5_relacionar_columnas": {
+     "paginas_referencia": "7-8",
+     "pares": [
+      {
+       "izquierda": "Durabilidad",
+       "derecha": "Característica de calidad relacionada con la vida útil del producto",
+       "emoji": "🕰️"
+      },
+      {
+       "izquierda": "Kaizen",
+       "derecha": "Filosofía de mejora continua con pequeños cambios diarios",
+       "emoji": "🔄"
+      },
+      {
+       "izquierda": "Normas IRAM",
+       "derecha": "Estándares argentinos de calidad, seguridad y funcionamiento",
+       "emoji": "🇦🇷"
+      },
+      {
+       "izquierda": "Ciclo PDCA",
+       "derecha": "Planificar, Hacer, Verificar, Actuar: base de la mejora continua",
+       "emoji": "🔁"
+      }
+     ]
+    },
+    "n6_palabra_intrusa": {
+     "paginas_referencia": "7-8",
+     "grupos": [
+      {
+       "id": 0,
+       "emoji": "⭐",
+       "pregunta": "¿Cuál NO es una característica de la calidad mencionada en el material?",
+       "paginas": "7",
+       "palabras": [
+        {
+         "text": "Durabilidad",
+         "es_intrusa": false
+        },
+        {
+         "text": "Confiabilidad",
+         "es_intrusa": false
+        },
+        {
+         "text": "Seguridad",
+         "es_intrusa": false
+        },
+        {
+         "text": "Rentabilidad",
+         "es_intrusa": true
+        }
+       ],
+       "explicacion": "Rentabilidad no aparece como característica de la calidad. El material menciona durabilidad, confiabilidad, usabilidad, estética y seguridad."
+      },
+      {
+       "id": 1,
+       "emoji": "🔄",
+       "pregunta": "¿Cuál NO es un principio del concepto Kaizen?",
+       "paginas": "8",
+       "palabras": [
+        {
+         "text": "Eliminar desperdicios",
+         "es_intrusa": false
+        },
+        {
+         "text": "Involucrar a todos los empleados",
+         "es_intrusa": false
+        },
+        {
+         "text": "Optimizar procesos continuamente",
+         "es_intrusa": false
+        },
+        {
+         "text": "Aumentar el inventario de seguridad",
+         "es_intrusa": true
+        }
+       ],
+       "explicacion": "Aumentar el inventario no es un principio Kaizen; al contrario, Kaizen busca eliminar desperdicios, incluido el exceso de inventario."
+      }
+     ]
+    },
+    "n8_causa_efecto": {
+     "paginas_referencia": "7-8",
+     "causas": [
+      {
+       "id": 0,
+       "emoji": "❌",
+       "text": "Una empresa no invierte en calidad de diseño"
+      },
+      {
+       "id": 1,
+       "emoji": "🔄",
+       "text": "Se aplica el ciclo PDCA en la producción"
+      },
+      {
+       "id": 2,
+       "emoji": "✅",
+       "text": "Se certifica con normas IRAM"
+      },
+      {
+       "id": 3,
+       "emoji": "🌱",
+       "text": "Se implementa Kaizen involucrando a todos los empleados"
+      }
+     ],
+     "efectos": [
+      {
+       "id": 0,
+       "causa_id": 0,
+       "emoji": "💸",
+       "text": "El producto no satisface al cliente y genera costos de fallas"
+      },
+      {
+       "id": 1,
+       "causa_id": 1,
+       "emoji": "📈",
+       "text": "Se detectan problemas y se mejoran procesos de forma continua"
+      },
+      {
+       "id": 2,
+       "causa_id": 2,
+       "emoji": "🌍",
+       "text": "Los productos pueden competir en mercados internacionales"
+      },
+      {
+       "id": 3,
+       "causa_id": 3,
+       "emoji": "🏆",
+       "text": "Se genera una cultura de aprendizaje y mejora permanente"
+      }
+     ]
+    },
+    "n9_ordenar_proceso": {
+     "consigna": "Ordená los tipos de calidad según la secuencia lógica desde la concepción hasta el cliente:",
+     "paginas_referencia": "7",
+     "pasos_en_orden_correcto": [
+      {
+       "id": 0,
+       "emoji": "✏️",
+       "text": "Calidad de Diseño (antes de fabricar)"
+      },
+      {
+       "id": 1,
+       "emoji": "🏭",
+       "text": "Calidad de Conformidad (durante la fabricación)"
+      },
+      {
+       "id": 2,
+       "emoji": "🤝",
+       "text": "Calidad de Servicio (después de la entrega)"
+      }
+     ]
+    }
+   },
+   "autochequeo": [
+    {
+     "pregunta": "¿Cuál de estas es una de las características de la calidad que nombra el apunte?",
+     "opciones": [
+      "Publicidad",
+      "Durabilidad",
+      "Cantidad",
+      "Velocidad"
+     ],
+     "correcta": 1,
+     "explicacion": "El apunte nombra cinco características de la calidad: durabilidad, confiabilidad, usabilidad, estética y seguridad. Repasá la página 7.",
+     "propuesta": true
+    },
+    {
+     "pregunta": "Según el apunte, ¿de qué es la base el ciclo PDCA?",
+     "opciones": [
+      "De la organización funcional",
+      "De los costos fijos",
+      "De la planificación estratégica",
+      "De la mejora continua"
+     ],
+     "correcta": 3,
+     "explicacion": "El apunte dice que un ciclo de planificar, hacer, verificar y actuar (PDCA) es la base de la mejora continua. Repasá la página 8.",
+     "propuesta": true
+    },
+    {
+     "pregunta": "¿Con qué estándares internacionales están conectadas las normas argentinas?",
+     "opciones": [
+      "Con las normas ISO",
+      "Con el ciclo PDCA",
+      "Con el método Kaizen",
+      "Con las reglas de posventa"
+     ],
+     "correcta": 0,
+     "explicacion": "Las normas argentinas están conectadas con estándares internacionales como las normas ISO. Repasá la página 8.",
+     "propuesta": true
+    }
+   ],
+   "reflexion": {
+    "defini_con_tus_palabras": {
+     "paginas_referencia": "7-8",
+     "conceptos": [
+      {
+       "termino": "Calidad",
+       "pista": "¿Es solo que algo funcione? ¿Qué más implica para el cliente?",
+       "palabras_clave": [
+        "expectativas",
+        "cliente",
+        "satisfacción",
+        "durabilidad",
+        "confiabilidad",
+        "estándares"
+       ],
+       "respuesta_modelo": "Es cumplir o superar las expectativas del cliente: no alcanza con que el producto funcione, tiene que funcionar bien, durar y satisfacer al usuario. Se reconoce en la durabilidad, la confiabilidad, la usabilidad, la estética y la seguridad.",
+       "respuesta_modelo_propuesta": true
+      },
+      {
+       "termino": "Kaizen",
+       "pista": "¿Cómo explicarías la idea japonesa de mejora permanente con pequeños pasos?",
+       "palabras_clave": [
+        "mejora",
+        "continua",
+        "pequeños cambios",
+        "todos los días",
+        "desperdicios",
+        "aprendizaje"
+       ],
+       "respuesta_modelo": "Es una palabra japonesa que significa «cambio para mejorar»: pequeños cambios constantes aplicados todos los días llevan a grandes mejoras con el tiempo. Busca eliminar desperdicios e involucra a todos los empleados, no solo a los jefes.",
+       "respuesta_modelo_propuesta": true
+      },
+      {
+       "termino": "Normas IRAM",
+       "pista": "¿Qué garantizan para los productos y servicios en Argentina?",
+       "palabras_clave": [
+        "estándares",
+        "calidad",
+        "seguridad",
+        "normalización",
+        "Argentina",
+        "ISO"
+       ],
+       "respuesta_modelo": "Son las normas del Instituto Argentino de Normalización y Certificación, el «sello» de calidad argentino, que definen estándares para productos, servicios y procesos. Garantizan requisitos mínimos de seguridad, calidad y funcionamiento y están conectadas con las normas ISO.",
+       "respuesta_modelo_propuesta": true
+      }
+     ]
+    },
+    "comparador": {
+     "paginas_referencia": "7-8",
+     "concepto_a": {
+      "nombre": "Calidad de Diseño",
+      "emoji": "✏️",
+      "color": "#6366F1"
+     },
+     "concepto_b": {
+      "nombre": "Calidad de Conformidad",
+      "emoji": "✅",
+      "color": "#10B981"
+     },
+     "respuesta_modelo": {
+      "similitudes": [
+       "Son tipos de calidad que buscan cumplir las expectativas del cliente",
+       "Miran el producto en sí, a diferencia de la calidad de servicio, que mira la atención al cliente"
+      ],
+      "diferencias_a": [
+       "Se pregunta si el producto está bien concebido",
+       "Se define antes de fabricar: el diseño tiene que responder a las necesidades reales del cliente"
+      ],
+      "diferencias_b": [
+       "Se pregunta si se fabrica según el diseño",
+       "Se controla en el producto terminado, que debe coincidir con las especificaciones planificadas"
+      ]
+     },
+     "respuesta_modelo_propuesta": true
+    },
+    "pregunta": {
+     "titulo": "Planificar, calidad y costos: ¿se puede todo?",
+     "origen": "adaptada de tu Crítica (Relectura)",
+     "consigna": "Imaginá que sos responsable de una pequeña fábrica. En 8 renglones, pensá en la tensión entre planificar bien, mantener la calidad y reducir costos. Escribí: (1) una fortaleza de invertir en calidad, (2) una debilidad o dificultad de hacerlo cuando hay que bajar costos, y (3) tu conclusión: ¿se pueden lograr las tres cosas a la vez? Apoyate en ideas del apunte.",
+     "lineas_papel": 8,
+     "rubrica": {
+      "niveles": [
+       "Logrado",
+       "En proceso",
+       "A revisar"
+      ],
+      "puntaje_por_nivel": [
+       2,
+       1,
+       0
+      ],
+      "criterios": [
+       {
+        "criterio": "Fortaleza",
+        "logrado": "Nombra una ventaja de la calidad con una idea del apunte (fallas externas, clientes, reputación)",
+        "en_proceso": "Nombra una ventaja sin explicarla",
+        "a_revisar": "No la escribe"
+       },
+       {
+        "criterio": "Debilidad",
+        "logrado": "Explica una dificultad concreta (prevención y evaluación cuestan dinero)",
+        "en_proceso": "La nombra en general",
+        "a_revisar": "No la escribe"
+       },
+       {
+        "criterio": "Conclusión",
+        "logrado": "Toma posición y da una razón relacionada con planificar",
+        "en_proceso": "Toma posición sin razón",
+        "a_revisar": "No concluye"
+       }
+      ],
+      "propuesta": true
+     },
+     "respuesta_modelo": "Fortaleza: invertir en prevención evita fallas externas, que pueden costar hasta 10 veces más, y cuida a los clientes y la reputación. Debilidad: capacitar, inspeccionar y controlar cuesta dinero hoy, y si la fábrica necesita bajar costos ya, eso pesa. Conclusión: creo que se pueden lograr las tres cosas si se planifica bien, porque así se usan mejor los recursos y se evitan los errores que después salen más caros."
+    }
+   },
+   "test_bloque": {
+    "titulo": "Test del bloque B",
+    "instrucciones": "Diez preguntas sobre todo el bloque. Se entrega una sola vez y queda la nota.",
+    "preguntas": [
+     {
+      "pregunta": "Según el apunte, ¿qué significa calidad?",
+      "opciones": [
+       "Que el producto simplemente funcione",
+       "Fabricar siempre al menor costo posible",
+       "Cumplir o superar las expectativas del cliente",
+       "Producir la mayor cantidad de unidades"
+      ],
+      "correcta": 2,
+      "explicacion": "Calidad es cumplir o superar las expectativas del cliente: no alcanza con que algo funcione, tiene que hacerlo bien, durar y satisfacer. Repasá la página 7.",
+      "propuesta": true,
+      "numero": 1
+     },
+     {
+      "pregunta": "¿Qué tipo de calidad se pregunta si el producto está bien concebido antes de fabricarse?",
+      "opciones": [
+       "Calidad de diseño",
+       "Calidad de conformidad",
+       "Calidad de servicio",
+       "Calidad de evaluación"
+      ],
+      "correcta": 0,
+      "explicacion": "La calidad de diseño revisa que el producto esté bien concebido y responda a las necesidades reales del cliente antes de fabricarse. Repasá la página 7.",
+      "propuesta": true,
+      "numero": 2
+     },
+     {
+      "pregunta": "Una empresa de electrodomésticos mejora sus tiempos de entrega y su soporte técnico posventa. ¿Qué tipo de calidad está mejorando?",
+      "opciones": [
+       "Calidad de diseño",
+       "Calidad de conformidad",
+       "Calidad de prevención",
+       "Calidad de servicio"
+      ],
+      "correcta": 3,
+      "explicacion": "La calidad de servicio mira cómo se atiende al cliente: atención posventa, tiempos de entrega y soporte técnico. Repasá la página 7.",
+      "propuesta": true,
+      "numero": 3
+     },
+     {
+      "pregunta": "Un fabricante de cascos para moto prueba que protejan la cabeza ante un golpe. ¿Qué característica de la calidad está cuidando?",
+      "opciones": [
+       "Estética",
+       "Seguridad",
+       "Usabilidad",
+       "Durabilidad"
+      ],
+      "correcta": 1,
+      "explicacion": "Que el casco proteja a quien lo usa tiene que ver con la seguridad, una de las características de la calidad del apunte. Repasá la página 7.",
+      "propuesta": true,
+      "numero": 4
+     },
+     {
+      "pregunta": "¿Qué busca eliminar el Kaizen?",
+      "opciones": [
+       "Desperdicios de tiempo, materiales y movimientos innecesarios",
+       "Los controles de calidad durante la producción",
+       "La participación de los empleados en las mejoras",
+       "Las normas que regulan a los productos del país"
+      ],
+      "correcta": 0,
+      "explicacion": "El Kaizen busca eliminar desperdicios: tiempo, materiales y movimientos innecesarios. Repasá la página 8.",
+      "propuesta": true,
+      "numero": 5
+     },
+     {
+      "pregunta": "Según el apunte, ¿quiénes participan del Kaizen?",
+      "opciones": [
+       "Solo los jefes y los gerentes",
+       "Solo las personas del área de Calidad",
+       "Todos los empleados, no solo los jefes",
+       "Solo especialistas de afuera de la empresa"
+      ],
+      "correcta": 2,
+      "explicacion": "El Kaizen involucra a todos los empleados, no solo a los jefes, y genera una cultura de aprendizaje. Repasá la página 8.",
+      "propuesta": true,
+      "numero": 6
+     },
+     {
+      "pregunta": "Un taller mejora un poco cada día el orden de sus herramientas en lugar de esperar una gran reforma. ¿Qué idea del Kaizen aplica?",
+      "opciones": [
+       "Los cambios grandes y únicos son los más eficaces",
+       "Pequeños cambios constantes llevan a grandes mejoras",
+       "Mejorar depende solo de comprar máquinas nuevas",
+       "La mejora se hace una sola vez y queda terminada"
+      ],
+      "correcta": 1,
+      "explicacion": "La idea central del Kaizen es que pequeños cambios constantes aplicados todos los días llevan a grandes mejoras con el tiempo. Repasá la página 8.",
+      "propuesta": true,
+      "numero": 7
+     },
+     {
+      "pregunta": "¿Qué significa la sigla IRAM?",
+      "opciones": [
+       "Instituto de Reglamentación de Alimentos y Medicamentos",
+       "Inspección Regional de Actividades Manufactureras",
+       "Instituto Rioplatense de Administración y Mercados",
+       "Instituto Argentino de Normalización y Certificación"
+      ],
+      "correcta": 3,
+      "explicacion": "IRAM es el Instituto Argentino de Normalización y Certificación, que establece el sello de calidad argentino. Repasá la página 8.",
+      "propuesta": true,
+      "numero": 8
+     },
+     {
+      "pregunta": "Según el apunte, ¿cómo ayudan las normas a las empresas?",
+      "opciones": [
+       "Eliminan la necesidad de controlar la calidad",
+       "Bajan automáticamente el precio de venta",
+       "Facilitan el comercio entre empresas",
+       "Reemplazan a la planificación de la producción"
+      ],
+      "correcta": 2,
+      "explicacion": "Además de garantizar requisitos mínimos de seguridad, calidad y funcionamiento, las normas facilitan el comercio entre empresas. Repasá la página 8.",
+      "propuesta": true,
+      "numero": 9
+     },
+     {
+      "pregunta": "¿Por qué es importante que las normas argentinas estén conectadas con las normas ISO?",
+      "opciones": [
+       "Permite que los productos argentinos compitan en mercados globales",
+       "Hace que los productos argentinos no tengan que pagar impuestos",
+       "Obliga a las empresas argentinas a exportar toda su producción",
+       "Evita que las empresas tengan que capacitar a su personal"
+      ],
+      "correcta": 0,
+      "explicacion": "La conexión con estándares internacionales como ISO permite que los productos argentinos compitan en mercados globales. Repasá la página 8.",
+      "propuesta": true,
+      "numero": 10
+     }
+    ]
+   },
+   "se_desbloquea_con": "a",
+   "orden_papel": {
+    "n1_ordenar_cronologicamente": [
+     2,
+     0,
+     1,
+     3
+    ],
+    "n9_ordenar_proceso": [
+     0,
+     2,
+     1
+    ],
+    "n4_verdadero_falso": [
+     2,
+     0,
+     1
+    ],
+    "n5_relacionar_columnas": [
+     1,
+     3,
+     0,
+     2
+    ],
+    "n8_causa_efecto": [
+     2,
+     0,
+     1,
+     3
+    ]
+   }
+  },
+  {
+   "id": "c",
+   "bloque_info": {
+    "id": "c",
+    "emoji": "💰",
+    "titulo": "BLOQUE C: Costos Industriales",
+    "color": "#EC4899",
+    "paginas": [
+     9,
+     10,
+     11,
+     12,
+     13
+    ]
+   },
+   "actividades": {
+    "n1_ordenar_cronologicamente": {
+     "consigna": "Ordená las categorías de costos de no calidad de menor a mayor impacto económico para la empresa:",
+     "paginas_referencia": "13",
+     "items": [
+      {
+       "id": 0,
+       "emoji": "🛡️",
+       "text": "Prevención"
+      },
+      {
+       "id": 1,
+       "emoji": "🔍",
+       "text": "Evaluación"
+      },
+      {
+       "id": 2,
+       "emoji": "🔧",
+       "text": "Fallas internas"
+      },
+      {
+       "id": 3,
+       "emoji": "💥",
+       "text": "Fallas externas"
+      }
+     ],
+     "orden_correcto": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    "n2_clasificador": {
+     "consigna": "Clasificá cada costo según sea fijo o variable:",
+     "paginas_referencia": "9-11",
+     "categorias": [
+      {
+       "name": "Costo Fijo",
+       "emoji": "📌",
+       "color": "#6366F1"
+      },
+      {
+       "name": "Costo Variable",
+       "emoji": "📈",
+       "color": "#EC4899"
+      }
+     ],
+     "items": [
+      {
+       "id": 0,
+       "text": "Alquiler del local",
+       "categoria_correcta": 0
+      },
+      {
+       "id": 1,
+       "text": "Tela e hilos por prenda",
+       "categoria_correcta": 1
+      },
+      {
+       "id": 2,
+       "text": "Sueldo del gerente",
+       "categoria_correcta": 0
+      },
+      {
+       "id": 3,
+       "text": "Mano de obra de costura",
+       "categoria_correcta": 1
+      },
+      {
+       "id": 4,
+       "text": "Seguro de maquinaria",
+       "categoria_correcta": 0
+      },
+      {
+       "id": 5,
+       "text": "Materia prima usada por unidad",
+       "categoria_correcta": 1
+      }
+     ]
+    },
+    "n3_completar_mapa": {
+     "paginas_referencia": "9-12",
+     "blanks": [
+      {
+       "id": "b1",
+       "texto_antes": "El Costo Total se calcula sumando los costos fijos más los costos",
+       "respuesta_correcta": "variables",
+       "pista": "V________"
+      },
+      {
+       "id": "b2",
+       "texto_antes": "El Costo Unitario se obtiene dividiendo el Costo Total por la cantidad",
+       "respuesta_correcta": "producida",
+       "pista": "P________"
+      },
+      {
+       "id": "b3",
+       "texto_antes": "Las fallas externas son hasta 10 veces más costosas que la",
+       "respuesta_correcta": "prevención",
+       "pista": "P_________"
+      }
+     ]
+    },
+    "n4_verdadero_falso": {
+     "paginas_referencia": "9-13",
+     "afirmaciones": [
+      {
+       "texto": "Los costos fijos siempre son indirectos.",
+       "correcto": false,
+       "explicacion": "Falso. Un costo puede ser fijo y directo al mismo tiempo; por ejemplo, el sueldo de un operario asignado exclusivamente a una línea de producción."
+      },
+      {
+       "texto": "Si producimos más unidades, los costos variables totales aumentan.",
+       "correcto": true,
+       "explicacion": "Verdadero. Los costos variables dependen del volumen de producción: a mayor producción, mayor gasto en materia prima, mano de obra, etc."
+      },
+      {
+       "texto": "La calidad es un gasto que encarece la producción sin beneficio real.",
+       "correcto": false,
+       "explicacion": "Falso. El material afirma que la calidad NO es un gasto sino una inversión, porque evita costos mucho mayores en fallas y pérdida de clientes."
+      }
+     ]
+    },
+    "n5_relacionar_columnas": {
+     "paginas_referencia": "9-11",
+     "pares": [
+      {
+       "izquierda": "Tela e hilos (fábrica de remeras)",
+       "derecha": "Variable y Directo",
+       "emoji": "👕"
+      },
+      {
+       "izquierda": "Alquiler de la fábrica",
+       "derecha": "Fijo e Indirecto",
+       "emoji": "🏭"
+      },
+      {
+       "izquierda": "Mano de obra de costura",
+       "derecha": "Variable y Directo",
+       "emoji": "🧵"
+      },
+      {
+       "izquierda": "Sueldo del supervisor",
+       "derecha": "Fijo e Indirecto",
+       "emoji": "👔"
+      }
+     ]
+    },
+    "n6_palabra_intrusa": {
+     "paginas_referencia": "9-13",
+     "grupos": [
+      {
+       "id": 0,
+       "emoji": "💰",
+       "pregunta": "¿Cuál NO es un tipo de costo industrial según el material?",
+       "paginas": "9",
+       "palabras": [
+        {
+         "text": "Fijo",
+         "es_intrusa": false
+        },
+        {
+         "text": "Variable",
+         "es_intrusa": false
+        },
+        {
+         "text": "Directo",
+         "es_intrusa": false
+        },
+        {
+         "text": "Impositivo",
+         "es_intrusa": true
+        }
+       ],
+       "explicacion": "El material clasifica los costos en fijos, variables, directos e indirectos. 'Impositivo' no es una de las categorías trabajadas."
+      },
+      {
+       "id": 1,
+       "emoji": "🔍",
+       "pregunta": "¿Cuál NO es una categoría de costos de no calidad?",
+       "paginas": "13",
+       "palabras": [
+        {
+         "text": "Prevención",
+         "es_intrusa": false
+        },
+        {
+         "text": "Evaluación",
+         "es_intrusa": false
+        },
+        {
+         "text": "Fallas internas",
+         "es_intrusa": false
+        },
+        {
+         "text": "Amortización",
+         "es_intrusa": true
+        }
+       ],
+       "explicacion": "Las cuatro categorías de costos de no calidad son: prevención, evaluación, fallas internas y fallas externas. Amortización no forma parte de ese esquema."
+      }
+     ]
+    },
+    "n8_causa_efecto": {
+     "paginas_referencia": "9-13",
+     "causas": [
+      {
+       "id": 0,
+       "emoji": "📈",
+       "text": "Una empresa aumenta su volumen de producción"
+      },
+      {
+       "id": 1,
+       "emoji": "❌",
+       "text": "Una empresa desconoce sus costos reales"
+      },
+      {
+       "id": 2,
+       "emoji": "🛡️",
+       "text": "Se invierte en prevención y control de calidad"
+      },
+      {
+       "id": 3,
+       "emoji": "💥",
+       "text": "Un producto defectuoso llega al cliente"
+      }
+     ],
+     "efectos": [
+      {
+       "id": 0,
+       "causa_id": 0,
+       "emoji": "💸",
+       "text": "Aumentan los costos variables totales"
+      },
+      {
+       "id": 1,
+       "causa_id": 1,
+       "emoji": "⚠️",
+       "text": "Puede estar vendiendo a pérdida sin saberlo"
+      },
+      {
+       "id": 2,
+       "causa_id": 2,
+       "emoji": "✅",
+       "text": "Se reducen errores y se evitan fallas externas costosas"
+      },
+      {
+       "id": 3,
+       "causa_id": 3,
+       "emoji": "💔",
+       "text": "Genera devoluciones, pérdida de clientes y reputación dañada"
+      }
+     ]
+    },
+    "n9_ordenar_proceso": {
+     "consigna": "Ordená los pasos para calcular si un negocio es rentable:",
+     "paginas_referencia": "12",
+     "pasos_en_orden_correcto": [
+      {
+       "id": 0,
+       "emoji": "📌",
+       "text": "Identificar los costos fijos"
+      },
+      {
+       "id": 1,
+       "emoji": "📈",
+       "text": "Calcular los costos variables totales"
+      },
+      {
+       "id": 2,
+       "emoji": "➕",
+       "text": "Sumar para obtener el Costo Total"
+      },
+      {
+       "id": 3,
+       "emoji": "➗",
+       "text": "Dividir por la cantidad producida para el Costo Unitario"
+      },
+      {
+       "id": 4,
+       "emoji": "💡",
+       "text": "Comparar con el precio de venta para evaluar rentabilidad"
+      }
+     ]
+    }
+   },
+   "autochequeo": [
+    {
+     "pregunta": "Según el apunte, ¿qué son los costos industriales?",
+     "opciones": [
+      "Solo el dinero que se paga por la materia prima de cada producto",
+      "Las ganancias que obtiene la empresa cuando vende lo que fabrica",
+      "Todos los gastos necesarios para fabricar un producto o prestar un servicio",
+      "Los gastos que hace la empresa después de entregar el producto"
+     ],
+     "correcta": 2,
+     "explicacion": "Los costos industriales son todos los gastos necesarios para fabricar un producto o prestar un servicio, desde la materia prima hasta el alquiler y la energía. Repasá la página 9.",
+     "propuesta": true
+    },
+    {
+     "pregunta": "¿Cómo se calcula el Costo Total?",
+     "opciones": [
+      "Costos Fijos + Costos Variables",
+      "Costos Fijos − Costos Variables",
+      "Costos Fijos × Cantidad Producida",
+      "Costos Variables ÷ Cantidad Producida"
+     ],
+     "correcta": 0,
+     "explicacion": "La fórmula básica del apunte es Costo Total = Costos Fijos + Costos Variables. Repasá la página 12.",
+     "propuesta": true
+    },
+    {
+     "pregunta": "¿Cuáles son las dos categorías de costos de calidad que el apunte presenta como inversiones preventivas?",
+     "opciones": [
+      "Fallas internas y fallas externas",
+      "Prevención y fallas externas",
+      "Evaluación y fallas internas",
+      "Prevención y evaluación"
+     ],
+     "correcta": 3,
+     "explicacion": "El apunte explica que las dos primeras categorías, prevención y evaluación, son inversiones preventivas; las fallas son consecuencias de los errores. Repasá la página 13.",
+     "propuesta": true
+    }
+   ],
+   "reflexion": {
+    "defini_con_tus_palabras": {
+     "paginas_referencia": "9-12",
+     "conceptos": [
+      {
+       "termino": "Costo fijo",
+       "pista": "¿Qué pasa con este costo si la fábrica produce 10 o 1000 unidades?",
+       "palabras_clave": [
+        "constante",
+        "producción",
+        "alquiler",
+        "sueldos",
+        "no varía",
+        "independiente"
+       ],
+       "respuesta_modelo": "Es el costo que se paga igual sin importar cuánto se produzca, como el alquiler de la fábrica, que cuesta lo mismo si se hacen 10 o 1000 remeras.",
+       "respuesta_modelo_propuesta": true
+      },
+      {
+       "termino": "Costo directo",
+       "pista": "¿Qué caracteriza a un costo que se puede asignar a cada unidad producida?",
+       "palabras_clave": [
+        "asignar",
+        "unidad",
+        "materia prima",
+        "mano de obra",
+        "identificable",
+        "producto"
+       ],
+       "respuesta_modelo": "Es el costo que se puede asignar directamente a cada unidad producida, como la tela y los hilos de cada remera o el trabajo de costura de cada prenda.",
+       "respuesta_modelo_propuesta": true
+      },
+      {
+       "termino": "Costo unitario",
+       "pista": "¿Cómo se calcula cuánto cuesta fabricar una sola unidad?",
+       "palabras_clave": [
+        "dividir",
+        "total",
+        "cantidad",
+        "unidad",
+        "precio",
+        "rentabilidad"
+       ],
+       "respuesta_modelo": "Es lo que cuesta fabricar una sola unidad: se calcula dividiendo el Costo Total por la cantidad producida. Es la base para saber si un negocio es rentable.",
+       "respuesta_modelo_propuesta": true
+      }
+     ]
+    },
+    "comparador": {
+     "paginas_referencia": "9-11",
+     "concepto_a": {
+      "nombre": "Costo Fijo",
+      "emoji": "📌",
+      "color": "#6366F1"
+     },
+     "concepto_b": {
+      "nombre": "Costo Variable",
+      "emoji": "📈",
+      "color": "#EC4899"
+     },
+     "respuesta_modelo": {
+      "similitudes": [
+       "Son costos industriales: gastos necesarios para fabricar un producto",
+       "Se suman para calcular el Costo Total (Costos Fijos + Costos Variables)"
+      ],
+      "diferencias_a": [
+       "Se paga igual aunque se produzcan 10 o 1000 unidades",
+       "Ejemplos: alquiler del local, sueldo del gerente, seguro de la maquinaria"
+      ],
+      "diferencias_b": [
+       "Aumenta cuando se producen más unidades porque depende del volumen",
+       "Ejemplos: tela e hilos, costura por prenda, luz de la fábrica"
+      ]
+     },
+     "respuesta_modelo_propuesta": true
+    },
+    "pregunta": {
+     "titulo": "Tribunal: ¿la calidad siempre conviene?",
+     "origen": "adaptada de tu Tribunal (Relectura)",
+     "consigna": "Debate: “¿Es la calidad siempre una inversión rentable, o a veces conviene aceptar cierto nivel de error para reducir costos?”. El apunte dice que la calidad no es un gasto sino una inversión y que las fallas externas pueden costar hasta 10 veces más que la prevención. Elegí un rol: a favor de invertir en calidad, a favor de aceptar cierto margen de error, o posición equilibrada. Escribí dos argumentos y usá como evidencia algo del apunte.",
+     "roles": [
+      {
+       "id": "fiscal",
+       "emoji": "⭐",
+       "label": "A favor de invertir en calidad",
+       "desc": "Defendé que la prevención y el control de calidad siempre ahorran más dinero del que cuestan, y que los errores siempre dañan la reputación.",
+       "color": "#10B981"
+      },
+      {
+       "id": "defensa",
+       "emoji": "💰",
+       "label": "A favor de aceptar cierto margen de error",
+       "desc": "Defendé que en producción masiva o de bajo costo, controlar cada unidad puede ser más caro que asumir una tasa de fallas pequeña.",
+       "color": "#EC4899"
+      },
+      {
+       "id": "juez",
+       "emoji": "⚖️",
+       "label": "Posición equilibrada",
+       "desc": "Proponé cómo una empresa podría encontrar el punto óptimo entre inversión en calidad y control de costos según el tipo de producto.",
+       "color": "#6366F1"
+      }
+     ],
+     "lineas_papel": 8,
+     "rubrica": {
+      "niveles": [
+       "Logrado",
+       "En proceso",
+       "A revisar"
+      ],
+      "puntaje_por_nivel": [
+       2,
+       1,
+       0
+      ],
+      "criterios": [
+       {
+        "criterio": "Rol claro",
+        "logrado": "Dice qué rol eligió y lo sostiene",
+        "en_proceso": "El rol se entiende a medias",
+        "a_revisar": "No elige rol"
+       },
+       {
+        "criterio": "Dos argumentos",
+        "logrado": "Escribe dos argumentos distintos",
+        "en_proceso": "Escribe uno solo",
+        "a_revisar": "No argumenta"
+       },
+       {
+        "criterio": "Evidencia del apunte",
+        "logrado": "Usa un dato del apunte (costos de no calidad, fallas externas, pérdida de clientes, reputación)",
+        "en_proceso": "Menciona la calidad sin un dato concreto",
+        "a_revisar": "No usa evidencia"
+       }
+      ],
+      "propuesta": true
+     },
+     "respuesta_modelo": "Rol: a favor de invertir en calidad. 1) Las fallas externas, como garantías y devoluciones, son los costos más altos: cada peso en prevención puede ahorrar hasta $10. 2) Un cliente insatisfecho no vuelve y además lo cuenta, y la reputación tarda años en construirse y puede destruirse en días. Por eso hacerlo bien a la primera ahorra dinero."
+    }
+   },
+   "test_bloque": {
+    "titulo": "Test del bloque C",
+    "instrucciones": "Diez preguntas sobre todo el bloque. Se entrega una sola vez y queda la nota.",
+    "preguntas": [
+     {
+      "pregunta": "Según el apunte, ¿para qué sirve conocer los costos industriales?",
+      "opciones": [
+       "Para no tener que controlar la calidad",
+       "Para calcular el precio de venta adecuado",
+       "Para evitar planificar la producción",
+       "Para no depender de las normas IRAM"
+      ],
+      "correcta": 1,
+      "explicacion": "Entre otras cosas, conocer los costos permite calcular el precio de venta adecuado y evaluar la rentabilidad. Repasá la página 9.",
+      "propuesta": true,
+      "numero": 1
+     },
+     {
+      "pregunta": "¿Cómo se llama el costo que se puede asignar directamente a cada unidad producida?",
+      "opciones": [
+       "Costo indirecto",
+       "Costo fijo",
+       "Costo de evaluación",
+       "Costo directo"
+      ],
+      "correcta": 3,
+      "explicacion": "El costo directo es el que se asigna a cada unidad, como la tela y los hilos de cada remera. Repasá la página 10.",
+      "propuesta": true,
+      "numero": 2
+     },
+     {
+      "pregunta": "En el caso de la fábrica de remeras, ¿cómo se clasifica la luz de la fábrica?",
+      "opciones": [
+       "Variable e indirecto",
+       "Fijo y directo",
+       "Variable y directo",
+       "Fijo e indirecto"
+      ],
+      "correcta": 0,
+      "explicacion": "La luz varía con el uso, pero no se puede asignar a cada remera: por eso es variable e indirecta. Repasá la página 11.",
+      "propuesta": true,
+      "numero": 3
+     },
+     {
+      "pregunta": "En la fábrica de muebles, ¿por qué el barniz y la pintura son un costo directo?",
+      "opciones": [
+       "Porque se pagan igual sin importar la producción",
+       "Porque afectan a toda la empresa por igual",
+       "Porque se aplican a cada mueble individualmente",
+       "Porque se compran una sola vez por año"
+      ],
+      "correcta": 2,
+      "explicacion": "El barniz y la pintura se aplican a cada mueble en particular, así que se pueden asignar a cada unidad. Repasá la página 11.",
+      "propuesta": true,
+      "numero": 4
+     },
+     {
+      "pregunta": "¿Por qué el sueldo del gerente de la fábrica de remeras es un costo fijo e indirecto?",
+      "opciones": [
+       "Aumenta con cada remera y se asigna a cada prenda",
+       "Cambia con la producción y afecta a toda la empresa",
+       "No cambia con la producción y se asigna a cada remera",
+       "No cambia con la producción y afecta a toda la empresa"
+      ],
+      "correcta": 3,
+      "explicacion": "El sueldo del gerente no cambia con lo que se produce (fijo) y afecta a toda la empresa, no a una remera (indirecto). Repasá la página 11.",
+      "propuesta": true,
+      "numero": 5
+     },
+     {
+      "pregunta": "Si una fábrica produce más unidades, ¿qué pasa con sus costos variables totales?",
+      "opciones": [
+       "Disminuyen",
+       "Aumentan",
+       "Quedan iguales",
+       "Pasan a ser fijos"
+      ],
+      "correcta": 1,
+      "explicacion": "Los costos variables dependen del volumen de producción: si se producen más unidades, aumentan. Repasá la página 11.",
+      "propuesta": true,
+      "numero": 6
+     },
+     {
+      "pregunta": "Una fábrica de remeras tiene $50.000 de costos fijos y $100.000 de costos variables. ¿Cuál es su costo total?",
+      "opciones": [
+       "$150.000",
+       "$50.000",
+       "$100.000",
+       "$5.000.000"
+      ],
+      "correcta": 0,
+      "explicacion": "El Costo Total es la suma de costos fijos y variables: $50.000 + $100.000 = $150.000. Repasá la página 12.",
+      "propuesta": true,
+      "numero": 7
+     },
+     {
+      "pregunta": "Una fábrica tiene un Costo Total de $200.000 y produce 400 unidades. ¿Cuál es su costo unitario?",
+      "opciones": [
+       "$800",
+       "$5.000",
+       "$500",
+       "$80.000"
+      ],
+      "correcta": 2,
+      "explicacion": "El costo unitario es el Costo Total dividido la cantidad producida: $200.000 ÷ 400 = $500. Repasá la página 12.",
+      "propuesta": true,
+      "numero": 8
+     },
+     {
+      "pregunta": "En el ejemplo del apunte, cada remera cuesta $300 y se vende a $400. ¿Cuánto se gana por remera?",
+      "opciones": [
+       "$300",
+       "$100",
+       "$400",
+       "$700"
+      ],
+      "correcta": 1,
+      "explicacion": "La ganancia por unidad es el precio de venta menos el costo unitario: $400 − $300 = $100. Repasá la página 12.",
+      "propuesta": true,
+      "numero": 9
+     },
+     {
+      "pregunta": "¿Qué categoría de costos de calidad incluye inspecciones, pruebas y controles durante y después de la producción?",
+      "opciones": [
+       "Prevención",
+       "Fallas internas",
+       "Fallas externas",
+       "Evaluación"
+      ],
+      "correcta": 3,
+      "explicacion": "La evaluación incluye inspecciones, pruebas y controles de calidad durante y después de la producción. Repasá la página 13.",
+      "propuesta": true,
+      "numero": 10
+     }
+    ]
+   },
+   "se_desbloquea_con": "b",
+   "orden_papel": {
+    "n1_ordenar_cronologicamente": [
+     1,
+     3,
+     2,
+     0
+    ],
+    "n9_ordenar_proceso": [
+     1,
+     3,
+     2,
+     4,
+     0
+    ],
+    "n4_verdadero_falso": [
+     1,
+     2,
+     0
+    ],
+    "n5_relacionar_columnas": [
+     1,
+     3,
+     0,
+     2
+    ],
+    "n8_causa_efecto": [
+     2,
+     0,
+     3,
+     1
+    ]
+   }
+  }
+ ],
+ "reflexion_integradora_opcional": {
+  "origen": "tu Tesis (Relectura)",
+  "consigna": "Formulá una tesis sobre cuál es la función más importante de la Administración de la Producción y por qué. Incluí: (1) tu postura, (2) dos argumentos a favor con ejemplos concretos, (3) un contraargumento posible, y (4) una conclusión bien fundamentada."
+ },
+ "autotest_final": {
+  "titulo": "Autotest final",
+  "instrucciones": "Veinte preguntas de toda la unidad para practicar antes de la prueba final. Te dice al instante si está bien, y podés repetirlo las veces que quieras.",
+  "preguntas": [
+   {
+    "pregunta": "Según el capítulo 1, ¿por qué en una fábrica no alcanza con «hacer funcionar» las máquinas?",
+    "opciones": [
+     "Porque las máquinas necesitan siempre a un ingeniero al lado para poder arrancar",
+     "Porque lo único importante es que las máquinas trabajen sin parar todo el día",
+     "Porque las máquinas modernas ya toman solas todas las decisiones de producción",
+     "Porque también hay que decidir qué producir, cómo ordenar las tareas y qué recursos usar"
+    ],
+    "correcta": 3,
+    "explicacion": "El apunte dice que además hay que decidir qué producir, cómo ordenar tareas, qué recursos usar y cómo coordinar tiempos, personas y materiales. Repasá la página 4.",
+    "propuesta": true,
+    "numero": 1
+   },
+   {
+    "pregunta": "¿Qué función de la Administración de la Producción permite anticiparse a las necesidades y evitar improvisaciones?",
+    "opciones": [
+     "Dirigir las operaciones",
+     "Planificar la producción",
+     "Controlar los resultados",
+     "Organizar los recursos"
+    ],
+    "correcta": 1,
+    "explicacion": "Planificar define qué se va a hacer, en qué cantidad y con qué objetivos, y así permite anticiparse y evitar improvisar. Repasá la página 5.",
+    "propuesta": true,
+    "numero": 2
+   },
+   {
+    "pregunta": "Una empresa define su producto y sus características principales según la necesidad del mercado. ¿Qué decisión clave toma?",
+    "opciones": [
+     "¿Qué producir?",
+     "¿Cuánto producir?",
+     "¿Cómo producir?",
+     "¿Cuándo producir?"
+    ],
+    "correcta": 0,
+    "explicacion": "Decidir qué producir es definir el producto o servicio y sus características principales según la necesidad del mercado. Repasá la página 6.",
+    "propuesta": true,
+    "numero": 3
+   },
+   {
+    "pregunta": "¿De qué se ocupa la decisión clave «¿Cuándo producir?»?",
+    "opciones": [
+     "De elegir métodos, máquinas y procesos para fabricar con eficiencia",
+     "De estimar la demanda para evitar faltantes o excesos de producción",
+     "De organizar tiempos, prioridades y secuencias para cumplir los plazos",
+     "De definir el producto según lo que necesita el mercado"
+    ],
+    "correcta": 2,
+    "explicacion": "Decidir cuándo producir es organizar tiempos, prioridades y secuencias para cumplir con los plazos establecidos. Repasá la página 6.",
+    "propuesta": true,
+    "numero": 4
+   },
+   {
+    "pregunta": "¿Cuál es el orden de los niveles de planificación, del plazo más corto al más largo?",
+    "opciones": [
+     "Operativa, táctica, estratégica",
+     "Estratégica, táctica, operativa",
+     "Táctica, operativa, estratégica",
+     "Operativa, estratégica, táctica"
+    ],
+    "correcta": 0,
+    "explicacion": "La operativa es del día a día, la táctica de meses y la estratégica de años. Repasá la página 6.",
+    "propuesta": true,
+    "numero": 5
+   },
+   {
+    "pregunta": "¿Qué ocurre cuando la organización industrial y la funcional trabajan juntas?",
+    "opciones": [
+     "La fábrica puede dejar de planificar su producción",
+     "Cada área trabaja por su cuenta sin depender de otras",
+     "La fábrica ya no necesita controlar la calidad",
+     "La fábrica opera como un sistema coordinado y eficiente"
+    ],
+    "correcta": 3,
+    "explicacion": "El apunte dice que, cuando ambas trabajan juntas, la fábrica opera como un sistema coordinado y eficiente. Repasá la página 7.",
+    "propuesta": true,
+    "numero": 6
+   },
+   {
+    "pregunta": "Según el capítulo 1, ¿qué analiza el diseño del proceso productivo?",
+    "opciones": [
+     "Cómo se reparten las responsabilidades entre los departamentos",
+     "Cómo se organizan los pasos, recursos y secuencias para transformar materiales",
+     "Cómo se calcula lo que cuesta fabricar cada unidad producida",
+     "Cómo se atiende al cliente después de haber hecho la venta"
+    ],
+    "correcta": 1,
+    "explicacion": "El diseño del proceso productivo analiza cómo se organizan los pasos, recursos y secuencias para transformar materiales de manera eficiente. Repasá la página 4.",
+    "propuesta": true,
+    "numero": 7
+   },
+   {
+    "pregunta": "Una heladería recibe potes que no tienen el peso que indica la ficha del producto. ¿Qué tipo de calidad está fallando?",
+    "opciones": [
+     "Calidad de diseño",
+     "Calidad de servicio",
+     "Calidad de conformidad",
+     "Calidad de evaluación"
+    ],
+    "correcta": 2,
+    "explicacion": "La calidad de conformidad controla que lo fabricado coincida con las especificaciones planificadas, y acá no coincide. Repasá la página 7.",
+    "propuesta": true,
+    "numero": 8
+   },
+   {
+    "pregunta": "¿Qué quiere decir el apunte con que la calidad «no es solo que algo funcione»?",
+    "opciones": [
+     "Que alcanza con que el producto tenga un diseño llamativo",
+     "Que además tiene que funcionar bien, durar y satisfacer al usuario",
+     "Que lo más importante es que el producto sea el más barato",
+     "Que el producto tiene que venderse en muchos países"
+    ],
+    "correcta": 1,
+    "explicacion": "Según el apunte, la calidad exige que el producto funcione bien, dure y satisfaga al usuario. Repasá la página 7.",
+    "propuesta": true,
+    "numero": 9
+   },
+   {
+    "pregunta": "¿Qué tipo de cultura genera el Kaizen en una organización?",
+    "opciones": [
+     "Una cultura de aprendizaje y mejora permanente",
+     "Una cultura de control solo desde los jefes",
+     "Una cultura de grandes cambios cada muchos años",
+     "Una cultura de competencia entre los empleados"
+    ],
+    "correcta": 0,
+    "explicacion": "El Kaizen involucra a todos y genera una cultura de aprendizaje y mejora permanente. Repasá la página 8.",
+    "propuesta": true,
+    "numero": 10
+   },
+   {
+    "pregunta": "¿De qué idioma viene la palabra Kaizen?",
+    "opciones": [
+     "Del chino",
+     "Del inglés",
+     "Del alemán",
+     "Del japonés"
+    ],
+    "correcta": 3,
+    "explicacion": "El apunte presenta Kaizen como una palabra japonesa. Repasá la página 8.",
+    "propuesta": true,
+    "numero": 11
+   },
+   {
+    "pregunta": "¿Qué abarcan los estándares que definen las normas IRAM?",
+    "opciones": [
+     "Solo los alimentos que se importan al país",
+     "Solo los productos que se exportan",
+     "Productos, servicios y procesos en todo el país",
+     "Solo las máquinas de las fábricas grandes"
+    ],
+    "correcta": 2,
+    "explicacion": "Las normas IRAM definen estándares para productos, servicios y procesos en todo el país. Repasá la página 8.",
+    "propuesta": true,
+    "numero": 12
+   },
+   {
+    "pregunta": "En el ciclo PDCA, ¿qué paso viene después de «hacer»?",
+    "opciones": [
+     "Verificar",
+     "Planificar",
+     "Actuar",
+     "Dirigir"
+    ],
+    "correcta": 0,
+    "explicacion": "El ciclo PDCA es planificar, hacer, verificar y actuar: después de hacer viene verificar. Repasá la página 8.",
+    "propuesta": true,
+    "numero": 13
+   },
+   {
+    "pregunta": "¿Cuál de estas es una razón por la que los costos son importantes, según el apunte?",
+    "opciones": [
+     "Garantizan que el producto tenga buena estética",
+     "Ayudan a detectar ineficiencias en la producción",
+     "Reemplazan el control de calidad de la fábrica",
+     "Definen la visión y la misión de la empresa"
+    ],
+    "correcta": 1,
+    "explicacion": "El apunte dice que los costos ayudan a detectar ineficiencias, fijar precios, evaluar la rentabilidad y decidir qué y cuánto producir. Repasá la página 9.",
+    "propuesta": true,
+    "numero": 14
+   },
+   {
+    "pregunta": "En el ejercicio de la fábrica de zapatillas, el costo total es $600.000 y se producen 200 pares. ¿Cuál es el costo por par?",
+    "opciones": [
+     "$1.500",
+     "$6.000",
+     "$120.000",
+     "$3.000"
+    ],
+    "correcta": 3,
+    "explicacion": "El costo por unidad es el Costo Total dividido la cantidad producida: $600.000 ÷ 200 = $3.000 por par. Repasá la página 11.",
+    "propuesta": true,
+    "numero": 15
+   },
+   {
+    "pregunta": "En la fábrica de muebles, ¿cómo se clasifica el seguro de la maquinaria?",
+    "opciones": [
+     "Variable y directo",
+     "Variable e indirecto",
+     "Fijo e indirecto",
+     "Fijo y directo"
+    ],
+    "correcta": 2,
+    "explicacion": "El seguro de la maquinaria se paga igual sin importar la producción y no se asigna a un mueble: es fijo e indirecto. Repasá la página 11.",
+    "propuesta": true,
+    "numero": 16
+   },
+   {
+    "pregunta": "¿Qué categoría de costos de calidad incluye desperdicios y reprocesos antes de que el producto llegue al cliente?",
+    "opciones": [
+     "Fallas externas",
+     "Prevención",
+     "Fallas internas",
+     "Evaluación"
+    ],
+    "correcta": 2,
+    "explicacion": "Las fallas internas son desperdicios y reprocesos antes de que el producto llegue al cliente, y son más fáciles de corregir. Repasá la página 13.",
+    "propuesta": true,
+    "numero": 17
+   },
+   {
+    "pregunta": "Según el apunte, ¿cuánto puede ahorrar en costos de fallas externas cada peso invertido en prevención?",
+    "opciones": [
+     "Hasta $10",
+     "Hasta $2",
+     "Hasta $100",
+     "Nada, porque son costos separados"
+    ],
+    "correcta": 0,
+    "explicacion": "El apunte dice que cada peso invertido en prevención puede ahorrar hasta $10 en costos de fallas externas. Repasá la página 13.",
+    "propuesta": true,
+    "numero": 18
+   },
+   {
+    "pregunta": "Según el apunte, ¿por qué la mala calidad lleva a perder clientes?",
+    "opciones": [
+     "Porque los clientes solo compran productos importados",
+     "Porque un cliente insatisfecho no vuelve y además lo cuenta",
+     "Porque la mala calidad hace subir el precio de venta",
+     "Porque los clientes no pueden devolver los productos"
+    ],
+    "correcta": 1,
+    "explicacion": "El apunte explica que un cliente insatisfecho no vuelve y además lo cuenta, y que perder clientes tiene un costo enorme. Repasá la página 12.",
+    "propuesta": true,
+    "numero": 19
+   },
+   {
+    "pregunta": "Una fábrica gasta $40 de materia prima por unidad y produce 1.000 unidades. ¿Cuánto suman esos costos variables?",
+    "opciones": [
+     "$4.000",
+     "$1.040",
+     "$400.000",
+     "$40.000"
+    ],
+    "correcta": 3,
+    "explicacion": "Igual que en el ejemplo del apunte ($200 por remera × 500 remeras), el costo variable total es costo por unidad × cantidad: $40 × 1.000 = $40.000. Repasá la página 12.",
+    "propuesta": true,
+    "numero": 20
+   }
+  ]
+ },
+ "prueba_final": {
+  "titulo": "Prueba final de la unidad",
+  "instrucciones": "Marcá una sola opción por pregunta en la hoja de respuestas. Rellená el círculo completo.",
+  "opciones_por_pregunta": 4,
+  "puntaje_por_pregunta": 1,
+  "clave": "BCCBCDCBDCADABA",
+  "preguntas": [
+   {
+    "pregunta": "¿Cuál es el objetivo principal de la Administración de la Producción?",
+    "opciones": [
+     "Aumentar los precios para maximizar ganancias",
+     "Lograr la máxima eficiencia con los recursos disponibles",
+     "Eliminar la mano de obra del proceso productivo",
+     "Reducir la calidad para bajar costos"
+    ],
+    "correcta": 1,
+    "explicacion": "El material define que la Administración de la Producción busca la máxima eficiencia con los recursos disponibles para satisfacer la demanda del mercado. (p. 5)",
+    "origen": "tu autotest",
+    "numero": 1
+   },
+   {
+    "pregunta": "¿Qué tipo de planificación se ocupa de las metas a largo plazo, la visión y misión de la empresa?",
+    "opciones": [
+     "Planificación operativa",
+     "Planificación táctica",
+     "Planificación estratégica",
+     "Planificación funcional"
+    ],
+    "correcta": 2,
+    "explicacion": "La planificación estratégica define metas a largo plazo, la visión, la misión y los objetivos generales del negocio. (p. 6)",
+    "origen": "tu autotest",
+    "numero": 2
+   },
+   {
+    "pregunta": "¿A qué se refiere la organización industrial de una fábrica?",
+    "opciones": [
+     "Cómo se dividen las tareas entre departamentos",
+     "Cómo se distribuyen los sueldos entre los empleados",
+     "Cómo se estructura físicamente el espacio: layout, flujos y áreas",
+     "Cómo se definen los objetivos del negocio"
+    ],
+    "correcta": 2,
+    "explicacion": "La organización industrial se refiere a la estructura física: disposición de máquinas, flujos de materiales y distribución de áreas de trabajo. (p. 7)",
+    "origen": "tu autotest",
+    "numero": 3
+   },
+   {
+    "pregunta": "¿Qué tipo de calidad verifica que el producto terminado coincida con las especificaciones planificadas?",
+    "opciones": [
+     "Calidad de diseño",
+     "Calidad de conformidad",
+     "Calidad de servicio",
+     "Calidad de prevención"
+    ],
+    "correcta": 1,
+    "explicacion": "La calidad de conformidad verifica que el producto fabricado coincida exactamente con las especificaciones planificadas. (p. 7)",
+    "origen": "tu autotest",
+    "numero": 4
+   },
+   {
+    "pregunta": "¿Qué significa Kaizen?",
+    "opciones": [
+     "Control estadístico de calidad",
+     "Sistema de producción en masa japonés",
+     "Cambio para mejorar",
+     "Norma internacional de certificación"
+    ],
+    "correcta": 2,
+    "explicacion": "Kaizen es una palabra japonesa que significa 'cambio para mejorar', basado en pequeños cambios constantes aplicados todos los días. (p. 8)",
+    "origen": "tu autotest",
+    "numero": 5
+   },
+   {
+    "pregunta": "Una fábrica de remeras paga $80.000 de alquiler mensual produzca 10 o 1000 remeras. ¿Cómo se clasifica ese costo?",
+    "opciones": [
+     "Variable y directo",
+     "Variable e indirecto",
+     "Fijo y directo",
+     "Fijo e indirecto"
+    ],
+    "correcta": 3,
+    "explicacion": "El alquiler es fijo porque no cambia con el volumen de producción, e indirecto porque no se puede asignar a una sola remera. (p. 9, 11)",
+    "origen": "tu autotest",
+    "numero": 6
+   },
+   {
+    "pregunta": "¿Cuál es la fórmula del Costo Unitario?",
+    "opciones": [
+     "Costos Fijos + Costos Variables",
+     "Costo Total × Cantidad Producida",
+     "Costo Total ÷ Cantidad Producida",
+     "Costos Variables ÷ Costos Fijos"
+    ],
+    "correcta": 2,
+    "explicacion": "El costo unitario se obtiene dividiendo el Costo Total por la cantidad de unidades producidas. Es la base para evaluar rentabilidad. (p. 12)",
+    "origen": "tu autotest",
+    "numero": 7
+   },
+   {
+    "pregunta": "¿Por qué el material afirma que la calidad NO es un gasto sino una inversión?",
+    "opciones": [
+     "Porque permite cobrar precios más altos",
+     "Porque evita costos mucho mayores por fallas, devoluciones y pérdida de clientes",
+     "Porque reduce el número de empleados necesarios",
+     "Porque elimina la necesidad de planificar"
+    ],
+    "correcta": 1,
+    "explicacion": "Invertir en calidad evita costos de fallas externas (devoluciones, garantías, pérdida de clientes) que pueden ser hasta 10 veces más altos que la prevención. (p. 12-13)",
+    "origen": "tu autotest",
+    "numero": 8
+   },
+   {
+    "pregunta": "¿Cuál de las siguientes es la categoría más costosa dentro de los costos de no calidad?",
+    "opciones": [
+     "Prevención",
+     "Evaluación",
+     "Fallas internas",
+     "Fallas externas"
+    ],
+    "correcta": 3,
+    "explicacion": "Las fallas externas (garantías, devoluciones, quejas después de la entrega) son hasta 10 veces más costosas que la prevención. (p. 13)",
+    "origen": "tu autotest",
+    "numero": 9
+   },
+   {
+    "pregunta": "¿Qué organismo argentino establece normas de calidad, seguridad y funcionamiento para productos y servicios?",
+    "opciones": [
+     "ISO",
+     "BCRA",
+     "IRAM",
+     "AFIP"
+    ],
+    "correcta": 2,
+    "explicacion": "El IRAM (Instituto Argentino de Normalización y Certificación) establece el 'sello' de calidad argentino, conectado con estándares internacionales como la ISO. (p. 8)",
+    "origen": "tu autotest",
+    "numero": 10
+   },
+   {
+    "pregunta": "¿Cuáles son las cuatro decisiones clave de la Administración de la Producción?",
+    "opciones": [
+     "Qué, cuánto, cómo y cuándo producir",
+     "Planificar, organizar, dirigir y controlar",
+     "Prevención, evaluación, fallas internas y externas",
+     "Diseño, conformidad, servicio y seguridad"
+    ],
+    "correcta": 0,
+    "explicacion": "Las cuatro decisiones clave son qué, cuánto, cómo y cuándo producir; planificar, organizar, dirigir y controlar son sus funciones. Repasá la página 6.",
+    "origen": "nueva",
+    "propuesta": true,
+    "numero": 11
+   },
+   {
+    "pregunta": "Según el apunte, ¿qué garantizan las normas sobre los productos que compramos?",
+    "opciones": [
+     "Que son los más baratos que se pueden conseguir en el mercado",
+     "Que fueron fabricados exclusivamente en Argentina",
+     "Que nunca van a necesitar garantía ni reparación",
+     "Que cumplen requisitos mínimos de seguridad, calidad y funcionamiento"
+    ],
+    "correcta": 3,
+    "explicacion": "Las normas garantizan que los productos que compramos cumplen con requisitos mínimos de seguridad, calidad y funcionamiento. Repasá la página 8.",
+    "origen": "nueva",
+    "propuesta": true,
+    "numero": 12
+   },
+   {
+    "pregunta": "¿Por qué la mano de obra de costura es un costo variable en la fábrica de remeras?",
+    "opciones": [
+     "Porque más remeras requieren más horas de trabajo",
+     "Porque se paga igual aunque no se produzca nada",
+     "Porque no se puede asignar a ninguna prenda",
+     "Porque depende del precio al que se vende la remera"
+    ],
+    "correcta": 0,
+    "explicacion": "El trabajo de costura por prenda es variable: más remeras significan más horas de trabajo. Repasá la página 10.",
+    "origen": "nueva",
+    "propuesta": true,
+    "numero": 13
+   },
+   {
+    "pregunta": "Una empresa capacita a su personal antes de empezar a producir. ¿En qué categoría de costos de calidad se ubica ese gasto?",
+    "opciones": [
+     "Evaluación",
+     "Prevención",
+     "Fallas internas",
+     "Fallas externas"
+    ],
+    "correcta": 1,
+    "explicacion": "La prevención incluye capacitación del personal, diseño de calidad y control de procesos, y se invierte antes de producir. Repasá la página 13.",
+    "origen": "nueva",
+    "propuesta": true,
+    "numero": 14
+   },
+   {
+    "pregunta": "En el ejemplo de la fábrica de remeras, ¿qué gastos forman los $50.000 de costos fijos?",
+    "opciones": [
+     "El alquiler y los sueldos administrativos",
+     "La tela y los hilos de las remeras",
+     "La costura de cada una de las prendas",
+     "Las garantías y las devoluciones"
+    ],
+    "correcta": 0,
+    "explicacion": "En el ejemplo numérico, los costos fijos de $50.000 son el alquiler más los sueldos administrativos. Repasá la página 12.",
+    "origen": "nueva",
+    "propuesta": true,
+    "numero": 15
+   }
+  ]
+ },
+ "repaso_vf_en_linea": [
+  {
+   "texto": "Una buena administración de la producción no improvisa: anticipa, organiza y controla cada paso del proceso.",
+   "correcto": true,
+   "explicacion": "Verdadero. Así aparece textualmente en el material como idea para recordar sobre la Administración de la Producción. (p. 6)"
+  },
+  {
+   "texto": "La tela utilizada para fabricar remeras es un costo fijo e indirecto.",
+   "correcto": false,
+   "explicacion": "Falso. La tela es un costo variable (cambia con la cantidad producida) y directo (se puede asignar a cada remera). (p. 10-11)"
+  },
+  {
+   "texto": "La planificación táctica se ocupa de metas a mediano plazo como recursos, presupuestos y cronogramas.",
+   "correcto": true,
+   "explicacion": "Verdadero. El material define la planificación táctica como planes a mediano plazo (meses) que responden a cómo llegar a las metas. (p. 6)"
+  },
+  {
+   "texto": "El ciclo PDCA se compone de Planificar, Dirigir, Crear y Aplicar.",
+   "correcto": false,
+   "explicacion": "Falso. El ciclo PDCA es Planificar (Plan), Hacer (Do), Verificar (Check) y Actuar (Act). (p. 8)"
+  },
+  {
+   "texto": "Una empresa que desconoce sus costos puede estar vendiendo a pérdida sin saberlo.",
+   "correcto": true,
+   "explicacion": "Verdadero. El material lo destaca como advertencia: sin conocer los costos, una empresa puede fijar un precio de venta menor al costo total. (p. 9)"
+  }
+ ],
+ "senales": {
+  "conceptos_clave": [
+   {
+    "emoji": "🧠",
+    "termino": "Administración de la Producción",
+    "color": "#6366F1",
+    "definicion": "Conjunto de funciones (planificar, organizar, dirigir y controlar) para lograr la máxima eficiencia en la fabricación de bienes o servicios, coordinando recursos humanos, materiales y tecnológicos.",
+    "importancia": "Es la idea central del capítulo 1: sin ella, la fábrica improvisa; con ella, cada decisión está orientada a un objetivo claro."
+   },
+   {
+    "emoji": "🗺️",
+    "termino": "Planificación Industrial",
+    "color": "#3B82F6",
+    "definicion": "Proceso de definir qué, cómo, cuándo y cuánto producir, en tres niveles: estratégico (largo plazo), táctico (mediano plazo) y operativo (día a día).",
+    "importancia": "Sin planificación, una empresa no puede cumplir con sus clientes ni usar bien sus recursos."
+   },
+   {
+    "emoji": "⭐",
+    "termino": "Calidad Industrial",
+    "color": "#10B981",
+    "definicion": "Capacidad de un producto o servicio de cumplir o superar las expectativas del cliente, evaluada en diseño, conformidad y servicio posventa.",
+    "importancia": "Invertir en calidad es más barato que pagar las consecuencias de los errores: devoluciones, pérdida de clientes y reputación dañada."
+   },
+   {
+    "emoji": "💰",
+    "termino": "Costos Industriales",
+    "color": "#EC4899",
+    "definicion": "Todos los gastos necesarios para fabricar un producto, clasificados como fijos o variables, y directos o indirectos.",
+    "importancia": "Sin conocer los costos, una empresa puede estar vendiendo a pérdida sin saberlo. Son la base para fijar precios y evaluar rentabilidad."
+   }
+  ],
+  "semaforo_conceptos": [
+   {
+    "emoji": "🧠",
+    "termino": "Administración de la Producción"
+   },
+   {
+    "emoji": "🗺️",
+    "termino": "Niveles de planificación"
+   },
+   {
+    "emoji": "⭐",
+    "termino": "Tipos de calidad"
+   },
+   {
+    "emoji": "🔄",
+    "termino": "Kaizen y PDCA"
+   },
+   {
+    "emoji": "💰",
+    "termino": "Costos fijos y variables"
+   }
+  ],
+  "postits_conceptos": [
+   "Eficiencia",
+   "Calidad de conformidad",
+   "Costo unitario",
+   "Fallas externas"
+  ]
+ },
+ "sabias": {
+  "flip_cards": [
+   {
+    "emoji": "👕",
+    "color": "#3B82F6",
+    "frente": "Una remera puede costar $300 fabricarla aunque se venda a $400: el margen es más chico de lo que parece",
+    "dorso": "El ejemplo de la unidad muestra que sin sumar bien los costos fijos y variables (alquiler, sueldos, tela, costura), una empresa puede creer que gana más de lo que realmente gana. Conocer el costo unitario es la base para no vender a pérdida."
+   },
+   {
+    "emoji": "🔄",
+    "color": "#10B981",
+    "frente": "Kaizen nació en Japón y hoy se aplica en fábricas, hospitales, escuelas y startups de todo el mundo",
+    "dorso": "La idea de mejorar un poco cada día, eliminar lo que no agrega valor e involucrar a todos los empleados no es solo una técnica industrial: es una filosofía de trabajo. Empresas como Toyota la convirtieron en su ventaja competitiva más duradera."
+   },
+   {
+    "emoji": "💸",
+    "color": "#EC4899",
+    "frente": "Las fallas externas pueden costar hasta 10 veces más que haberlas prevenido",
+    "dorso": "Cuando un producto llega defectuoso al cliente, los costos se multiplican: garantías, devoluciones, tiempo de atención, reputación dañada y clientes que no vuelven. Invertir en control de calidad antes de producir es siempre más barato que reparar el daño después."
+   }
+  ],
+  "linea_de_tiempo": [
+   {
+    "emoji": "🤔",
+    "year": "Sin planificación",
+    "text": "La fábrica improvisa: no sabe cuánto producir, los materiales faltan o sobran, y los plazos no se cumplen."
+   },
+   {
+    "emoji": "📋",
+    "year": "Con planificación operativa",
+    "text": "Las tareas del día están definidas: cada persona sabe qué hace, con qué y cuándo. Se reducen los tiempos muertos."
+   },
+   {
+    "emoji": "📆",
+    "year": "Con planificación táctica",
+    "text": "Los recursos del trimestre están organizados: presupuestos, cronogramas y metas de producción coordinadas."
+   },
+   {
+    "emoji": "🌐",
+    "year": "Con planificación estratégica",
+    "text": "La empresa tiene visión de futuro: sabe hacia dónde va, qué mercados apunta y cómo seguir creciendo."
+   },
+   {
+    "emoji": "🏆",
+    "year": "Con calidad + costos controlados",
+    "text": "Produce bien, al precio justo, satisface al cliente y es rentable. Eso es una producción verdaderamente eficiente."
+   }
+  ],
+  "encuesta": {
+   "pregunta": "¿Qué concepto de esta unidad te parece más importante para una empresa real?",
+   "opciones": [
+    {
+     "emoji": "🧠",
+     "text": "La planificación: sin ella todo es improvisación",
+     "votos_iniciales": 28
+    },
+    {
+     "emoji": "⭐",
+     "text": "La calidad: hacerlo bien desde el principio ahorra mucho",
+     "votos_iniciales": 41
+    },
+    {
+     "emoji": "💰",
+     "text": "Los costos: si no los conocés, podés estar perdiendo sin saberlo",
+     "votos_iniciales": 35
+    }
+   ]
+  }
+ },
+ "cruces": {
+  "consigna_general": "Elegí un tema de cada bloque y preparalo para explicárselo a un compañero con ejemplos del mundo real. Podés usar cuadro comparativo, esquema, mini exposición o infografía.",
+  "bloques": [
+   {
+    "id": "a",
+    "emoji": "🧠",
+    "titulo": "BLOQUE A: Administración y Planificación",
+    "color": "#6366F1",
+    "temas_sugeridos": [
+     "Las 4 funciones de la Administración de la Producción",
+     "Las 4 decisiones clave: qué, cuánto, cómo y cuándo producir",
+     "Diferencias entre planificación estratégica, táctica y operativa",
+     "Organización industrial vs. organización funcional",
+     "Por qué una fábrica que no planifica improvisa y pierde eficiencia"
+    ],
+    "placeholder": "Escribí acá el tema que elegiste, el ejemplo que vas a usar y cómo lo explicarías..."
+   },
+   {
+    "id": "b",
+    "emoji": "⭐",
+    "titulo": "BLOQUE B: Calidad y Mejora Continua",
+    "color": "#10B981",
+    "temas_sugeridos": [
+     "Diferencia entre calidad de diseño, de conformidad y de servicio",
+     "Kaizen: pequeños cambios que generan grandes mejoras",
+     "El ciclo PDCA y cómo se aplica en una fábrica real",
+     "Normas IRAM y su conexión con el mercado internacional",
+     "Por qué la calidad es una inversión y no un gasto"
+    ],
+    "placeholder": "Escribí acá el tema que elegiste, el ejemplo que vas a usar y cómo lo explicarías..."
+   },
+   {
+    "id": "c",
+    "emoji": "💰",
+    "titulo": "BLOQUE C: Costos Industriales",
+    "color": "#EC4899",
+    "temas_sugeridos": [
+     "Clasificación de costos: fijos, variables, directos e indirectos",
+     "Cómo calcular el costo total y el costo unitario",
+     "Ejemplo completo de la fábrica de remeras o de zapatillas",
+     "Las 4 categorías de costos de no calidad",
+     "Por qué una empresa puede estar vendiendo a pérdida sin saberlo"
+    ],
+    "placeholder": "Escribí acá el tema que elegiste, el ejemplo que vas a usar y cómo lo explicarías..."
+   }
+  ]
+ },
+ "cierre": {
+  "glosario": [
+   {
+    "emoji": "🧠",
+    "termino": "Administración de la Producción",
+    "categoria": "Concepto base",
+    "definicion": "Conjunto de funciones (planificar, organizar, dirigir y controlar) para lograr la máxima eficiencia en la fabricación de bienes o servicios."
+   },
+   {
+    "emoji": "🗺️",
+    "termino": "Planificación estratégica",
+    "categoria": "Planificación",
+    "definicion": "Nivel de planificación de largo plazo que define la visión, misión y objetivos generales de la empresa."
+   },
+   {
+    "emoji": "🏭",
+    "termino": "Organización industrial",
+    "categoria": "Organización",
+    "definicion": "Estructura física de la fábrica: distribución del espacio, layout de máquinas y flujos de materiales."
+   },
+   {
+    "emoji": "📋",
+    "termino": "Organización funcional",
+    "categoria": "Organización",
+    "definicion": "División de tareas y responsabilidades entre departamentos como Producción, Calidad, Logística y Administración."
+   },
+   {
+    "emoji": "⭐",
+    "termino": "Calidad",
+    "categoria": "Calidad",
+    "definicion": "Cumplir o superar las expectativas del cliente en cuanto a durabilidad, confiabilidad, usabilidad, estética y seguridad."
+   },
+   {
+    "emoji": "🔄",
+    "termino": "Kaizen",
+    "categoria": "Mejora continua",
+    "definicion": "Filosofía japonesa de mejora continua basada en pequeños cambios constantes que involucran a todos los empleados y eliminan desperdicios."
+   },
+   {
+    "emoji": "🔁",
+    "termino": "Ciclo PDCA",
+    "categoria": "Mejora continua",
+    "definicion": "Ciclo de mejora continua compuesto por Planificar (Plan), Hacer (Do), Verificar (Check) y Actuar (Act)."
+   },
+   {
+    "emoji": "📌",
+    "termino": "Costo fijo",
+    "categoria": "Costos",
+    "definicion": "Costo que no varía con el volumen de producción; se paga igual independientemente de cuánto se produce."
+   },
+   {
+    "emoji": "📈",
+    "termino": "Costo variable",
+    "categoria": "Costos",
+    "definicion": "Costo que aumenta o disminuye según la cantidad producida; como la materia prima y la mano de obra directa."
+   },
+   {
+    "emoji": "🎯",
+    "termino": "Costo directo",
+    "categoria": "Costos",
+    "definicion": "Costo que puede asignarse directamente a cada unidad producida, como la tela en una remera o la madera en un mueble."
+   },
+   {
+    "emoji": "🏛️",
+    "termino": "Costo indirecto",
+    "categoria": "Costos",
+    "definicion": "Costo que no puede asignarse a una sola unidad producida, como el alquiler de la fábrica o el sueldo del supervisor general."
+   },
+   {
+    "emoji": "🇦🇷",
+    "termino": "Normas IRAM",
+    "categoria": "Normalización",
+    "definicion": "Estándares argentinos de calidad, seguridad y funcionamiento establecidos por el Instituto Argentino de Normalización y Certificación, conectados con las normas ISO internacionales."
+   }
+  ],
+  "recursos": [
+   {
+    "tipo": "🎬 Video",
+    "title": "¿Qué es la Administración de la Producción? - Canal de Economía y Negocios",
+    "desc": "Video introductorio sobre las funciones de la administración de la producción y cómo se coordinan los recursos en una fábrica.",
+    "nivel": "Introductorio",
+    "color": "#EC4899"
+   },
+   {
+    "tipo": "🎬 Video",
+    "title": "Kaizen y mejora continua explicados - YouTube Educativo",
+    "desc": "Video que explica el concepto Kaizen, el ciclo PDCA y cómo se aplica la mejora continua en empresas reales.",
+    "nivel": "Introductorio",
+    "color": "#10B981"
+   },
+   {
+    "tipo": "🌐 Web",
+    "title": "IRAM - Instituto Argentino de Normalización y Certificación",
+    "desc": "Sitio oficial del IRAM donde se pueden consultar las normas argentinas de calidad y su vinculación con estándares ISO.",
+    "nivel": "Intermedio",
+    "color": "#3B82F6"
+   },
+   {
+    "tipo": "📄 Artículo",
+    "title": "Costos industriales: fijos, variables, directos e indirectos",
+    "desc": "Artículo de referencia para profundizar en la clasificación de costos, con ejemplos de empresas industriales reales.",
+    "nivel": "Intermedio",
+    "color": "#F59E0B"
+   },
+   {
+    "tipo": "📖 Libro",
+    "title": "Administración de Operaciones - Heizer y Render",
+    "desc": "Libro clásico de referencia sobre planificación, calidad, costos y gestión de la producción industrial.",
+    "nivel": "Avanzado",
+    "color": "#6366F1"
+   }
+  ]
+ }
 }

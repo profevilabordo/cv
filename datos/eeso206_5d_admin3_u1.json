@@ -1,1677 +1,2921 @@
 {
-  "id": "eeso206_5d_admin3_u1",
-  "materia": "Administración III",
-  "unidad": 1,
-  "titulo": "La Administración en las Organizaciones",
-  "emoji": "💼",
-  "color_primario": "#9333EA",
-  "color_secundario": "#EC4899",
-
-  "umbral": {
-    "preguntas_disparadoras": [
-      {
-        "emoji": "👥",
-        "texto": "¿Por qué algunas empresas tienen empleados súper motivados y otras no pueden retener a nadie?",
-        "pista": "Pensá en cómo te tratan, si te valoran, si podés crecer..."
-      },
-      {
-        "emoji": "🚀",
-        "texto": "Si tuvieras que contratar a alguien para tu proyecto, ¿qué mirarías: el CV o la actitud?",
-        "pista": "Las habilidades se pueden enseñar, pero la actitud y el compromiso..."
-      },
-      {
-        "emoji": "💡",
-        "texto": "¿Qué diferencia a una empresa exitosa de una que fracasa?",
-        "pista": "No es solo la tecnología o el dinero... el capital humano es la clave..."
-      }
-    ],
-    "situaciones_conecta": [
-      {
-        "emoji": "🎯",
-        "label": "Vi cómo mi jefe motiva al equipo con reconocimiento"
-      },
-      {
-        "emoji": "📋",
-        "label": "Participé en una entrevista laboral"
-      },
-      {
-        "emoji": "🤝",
-        "label": "Trabajé en equipo y vimos resultados increíbles"
-      },
-      {
-        "emoji": "📈",
-        "label": "Noté cómo la capacitación mejora el desempeño"
-      }
-    ],
-    "termometro_pregunta": "¿Cuánto sabés sobre gestión de recursos humanos y administración?"
-  },
-
-  "mapa": {
-    "ruta_paradas": [
-      {
-        "id": 1,
-        "emoji": "👥",
-        "title": "Capital Humano",
-        "desc": "El tesoro más valioso de una organización: su gente",
-        "color": "#9333EA"
-      },
-      {
-        "id": 2,
-        "emoji": "🎯",
-        "title": "Selección y Desarrollo",
-        "desc": "Cómo atraer, capacitar y retener el mejor talento",
-        "color": "#8B5CF6"
-      },
-      {
-        "id": 3,
-        "emoji": "🌟",
-        "title": "Motivación y Clima",
-        "desc": "Crear un ambiente donde todos quieran dar lo mejor",
-        "color": "#EC4899"
-      },
-      {
-        "id": 4,
-        "emoji": "🔄",
-        "title": "Innovación y Cambio",
-        "desc": "Adaptarse y evolucionar constantemente",
-        "color": "#F59E0B"
-      },
-      {
-        "id": 5,
-        "emoji": "📊",
-        "title": "El Administrador",
-        "desc": "Planificar, organizar, dirigir y controlar con excelencia",
-        "color": "#10B981"
-      }
-    ],
-
-    "panoramica_bloques": [
-      {
-        "id": "a",
-        "emoji": "👥",
-        "title": "BLOQUE A",
-        "subtitle": "Gestión del Talento Humano",
-        "color": "#9333EA",
-        "items": [
-          "Capital humano como ventaja competitiva",
-          "Reclutamiento interno y externo",
-          "Métodos de selección de personal",
-          "Capacitación técnica y habilidades blandas",
-          "Desarrollo profesional y planes de carrera",
-          "Evaluación del desempeño (360°, KPIs, PDI)"
-        ]
-      },
-      {
-        "id": "b",
-        "emoji": "🌟",
-        "title": "BLOQUE B",
-        "subtitle": "Motivación e Innovación",
-        "color": "#EC4899",
-        "items": [
-          "Reconocimiento y sistemas de incentivos",
-          "Programas de bienestar laboral",
-          "Cultura organizacional y liderazgo positivo",
-          "Aprendizaje continuo (lifelong learning)",
-          "Colaboración y trabajo en equipo",
-          "Impacto de RRHH en la eficiencia"
-        ]
-      },
-      {
-        "id": "c",
-        "emoji": "📊",
-        "title": "BLOQUE C",
-        "subtitle": "El Rol del Administrador",
-        "color": "#10B981",
-        "items": [
-          "Planificación estratégica",
-          "Organización del trabajo y recursos",
-          "Dirección de equipos y liderazgo",
-          "Control de rendimiento y KPIs",
-          "Delegación eficiente",
-          "Comunicación efectiva y motivación"
-        ]
-      }
-    ],
-
-    "mapa_mental": {
-      "centro": {
-        "emoji": "💼",
-        "title": "ADMINISTRACIÓN"
-      },
-      "ramas": [
-        {
-          "id": "capital",
-          "emoji": "👥",
-          "title": "Capital Humano",
-          "color": "#9333EA",
-          "items": [
-            "Conocimientos y habilidades",
-            "Experiencias y competencias",
-            "Difícil de replicar",
-            "Factor determinante para competitividad"
-          ]
-        },
-        {
-          "id": "gestion",
-          "emoji": "🎯",
-          "title": "Gestión de Talento",
-          "color": "#8B5CF6",
-          "items": [
-            "Reclutamiento y selección",
-            "Capacitación y desarrollo",
-            "Evaluación de desempeño",
-            "Retención de talento"
-          ]
-        },
-        {
-          "id": "motivacion",
-          "emoji": "🌟",
-          "title": "Motivación",
-          "color": "#EC4899",
-          "items": [
-            "Reconocimiento (monetario y no monetario)",
-            "Bienestar físico y mental",
-            "Cultura organizacional fuerte",
-            "Clima laboral positivo"
-          ]
-        },
-        {
-          "id": "administrador",
-          "emoji": "📊",
-          "title": "Funciones del Administrador",
-          "color": "#10B981",
-          "items": [
-            "Planificar estratégicamente",
-            "Organizar recursos",
-            "Dirigir equipos",
-            "Controlar resultados"
-          ]
-        }
-      ]
-    }
-  },
-
-  "nucleo_a": {
-    "bloque_info": {
-      "id": "a",
-      "emoji": "👥",
-      "titulo": "BLOQUE A: Gestión del Talento Humano",
-      "color": "#9333EA",
-      "paginas": [3, 4, 5, 6]
-    },
-
-    "n1_ordenar_cronologicamente": {
-      "consigna": "Ordená el proceso completo de gestión de un empleado desde que se busca hasta que se desarrolla:",
-      "paginas_referencia": "3-6",
-      "items": [
-        {
-          "id": 0,
-          "emoji": "🔍",
-          "text": "Reclutamiento (interno o externo) del candidato"
-        },
-        {
-          "id": 1,
-          "emoji": "📋",
-          "text": "Selección mediante entrevistas, pruebas y dinámicas"
-        },
-        {
-          "id": 2,
-          "emoji": "🎓",
-          "text": "Capacitación inicial y desarrollo de habilidades"
-        },
-        {
-          "id": 3,
-          "emoji": "📊",
-          "text": "Evaluación del desempeño (360°, KPIs)"
-        },
-        {
-          "id": 4,
-          "emoji": "🚀",
-          "text": "Plan de desarrollo individual y crecimiento profesional"
-        }
-      ],
-      "orden_correcto": [0, 1, 2, 3, 4]
-    },
-
-    "n2_clasificador": {
-      "consigna": "Clasificá cada elemento según corresponda a Reclutamiento Interno o Reclutamiento Externo:",
-      "paginas_referencia": "4",
-      "categorias": [
-        {
-          "name": "Reclutamiento Interno",
-          "emoji": "🏢",
-          "color": "#9333EA"
-        },
-        {
-          "name": "Reclutamiento Externo",
-          "emoji": "🌐",
-          "color": "#EC4899"
-        }
-      ],
-      "items": [
-        {
-          "id": 0,
-          "text": "Promoción de empleados actuales",
-          "categoria_correcta": 0
-        },
-        {
-          "id": 1,
-          "text": "Búsqueda en portales de empleo online",
-          "categoria_correcta": 1
-        },
-        {
-          "id": 2,
-          "text": "Planes de sucesión y programas de promoción",
-          "categoria_correcta": 0
-        },
-        {
-          "id": 3,
-          "text": "Uso de LinkedIn y redes sociales profesionales",
-          "categoria_correcta": 1
-        },
-        {
-          "id": 4,
-          "text": "Menor tiempo de adaptación (conoce la cultura)",
-          "categoria_correcta": 0
-        },
-        {
-          "id": 5,
-          "text": "Incorpora nuevas ideas y diversidad",
-          "categoria_correcta": 1
-        }
-      ]
-    },
-
-    "n3_completar_mapa": {
-      "paginas_referencia": "3-6",
-      "blanks": [
-        {
-          "id": "b1",
-          "texto_antes": "El capital humano es el conjunto de conocimientos, habilidades, experiencias y",
-          "respuesta_correcta": "competencias",
-          "pista": "C___________"
-        },
-        {
-          "id": "b2",
-          "texto_antes": "La Evaluación 360° permite obtener feedback desde múltiples perspectivas: superiores, pares, subordinados y",
-          "respuesta_correcta": "autoevaluación",
-          "pista": "A_____________"
-        },
-        {
-          "id": "b3",
-          "texto_antes": "Las metas SMART deben ser Específicas, Medibles, Alcanzables, Relevantes y con",
-          "respuesta_correcta": "Plazo Definido",
-          "pista": "P____ D_______"
-        }
-      ]
-    },
-
-    "n4_verdadero_falso": {
-      "paginas_referencia": "3-6",
-      "afirmaciones": [
-        {
-          "texto": "El capital humano es fácil de replicar por la competencia",
-          "correcto": false,
-          "explicacion": "Falso. El capital humano es etéreo y difícil de replicar, lo que lo convierte en una ventaja competitiva única para cada organización."
-        },
-        {
-          "texto": "La Evaluación 360° reduce sesgos individuales porque promedia opiniones de múltiples perspectivas",
-          "correcto": true,
-          "explicacion": "Verdadero. Al evaluar desde superiores, pares, subordinados y autoevaluación, se obtiene una visión más completa y objetiva del desempeño."
-        },
-        {
-          "texto": "Los KPIs (Key Performance Indicators) solo sirven para castigar a los empleados con bajo rendimiento",
-          "correcto": false,
-          "explicacion": "Falso. Los KPIs transforman aspectos cualitativos en métricas tangibles para tomar decisiones objetivas y alinear el desempeño con los objetivos estratégicos."
-        }
-      ]
-    },
-
-    "n5_relacionar_columnas": {
-      "paginas_referencia": "4-6",
-      "pares": [
-        {
-          "izquierda": "Reclutamiento Interno",
-          "derecha": "Promoción de empleados actuales, menor costo",
-          "emoji": "🏢"
-        },
-        {
-          "izquierda": "Reclutamiento Externo",
-          "derecha": "Nuevas ideas, diversidad y habilidades frescas",
-          "emoji": "🌐"
-        },
-        {
-          "izquierda": "Evaluación 360°",
-          "derecha": "Feedback desde múltiples perspectivas",
-          "emoji": "🔄"
-        },
-        {
-          "izquierda": "Plan de Desarrollo Individual (PDI)",
-          "derecha": "Planes personalizados según evaluación de desempeño",
-          "emoji": "🎯"
-        }
-      ]
-    },
-
-    "n6_palabra_intrusa": {
-      "consigna": "Encontrá la palabra intrusa en cada grupo",
-      "paginas_referencia": "4-6",
-      "grupos": [
-        {
-          "id": 0,
-          "emoji": "🎯",
-          "pregunta": "¿Cuál NO es un método de selección de personal?",
-          "paginas": "4",
-          "palabras": [
-            {
-              "text": "Entrevistas estructuradas",
-              "es_intrusa": false
-            },
-            {
-              "text": "Pruebas psicotécnicas",
-              "es_intrusa": false
-            },
-            {
-              "text": "Sorteo al azar",
-              "es_intrusa": true
-            },
-            {
-              "text": "Dinámicas de grupo",
-              "es_intrusa": false
-            }
-          ],
-          "explicacion": "Sorteo al azar no es un método de selección profesional. Los métodos válidos son entrevistas, pruebas psicotécnicas, dinámicas de grupo y evaluación por competencias."
-        },
-        {
-          "id": 1,
-          "emoji": "📊",
-          "pregunta": "¿Cuál NO es un elemento de las metas SMART?",
-          "paginas": "5",
-          "palabras": [
-            {
-              "text": "Específicas",
-              "es_intrusa": false
-            },
-            {
-              "text": "Medibles",
-              "es_intrusa": false
-            },
-            {
-              "text": "Abstractas",
-              "es_intrusa": true
-            },
-            {
-              "text": "Relevantes",
-              "es_intrusa": false
-            }
-          ],
-          "explicacion": "Abstractas NO es parte de SMART. Las metas deben ser Específicas, Medibles, Alcanzables, Relevantes y con Plazo Definido."
-        }
-      ]
-    },
-
-    "n7_defini_con_tus_palabras": {
-      "paginas_referencia": "3-6",
-      "conceptos": [
-        {
-          "termino": "Capital Humano",
-          "pista": "¿Qué es ese conjunto de conocimientos, habilidades y experiencias que poseen los empleados?",
-          "palabras_clave": ["conocimientos", "habilidades", "experiencias", "competencias", "valor", "empleados"]
-        },
-        {
-          "termino": "Evaluación 360°",
-          "pista": "¿Cómo se llama la metodología que evalúa desde múltiples perspectivas (superiores, pares, subordinados)?",
-          "palabras_clave": ["múltiples", "perspectivas", "superiores", "pares", "subordinados", "autoevaluación"]
-        },
-        {
-          "termino": "KPIs (Indicadores Clave)",
-          "pista": "¿Qué son esas métricas que transforman aspectos cualitativos en datos tangibles para medir rendimiento?",
-          "palabras_clave": ["indicadores", "rendimiento", "métricas", "medibles", "objetivos", "desempeño"]
-        }
-      ]
-    },
-
-    "n8_causa_efecto": {
-      "paginas_referencia": "3-6",
-      "causas": [
-        {
-          "id": 0,
-          "emoji": "💰",
-          "text": "Se invierte en capacitación del personal"
-        },
-        {
-          "id": 1,
-          "emoji": "🔄",
-          "text": "Se implementa Evaluación 360°"
-        },
-        {
-          "id": 2,
-          "emoji": "🏢",
-          "text": "Se prioriza el reclutamiento interno"
-        },
-        {
-          "id": 3,
-          "emoji": "📊",
-          "text": "Se establecen KPIs claros y medibles"
-        }
-      ],
-      "efectos": [
-        {
-          "id": 0,
-          "causa_id": 0,
-          "emoji": "📈",
-          "text": "Mayor eficiencia y adaptación rápida a cambios"
-        },
-        {
-          "id": 1,
-          "causa_id": 1,
-          "emoji": "✅",
-          "text": "Visión completa del desempeño, menor sesgo"
-        },
-        {
-          "id": 2,
-          "causa_id": 2,
-          "emoji": "🚀",
-          "text": "Mayor motivación y retención de talento"
-        },
-        {
-          "id": 3,
-          "causa_id": 3,
-          "emoji": "🎯",
-          "text": "Decisiones objetivas basadas en datos concretos"
-        }
-      ]
-    },
-
-    "n9_ordenar_proceso": {
-      "consigna": "Ordená el ciclo de mejora continua en la gestión del talento:",
-      "paginas_referencia": "5",
-      "pasos_en_orden_correcto": [
-        {
-          "id": 0,
-          "emoji": "📊",
-          "text": "Evaluar el desempeño actual del empleado"
-        },
-        {
-          "id": 1,
-          "emoji": "🔍",
-          "text": "Detectar brechas de competencias y necesidades específicas"
-        },
-        {
-          "id": 2,
-          "emoji": "🎓",
-          "text": "Capacitar al personal en las áreas identificadas"
-        },
-        {
-          "id": 3,
-          "emoji": "📈",
-          "text": "Volver a evaluar para medir el progreso"
-        },
-        {
-          "id": 4,
-          "emoji": "🔄",
-          "text": "Ajustar el Plan de Desarrollo Individual (PDI)"
-        }
-      ]
-    },
-
-    "n10_comparador": {
-      "paginas_referencia": "4",
-      "concepto_a": {
-        "nombre": "Reclutamiento Interno",
-        "emoji": "🏢",
-        "color": "#9333EA"
-      },
-      "concepto_b": {
-        "nombre": "Reclutamiento Externo",
-        "emoji": "🌐",
-        "color": "#EC4899"
-      }
-    }
-  },
-
-  "nucleo_b": {
-    "bloque_info": {
-      "id": "b",
-      "emoji": "🌟",
-      "titulo": "BLOQUE B: Motivación e Innovación",
-      "color": "#EC4899",
-      "paginas": [7, 8, 9]
-    },
-
-    "n1_ordenar_cronologicamente": {
-      "consigna": "Ordená los niveles de la pirámide de Maslow desde la base hasta la cúspide:",
-      "paginas_referencia": "7",
-      "items": [
-        {
-          "id": 0,
-          "emoji": "🍔",
-          "text": "Necesidades fisiológicas (comida, agua, descanso)"
-        },
-        {
-          "id": 1,
-          "emoji": "🛡️",
-          "text": "Seguridad (empleo estable, protección)"
-        },
-        {
-          "id": 2,
-          "emoji": "👥",
-          "text": "Pertenencia (aceptación, trabajo en equipo)"
-        },
-        {
-          "id": 3,
-          "emoji": "🏆",
-          "text": "Estima (reconocimiento, logros)"
-        },
-        {
-          "id": 4,
-          "emoji": "🌟",
-          "text": "Autorrealización (desarrollo máximo del potencial)"
-        }
-      ],
-      "orden_correcto": [0, 1, 2, 3, 4]
-    },
-
-    "n2_clasificador": {
-      "consigna": "Clasificá cada incentivo según sea Monetario o No Monetario:",
-      "paginas_referencia": "7",
-      "categorias": [
-        {
-          "name": "Incentivos Monetarios",
-          "emoji": "💰",
-          "color": "#10B981"
-        },
-        {
-          "name": "Incentivos No Monetarios",
-          "emoji": "🌟",
-          "color": "#EC4899"
-        }
-      ],
-      "items": [
-        {
-          "id": 0,
-          "text": "Bonos por desempeño",
-          "categoria_correcta": 0
-        },
-        {
-          "id": 1,
-          "text": "Reconocimiento público en reuniones",
-          "categoria_correcta": 1
-        },
-        {
-          "id": 2,
-          "text": "Aumentos salariales",
-          "categoria_correcta": 0
-        },
-        {
-          "id": 3,
-          "text": "Días libres adicionales",
-          "categoria_correcta": 1
-        },
-        {
-          "id": 4,
-          "text": "Participación en ganancias",
-          "categoria_correcta": 0
-        },
-        {
-          "id": 5,
-          "text": "Oportunidades de desarrollo profesional",
-          "categoria_correcta": 1
-        }
-      ]
-    },
-
-    "n3_completar_mapa": {
-      "paginas_referencia": "7-9",
-      "blanks": [
-        {
-          "id": "b1",
-          "texto_antes": "La cultura organizacional es el conjunto de valores, normas, creencias y",
-          "respuesta_correcta": "comportamientos compartidos",
-          "pista": "C______________ C__________"
-        },
-        {
-          "id": "b2",
-          "texto_antes": "El aprendizaje continuo también se conoce como",
-          "respuesta_correcta": "lifelong learning",
-          "pista": "L________ L________"
-        },
-        {
-          "id": "b3",
-          "texto_antes": "Una buena gestión de RRHH genera mayor",
-          "respuesta_correcta": "compromiso",
-          "pista": "C_________"
-        }
-      ]
-    },
-
-    "n4_verdadero_falso": {
-      "paginas_referencia": "7-9",
-      "afirmaciones": [
-        {
-          "texto": "Los incentivos no monetarios (reconocimiento, días libres) no son tan efectivos como los monetarios",
-          "correcto": false,
-          "explicacion": "Falso. Los incentivos no monetarios pueden ser igual o más efectivos, ya que activan la motivación intrínseca y generan compromiso organizacional a largo plazo."
-        },
-        {
-          "texto": "La conciliación trabajo-vida personal ayuda a prevenir el burnout y mejora la calidad de vida",
-          "correcto": true,
-          "explicacion": "Verdadero. Beneficios como teletrabajo, flexibilidad horaria y licencias extendidas mejoran el bienestar, reducen el ausentismo y aumentan la productividad."
-        },
-        {
-          "texto": "La cultura organizacional se impone desde arriba y no se puede cambiar",
-          "correcto": false,
-          "explicacion": "Falso. La cultura organizacional no se impone, se construye día a día a través de las acciones de sus miembros, especialmente del liderazgo."
-        }
-      ]
-    },
-
-    "n5_relacionar_columnas": {
-      "paginas_referencia": "7-9",
-      "pares": [
-        {
-          "izquierda": "Reconocimiento",
-          "derecha": "Incentivos monetarios y no monetarios que elevan moral",
-          "emoji": "🏆"
-        },
-        {
-          "izquierda": "Bienestar",
-          "derecha": "Salud física, mental y conciliación trabajo-vida",
-          "emoji": "🧘"
-        },
-        {
-          "izquierda": "Cultura Organizacional",
-          "derecha": "Valores, normas y comportamientos compartidos",
-          "emoji": "🏛️"
-        },
-        {
-          "izquierda": "Aprendizaje Continuo",
-          "derecha": "Lifelong learning, adaptación a cambios del mercado",
-          "emoji": "📚"
-        }
-      ]
-    },
-
-    "n6_palabra_intrusa": {
-      "consigna": "Identificá el elemento que NO corresponde a cada grupo",
-      "paginas_referencia": "7-9",
-      "grupos": [
-        {
-          "id": 0,
-          "emoji": "💰",
-          "pregunta": "¿Cuál NO es un incentivo monetario?",
-          "paginas": "7",
-          "palabras": [
-            {
-              "text": "Bonos por desempeño",
-              "es_intrusa": false
-            },
-            {
-              "text": "Aumentos salariales",
-              "es_intrusa": false
-            },
-            {
-              "text": "Felicitación personalizada",
-              "es_intrusa": true
-            },
-            {
-              "text": "Comisiones por objetivos",
-              "es_intrusa": false
-            }
-          ],
-          "explicacion": "Felicitación personalizada es un incentivo no monetario. Los monetarios incluyen bonos, aumentos salariales, comisiones y participación en ganancias."
-        },
-        {
-          "id": 1,
-          "emoji": "📚",
-          "pregunta": "¿Cuál NO es una modalidad de aprendizaje continuo?",
-          "paginas": "8",
-          "palabras": [
-            {
-              "text": "Capacitaciones internas",
-              "es_intrusa": false
-            },
-            {
-              "text": "Cursos online (MOOCs)",
-              "es_intrusa": false
-            },
-            {
-              "text": "Esperar que todo lo enseñe la empresa",
-              "es_intrusa": true
-            },
-            {
-              "text": "Programas de certificación",
-              "es_intrusa": false
-            }
-          ],
-          "explicacion": "El aprendizaje continuo requiere proactividad del empleado. No se trata de esperar pasivamente, sino de buscar activamente oportunidades de formación."
-        }
-      ]
-    },
-
-    "n7_defini_con_tus_palabras": {
-      "paginas_referencia": "7-9",
-      "conceptos": [
-        {
-          "termino": "Cultura Organizacional",
-          "pista": "¿Qué es ese conjunto de valores, normas y comportamientos que definen la identidad de una empresa?",
-          "palabras_clave": ["valores", "normas", "comportamientos", "identidad", "empresa", "compartidos"]
-        },
-        {
-          "termino": "Lifelong Learning",
-          "pista": "¿Cómo se llama el aprendizaje continuo que dura toda la vida?",
-          "palabras_clave": ["aprendizaje", "continuo", "toda", "vida", "actualización", "formación"]
-        },
-        {
-          "termino": "Bienestar Laboral",
-          "pista": "¿Qué engloba la salud física, mental y la conciliación trabajo-vida personal?",
-          "palabras_clave": ["salud", "física", "mental", "equilibrio", "conciliación", "calidad"]
-        }
-      ]
-    },
-
-    "n8_causa_efecto": {
-      "paginas_referencia": "7-9",
-      "causas": [
-        {
-          "id": 0,
-          "emoji": "🏆",
-          "text": "Se implementa un programa de reconocimiento estratégico"
-        },
-        {
-          "id": 1,
-          "emoji": "🧘",
-          "text": "Se promueven programas de bienestar (ejercicio, mindfulness)"
-        },
-        {
-          "id": 2,
-          "emoji": "📚",
-          "text": "Se fomenta el aprendizaje continuo con presupuesto dedicado"
-        },
-        {
-          "id": 3,
-          "emoji": "🏛️",
-          "text": "Se construye una cultura organizacional sólida"
-        }
-      ],
-      "efectos": [
-        {
-          "id": 0,
-          "causa_id": 0,
-          "emoji": "📈",
-          "text": "Mayor motivación, menor rotación y cultura de alto rendimiento"
-        },
-        {
-          "id": 1,
-          "causa_id": 1,
-          "emoji": "💪",
-          "text": "Prevención del burnout, mayor satisfacción y productividad"
-        },
-        {
-          "id": 2,
-          "causa_id": 2,
-          "emoji": "🚀",
-          "text": "Mayor adaptabilidad, empleados polivalentes y competitivos"
-        },
-        {
-          "id": 3,
-          "causa_id": 3,
-          "emoji": "🌟",
-          "text": "Atrae y retiene talento, impulsa innovación y facilita cambios"
-        }
-      ]
-    },
-
-    "n9_ordenar_proceso": {
-      "consigna": "Ordená las etapas para construir una cultura organizacional fuerte:",
-      "paginas_referencia": "7",
-      "pasos_en_orden_correcto": [
-        {
-          "id": 0,
-          "emoji": "🎯",
-          "text": "Definir los valores, normas y comportamientos deseados"
-        },
-        {
-          "id": 1,
-          "emoji": "👨‍💼",
-          "text": "El liderazgo modela esos valores con el ejemplo"
-        },
-        {
-          "id": 2,
-          "emoji": "📢",
-          "text": "Comunicar efectivamente la cultura a toda la organización"
-        },
-        {
-          "id": 3,
-          "emoji": "🤝",
-          "text": "Fomentar la participación y el compromiso del equipo"
-        },
-        {
-          "id": 4,
-          "emoji": "🔄",
-          "text": "Reforzar constantemente con acciones y reconocimiento"
-        }
-      ]
-    },
-
-    "n10_comparador": {
-      "paginas_referencia": "7",
-      "concepto_a": {
-        "nombre": "Incentivos Monetarios",
-        "emoji": "💰",
-        "color": "#10B981"
-      },
-      "concepto_b": {
-        "nombre": "Incentivos No Monetarios",
-        "emoji": "🌟",
-        "color": "#EC4899"
-      }
-    }
-  },
-
-  "nucleo_c": {
-    "bloque_info": {
-      "id": "c",
-      "emoji": "📊",
-      "titulo": "BLOQUE C: El Rol del Administrador",
-      "color": "#10B981",
-      "paginas": [10, 11, 12, 13]
-    },
-
-    "n1_ordenar_cronologicamente": {
-      "consigna": "Ordená las funciones administrativas según el proceso de gestión:",
-      "paginas_referencia": "10-11",
-      "items": [
-        {
-          "id": 0,
-          "emoji": "📋",
-          "text": "Planificación: Definir objetivos y estrategias"
-        },
-        {
-          "id": 1,
-          "emoji": "🏗️",
-          "text": "Organización: Estructurar roles y recursos"
-        },
-        {
-          "id": 2,
-          "emoji": "👨‍💼",
-          "text": "Dirección: Liderar, motivar y coordinar equipos"
-        },
-        {
-          "id": 3,
-          "emoji": "📊",
-          "text": "Control: Evaluar desempeño y corregir desviaciones"
-        },
-        {
-          "id": 4,
-          "emoji": "🔄",
-          "text": "Retroalimentación: Ajustar y mejorar continuamente"
-        }
-      ],
-      "orden_correcto": [0, 1, 2, 3, 4]
-    },
-
-    "n2_clasificador": {
-      "consigna": "Clasificá cada tarea según corresponda a Planificación/Organización o Dirección/Control:",
-      "paginas_referencia": "10-11",
-      "categorias": [
-        {
-          "name": "Planificación y Organización",
-          "emoji": "📋",
-          "color": "#3B82F6"
-        },
-        {
-          "name": "Dirección y Control",
-          "emoji": "👨‍💼",
-          "color": "#10B981"
-        }
-      ],
-      "items": [
-        {
-          "id": 0,
-          "text": "Establecer metas a corto, mediano y largo plazo",
-          "categoria_correcta": 0
-        },
-        {
-          "id": 1,
-          "text": "Motivar y guiar al personal",
-          "categoria_correcta": 1
-        },
-        {
-          "id": 2,
-          "text": "Definir roles y responsabilidades",
-          "categoria_correcta": 0
-        },
-        {
-          "id": 3,
-          "text": "Monitorear resultados mediante KPIs",
-          "categoria_correcta": 1
-        },
-        {
-          "id": 4,
-          "text": "Diseñar procesos para optimizar recursos",
-          "categoria_correcta": 0
-        },
-        {
-          "id": 5,
-          "text": "Implementar acciones correctivas cuando hay desvíos",
-          "categoria_correcta": 1
-        }
-      ]
-    },
-
-    "n3_completar_mapa": {
-      "paginas_referencia": "10-13",
-      "blanks": [
-        {
-          "id": "b1",
-          "texto_antes": "Para delegar eficientemente, es crucial definir claramente el objetivo, otorgar la autoridad necesaria y establecer",
-          "respuesta_correcta": "plazos realistas",
-          "pista": "P_____ R________"
-        },
-        {
-          "id": "b2",
-          "texto_antes": "La comunicación organizacional puede ser vertical, horizontal, formal e",
-          "respuesta_correcta": "informal",
-          "pista": "I________"
-        },
-        {
-          "id": "b3",
-          "texto_antes": "Una administración eficaz optimiza procesos y mejora la",
-          "respuesta_correcta": "rentabilidad",
-          "pista": "R___________"
-        }
-      ]
-    },
-
-    "n4_verdadero_falso": {
-      "paginas_referencia": "10-13",
-      "afirmaciones": [
-        {
-          "texto": "Delegar significa simplemente transferir tareas sin dar contexto ni recursos",
-          "correcto": false,
-          "explicacion": "Falso. Delegar eficientemente implica definir claramente el objetivo, otorgar la autoridad necesaria, establecer plazos realistas y dar seguimiento sin microgestión."
-        },
-        {
-          "texto": "El control de rendimiento solo sirve para castigar a quienes no cumplen objetivos",
-          "correcto": false,
-          "explicacion": "Falso. El control de rendimiento sirve para evaluar desempeño, detectar desvíos a tiempo e implementar acciones correctivas para asegurar el cumplimiento de objetivos."
-        },
-        {
-          "texto": "Una empresa bien administrada responde rápida y efectivamente a los desafíos del mercado",
-          "correcto": true,
-          "explicacion": "Verdadero. La adaptabilidad al cambio es uno de los impactos clave de una buena administración, permitiendo respuestas ágiles ante desafíos."
-        }
-      ]
-    },
-
-    "n5_relacionar_columnas": {
-      "paginas_referencia": "10-11",
-      "pares": [
-        {
-          "izquierda": "Planificación Estratégica",
-          "derecha": "Definir objetivos, analizar entorno, asignar recursos",
-          "emoji": "🎯"
-        },
-        {
-          "izquierda": "Organización del Trabajo",
-          "derecha": "Estructurar roles, coordinar departamentos, optimizar procesos",
-          "emoji": "🏗️"
-        },
-        {
-          "izquierda": "Dirección de Equipos",
-          "derecha": "Motivar, guiar, resolver conflictos, comunicación efectiva",
-          "emoji": "👨‍💼"
-        },
-        {
-          "izquierda": "Control de Rendimiento",
-          "derecha": "Establecer KPIs, monitorear, implementar acciones correctivas",
-          "emoji": "📊"
-        }
-      ]
-    },
-
-    "n6_palabra_intrusa": {
-      "consigna": "Identificá qué NO corresponde a cada función administrativa",
-      "paginas_referencia": "10-11",
-      "grupos": [
-        {
-          "id": 0,
-          "emoji": "📋",
-          "pregunta": "¿Cuál NO es parte de la Planificación Estratégica?",
-          "paginas": "10",
-          "palabras": [
-            {
-              "text": "Análisis del entorno y tendencias",
-              "es_intrusa": false
-            },
-            {
-              "text": "Establecimiento de metas",
-              "es_intrusa": false
-            },
-            {
-              "text": "Monitoreo de resultados diarios",
-              "es_intrusa": true
-            },
-            {
-              "text": "Diseño de planes de acción",
-              "es_intrusa": false
-            }
-          ],
-          "explicacion": "Monitoreo de resultados diarios corresponde a Control, no a Planificación. La planificación se enfoca en definir objetivos y estrategias futuras."
-        },
-        {
-          "id": 1,
-          "emoji": "👨‍💼",
-          "pregunta": "¿Cuál NO es una tarea de Dirección de Equipos?",
-          "paginas": "11",
-          "palabras": [
-            {
-              "text": "Motivar al personal",
-              "es_intrusa": false
-            },
-            {
-              "text": "Diseñar la estructura organizacional",
-              "es_intrusa": true
-            },
-            {
-              "text": "Comunicación efectiva",
-              "es_intrusa": false
-            },
-            {
-              "text": "Resolución de conflictos",
-              "es_intrusa": false
-            }
-          ],
-          "explicacion": "Diseñar la estructura organizacional corresponde a Organización, no a Dirección. La dirección se enfoca en liderar y motivar al equipo."
-        }
-      ]
-    },
-
-    "n7_defini_con_tus_palabras": {
-      "paginas_referencia": "10-13",
-      "conceptos": [
-        {
-          "termino": "Delegación",
-          "pista": "¿Qué es asignar responsabilidades considerando las capacidades de cada miembro del equipo?",
-          "palabras_clave": ["asignar", "responsabilidades", "capacidades", "autoridad", "confianza", "desarrollo"]
-        },
-        {
-          "termino": "Comunicación organizacional",
-          "pista": "¿Cómo se llama el flujo de información que puede ser vertical, horizontal, formal o informal?",
-          "palabras_clave": ["flujo", "información", "vertical", "horizontal", "formal", "informal"]
-        },
-        {
-          "termino": "Control de rendimiento",
-          "pista": "¿Qué proceso evalúa el desempeño y corrige desviaciones usando KPIs?",
-          "palabras_clave": ["evaluar", "desempeño", "KPIs", "monitoreo", "correctivas", "objetivos"]
-        }
-      ]
-    },
-
-    "n8_causa_efecto": {
-      "paginas_referencia": "10-13",
-      "causas": [
-        {
-          "id": 0,
-          "emoji": "📋",
-          "text": "Se realiza una planificación estratégica clara"
-        },
-        {
-          "id": 1,
-          "emoji": "🤝",
-          "text": "Se delega eficientemente dando autoridad y recursos"
-        },
-        {
-          "id": 2,
-          "emoji": "📢",
-          "text": "Se implementan canales de comunicación efectiva"
-        },
-        {
-          "id": 3,
-          "emoji": "📊",
-          "text": "Se establecen KPIs y se monitorea constantemente"
-        }
-      ],
-      "efectos": [
-        {
-          "id": 0,
-          "causa_id": 0,
-          "emoji": "🎯",
-          "text": "Toda la organización trabaja alineada hacia los mismos objetivos"
-        },
-        {
-          "id": 1,
-          "causa_id": 1,
-          "emoji": "🚀",
-          "text": "El líder se enfoca en tareas estratégicas, el equipo crece"
-        },
-        {
-          "id": 2,
-          "causa_id": 2,
-          "emoji": "💬",
-          "text": "Mejor coordinación, menos conflictos, mayor productividad"
-        },
-        {
-          "id": 3,
-          "causa_id": 3,
-          "emoji": "✅",
-          "text": "Se detectan desvíos a tiempo y se corrigen proactivamente"
-        }
-      ]
-    },
-
-    "n9_ordenar_proceso": {
-      "consigna": "Ordená los pasos para delegar una tarea de manera efectiva:",
-      "paginas_referencia": "12",
-      "pasos_en_orden_correcto": [
-        {
-          "id": 0,
-          "emoji": "🎯",
-          "text": "Definir claramente el objetivo y las expectativas"
-        },
-        {
-          "id": 1,
-          "emoji": "👤",
-          "text": "Elegir a la persona adecuada según sus capacidades"
-        },
-        {
-          "id": 2,
-          "emoji": "⚡",
-          "text": "Otorgar la autoridad necesaria para la ejecución"
-        },
-        {
-          "id": 3,
-          "emoji": "📅",
-          "text": "Establecer plazos realistas"
-        },
-        {
-          "id": 4,
-          "emoji": "👀",
-          "text": "Hacer seguimiento sin caer en la microgestión"
-        }
-      ]
-    },
-
-    "n10_comparador": {
-      "paginas_referencia": "10-11",
-      "concepto_a": {
-        "nombre": "Planificación y Organización",
-        "emoji": "📋",
-        "color": "#3B82F6"
-      },
-      "concepto_b": {
-        "nombre": "Dirección y Control",
-        "emoji": "👨‍💼",
-        "color": "#10B981"
-      }
-    }
-  },
-
-  "senales": {
-    "conceptos_clave": [
-      {
-        "emoji": "👥",
-        "termino": "Capital Humano",
-        "color": "#9333EA",
-        "definicion": "Conjunto de conocimientos, habilidades, experiencias y competencias que poseen los empleados. Es el tesoro más valioso de una empresa, difícil de replicar y factor determinante para la competitividad.",
-        "importancia": "Sin capital humano no hay innovación, productividad ni ventaja competitiva. Es lo que diferencia a las empresas exitosas de las que fracasan."
-      },
-      {
-        "emoji": "🌟",
-        "termino": "Cultura Organizacional",
-        "color": "#EC4899",
-        "definicion": "Conjunto de valores, normas, creencias y comportamientos compartidos que definen la identidad de una empresa. Se construye día a día a través de las acciones del liderazgo y los miembros.",
-        "importancia": "Una cultura sólida atrae y retiene talento, fortalece la identidad corporativa, impulsa la innovación y crea ventaja competitiva sostenible."
-      },
-      {
-        "emoji": "📊",
-        "termino": "KPIs (Indicadores Clave)",
-        "color": "#10B981",
-        "definicion": "Métricas que transforman aspectos cualitativos en datos tangibles para medir el rendimiento. Permiten evaluar objetivamente si el desempeño está alineado con los objetivos estratégicos.",
-        "importancia": "Sin KPIs, la gestión es ciega. Los indicadores permiten tomar decisiones basadas en datos concretos y asegurar que todos trabajen hacia los mismos objetivos."
-      },
-      {
-        "emoji": "🎯",
-        "termino": "Delegación Efectiva",
-        "color": "#F59E0B",
-        "definicion": "Asignar responsabilidades considerando las capacidades de cada miembro del equipo, otorgando la autoridad necesaria y estableciendo plazos realistas sin caer en microgestión.",
-        "importancia": "Libera tiempo al líder para tareas estratégicas, desarrolla las capacidades del equipo, fomenta autonomía y genera confianza."
-      }
-    ],
-    "semaforo_conceptos": [
-      {
-        "emoji": "👥",
-        "termino": "Capital Humano"
-      },
-      {
-        "emoji": "🎯",
-        "termino": "Reclutamiento y Selección"
-      },
-      {
-        "emoji": "🌟",
-        "termino": "Motivación y Clima"
-      },
-      {
-        "emoji": "📊",
-        "termino": "Funciones del Administrador"
-      },
-      {
-        "emoji": "📈",
-        "termino": "Evaluación del Desempeño"
-      }
-    ],
-    "postits_conceptos": [
-      "Capital Humano",
-      "Cultura Organizacional",
-      "KPIs",
-      "Delegación"
+ "formato": "cuaderno-vivo-2027",
+ "version_formato": 1,
+ "estado": "PRUEBA - revisar lo marcado como propuesta",
+ "id": "eeso206_5d_admin3_u1",
+ "escuela": "EESO N°206",
+ "curso": "5° D",
+ "materia": "Administración III",
+ "unidad": 1,
+ "titulo": "La Administración en las Organizaciones",
+ "emoji": "💼",
+ "color_primario": "#9333EA",
+ "color_secundario": "#EC4899",
+ "pdf_teoria": "pdfs/eeso206_5d_admin3_u1.pdf",
+ "secciones": {
+  "papel": [
+   "umbral",
+   "mapa",
+   "nucleos",
+   "prueba_final",
+   "cierre"
+  ],
+  "en_linea": [
+   "umbral",
+   "mapa",
+   "nucleos",
+   "senales",
+   "sabias",
+   "cruces",
+   "emocional",
+   "autotest_final",
+   "prueba_final",
+   "cierre"
+  ],
+  "anexo_papel_opcional": [
+   "senales",
+   "sabias",
+   "cruces"
+  ]
+ },
+ "umbral": {
+  "preguntas_disparadoras": [
+   {
+    "emoji": "👥",
+    "texto": "¿Por qué algunas empresas tienen empleados súper motivados y otras no pueden retener a nadie?",
+    "pista": "Pensá en cómo te tratan, si te valoran, si podés crecer..."
+   },
+   {
+    "emoji": "🚀",
+    "texto": "Si tuvieras que contratar a alguien para tu proyecto, ¿qué mirarías: el CV o la actitud?",
+    "pista": "Las habilidades se pueden enseñar, pero la actitud y el compromiso..."
+   },
+   {
+    "emoji": "💡",
+    "texto": "¿Qué diferencia a una empresa exitosa de una que fracasa?",
+    "pista": "No es solo la tecnología o el dinero... el capital humano es la clave..."
+   }
+  ],
+  "situaciones_conecta": [
+   {
+    "emoji": "🎯",
+    "label": "Vi cómo mi jefe motiva al equipo con reconocimiento"
+   },
+   {
+    "emoji": "📋",
+    "label": "Participé en una entrevista laboral"
+   },
+   {
+    "emoji": "🤝",
+    "label": "Trabajé en equipo y vimos resultados increíbles"
+   },
+   {
+    "emoji": "📈",
+    "label": "Noté cómo la capacitación mejora el desempeño"
+   }
+  ],
+  "termometro_pregunta": "¿Cuánto sabés sobre gestión de recursos humanos y administración?"
+ },
+ "mapa": {
+  "ruta_paradas": [
+   {
+    "id": 1,
+    "emoji": "👥",
+    "title": "Capital Humano",
+    "desc": "El tesoro más valioso de una organización: su gente",
+    "color": "#9333EA"
+   },
+   {
+    "id": 2,
+    "emoji": "🎯",
+    "title": "Selección y Desarrollo",
+    "desc": "Cómo atraer, capacitar y retener el mejor talento",
+    "color": "#8B5CF6"
+   },
+   {
+    "id": 3,
+    "emoji": "🌟",
+    "title": "Motivación y Clima",
+    "desc": "Crear un ambiente donde todos quieran dar lo mejor",
+    "color": "#EC4899"
+   },
+   {
+    "id": 4,
+    "emoji": "🔄",
+    "title": "Innovación y Cambio",
+    "desc": "Adaptarse y evolucionar constantemente",
+    "color": "#F59E0B"
+   },
+   {
+    "id": 5,
+    "emoji": "📊",
+    "title": "El Administrador",
+    "desc": "Planificar, organizar, dirigir y controlar con excelencia",
+    "color": "#10B981"
+   }
+  ],
+  "panoramica_bloques": [
+   {
+    "id": "a",
+    "emoji": "👥",
+    "title": "BLOQUE A",
+    "subtitle": "Gestión del Talento Humano",
+    "color": "#9333EA",
+    "items": [
+     "Capital humano como ventaja competitiva",
+     "Reclutamiento interno y externo",
+     "Métodos de selección de personal",
+     "Capacitación técnica y habilidades blandas",
+     "Desarrollo profesional y planes de carrera",
+     "Evaluación del desempeño (360°, KPIs, PDI)"
     ]
-  },
-
-  "sabias": {
-    "flip_cards": [
-      {
-        "emoji": "💰",
-        "color": "#9333EA",
-        "frente": "Reemplazar a un empleado cuesta entre 6 y 9 meses de su salario",
-        "dorso": "Estudios demuestran que el costo total de rotación de personal (reclutamiento, selección, capacitación y pérdida de productividad) equivale a 6-9 meses del salario del puesto. Por eso retener talento es clave para la rentabilidad."
-      },
-      {
-        "emoji": "🏆",
-        "color": "#EC4899",
-        "frente": "El 79% de los empleados renuncian por falta de reconocimiento",
-        "dorso": "Según estudios de Gallup, la principal razón por la que las personas dejan sus trabajos no es el salario, sino la falta de reconocimiento y valoración. Un simple 'gracias' puede cambiar todo."
-      },
-      {
-        "emoji": "📈",
-        "color": "#10B981",
-        "frente": "Empresas con cultura organizacional fuerte superan a la competencia en un 400%",
-        "dorso": "Las organizaciones con cultura sólida y alineada reportan hasta 4 veces más crecimiento de ingresos que sus competidores. La cultura no es un lujo, es una ventaja competitiva real y medible."
-      }
-    ],
-    "linea_de_tiempo": [
-      {
-        "emoji": "🏭",
-        "year": "1900s",
-        "text": "Era industrial: los empleados eran vistos como 'recursos' intercambiables"
-      },
-      {
-        "emoji": "👥",
-        "year": "1950s",
-        "text": "Nace RRHH formal: se reconoce la importancia de la gestión de personal"
-      },
-      {
-        "emoji": "💼",
-        "year": "1980s",
-        "text": "Gestión del talento: se empieza a valorar el capital humano como activo estratégico"
-      },
-      {
-        "emoji": "🌟",
-        "year": "2000s",
-        "text": "People Analytics: decisiones basadas en datos sobre el capital humano"
-      },
-      {
-        "emoji": "🤖",
-        "year": "2020s",
-        "text": "IA en RRHH: automatización de procesos y enfoque en bienestar integral"
-      }
-    ],
-    "encuesta": {
-      "pregunta": "¿Qué dato te sorprendió más?",
-      "opciones": [
-        {
-          "emoji": "💰",
-          "text": "Que reemplazar a un empleado cuesta 6-9 meses de su salario",
-          "votos_iniciales": 45
-        },
-        {
-          "emoji": "🏆",
-          "text": "Que el 79% renuncia por falta de reconocimiento",
-          "votos_iniciales": 38
-        },
-        {
-          "emoji": "📈",
-          "text": "Que cultura fuerte supera a la competencia en 400%",
-          "votos_iniciales": 29
-        }
-      ]
-    }
-  },
-
-  "cruces": {
-    "consigna_general": "Elegí un tema de cada bloque que te haya interesado y preparalo para explicárselo a un compañero. Podés usar esquemas, dibujos, ejemplos... ¡lo que quieras!",
-    "bloques": [
-      {
-        "id": "a",
-        "emoji": "👥",
-        "titulo": "BLOQUE A: Gestión del Talento Humano",
-        "color": "#9333EA",
-        "temas_sugeridos": [
-          "Capital humano como ventaja competitiva",
-          "Diferencia entre reclutamiento interno y externo",
-          "Métodos de selección: entrevistas, pruebas, dinámicas",
-          "Capacitación técnica vs. habilidades blandas",
-          "Evaluación 360°: cómo funciona y sus beneficios",
-          "Plan de Desarrollo Individual (PDI) y metas SMART"
-        ],
-        "placeholder": "Escribí acá el tema que elegiste y cómo lo vas a explicar..."
-      },
-      {
-        "id": "b",
-        "emoji": "🌟",
-        "titulo": "BLOQUE B: Motivación e Innovación",
-        "color": "#EC4899",
-        "temas_sugeridos": [
-          "Incentivos monetarios vs. no monetarios",
-          "Programas de bienestar laboral (salud física y mental)",
-          "Cultura organizacional: cómo se construye",
-          "Aprendizaje continuo (lifelong learning)",
-          "Colaboración y trabajo en equipo",
-          "Impacto de RRHH en la eficiencia organizacional"
-        ],
-        "placeholder": "Escribí acá el tema que elegiste y cómo lo vas a explicar..."
-      },
-      {
-        "id": "c",
-        "emoji": "📊",
-        "titulo": "BLOQUE C: El Rol del Administrador",
-        "color": "#10B981",
-        "temas_sugeridos": [
-          "Las 4 funciones administrativas (planificar, organizar, dirigir, controlar)",
-          "Planificación estratégica: metas a corto, mediano y largo plazo",
-          "Delegación efectiva: cómo hacerlo bien",
-          "Comunicación organizacional (vertical, horizontal, formal, informal)",
-          "Control de rendimiento mediante KPIs",
-          "Impacto de una buena administración"
-        ],
-        "placeholder": "Escribí acá el tema que elegiste y cómo lo vas a explicar..."
-      }
+   },
+   {
+    "id": "b",
+    "emoji": "🌟",
+    "title": "BLOQUE B",
+    "subtitle": "Motivación e Innovación",
+    "color": "#EC4899",
+    "items": [
+     "Reconocimiento y sistemas de incentivos",
+     "Programas de bienestar laboral",
+     "Cultura organizacional y liderazgo positivo",
+     "Aprendizaje continuo (lifelong learning)",
+     "Colaboración y trabajo en equipo",
+     "Impacto de RRHH en la eficiencia"
     ]
-  },
-
-  "relectura": {
-    "tribunal": {
-      "titulo_debate": "Las empresas deberían priorizar la rentabilidad por sobre el bienestar de sus empleados",
-      "contexto": "Hay quienes argumentan que el objetivo principal de una empresa es generar ganancias y que invertir en bienestar, capacitación y motivación es un gasto innecesario. Otros sostienen que el capital humano es el activo más valioso y que cuidarlo genera más rentabilidad a largo plazo. ¿Qué pensás?",
-      "roles": [
-        {
-          "id": "fiscal",
-          "emoji": "💰",
-          "label": "A favor de priorizar rentabilidad",
-          "desc": "Argumentá por qué las empresas deben enfocarse primero en las ganancias y la eficiencia operativa",
-          "color": "#F59E0B"
-        },
-        {
-          "id": "defensa",
-          "emoji": "👥",
-          "label": "A favor de priorizar el bienestar",
-          "desc": "Argumentá por qué invertir en el capital humano genera mejores resultados a largo plazo",
-          "color": "#10B981"
-        },
-        {
-          "id": "juez",
-          "emoji": "⚖️",
-          "label": "Posición equilibrada",
-          "desc": "Proponé cómo equilibrar rentabilidad Y bienestar de manera sostenible",
-          "color": "#9333EA"
-        }
-      ]
+   },
+   {
+    "id": "c",
+    "emoji": "📊",
+    "title": "BLOQUE C",
+    "subtitle": "El Rol del Administrador",
+    "color": "#10B981",
+    "items": [
+     "Planificación estratégica",
+     "Organización del trabajo y recursos",
+     "Dirección de equipos y liderazgo",
+     "Control de rendimiento y KPIs",
+     "Delegación eficiente",
+     "Comunicación efectiva y motivación"
+    ]
+   }
+  ],
+  "mapa_mental": {
+   "centro": {
+    "emoji": "💼",
+    "title": "ADMINISTRACIÓN"
+   },
+   "ramas": [
+    {
+     "id": "capital",
+     "emoji": "👥",
+     "title": "Capital Humano",
+     "color": "#9333EA",
+     "items": [
+      "Conocimientos y habilidades",
+      "Experiencias y competencias",
+      "Difícil de replicar",
+      "Factor determinante para competitividad"
+     ]
     },
-    "tesis": {
-      "consigna": "Formulá una tesis sobre cómo debería ser la gestión del talento humano ideal en las empresas argentinas del siglo XXI. Incluí: (1) Tu tesis principal, (2) Dos evidencias que la apoyen, (3) Dos contraargumentos posibles, (4) Una conclusión que defienda tu postura."
+    {
+     "id": "gestion",
+     "emoji": "🎯",
+     "title": "Gestión de Talento",
+     "color": "#8B5CF6",
+     "items": [
+      "Reclutamiento y selección",
+      "Capacitación y desarrollo",
+      "Evaluación de desempeño",
+      "Retención de talento"
+     ]
     },
-    "critica": {
-      "consigna": "Analizá críticamente la gestión de RRHH actual en Argentina: ¿Qué fortalezas tiene? ¿Qué debilidades o contradicciones encontrás? ¿Qué preguntas te surgen? ¿Qué cambios propondrías para que sea más efectiva, justa e innovadora?"
+    {
+     "id": "motivacion",
+     "emoji": "🌟",
+     "title": "Motivación",
+     "color": "#EC4899",
+     "items": [
+      "Reconocimiento (monetario y no monetario)",
+      "Bienestar físico y mental",
+      "Cultura organizacional fuerte",
+      "Clima laboral positivo"
+     ]
+    },
+    {
+     "id": "administrador",
+     "emoji": "📊",
+     "title": "Funciones del Administrador",
+     "color": "#10B981",
+     "items": [
+      "Planificar estratégicamente",
+      "Organizar recursos",
+      "Dirigir equipos",
+      "Controlar resultados"
+     ]
     }
-  },
-
-  "autotest": {
-    "banco_respuestas_docente": [
-      "1. C - Conocimientos, habilidades, experiencias y competencias de los empleados (p. 3)",
-      "2. B - Promoción de empleados actuales con menor tiempo de adaptación (p. 4)",
-      "3. A - Evaluación desde superiores, pares, subordinados y autoevaluación (p. 6)",
-      "4. C - Específicas, Medibles, Alcanzables, Relevantes y con Plazo Definido (p. 5)",
-      "5. B - Bonos, reconocimiento público, días libres y desarrollo profesional (p. 7)",
-      "6. C - Valores, normas, creencias y comportamientos compartidos (p. 7)",
-      "7. B - Lifelong learning o aprendizaje continuo (p. 8)",
-      "8. A - Planificar, organizar, dirigir y controlar (p. 10-11)",
-      "9. C - Motivar al personal, comunicación efectiva y resolver conflictos (p. 11)",
-      "10. B - Establecer KPIs, monitorear resultados e implementar acciones correctivas (p. 11)",
-      "11. VERDADERO - El capital humano es difícil de replicar y es un factor competitivo clave (p. 3)",
-      "12. FALSO - Los incentivos no monetarios activan motivación intrínseca y compromiso (p. 7)",
-      "13. VERDADERO - Salud física, mental y conciliación previenen burnout y mejoran productividad (p. 7)",
-      "14. FALSO - Delegar eficientemente requiere dar contexto, autoridad, recursos y seguimiento (p. 12)",
-      "15. VERDADERO - Optimiza procesos, reduce costos, mejora clima laboral y facilita adaptación (p. 13)"
-    ],
-    "preguntas": [
-      {
-        "pregunta": "¿Qué es el capital humano según la definición del PDF?",
-        "opciones": [
-          "El dinero que la empresa invierte en salarios",
-          "El número de empleados que tiene una organización",
-          "Conocimientos, habilidades, experiencias y competencias de los empleados",
-          "Los recursos físicos y tecnológicos de la empresa"
-        ],
-        "correcta": 2,
-        "explicacion": "El capital humano es el conjunto de conocimientos, habilidades, experiencias y competencias que poseen los empleados, añadiendo un valor incalculable a la organización. Revisá la página 3 para profundizar este concepto fundamental."
-      },
-      {
-        "pregunta": "¿Cuál es la principal característica del reclutamiento interno?",
-        "opciones": [
-          "Buscar talento en portales de empleo online",
-          "Promoción de empleados actuales con menor tiempo de adaptación",
-          "Contratar a través de agencias especializadas",
-          "Incorporar nuevas ideas desde fuera de la empresa"
-        ],
-        "correcta": 1,
-        "explicacion": "El reclutamiento interno promueve a empleados actuales, ofreciendo ventajas como reducción de costos, menor tiempo de adaptación (conocen la cultura) y mayor motivación. Repasá la página 4 para más detalles sobre ambos tipos de reclutamiento."
-      },
-      {
-        "pregunta": "¿Qué caracteriza a la Evaluación 360°?",
-        "opciones": [
-          "Evaluación desde superiores, pares, subordinados y autoevaluación",
-          "Solo el jefe evalúa al empleado",
-          "Evaluación anual obligatoria para todos",
-          "Sistema de puntos acumulables por tareas"
-        ],
-        "correcta": 0,
-        "explicacion": "La Evaluación 360° permite obtener una visión completa del desempeño desde múltiples perspectivas: superiores, pares, subordinados y autoevaluación, reduciendo sesgos y aumentando objetividad. Más información en la página 6."
-      },
-      {
-        "pregunta": "¿Qué significa SMART en el contexto de metas?",
-        "opciones": [
-          "Simples, Motivadoras, Alcanzables, Rápidas y Tecnológicas",
-          "Solo Medibles, Ambiciosas, Realistas y Temporales",
-          "Específicas, Medibles, Alcanzables, Relevantes y con Plazo Definido",
-          "Seguras, Modernas, Adaptables, Rentables y Transparentes"
-        ],
-        "correcta": 2,
-        "explicacion": "Las metas SMART son Específicas, Medibles, Alcanzables, Relevantes y con Plazo Definido. Este marco ayuda a establecer objetivos claros y alcanzables en los Planes de Desarrollo Individual. Revisá la página 5 para ejemplos prácticos."
-      },
-      {
-        "pregunta": "¿Cuáles son ejemplos de incentivos tanto monetarios como no monetarios?",
-        "opciones": [
-          "Solo bonos por desempeño y aumentos salariales",
-          "Bonos, reconocimiento público, días libres y desarrollo profesional",
-          "Únicamente felicitaciones y premios simbólicos",
-          "Solo participación en ganancias"
-        ],
-        "correcta": 1,
-        "explicacion": "Los incentivos incluyen monetarios (bonos, aumentos, comisiones) y no monetarios (reconocimiento público, días libres, desarrollo profesional, flexibilidad). Ambos son efectivos para motivar. Repasá la página 7 para entender su impacto."
-      },
-      {
-        "pregunta": "¿Qué es la cultura organizacional?",
-        "opciones": [
-          "El manual de procedimientos de la empresa",
-          "Las actividades recreativas que organiza RRHH",
-          "Valores, normas, creencias y comportamientos compartidos",
-          "El organigrama jerárquico de la empresa"
-        ],
-        "correcta": 2,
-        "explicacion": "La cultura organizacional es el conjunto de valores, normas, creencias y comportamientos compartidos que definen la identidad de una empresa. Se construye día a día, no se impone. Más en la página 7."
-      },
-      {
-        "pregunta": "¿Qué es el lifelong learning?",
-        "opciones": [
-          "Aprender solo durante la universidad",
-          "Aprendizaje continuo o lifelong learning durante toda la vida",
-          "Capacitación obligatoria anual",
-          "Educación solo para gerentes y directivos"
-        ],
-        "correcta": 1,
-        "explicacion": "Lifelong learning es el aprendizaje continuo durante toda la vida, esencial para mantenerse competitivo en un entorno empresarial en constante evolución. Revisá la página 8 para entender su importancia estratégica."
-      },
-      {
-        "pregunta": "¿Cuáles son las 4 funciones administrativas principales?",
-        "opciones": [
-          "Planificar, organizar, dirigir y controlar",
-          "Contratar, capacitar, evaluar y despedir",
-          "Comprar, vender, producir y distribuir",
-          "Investigar, innovar, implementar y mejorar"
-        ],
-        "correcta": 0,
-        "explicacion": "Las 4 funciones administrativas clásicas son: planificar (definir objetivos), organizar (estructurar recursos), dirigir (liderar equipos) y controlar (evaluar desempeño). Repasá las páginas 10-11 para ver cada una en detalle."
-      },
-      {
-        "pregunta": "¿Qué implica la dirección de equipos?",
-        "opciones": [
-          "Solo dar órdenes y supervisar cumplimiento",
-          "Diseñar la estructura organizacional",
-          "Motivar al personal, comunicación efectiva y resolver conflictos",
-          "Únicamente establecer metas financieras"
-        ],
-        "correcta": 2,
-        "explicacion": "La dirección de equipos implica motivar y guiar al personal, fomentar comunicación efectiva y resolver conflictos. Es una función clave del administrador. Más información en la página 11."
-      },
-      {
-        "pregunta": "¿Qué es el control de rendimiento?",
-        "opciones": [
-          "Castigar a quienes no cumplen objetivos",
-          "Establecer KPIs, monitorear resultados e implementar acciones correctivas",
-          "Revisar las cámaras de seguridad",
-          "Contar cuántas horas trabaja cada empleado"
-        ],
-        "correcta": 1,
-        "explicacion": "El control de rendimiento implica establecer KPIs, monitorear constantemente resultados e implementar acciones correctivas cuando hay desvíos para asegurar el cumplimiento de objetivos. Revisá la página 11 para ejemplos."
-      }
-    ],
-    "verdadero_falso": [
-      {
-        "texto": "El capital humano es fácil de replicar y no representa una ventaja competitiva",
-        "correcto": false,
-        "explicacion": "FALSO. El capital humano es etéreo y difícil de replicar, lo que lo convierte en un factor determinante para la competitividad. Es el tesoro más valioso de una empresa. Repasá la página 3 para profundizar."
-      },
-      {
-        "texto": "Los incentivos no monetarios (reconocimiento, días libres) son menos efectivos que los monetarios",
-        "correcto": false,
-        "explicacion": "FALSO. Los incentivos no monetarios pueden ser igual o más efectivos porque activan la motivación intrínseca y generan compromiso organizacional a largo plazo. Revisá la página 7 para ver ejemplos."
-      },
-      {
-        "texto": "Los programas de bienestar laboral (salud física, mental y conciliación) previenen el burnout y mejoran la productividad",
-        "correcto": true,
-        "explicacion": "VERDADERO. Un enfoque integral en el bienestar no solo mejora la satisfacción y retención, sino que tiene un impacto positivo directo en la productividad y reduce el ausentismo. Más información en la página 7."
-      },
-      {
-        "texto": "Delegar eficientemente significa simplemente transferir tareas sin dar contexto ni recursos",
-        "correcto": false,
-        "explicacion": "FALSO. Delegar eficientemente implica definir claramente el objetivo, otorgar la autoridad necesaria, establecer plazos realistas y hacer seguimiento sin microgestión. Repasá la página 12 para ver cómo hacerlo bien."
-      },
-      {
-        "texto": "Una buena administración optimiza procesos, reduce costos, mejora el clima laboral y facilita la adaptación al cambio",
-        "correcto": true,
-        "explicacion": "VERDADERO. El impacto de una buena administración incluye mayor eficiencia, reducción de costos, mejor clima laboral y adaptabilidad a los desafíos del mercado. Revisá la página 13 para ver todos los beneficios."
-      }
-    ]
-  },
-
-  "cierre": {
-    "glosario": [
-      {
-        "emoji": "👥",
-        "termino": "Capital Humano",
-        "categoria": "Concepto base",
-        "definicion": "Conjunto de conocimientos, habilidades, experiencias y competencias que poseen los empleados. Es el activo más valioso de una organización."
-      },
-      {
-        "emoji": "🎯",
-        "termino": "Reclutamiento",
-        "categoria": "Procesos",
-        "definicion": "Proceso de identificar y atraer talento. Puede ser interno (promoción de empleados actuales) o externo (búsqueda fuera de la organización)."
-      },
-      {
-        "emoji": "🔄",
-        "termino": "Evaluación 360°",
-        "categoria": "Herramientas",
-        "definicion": "Metodología que evalúa el desempeño desde múltiples perspectivas: superiores, pares, subordinados y autoevaluación, reduciendo sesgos."
-      },
-      {
-        "emoji": "📊",
-        "termino": "KPIs",
-        "categoria": "Métricas",
-        "definicion": "Indicadores clave de rendimiento que transforman aspectos cualitativos en métricas tangibles para medir y monitorear el desempeño."
-      },
-      {
-        "emoji": "🎓",
-        "termino": "Plan de Desarrollo Individual (PDI)",
-        "categoria": "Herramientas",
-        "definicion": "Plan personalizado basado en la evaluación de desempeño, con metas SMART y feedback continuo para guiar el crecimiento profesional."
-      },
-      {
-        "emoji": "🌟",
-        "termino": "Cultura Organizacional",
-        "categoria": "Concepto base",
-        "definicion": "Conjunto de valores, normas, creencias y comportamientos compartidos que definen la identidad de una empresa. Se construye día a día."
-      },
-      {
-        "emoji": "📚",
-        "termino": "Lifelong Learning",
-        "categoria": "Tendencias",
-        "definicion": "Aprendizaje continuo durante toda la vida, esencial para mantenerse competitivo en un entorno empresarial en constante evolución."
-      },
-      {
-        "emoji": "🤝",
-        "termino": "Delegación",
-        "categoria": "Procesos",
-        "definicion": "Asignar responsabilidades considerando las capacidades de cada miembro, otorgando autoridad necesaria y estableciendo plazos realistas."
-      }
-    ],
-    "recursos": [
-      {
-        "tipo": "📖 Libro",
-        "title": "La Gerencia del Talento Humano - Idalberto Chiavenato",
-        "desc": "Clásico sobre gestión de RRHH, reclutamiento, selección, capacitación y evaluación de desempeño",
-        "nivel": "Intermedio",
-        "color": "#9333EA"
-      },
-      {
-        "tipo": "🎬 Video",
-        "title": "TED: Cómo los grandes líderes inspiran acción - Simon Sinek",
-        "desc": "Charla sobre liderazgo, motivación y cómo construir cultura organizacional fuerte",
-        "nivel": "Introductorio",
-        "color": "#EC4899"
-      },
-      {
-        "tipo": "🌐 Web",
-        "title": "Harvard Business Review en Español - Sección RRHH",
-        "desc": "Artículos actualizados sobre gestión del talento, liderazgo y tendencias en administración",
-        "nivel": "Avanzado",
-        "color": "#10B981"
-      },
-      {
-        "tipo": "🎧 Podcast",
-        "title": "Hablemos de Management - Spotify",
-        "desc": "Podcast argentino sobre administración, liderazgo y gestión de equipos con casos reales",
-        "nivel": "Intermedio",
-        "color": "#F59E0B"
-      },
-      {
-        "tipo": "📄 Artículo",
-        "title": "People Analytics: El futuro de RRHH - McKinsey & Company",
-        "desc": "Cómo usar datos y analítica para tomar decisiones estratégicas sobre capital humano",
-        "nivel": "Avanzado",
-        "color": "#3B82F6"
-      }
-    ]
+   ]
   }
+ },
+ "nucleos": [
+  {
+   "id": "a",
+   "bloque_info": {
+    "id": "a",
+    "emoji": "👥",
+    "titulo": "BLOQUE A: Gestión del Talento Humano",
+    "color": "#9333EA",
+    "paginas": [
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   "actividades": {
+    "n1_ordenar_cronologicamente": {
+     "consigna": "Ordená el proceso completo de gestión de un empleado desde que se busca hasta que se desarrolla:",
+     "paginas_referencia": "3-6",
+     "items": [
+      {
+       "id": 0,
+       "emoji": "🔍",
+       "text": "Reclutamiento (interno o externo) del candidato"
+      },
+      {
+       "id": 1,
+       "emoji": "📋",
+       "text": "Selección mediante entrevistas, pruebas y dinámicas"
+      },
+      {
+       "id": 2,
+       "emoji": "🎓",
+       "text": "Capacitación inicial y desarrollo de habilidades"
+      },
+      {
+       "id": 3,
+       "emoji": "📊",
+       "text": "Evaluación del desempeño (360°, KPIs)"
+      },
+      {
+       "id": 4,
+       "emoji": "🚀",
+       "text": "Plan de desarrollo individual y crecimiento profesional"
+      }
+     ],
+     "orden_correcto": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "n2_clasificador": {
+     "consigna": "Clasificá cada elemento según corresponda a Reclutamiento Interno o Reclutamiento Externo:",
+     "paginas_referencia": "4",
+     "categorias": [
+      {
+       "name": "Reclutamiento Interno",
+       "emoji": "🏢",
+       "color": "#9333EA"
+      },
+      {
+       "name": "Reclutamiento Externo",
+       "emoji": "🌐",
+       "color": "#EC4899"
+      }
+     ],
+     "items": [
+      {
+       "id": 0,
+       "text": "Promoción de empleados actuales",
+       "categoria_correcta": 0
+      },
+      {
+       "id": 1,
+       "text": "Búsqueda en portales de empleo online",
+       "categoria_correcta": 1
+      },
+      {
+       "id": 2,
+       "text": "Planes de sucesión y programas de promoción",
+       "categoria_correcta": 0
+      },
+      {
+       "id": 3,
+       "text": "Uso de LinkedIn y redes sociales profesionales",
+       "categoria_correcta": 1
+      },
+      {
+       "id": 4,
+       "text": "Menor tiempo de adaptación (conoce la cultura)",
+       "categoria_correcta": 0
+      },
+      {
+       "id": 5,
+       "text": "Incorpora nuevas ideas y diversidad",
+       "categoria_correcta": 1
+      }
+     ]
+    },
+    "n3_completar_mapa": {
+     "paginas_referencia": "3-6",
+     "blanks": [
+      {
+       "id": "b1",
+       "texto_antes": "El capital humano es el conjunto de conocimientos, habilidades, experiencias y",
+       "respuesta_correcta": "competencias",
+       "pista": "C___________"
+      },
+      {
+       "id": "b2",
+       "texto_antes": "La Evaluación 360° permite obtener feedback desde múltiples perspectivas: superiores, pares, subordinados y",
+       "respuesta_correcta": "autoevaluación",
+       "pista": "A_____________"
+      },
+      {
+       "id": "b3",
+       "texto_antes": "Las metas SMART deben ser Específicas, Medibles, Alcanzables, Relevantes y con",
+       "respuesta_correcta": "Plazo Definido",
+       "pista": "P____ D_______"
+      }
+     ]
+    },
+    "n4_verdadero_falso": {
+     "paginas_referencia": "3-6",
+     "afirmaciones": [
+      {
+       "texto": "El capital humano es fácil de replicar por la competencia",
+       "correcto": false,
+       "explicacion": "Falso. El capital humano es etéreo y difícil de replicar, lo que lo convierte en una ventaja competitiva única para cada organización."
+      },
+      {
+       "texto": "La Evaluación 360° reduce sesgos individuales porque promedia opiniones de múltiples perspectivas",
+       "correcto": true,
+       "explicacion": "Verdadero. Al evaluar desde superiores, pares, subordinados y autoevaluación, se obtiene una visión más completa y objetiva del desempeño."
+      },
+      {
+       "texto": "Los KPIs (Key Performance Indicators) solo sirven para castigar a los empleados con bajo rendimiento",
+       "correcto": false,
+       "explicacion": "Falso. Los KPIs transforman aspectos cualitativos en métricas tangibles para tomar decisiones objetivas y alinear el desempeño con los objetivos estratégicos."
+      }
+     ]
+    },
+    "n5_relacionar_columnas": {
+     "paginas_referencia": "4-6",
+     "pares": [
+      {
+       "izquierda": "Reclutamiento Interno",
+       "derecha": "Promoción de empleados actuales, menor costo",
+       "emoji": "🏢"
+      },
+      {
+       "izquierda": "Reclutamiento Externo",
+       "derecha": "Nuevas ideas, diversidad y habilidades frescas",
+       "emoji": "🌐"
+      },
+      {
+       "izquierda": "Evaluación 360°",
+       "derecha": "Feedback desde múltiples perspectivas",
+       "emoji": "🔄"
+      },
+      {
+       "izquierda": "Plan de Desarrollo Individual (PDI)",
+       "derecha": "Planes personalizados según evaluación de desempeño",
+       "emoji": "🎯"
+      }
+     ]
+    },
+    "n6_palabra_intrusa": {
+     "consigna": "Encontrá la palabra intrusa en cada grupo",
+     "paginas_referencia": "4-6",
+     "grupos": [
+      {
+       "id": 0,
+       "emoji": "🎯",
+       "pregunta": "¿Cuál NO es un método de selección de personal?",
+       "paginas": "4",
+       "palabras": [
+        {
+         "text": "Entrevistas estructuradas",
+         "es_intrusa": false
+        },
+        {
+         "text": "Pruebas psicotécnicas",
+         "es_intrusa": false
+        },
+        {
+         "text": "Sorteo al azar",
+         "es_intrusa": true
+        },
+        {
+         "text": "Dinámicas de grupo",
+         "es_intrusa": false
+        }
+       ],
+       "explicacion": "Sorteo al azar no es un método de selección profesional. Los métodos válidos son entrevistas, pruebas psicotécnicas, dinámicas de grupo y evaluación por competencias."
+      },
+      {
+       "id": 1,
+       "emoji": "📊",
+       "pregunta": "¿Cuál NO es un elemento de las metas SMART?",
+       "paginas": "5",
+       "palabras": [
+        {
+         "text": "Específicas",
+         "es_intrusa": false
+        },
+        {
+         "text": "Medibles",
+         "es_intrusa": false
+        },
+        {
+         "text": "Abstractas",
+         "es_intrusa": true
+        },
+        {
+         "text": "Relevantes",
+         "es_intrusa": false
+        }
+       ],
+       "explicacion": "Abstractas NO es parte de SMART. Las metas deben ser Específicas, Medibles, Alcanzables, Relevantes y con Plazo Definido."
+      }
+     ]
+    },
+    "n8_causa_efecto": {
+     "paginas_referencia": "3-6",
+     "causas": [
+      {
+       "id": 0,
+       "emoji": "💰",
+       "text": "Se invierte en capacitación del personal"
+      },
+      {
+       "id": 1,
+       "emoji": "🔄",
+       "text": "Se implementa Evaluación 360°"
+      },
+      {
+       "id": 2,
+       "emoji": "🏢",
+       "text": "Se prioriza el reclutamiento interno"
+      },
+      {
+       "id": 3,
+       "emoji": "📊",
+       "text": "Se establecen KPIs claros y medibles"
+      }
+     ],
+     "efectos": [
+      {
+       "id": 0,
+       "causa_id": 0,
+       "emoji": "📈",
+       "text": "Mayor eficiencia y adaptación rápida a cambios"
+      },
+      {
+       "id": 1,
+       "causa_id": 1,
+       "emoji": "✅",
+       "text": "Visión completa del desempeño, menor sesgo"
+      },
+      {
+       "id": 2,
+       "causa_id": 2,
+       "emoji": "🚀",
+       "text": "Mayor motivación y retención de talento"
+      },
+      {
+       "id": 3,
+       "causa_id": 3,
+       "emoji": "🎯",
+       "text": "Decisiones objetivas basadas en datos concretos"
+      }
+     ]
+    },
+    "n9_ordenar_proceso": {
+     "consigna": "Ordená el ciclo de mejora continua en la gestión del talento:",
+     "paginas_referencia": "5",
+     "pasos_en_orden_correcto": [
+      {
+       "id": 0,
+       "emoji": "📊",
+       "text": "Evaluar el desempeño actual del empleado"
+      },
+      {
+       "id": 1,
+       "emoji": "🔍",
+       "text": "Detectar brechas de competencias y necesidades específicas"
+      },
+      {
+       "id": 2,
+       "emoji": "🎓",
+       "text": "Capacitar al personal en las áreas identificadas"
+      },
+      {
+       "id": 3,
+       "emoji": "📈",
+       "text": "Volver a evaluar para medir el progreso"
+      },
+      {
+       "id": 4,
+       "emoji": "🔄",
+       "text": "Ajustar el Plan de Desarrollo Individual (PDI)"
+      }
+     ]
+    }
+   },
+   "autochequeo": [
+    {
+     "pregunta": "Según el apunte, ¿qué hace la gestión estratégica de RRHH con el talento?",
+     "opciones": [
+      "Lo reemplaza con nueva tecnología",
+      "Lo atrae, lo desarrolla y lo retiene",
+      "Lo reduce para bajar los costos",
+      "Lo controla solo con sanciones"
+     ],
+     "correcta": 1,
+     "explicacion": "La gestión estratégica de RRHH atrae, desarrolla y retiene talento, y así cultiva una cultura organizacional robusta. Repasá la página 3.",
+     "propuesta": true
+    },
+    {
+     "pregunta": "En una entrevista estructurada, el entrevistador…",
+     "opciones": [
+      "Conversa libremente, sin guion",
+      "Observa al grupo en una situación simulada",
+      "Toma un test escrito de personalidad",
+      "Usa preguntas predefinidas"
+     ],
+     "correcta": 3,
+     "explicacion": "Las entrevistas estructuradas tienen preguntas predefinidas; las no estructuradas son más conversacionales. Repasá la página 4.",
+     "propuesta": true
+    },
+    {
+     "pregunta": "¿Qué es un plan de carrera?",
+     "opciones": [
+      "Una trayectoria de desarrollo planificada dentro de la organización",
+      "Una lista de las tareas diarias del puesto",
+      "Un contrato con el sueldo de cada año",
+      "Un curso obligatorio de manejo de software"
+     ],
+     "correcta": 0,
+     "explicacion": "Los planes de carrera son trayectorias de desarrollo planificadas dentro de la organización, junto con los programas de promoción interna. Repasá la página 5.",
+     "propuesta": true
+    }
+   ],
+   "reflexion": {
+    "defini_con_tus_palabras": {
+     "paginas_referencia": "3-6",
+     "conceptos": [
+      {
+       "termino": "Capital Humano",
+       "pista": "¿Qué es ese conjunto de conocimientos, habilidades y experiencias que poseen los empleados?",
+       "palabras_clave": [
+        "conocimientos",
+        "habilidades",
+        "experiencias",
+        "competencias",
+        "valor",
+        "empleados"
+       ],
+       "respuesta_modelo": "Conjunto de conocimientos, habilidades, experiencias y competencias que poseen los empleados y que le agregan un valor incalculable a la organización. Es difícil de replicar y es clave para la competitividad.",
+       "respuesta_modelo_propuesta": true
+      },
+      {
+       "termino": "Evaluación 360°",
+       "pista": "¿Cómo se llama la metodología que evalúa desde múltiples perspectivas (superiores, pares, subordinados)?",
+       "palabras_clave": [
+        "múltiples",
+        "perspectivas",
+        "superiores",
+        "pares",
+        "subordinados",
+        "autoevaluación"
+       ],
+       "respuesta_modelo": "Metodología que evalúa el desempeño de un empleado desde múltiples perspectivas: superiores, pares, subordinados y una autoevaluación. Reduce sesgos y da una visión más completa.",
+       "respuesta_modelo_propuesta": true
+      },
+      {
+       "termino": "KPIs (Indicadores Clave)",
+       "pista": "¿Qué son esas métricas que transforman aspectos cualitativos en datos tangibles para medir rendimiento?",
+       "palabras_clave": [
+        "indicadores",
+        "rendimiento",
+        "métricas",
+        "medibles",
+        "objetivos",
+        "desempeño"
+       ],
+       "respuesta_modelo": "Indicadores clave de rendimiento que transforman aspectos cualitativos en métricas medibles, como la tasa de ausentismo o la productividad por empleado. Permiten decidir con datos y alinear el desempeño con los objetivos.",
+       "respuesta_modelo_propuesta": true
+      }
+     ]
+    },
+    "comparador": {
+     "paginas_referencia": "4",
+     "concepto_a": {
+      "nombre": "Reclutamiento Interno",
+      "emoji": "🏢",
+      "color": "#9333EA"
+     },
+     "concepto_b": {
+      "nombre": "Reclutamiento Externo",
+      "emoji": "🌐",
+      "color": "#EC4899"
+     },
+     "respuesta_modelo": {
+      "similitudes": [
+       "Las dos buscan atraer el talento adecuado para los objetivos de la organización",
+       "Las dos usan métodos de selección para elegir al candidato ideal"
+      ],
+      "diferencias_a": [
+       "Promociona a empleados actuales de la empresa",
+       "Reduce costos y el tiempo de adaptación, y motiva con oportunidades de ascenso"
+      ],
+      "diferencias_b": [
+       "Busca talento fuera de la organización",
+       "Trae nuevas ideas, diversidad y habilidades que la empresa no tiene"
+      ]
+     },
+     "respuesta_modelo_propuesta": true
+    },
+    "pregunta": {
+     "titulo": "El talento que hace la diferencia",
+     "origen": "nueva",
+     "consigna": "Pensá en un lugar que conozcas bien (un comercio del barrio, tu club, la escuela o el trabajo de alguien de tu familia). Explicá por qué las personas que trabajan ahí son lo más valioso que tiene. Usá al menos dos conceptos del Bloque A (capital humano, reclutamiento, capacitación, Evaluación 360°, KPIs o PDI) y un ejemplo de tu vida cotidiana.",
+     "lineas_papel": 8,
+     "rubrica": {
+      "niveles": [
+       "Logrado",
+       "En proceso",
+       "A revisar"
+      ],
+      "puntaje_por_nivel": [
+       2,
+       1,
+       0
+      ],
+      "criterios": [
+       {
+        "criterio": "Usa conceptos del bloque",
+        "logrado": "Usa dos o más conceptos y los explica bien",
+        "en_proceso": "Nombra un concepto o los usa sin explicarlos",
+        "a_revisar": "No usa conceptos del bloque"
+       },
+       {
+        "criterio": "Da un ejemplo propio",
+        "logrado": "El ejemplo es de su vida y se relaciona con la idea",
+        "en_proceso": "Da un ejemplo pero no lo relaciona",
+        "a_revisar": "No da ejemplo"
+       },
+       {
+        "criterio": "Explica con sus palabras",
+        "logrado": "Dice qué piensa y por qué",
+        "en_proceso": "Opina sin dar razones",
+        "a_revisar": "Copia frases del apunte"
+       }
+      ],
+      "propuesta": true
+     },
+     "respuesta_modelo": "En el club donde juego, lo más valioso no son las canchas sino los profesores. Ellos tienen conocimientos y experiencia que no se compran de un día para otro: eso es capital humano, y es difícil de copiar. Cuando se fue un profesor, el club eligió a un ayudante que ya conocía al grupo (reclutamiento interno) y se adaptó enseguida. Además los capacitan cada año, y eso se nota en cómo nos enseñan."
+    }
+   },
+   "test_bloque": {
+    "titulo": "Test del bloque A",
+    "instrucciones": "Diez preguntas sobre todo el bloque. Se entrega una sola vez y queda la nota.",
+    "preguntas": [
+     {
+      "pregunta": "¿Cuál de estos es uno de los factores clave para que el capital humano sea un activo estratégico?",
+      "opciones": [
+       "La reducción de los salarios",
+       "La formación y el desarrollo",
+       "El aumento de los niveles jerárquicos",
+       "La compra de maquinaria nueva"
+      ],
+      "correcta": 1,
+      "explicacion": "Formación y desarrollo, motivación y compromiso, capacidad de innovación y cultura organizacional son los factores clave del capital humano. Repasá la página 3.",
+      "propuesta": true,
+      "numero": 1
+     },
+     {
+      "pregunta": "Según el apunte, ¿qué beneficio trae una gestión eficiente del capital humano?",
+      "opciones": [
+       "Mayor rotación, para renovar ideas",
+       "Menos necesidad de capacitar al personal",
+       "Más control con menos comunicación",
+       "Menor rotación, porque se retiene el talento"
+      ],
+      "correcta": 3,
+      "explicacion": "Entre los beneficios de gestionar bien el capital humano está la menor rotación, gracias a la retención de talento. Repasá la página 3.",
+      "propuesta": true,
+      "numero": 2
+     },
+     {
+      "pregunta": "Una empresa publica una vacante en el tablón de anuncios interno para que se postulen sus propios empleados. ¿Qué está usando?",
+      "opciones": [
+       "Reclutamiento interno",
+       "Reclutamiento externo",
+       "Una agencia de reclutamiento",
+       "Una feria de empleo"
+      ],
+      "correcta": 0,
+      "explicacion": "Los tablones de anuncios internos son una herramienta del reclutamiento interno, que promociona a empleados actuales. Repasá la página 4.",
+      "propuesta": true,
+      "numero": 3
+     },
+     {
+      "pregunta": "¿Cuál es una ventaja del reclutamiento externo?",
+      "opciones": [
+       "Reducir el tiempo de adaptación",
+       "Motivar al personal con ascensos",
+       "Incorporar nuevas ideas y fomentar la diversidad",
+       "Aprovechar que ya conocen la cultura"
+      ],
+      "correcta": 2,
+      "explicacion": "El reclutamiento externo trae nuevas ideas, diversidad y habilidades que quizás no existan en la empresa; las otras opciones son ventajas del interno. Repasá la página 4.",
+      "propuesta": true,
+      "numero": 4
+     },
+     {
+      "pregunta": "En una selección se observa el liderazgo y el trabajo en equipo de los candidatos en una situación simulada. ¿Qué método se usa?",
+      "opciones": [
+       "Una prueba psicotécnica",
+       "Una dinámica de grupo",
+       "Una entrevista estructurada",
+       "Una evaluación por competencias"
+      ],
+      "correcta": 1,
+      "explicacion": "Las dinámicas de grupo permiten observar habilidades blandas, liderazgo y trabajo en equipo en situaciones simuladas. Repasá la página 4.",
+      "propuesta": true,
+      "numero": 5
+     },
+     {
+      "pregunta": "¿Cuáles de estas son habilidades blandas?",
+      "opciones": [
+       "Comunicación efectiva, liderazgo y resolución de conflictos",
+       "Manejo de software y herramientas digitales",
+       "Procesos específicos de cada puesto",
+       "Conocimiento técnico de las máquinas"
+      ],
+      "correcta": 0,
+      "explicacion": "Las habilidades blandas incluyen comunicación efectiva, liderazgo, trabajo en equipo y resolución de conflictos; lo demás es capacitación técnica. Repasá la página 5.",
+      "propuesta": true,
+      "numero": 6
+     },
+     {
+      "pregunta": "¿Cuál es el orden del ciclo de mejora continua?",
+      "opciones": [
+       "Capacitar, evaluar, detectar necesidades y premiar",
+       "Detectar necesidades, premiar, evaluar y capacitar",
+       "Evaluar, capacitar, despedir y volver a contratar",
+       "Evaluar, detectar necesidades, capacitar y volver a evaluar"
+      ],
+      "correcta": 3,
+      "explicacion": "El ciclo de mejora incluye evaluar el desempeño, detectar necesidades específicas, capacitar y volver a evaluar para medir el progreso. Repasá la página 5.",
+      "propuesta": true,
+      "numero": 7
+     },
+     {
+      "pregunta": "¿Qué es el Plan de Desarrollo Individual (PDI)?",
+      "opciones": [
+       "Un plan igual para todos los empleados del área",
+       "El presupuesto anual de capacitación de la empresa",
+       "Un plan a medida de cada empleado, según su evaluación de desempeño",
+       "Un reglamento con las sanciones por incumplir metas"
+      ],
+      "correcta": 2,
+      "explicacion": "Los PDI se construyen a medida para cada empleado, basándose en los resultados de la evaluación de desempeño. Repasá la página 6.",
+      "propuesta": true,
+      "numero": 8
+     },
+     {
+      "pregunta": "¿Cuál de estos es un ejemplo de KPI de Recursos Humanos?",
+      "opciones": [
+       "La tasa de ausentismo",
+       "La misión de la empresa",
+       "El organigrama de la empresa",
+       "El reglamento interno"
+      ],
+      "correcta": 0,
+      "explicacion": "La tasa de ausentismo es un KPI porque se puede medir; el apunte también nombra la productividad por empleado y el índice de satisfacción laboral. Repasá la página 6.",
+      "propuesta": true,
+      "numero": 9
+     },
+     {
+      "pregunta": "En las reuniones one-on-one, ¿qué rol asume el líder?",
+      "opciones": [
+       "El de auditor, que solo busca errores",
+       "El de coach, que guía, apoya y motiva",
+       "El de observador, que no interviene",
+       "El de juez, que decide las sanciones"
+      ],
+      "correcta": 1,
+      "explicacion": "En las reuniones one-on-one el líder actúa como coach: guía, apoya y motiva al colaborador en su desarrollo. Repasá la página 6.",
+      "propuesta": true,
+      "numero": 10
+     }
+    ]
+   },
+   "se_desbloquea_con": null,
+   "orden_papel": {
+    "n1_ordenar_cronologicamente": [
+     0,
+     2,
+     4,
+     1,
+     3
+    ],
+    "n9_ordenar_proceso": [
+     3,
+     0,
+     4,
+     1,
+     2
+    ],
+    "n4_verdadero_falso": [
+     1,
+     2,
+     0
+    ],
+    "n5_relacionar_columnas": [
+     0,
+     3,
+     1,
+     2
+    ],
+    "n8_causa_efecto": [
+     1,
+     2,
+     0,
+     3
+    ]
+   }
+  },
+  {
+   "id": "b",
+   "bloque_info": {
+    "id": "b",
+    "emoji": "🌟",
+    "titulo": "BLOQUE B: Motivación e Innovación",
+    "color": "#EC4899",
+    "paginas": [
+     7,
+     8,
+     9
+    ]
+   },
+   "actividades": {
+    "n1_ordenar_cronologicamente": {
+     "consigna": "Ordená los niveles de la pirámide de Maslow desde la base hasta la cúspide:",
+     "paginas_referencia": "7",
+     "items": [
+      {
+       "id": 0,
+       "emoji": "🍔",
+       "text": "Necesidades fisiológicas (comida, agua, descanso)"
+      },
+      {
+       "id": 1,
+       "emoji": "🛡️",
+       "text": "Seguridad (empleo estable, protección)"
+      },
+      {
+       "id": 2,
+       "emoji": "👥",
+       "text": "Pertenencia (aceptación, trabajo en equipo)"
+      },
+      {
+       "id": 3,
+       "emoji": "🏆",
+       "text": "Estima (reconocimiento, logros)"
+      },
+      {
+       "id": 4,
+       "emoji": "🌟",
+       "text": "Autorrealización (desarrollo máximo del potencial)"
+      }
+     ],
+     "orden_correcto": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "n2_clasificador": {
+     "consigna": "Clasificá cada incentivo según sea Monetario o No Monetario:",
+     "paginas_referencia": "7",
+     "categorias": [
+      {
+       "name": "Incentivos Monetarios",
+       "emoji": "💰",
+       "color": "#10B981"
+      },
+      {
+       "name": "Incentivos No Monetarios",
+       "emoji": "🌟",
+       "color": "#EC4899"
+      }
+     ],
+     "items": [
+      {
+       "id": 0,
+       "text": "Bonos por desempeño",
+       "categoria_correcta": 0
+      },
+      {
+       "id": 1,
+       "text": "Reconocimiento público en reuniones",
+       "categoria_correcta": 1
+      },
+      {
+       "id": 2,
+       "text": "Aumentos salariales",
+       "categoria_correcta": 0
+      },
+      {
+       "id": 3,
+       "text": "Días libres adicionales",
+       "categoria_correcta": 1
+      },
+      {
+       "id": 4,
+       "text": "Participación en ganancias",
+       "categoria_correcta": 0
+      },
+      {
+       "id": 5,
+       "text": "Oportunidades de desarrollo profesional",
+       "categoria_correcta": 1
+      }
+     ]
+    },
+    "n3_completar_mapa": {
+     "paginas_referencia": "7-9",
+     "blanks": [
+      {
+       "id": "b1",
+       "texto_antes": "La cultura organizacional es el conjunto de valores, normas, creencias y",
+       "respuesta_correcta": "comportamientos compartidos",
+       "pista": "C______________ C__________"
+      },
+      {
+       "id": "b2",
+       "texto_antes": "El aprendizaje continuo también se conoce como",
+       "respuesta_correcta": "lifelong learning",
+       "pista": "L________ L________"
+      },
+      {
+       "id": "b3",
+       "texto_antes": "Una buena gestión de RRHH genera mayor",
+       "respuesta_correcta": "compromiso",
+       "pista": "C_________"
+      }
+     ]
+    },
+    "n4_verdadero_falso": {
+     "paginas_referencia": "7-9",
+     "afirmaciones": [
+      {
+       "texto": "Los incentivos no monetarios (reconocimiento, días libres) no son tan efectivos como los monetarios",
+       "correcto": false,
+       "explicacion": "Falso. Los incentivos no monetarios pueden ser igual o más efectivos, ya que activan la motivación intrínseca y generan compromiso organizacional a largo plazo."
+      },
+      {
+       "texto": "La conciliación trabajo-vida personal ayuda a prevenir el burnout y mejora la calidad de vida",
+       "correcto": true,
+       "explicacion": "Verdadero. Beneficios como teletrabajo, flexibilidad horaria y licencias extendidas mejoran el bienestar, reducen el ausentismo y aumentan la productividad."
+      },
+      {
+       "texto": "La cultura organizacional se impone desde arriba y no se puede cambiar",
+       "correcto": false,
+       "explicacion": "Falso. La cultura organizacional no se impone, se construye día a día a través de las acciones de sus miembros, especialmente del liderazgo."
+      }
+     ]
+    },
+    "n5_relacionar_columnas": {
+     "paginas_referencia": "7-9",
+     "pares": [
+      {
+       "izquierda": "Reconocimiento",
+       "derecha": "Incentivos monetarios y no monetarios que elevan moral",
+       "emoji": "🏆"
+      },
+      {
+       "izquierda": "Bienestar",
+       "derecha": "Salud física, mental y conciliación trabajo-vida",
+       "emoji": "🧘"
+      },
+      {
+       "izquierda": "Cultura Organizacional",
+       "derecha": "Valores, normas y comportamientos compartidos",
+       "emoji": "🏛️"
+      },
+      {
+       "izquierda": "Aprendizaje Continuo",
+       "derecha": "Lifelong learning, adaptación a cambios del mercado",
+       "emoji": "📚"
+      }
+     ]
+    },
+    "n6_palabra_intrusa": {
+     "consigna": "Identificá el elemento que NO corresponde a cada grupo",
+     "paginas_referencia": "7-9",
+     "grupos": [
+      {
+       "id": 0,
+       "emoji": "💰",
+       "pregunta": "¿Cuál NO es un incentivo monetario?",
+       "paginas": "7",
+       "palabras": [
+        {
+         "text": "Bonos por desempeño",
+         "es_intrusa": false
+        },
+        {
+         "text": "Aumentos salariales",
+         "es_intrusa": false
+        },
+        {
+         "text": "Felicitación personalizada",
+         "es_intrusa": true
+        },
+        {
+         "text": "Comisiones por objetivos",
+         "es_intrusa": false
+        }
+       ],
+       "explicacion": "Felicitación personalizada es un incentivo no monetario. Los monetarios incluyen bonos, aumentos salariales, comisiones y participación en ganancias."
+      },
+      {
+       "id": 1,
+       "emoji": "📚",
+       "pregunta": "¿Cuál NO es una modalidad de aprendizaje continuo?",
+       "paginas": "8",
+       "palabras": [
+        {
+         "text": "Capacitaciones internas",
+         "es_intrusa": false
+        },
+        {
+         "text": "Cursos online (MOOCs)",
+         "es_intrusa": false
+        },
+        {
+         "text": "Esperar que todo lo enseñe la empresa",
+         "es_intrusa": true
+        },
+        {
+         "text": "Programas de certificación",
+         "es_intrusa": false
+        }
+       ],
+       "explicacion": "El aprendizaje continuo requiere proactividad del empleado. No se trata de esperar pasivamente, sino de buscar activamente oportunidades de formación."
+      }
+     ]
+    },
+    "n8_causa_efecto": {
+     "paginas_referencia": "7-9",
+     "causas": [
+      {
+       "id": 0,
+       "emoji": "🏆",
+       "text": "Se implementa un programa de reconocimiento estratégico"
+      },
+      {
+       "id": 1,
+       "emoji": "🧘",
+       "text": "Se promueven programas de bienestar (ejercicio, mindfulness)"
+      },
+      {
+       "id": 2,
+       "emoji": "📚",
+       "text": "Se fomenta el aprendizaje continuo con presupuesto dedicado"
+      },
+      {
+       "id": 3,
+       "emoji": "🏛️",
+       "text": "Se construye una cultura organizacional sólida"
+      }
+     ],
+     "efectos": [
+      {
+       "id": 0,
+       "causa_id": 0,
+       "emoji": "📈",
+       "text": "Mayor motivación, menor rotación y cultura de alto rendimiento"
+      },
+      {
+       "id": 1,
+       "causa_id": 1,
+       "emoji": "💪",
+       "text": "Prevención del burnout, mayor satisfacción y productividad"
+      },
+      {
+       "id": 2,
+       "causa_id": 2,
+       "emoji": "🚀",
+       "text": "Mayor adaptabilidad, empleados polivalentes y competitivos"
+      },
+      {
+       "id": 3,
+       "causa_id": 3,
+       "emoji": "🌟",
+       "text": "Atrae y retiene talento, impulsa innovación y facilita cambios"
+      }
+     ]
+    },
+    "n9_ordenar_proceso": {
+     "consigna": "Ordená las etapas para construir una cultura organizacional fuerte:",
+     "paginas_referencia": "7",
+     "pasos_en_orden_correcto": [
+      {
+       "id": 0,
+       "emoji": "🎯",
+       "text": "Definir los valores, normas y comportamientos deseados"
+      },
+      {
+       "id": 1,
+       "emoji": "👨‍💼",
+       "text": "El liderazgo modela esos valores con el ejemplo"
+      },
+      {
+       "id": 2,
+       "emoji": "📢",
+       "text": "Comunicar efectivamente la cultura a toda la organización"
+      },
+      {
+       "id": 3,
+       "emoji": "🤝",
+       "text": "Fomentar la participación y el compromiso del equipo"
+      },
+      {
+       "id": 4,
+       "emoji": "🔄",
+       "text": "Reforzar constantemente con acciones y reconocimiento"
+      }
+     ]
+    }
+   },
+   "autochequeo": [
+    {
+     "pregunta": "Según el apunte, el reconocimiento responde a la necesidad humana de…",
+     "opciones": [
+      "Descanso y ocio",
+      "Seguridad y vivienda",
+      "Estima y logro",
+      "Competencia y poder"
+     ],
+     "correcta": 2,
+     "explicacion": "Las teorías de Maslow y Herzberg destacan la necesidad humana de estima y logro, y por eso el reconocimiento motiva. Repasá la página 7.",
+     "propuesta": true
+    },
+    {
+     "pregunta": "¿Cuál de estas es una herramienta de comunicación interna mencionada en el apunte?",
+     "opciones": [
+      "Slack o Microsoft Teams",
+      "SAP o Workday",
+      "Moodle o Coursera for Business",
+      "Scrum o Kanban"
+     ],
+     "correcta": 0,
+     "explicacion": "Slack y Microsoft Teams son herramientas de comunicación interna; SAP y Workday son software de RRHH, Moodle y Coursera son de e-learning y Scrum y Kanban son metodologías ágiles. Repasá la página 8.",
+     "propuesta": true
+    },
+    {
+     "pregunta": "Según el apunte, una buena gestión de RRHH reduce costos porque…",
+     "opciones": [
+      "Baja los sueldos de todo el personal",
+      "Elimina los gastos de capacitación",
+      "Reduce la cantidad de empleados por área",
+      "Disminuye la rotación y minimiza conflictos"
+     ],
+     "correcta": 3,
+     "explicacion": "Una gestión adecuada de RRHH disminuye la rotación, minimiza conflictos y optimiza la eficiencia operativa. Repasá la página 9.",
+     "propuesta": true
+    }
+   ],
+   "reflexion": {
+    "defini_con_tus_palabras": {
+     "paginas_referencia": "7-9",
+     "conceptos": [
+      {
+       "termino": "Cultura Organizacional",
+       "pista": "¿Qué es ese conjunto de valores, normas y comportamientos que definen la identidad de una empresa?",
+       "palabras_clave": [
+        "valores",
+        "normas",
+        "comportamientos",
+        "identidad",
+        "empresa",
+        "compartidos"
+       ],
+       "respuesta_modelo": "Conjunto de valores, normas, creencias y comportamientos compartidos que definen la identidad de una empresa. No se impone: se construye día a día con las acciones de sus miembros.",
+       "respuesta_modelo_propuesta": true
+      },
+      {
+       "termino": "Lifelong Learning",
+       "pista": "¿Cómo se llama el aprendizaje continuo que dura toda la vida?",
+       "palabras_clave": [
+        "aprendizaje",
+        "continuo",
+        "toda",
+        "vida",
+        "actualización",
+        "formación"
+       ],
+       "respuesta_modelo": "Aprendizaje continuo: adquirir nuevas habilidades y conocimientos en forma constante para seguir siendo competitivo en un entorno que cambia.",
+       "respuesta_modelo_propuesta": true
+      },
+      {
+       "termino": "Bienestar Laboral",
+       "pista": "¿Qué engloba la salud física, mental y la conciliación trabajo-vida personal?",
+       "palabras_clave": [
+        "salud",
+        "física",
+        "mental",
+        "equilibrio",
+        "conciliación",
+        "calidad"
+       ],
+       "respuesta_modelo": "Programas que buscan un equilibrio saludable entre la vida laboral y personal, cuidando la salud física y mental. Mejoran la satisfacción, reducen el ausentismo y previenen el burnout.",
+       "respuesta_modelo_propuesta": true
+      }
+     ]
+    },
+    "comparador": {
+     "paginas_referencia": "7",
+     "concepto_a": {
+      "nombre": "Incentivos Monetarios",
+      "emoji": "💰",
+      "color": "#10B981"
+     },
+     "concepto_b": {
+      "nombre": "Incentivos No Monetarios",
+      "emoji": "🌟",
+      "color": "#EC4899"
+     },
+     "respuesta_modelo": {
+      "similitudes": [
+       "Los dos buscan motivar al personal y reconocer su esfuerzo",
+       "Los dos ayudan a reducir la rotación y aumentar el compromiso"
+      ],
+      "diferencias_a": [
+       "Dan dinero: bonos, aumentos, comisiones o participación en ganancias",
+       "Son beneficios tangibles"
+      ],
+      "diferencias_b": [
+       "No dan dinero: reconocimiento público, días libres, empleado del mes o desarrollo profesional",
+       "Se apoyan en la necesidad de estima y logro"
+      ]
+     },
+     "respuesta_modelo_propuesta": true
+    },
+    "pregunta": {
+     "titulo": "Mirada crítica sobre los RRHH",
+     "origen": "adaptada de tu Crítica (Relectura)",
+     "consigna": "Pensá en cómo se gestiona el personal en las empresas o lugares de trabajo que conocés en Argentina. En 8 renglones, escribí una fortaleza, una debilidad o contradicción, y una conclusión con un cambio que propondrías para que la gestión sea más justa e innovadora. Apoyate en conceptos del Bloque B (reconocimiento, incentivos, bienestar, cultura organizacional o aprendizaje continuo).",
+     "lineas_papel": 8,
+     "rubrica": {
+      "niveles": [
+       "Logrado",
+       "En proceso",
+       "A revisar"
+      ],
+      "puntaje_por_nivel": [
+       2,
+       1,
+       0
+      ],
+      "criterios": [
+       {
+        "criterio": "Fortaleza y debilidad",
+        "logrado": "Presenta una fortaleza y una debilidad claras y las explica",
+        "en_proceso": "Presenta solo una o las nombra sin explicar",
+        "a_revisar": "No presenta fortalezas ni debilidades"
+       },
+       {
+        "criterio": "Usa conceptos del bloque",
+        "logrado": "Usa dos o más conceptos del Bloque B correctamente",
+        "en_proceso": "Usa un concepto o los usa con errores",
+        "a_revisar": "No usa conceptos del bloque"
+       },
+       {
+        "criterio": "Conclusión y propuesta",
+        "logrado": "Cierra con una conclusión y un cambio concreto y posible",
+        "en_proceso": "La conclusión o la propuesta son muy generales",
+        "a_revisar": "No hay conclusión ni propuesta"
+       }
+      ],
+      "propuesta": true
+     },
+     "respuesta_modelo": "Una fortaleza es que muchas empresas ya usan incentivos no monetarios, como días libres o reconocimiento público, que motivan sin gastar tanto. Una debilidad es que en muchos lugares el bienestar laboral se deja de lado: no hay flexibilidad horaria ni cuidado de la salud mental, y eso genera ausentismo y rotación. Es una contradicción pedir compromiso sin cuidar a las personas. Como conclusión, propondría programas de bienestar simples, como pausas activas y horarios flexibles, y capacitación continua, porque un equipo cuidado y formado rinde más."
+    }
+   },
+   "test_bloque": {
+    "titulo": "Test del bloque B",
+    "instrucciones": "Diez preguntas sobre todo el bloque. Se entrega una sola vez y queda la nota.",
+    "preguntas": [
+     {
+      "pregunta": "Según el apunte, ¿qué logra un programa de reconocimiento estratégico?",
+      "opciones": [
+       "Aumenta el ausentismo del personal",
+       "Reemplaza la necesidad de pagar salarios",
+       "Reduce la rotación y fortalece el compromiso",
+       "Solo mejora la imagen externa de la empresa"
+      ],
+      "correcta": 2,
+      "explicacion": "Un programa de reconocimiento estratégico eleva la moral, reduce la rotación de personal y fortalece el compromiso organizacional. Repasá la página 7.",
+      "propuesta": true,
+      "numero": 1
+     },
+     {
+      "pregunta": "¿Cuál de estas iniciativas de un programa de bienestar apunta a la salud mental?",
+      "opciones": [
+       "Los talleres de manejo del estrés",
+       "El acceso a gimnasios",
+       "Los programas de nutrición",
+       "Los ejercicios en el lugar de trabajo"
+      ],
+      "correcta": 0,
+      "explicacion": "Los talleres de manejo del estrés, la asistencia psicológica y el mindfulness cuidan la salud mental; las otras opciones son de salud física. Repasá la página 7.",
+      "propuesta": true,
+      "numero": 2
+     },
+     {
+      "pregunta": "¿Cuál de estos beneficios favorece la conciliación entre el trabajo y la vida personal?",
+      "opciones": [
+       "Los bonos por desempeño",
+       "Las comisiones por objetivos",
+       "La participación en las ganancias",
+       "La flexibilidad horaria"
+      ],
+      "correcta": 3,
+      "explicacion": "La flexibilidad horaria, el teletrabajo y las licencias extendidas ayudan a conciliar trabajo y vida personal; las otras opciones son incentivos monetarios. Repasá la página 7.",
+      "propuesta": true,
+      "numero": 3
+     },
+     {
+      "pregunta": "Según el apunte, ¿cómo se forma la cultura organizacional?",
+      "opciones": [
+       "Se impone por reglamento desde la dirección",
+       "Se construye día a día con las acciones de sus miembros",
+       "Se copia de otras empresas exitosas",
+       "Se define una sola vez al fundar la empresa"
+      ],
+      "correcta": 1,
+      "explicacion": "La cultura organizacional no se impone: se construye día a día con las acciones de sus miembros, sobre todo del liderazgo. Repasá la página 7.",
+      "propuesta": true,
+      "numero": 4
+     },
+     {
+      "pregunta": "¿Cuál es la herramienta principal del liderazgo positivo para modelar el clima laboral?",
+      "opciones": [
+       "La comunicación efectiva",
+       "El control estricto de los horarios",
+       "Los bonos por desempeño",
+       "La automatización de procesos"
+      ],
+      "correcta": 0,
+      "explicacion": "El apunte dice que la comunicación efectiva es la herramienta principal del liderazgo positivo, con canales claros, feedback y reuniones regulares. Repasá la página 7.",
+      "propuesta": true,
+      "numero": 5
+     },
+     {
+      "pregunta": "Según el apunte, ¿qué beneficio trae el aprendizaje continuo?",
+      "opciones": [
+       "Menos necesidad de trabajar en equipo",
+       "Empleados especializados en una sola tarea",
+       "Empleados más polivalentes y adaptables a los cambios",
+       "Un menor presupuesto para formación"
+      ],
+      "correcta": 2,
+      "explicacion": "El aprendizaje continuo da mayor adaptabilidad a los cambios del mercado y empleados más polivalentes. Repasá la página 8.",
+      "propuesta": true,
+      "numero": 6
+     },
+     {
+      "pregunta": "¿Qué caracteriza a un liderazgo participativo?",
+      "opciones": [
+       "El líder decide solo y después comunica",
+       "Delega todo sin hacer seguimiento",
+       "Motiva solo con premios económicos",
+       "Involucra al equipo en la toma de decisiones"
+      ],
+      "correcta": 3,
+      "explicacion": "El liderazgo participativo involucra al equipo en las decisiones y lo empodera para aportar ideas. Repasá la página 8.",
+      "propuesta": true,
+      "numero": 7
+     },
+     {
+      "pregunta": "Scrum y Kanban son ejemplos de…",
+      "opciones": [
+       "Software de Recursos Humanos",
+       "Metodologías ágiles",
+       "Plataformas de e-learning",
+       "Indicadores de rendimiento"
+      ],
+      "correcta": 1,
+      "explicacion": "El apunte menciona Scrum y Kanban como metodologías ágiles que fomentan la colaboración. Repasá la página 8.",
+      "propuesta": true,
+      "numero": 8
+     },
+     {
+      "pregunta": "¿Qué permite el uso de People Analytics?",
+      "opciones": [
+       "Automatizar el pago de las nóminas",
+       "Dictar cursos online al personal",
+       "Tomar decisiones basadas en evidencia sobre el capital humano",
+       "Organizar reuniones de brainstorming"
+      ],
+      "correcta": 2,
+      "explicacion": "La analítica de datos (People Analytics) permite decidir con evidencia sobre la atracción, el desarrollo y la retención del talento. Repasá la página 8.",
+      "propuesta": true,
+      "numero": 9
+     },
+     {
+      "pregunta": "¿Por qué conviene automatizar procesos rutinarios como la gestión de nóminas?",
+      "opciones": [
+       "Porque elimina el área de Recursos Humanos",
+       "Porque reemplaza la evaluación de desempeño",
+       "Porque aumenta la cantidad de trámites",
+       "Porque libera tiempo para tareas estratégicas"
+      ],
+      "correcta": 3,
+      "explicacion": "Automatizar tareas rutinarias libera tiempo valioso para que los equipos de talento se enfoquen en tareas estratégicas. Repasá la página 8.",
+      "propuesta": true,
+      "numero": 10
+     }
+    ]
+   },
+   "se_desbloquea_con": "a",
+   "orden_papel": {
+    "n1_ordenar_cronologicamente": [
+     4,
+     0,
+     3,
+     1,
+     2
+    ],
+    "n9_ordenar_proceso": [
+     1,
+     4,
+     0,
+     3,
+     2
+    ],
+    "n4_verdadero_falso": [
+     1,
+     2,
+     0
+    ],
+    "n5_relacionar_columnas": [
+     1,
+     3,
+     2,
+     0
+    ],
+    "n8_causa_efecto": [
+     3,
+     1,
+     0,
+     2
+    ]
+   }
+  },
+  {
+   "id": "c",
+   "bloque_info": {
+    "id": "c",
+    "emoji": "📊",
+    "titulo": "BLOQUE C: El Rol del Administrador",
+    "color": "#10B981",
+    "paginas": [
+     10,
+     11,
+     12,
+     13
+    ]
+   },
+   "actividades": {
+    "n1_ordenar_cronologicamente": {
+     "consigna": "Ordená las funciones administrativas según el proceso de gestión:",
+     "paginas_referencia": "10-11",
+     "items": [
+      {
+       "id": 0,
+       "emoji": "📋",
+       "text": "Planificación: Definir objetivos y estrategias"
+      },
+      {
+       "id": 1,
+       "emoji": "🏗️",
+       "text": "Organización: Estructurar roles y recursos"
+      },
+      {
+       "id": 2,
+       "emoji": "👨‍💼",
+       "text": "Dirección: Liderar, motivar y coordinar equipos"
+      },
+      {
+       "id": 3,
+       "emoji": "📊",
+       "text": "Control: Evaluar desempeño y corregir desviaciones"
+      },
+      {
+       "id": 4,
+       "emoji": "🔄",
+       "text": "Retroalimentación: Ajustar y mejorar continuamente"
+      }
+     ],
+     "orden_correcto": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "n2_clasificador": {
+     "consigna": "Clasificá cada tarea según corresponda a Planificación/Organización o Dirección/Control:",
+     "paginas_referencia": "10-11",
+     "categorias": [
+      {
+       "name": "Planificación y Organización",
+       "emoji": "📋",
+       "color": "#3B82F6"
+      },
+      {
+       "name": "Dirección y Control",
+       "emoji": "👨‍💼",
+       "color": "#10B981"
+      }
+     ],
+     "items": [
+      {
+       "id": 0,
+       "text": "Establecer metas a corto, mediano y largo plazo",
+       "categoria_correcta": 0
+      },
+      {
+       "id": 1,
+       "text": "Motivar y guiar al personal",
+       "categoria_correcta": 1
+      },
+      {
+       "id": 2,
+       "text": "Definir roles y responsabilidades",
+       "categoria_correcta": 0
+      },
+      {
+       "id": 3,
+       "text": "Monitorear resultados mediante KPIs",
+       "categoria_correcta": 1
+      },
+      {
+       "id": 4,
+       "text": "Diseñar procesos para optimizar recursos",
+       "categoria_correcta": 0
+      },
+      {
+       "id": 5,
+       "text": "Implementar acciones correctivas cuando hay desvíos",
+       "categoria_correcta": 1
+      }
+     ]
+    },
+    "n3_completar_mapa": {
+     "paginas_referencia": "10-13",
+     "blanks": [
+      {
+       "id": "b1",
+       "texto_antes": "Para delegar eficientemente, es crucial definir claramente el objetivo, otorgar la autoridad necesaria y establecer",
+       "respuesta_correcta": "plazos realistas",
+       "pista": "P_____ R________"
+      },
+      {
+       "id": "b2",
+       "texto_antes": "La comunicación organizacional puede ser vertical, horizontal, formal e",
+       "respuesta_correcta": "informal",
+       "pista": "I________"
+      },
+      {
+       "id": "b3",
+       "texto_antes": "Una administración eficaz optimiza procesos y mejora la",
+       "respuesta_correcta": "rentabilidad",
+       "pista": "R___________"
+      }
+     ]
+    },
+    "n4_verdadero_falso": {
+     "paginas_referencia": "10-13",
+     "afirmaciones": [
+      {
+       "texto": "Delegar significa simplemente transferir tareas sin dar contexto ni recursos",
+       "correcto": false,
+       "explicacion": "Falso. Delegar eficientemente implica definir claramente el objetivo, otorgar la autoridad necesaria, establecer plazos realistas y dar seguimiento sin microgestión."
+      },
+      {
+       "texto": "El control de rendimiento solo sirve para castigar a quienes no cumplen objetivos",
+       "correcto": false,
+       "explicacion": "Falso. El control de rendimiento sirve para evaluar desempeño, detectar desvíos a tiempo e implementar acciones correctivas para asegurar el cumplimiento de objetivos."
+      },
+      {
+       "texto": "Una empresa bien administrada responde rápida y efectivamente a los desafíos del mercado",
+       "correcto": true,
+       "explicacion": "Verdadero. La adaptabilidad al cambio es uno de los impactos clave de una buena administración, permitiendo respuestas ágiles ante desafíos."
+      }
+     ]
+    },
+    "n5_relacionar_columnas": {
+     "paginas_referencia": "10-11",
+     "pares": [
+      {
+       "izquierda": "Planificación Estratégica",
+       "derecha": "Definir objetivos, analizar entorno, asignar recursos",
+       "emoji": "🎯"
+      },
+      {
+       "izquierda": "Organización del Trabajo",
+       "derecha": "Estructurar roles, coordinar departamentos, optimizar procesos",
+       "emoji": "🏗️"
+      },
+      {
+       "izquierda": "Dirección de Equipos",
+       "derecha": "Motivar, guiar, resolver conflictos, comunicación efectiva",
+       "emoji": "👨‍💼"
+      },
+      {
+       "izquierda": "Control de Rendimiento",
+       "derecha": "Establecer KPIs, monitorear, implementar acciones correctivas",
+       "emoji": "📊"
+      }
+     ]
+    },
+    "n6_palabra_intrusa": {
+     "consigna": "Identificá qué NO corresponde a cada función administrativa",
+     "paginas_referencia": "10-11",
+     "grupos": [
+      {
+       "id": 0,
+       "emoji": "📋",
+       "pregunta": "¿Cuál NO es parte de la Planificación Estratégica?",
+       "paginas": "10",
+       "palabras": [
+        {
+         "text": "Análisis del entorno y tendencias",
+         "es_intrusa": false
+        },
+        {
+         "text": "Establecimiento de metas",
+         "es_intrusa": false
+        },
+        {
+         "text": "Monitoreo de resultados diarios",
+         "es_intrusa": true
+        },
+        {
+         "text": "Diseño de planes de acción",
+         "es_intrusa": false
+        }
+       ],
+       "explicacion": "Monitoreo de resultados diarios corresponde a Control, no a Planificación. La planificación se enfoca en definir objetivos y estrategias futuras."
+      },
+      {
+       "id": 1,
+       "emoji": "👨‍💼",
+       "pregunta": "¿Cuál NO es una tarea de Dirección de Equipos?",
+       "paginas": "11",
+       "palabras": [
+        {
+         "text": "Motivar al personal",
+         "es_intrusa": false
+        },
+        {
+         "text": "Diseñar la estructura organizacional",
+         "es_intrusa": true
+        },
+        {
+         "text": "Comunicación efectiva",
+         "es_intrusa": false
+        },
+        {
+         "text": "Resolución de conflictos",
+         "es_intrusa": false
+        }
+       ],
+       "explicacion": "Diseñar la estructura organizacional corresponde a Organización, no a Dirección. La dirección se enfoca en liderar y motivar al equipo."
+      }
+     ]
+    },
+    "n8_causa_efecto": {
+     "paginas_referencia": "10-13",
+     "causas": [
+      {
+       "id": 0,
+       "emoji": "📋",
+       "text": "Se realiza una planificación estratégica clara"
+      },
+      {
+       "id": 1,
+       "emoji": "🤝",
+       "text": "Se delega eficientemente dando autoridad y recursos"
+      },
+      {
+       "id": 2,
+       "emoji": "📢",
+       "text": "Se implementan canales de comunicación efectiva"
+      },
+      {
+       "id": 3,
+       "emoji": "📊",
+       "text": "Se establecen KPIs y se monitorea constantemente"
+      }
+     ],
+     "efectos": [
+      {
+       "id": 0,
+       "causa_id": 0,
+       "emoji": "🎯",
+       "text": "Toda la organización trabaja alineada hacia los mismos objetivos"
+      },
+      {
+       "id": 1,
+       "causa_id": 1,
+       "emoji": "🚀",
+       "text": "El líder se enfoca en tareas estratégicas, el equipo crece"
+      },
+      {
+       "id": 2,
+       "causa_id": 2,
+       "emoji": "💬",
+       "text": "Mejor coordinación, menos conflictos, mayor productividad"
+      },
+      {
+       "id": 3,
+       "causa_id": 3,
+       "emoji": "✅",
+       "text": "Se detectan desvíos a tiempo y se corrigen proactivamente"
+      }
+     ]
+    },
+    "n9_ordenar_proceso": {
+     "consigna": "Ordená los pasos para delegar una tarea de manera efectiva:",
+     "paginas_referencia": "12",
+     "pasos_en_orden_correcto": [
+      {
+       "id": 0,
+       "emoji": "🎯",
+       "text": "Definir claramente el objetivo y las expectativas"
+      },
+      {
+       "id": 1,
+       "emoji": "👤",
+       "text": "Elegir a la persona adecuada según sus capacidades"
+      },
+      {
+       "id": 2,
+       "emoji": "⚡",
+       "text": "Otorgar la autoridad necesaria para la ejecución"
+      },
+      {
+       "id": 3,
+       "emoji": "📅",
+       "text": "Establecer plazos realistas"
+      },
+      {
+       "id": 4,
+       "emoji": "👀",
+       "text": "Hacer seguimiento sin caer en la microgestión"
+      }
+     ]
+    }
+   },
+   "autochequeo": [
+    {
+     "pregunta": "¿Qué función del administrador define los objetivos de la organización y las estrategias para alcanzarlos?",
+     "opciones": [
+      "La planificación estratégica",
+      "La organización del trabajo",
+      "La dirección de equipos",
+      "El control de rendimiento"
+     ],
+     "correcta": 0,
+     "explicacion": "La planificación estratégica consiste en definir los objetivos de la organización y desarrollar estrategias para alcanzarlos. Repasá la página 10.",
+     "propuesta": true
+    },
+    {
+     "pregunta": "La comunicación horizontal es la que se da…",
+     "opciones": [
+      "Del jefe hacia los empleados",
+      "De los empleados hacia el jefe",
+      "Entre pares",
+      "Solo por canales oficiales"
+     ],
+     "correcta": 2,
+     "explicacion": "La comunicación horizontal es entre pares; la vertical puede ser ascendente o descendente. Repasá la página 12.",
+     "propuesta": true
+    },
+    {
+     "pregunta": "Según el apunte, ¿cómo responde una empresa bien administrada ante los desafíos del mercado?",
+     "opciones": [
+      "Esperando a que los desafíos pasen",
+      "Rápida y efectivamente",
+      "Copiando lo que hace la competencia",
+      "Reduciendo siempre su personal"
+     ],
+     "correcta": 1,
+     "explicacion": "La adaptabilidad al cambio es uno de los impactos de una buena administración: la empresa responde rápida y efectivamente. Repasá la página 13.",
+     "propuesta": true
+    }
+   ],
+   "reflexion": {
+    "defini_con_tus_palabras": {
+     "paginas_referencia": "10-13",
+     "conceptos": [
+      {
+       "termino": "Delegación",
+       "pista": "¿Qué es asignar responsabilidades considerando las capacidades de cada miembro del equipo?",
+       "palabras_clave": [
+        "asignar",
+        "responsabilidades",
+        "capacidades",
+        "autoridad",
+        "confianza",
+        "desarrollo"
+       ],
+       "respuesta_modelo": "Asignar responsabilidades según las capacidades y fortalezas de cada miembro del equipo, con un objetivo claro, la autoridad necesaria y plazos realistas.",
+       "respuesta_modelo_propuesta": true
+      },
+      {
+       "termino": "Comunicación organizacional",
+       "pista": "¿Cómo se llama el flujo de información que puede ser vertical, horizontal, formal o informal?",
+       "palabras_clave": [
+        "flujo",
+        "información",
+        "vertical",
+        "horizontal",
+        "formal",
+        "informal"
+       ],
+       "respuesta_modelo": "Flujo de información dentro de la empresa, que puede ser vertical (ascendente o descendente), horizontal (entre pares), formal (canales oficiales) o informal (redes sociales internas).",
+       "respuesta_modelo_propuesta": true
+      },
+      {
+       "termino": "Control de rendimiento",
+       "pista": "¿Qué proceso evalúa el desempeño y corrige desviaciones usando KPIs?",
+       "palabras_clave": [
+        "evaluar",
+        "desempeño",
+        "KPIs",
+        "monitoreo",
+        "correctivas",
+        "objetivos"
+       ],
+       "respuesta_modelo": "Función que evalúa el desempeño y corrige desviaciones para cumplir los objetivos: define KPIs, monitorea resultados y aplica acciones correctivas.",
+       "respuesta_modelo_propuesta": true
+      }
+     ]
+    },
+    "comparador": {
+     "paginas_referencia": "10-11",
+     "concepto_a": {
+      "nombre": "Planificación y Organización",
+      "emoji": "📋",
+      "color": "#3B82F6"
+     },
+     "concepto_b": {
+      "nombre": "Dirección y Control",
+      "emoji": "👨‍💼",
+      "color": "#10B981"
+     },
+     "respuesta_modelo": {
+      "similitudes": [
+       "Las dos son funciones del administrador",
+       "Las dos apuntan a cumplir los objetivos de la organización"
+      ],
+      "diferencias_a": [
+       "Define objetivos, estrategias y metas a corto, mediano y largo plazo",
+       "Estructura la empresa: roles, coordinación entre departamentos y procesos"
+      ],
+      "diferencias_b": [
+       "Coordina y motiva al equipo y lidera la toma de decisiones",
+       "Mide resultados con KPIs y aplica acciones correctivas"
+      ]
+     },
+     "respuesta_modelo_propuesta": true
+    },
+    "pregunta": {
+     "titulo": "Tribunal: ¿rentabilidad o bienestar?",
+     "origen": "adaptada de tu Tribunal (Relectura)",
+     "consigna": "Afirmación en debate: \"Las empresas deberían priorizar la rentabilidad por sobre el bienestar de sus empleados\". Algunos dicen que invertir en bienestar, capacitación y motivación es un gasto innecesario; otros, que el capital humano es el activo más valioso. Elegí un rol (a favor, en contra o posición equilibrada) y escribí dos argumentos, cada uno con evidencia del apunte (por ejemplo, lo que dice sobre el impacto de una buena gestión de RRHH o de una buena administración).",
+     "roles": [
+      {
+       "id": "fiscal",
+       "emoji": "💰",
+       "label": "A favor de priorizar rentabilidad",
+       "desc": "Argumentá por qué las empresas deben enfocarse primero en las ganancias y la eficiencia operativa",
+       "color": "#F59E0B"
+      },
+      {
+       "id": "defensa",
+       "emoji": "👥",
+       "label": "A favor de priorizar el bienestar",
+       "desc": "Argumentá por qué invertir en el capital humano genera mejores resultados a largo plazo",
+       "color": "#10B981"
+      },
+      {
+       "id": "juez",
+       "emoji": "⚖️",
+       "label": "Posición equilibrada",
+       "desc": "Proponé cómo equilibrar rentabilidad Y bienestar de manera sostenible",
+       "color": "#9333EA"
+      }
+     ],
+     "lineas_papel": 8,
+     "rubrica": {
+      "niveles": [
+       "Logrado",
+       "En proceso",
+       "A revisar"
+      ],
+      "puntaje_por_nivel": [
+       2,
+       1,
+       0
+      ],
+      "criterios": [
+       {
+        "criterio": "Postura clara",
+        "logrado": "Elige un rol y lo sostiene en toda la respuesta",
+        "en_proceso": "Elige un rol pero cambia de postura",
+        "a_revisar": "No elige un rol"
+       },
+       {
+        "criterio": "Dos argumentos",
+        "logrado": "Presenta dos argumentos distintos y bien explicados",
+        "en_proceso": "Presenta un solo argumento o dos muy parecidos",
+        "a_revisar": "No presenta argumentos"
+       },
+       {
+        "criterio": "Evidencia del apunte",
+        "logrado": "Cada argumento se apoya en información del apunte",
+        "en_proceso": "Solo un argumento tiene evidencia del apunte",
+        "a_revisar": "No usa información del apunte"
+       }
+      ],
+      "propuesta": true
+     },
+     "respuesta_modelo": "Estoy en contra. Primero, el apunte dice que una buena gestión de RRHH disminuye la rotación y minimiza conflictos, y eso reduce costos y mejora la rentabilidad: cuidar a las personas no es un gasto, es una inversión. Segundo, los programas de bienestar reducen el ausentismo y tienen un impacto positivo directo en la productividad. Por eso, si una empresa descuida a sus empleados para ganar más hoy, termina perdiendo talento y productividad mañana."
+    }
+   },
+   "test_bloque": {
+    "titulo": "Test del bloque C",
+    "instrucciones": "Diez preguntas sobre todo el bloque. Se entrega una sola vez y queda la nota.",
+    "preguntas": [
+     {
+      "pregunta": "¿Cuál de estas tareas corresponde a la organización del trabajo?",
+      "opciones": [
+       "Analizar las tendencias del mercado",
+       "Motivar y guiar al personal",
+       "Implementar acciones correctivas",
+       "Definir roles y responsabilidades"
+      ],
+      "correcta": 3,
+      "explicacion": "Organizar el trabajo incluye definir roles y responsabilidades, coordinar departamentos y diseñar procesos. Repasá la página 10.",
+      "propuesta": true,
+      "numero": 1
+     },
+     {
+      "pregunta": "Una gerente estudia qué piden los clientes y qué hace la competencia antes de fijar metas. ¿Qué tarea de planificación hace?",
+      "opciones": [
+       "Diseño de procesos de trabajo",
+       "Análisis del entorno y tendencias del mercado",
+       "Coordinación entre departamentos",
+       "Monitoreo de resultados"
+      ],
+      "correcta": 1,
+      "explicacion": "El análisis del entorno y de las tendencias del mercado es parte de la planificación estratégica. Repasá la página 10.",
+      "propuesta": true,
+      "numero": 2
+     },
+     {
+      "pregunta": "¿Qué significa aplicar un liderazgo situacional?",
+      "opciones": [
+       "Usar siempre el mismo estilo de liderazgo",
+       "Liderar solo en situaciones de crisis",
+       "Adaptar el estilo de liderazgo a las necesidades del equipo",
+       "Dejar que el equipo decida todo solo"
+      ],
+      "correcta": 2,
+      "explicacion": "La dirección motiva y guía al personal aplicando estilos de liderazgo situacional según las necesidades del equipo. Repasá la página 11.",
+      "propuesta": true,
+      "numero": 3
+     },
+     {
+      "pregunta": "En el control de rendimiento, ¿para qué sirven los informes periódicos y las reuniones de seguimiento?",
+      "opciones": [
+       "Para detectar desvíos a tiempo",
+       "Para definir la misión de la empresa",
+       "Para reclutar nuevo personal",
+       "Para diseñar el organigrama"
+      ],
+      "correcta": 0,
+      "explicacion": "El monitoreo constante con informes y reuniones de seguimiento permite detectar desvíos a tiempo. Repasá la página 11.",
+      "propuesta": true,
+      "numero": 4
+     },
+     {
+      "pregunta": "Si los resultados no alcanzan las metas, ¿qué acción correctiva propone el apunte?",
+      "opciones": [
+       "Eliminar los indicadores de rendimiento",
+       "Suspender el monitoreo de resultados",
+       "Bajar las metas sin analizar las causas",
+       "Brindar capacitación o reasignar recursos"
+      ],
+      "correcta": 3,
+      "explicacion": "Las acciones correctivas incluyen ajustar procesos, reasignar recursos o brindar capacitación. Repasá la página 11.",
+      "propuesta": true,
+      "numero": 5
+     },
+     {
+      "pregunta": "¿Cuál de estos pasos es necesario para una delegación efectiva?",
+      "opciones": [
+       "Otorgar la autoridad necesaria para la ejecución",
+       "Controlar cada detalle de la tarea",
+       "Fijar los plazos más cortos posibles",
+       "Asignar tareas sin mirar capacidades"
+      ],
+      "correcta": 0,
+      "explicacion": "Para delegar bien hay que definir el objetivo, otorgar la autoridad necesaria y fijar plazos realistas sin caer en la microgestión. Repasá la página 12.",
+      "propuesta": true,
+      "numero": 6
+     },
+     {
+      "pregunta": "¿Cuál es un beneficio de delegar bien?",
+      "opciones": [
+       "Concentra todas las decisiones en el líder",
+       "Fomenta la autonomía y genera confianza",
+       "Evita que el equipo cometa errores",
+       "Reduce la comunicación con el equipo"
+      ],
+      "correcta": 1,
+      "explicacion": "Delegar bien libera tiempo al líder, desarrolla las capacidades del equipo, fomenta la autonomía y genera confianza. Repasá la página 12.",
+      "propuesta": true,
+      "numero": 7
+     },
+     {
+      "pregunta": "Un mensaje entre compañeros en una red social interna de la empresa es un ejemplo de comunicación…",
+      "opciones": [
+       "Formal",
+       "Vertical descendente",
+       "Informal",
+       "Vertical ascendente"
+      ],
+      "correcta": 2,
+      "explicacion": "El apunte da como ejemplo de comunicación informal las redes sociales internas; la formal usa canales oficiales. Repasá la página 12.",
+      "propuesta": true,
+      "numero": 8
+     },
+     {
+      "pregunta": "Según la teoría de los dos factores de Herzberg, el reconocimiento actúa como…",
+      "opciones": [
+       "Un gasto innecesario",
+       "Un motivador clave",
+       "Un factor de castigo",
+       "Un reemplazo del sueldo"
+      ],
+      "correcta": 1,
+      "explicacion": "El apunte relaciona reconocimiento y motivación intrínseca: según Herzberg, el reconocimiento actúa como motivador clave. Repasá la página 12.",
+      "propuesta": true,
+      "numero": 9
+     },
+     {
+      "pregunta": "Para que un sistema de reconocimiento sea justo y transparente, debe basarse en…",
+      "opciones": [
+       "La simpatía del jefe",
+       "Solo la antigüedad",
+       "Un sorteo entre empleados",
+       "Criterios objetivos y medibles"
+      ],
+      "correcta": 3,
+      "explicacion": "Un sistema justo se basa en criterios objetivos y medibles y comunica claramente las expectativas. Repasá la página 12.",
+      "propuesta": true,
+      "numero": 10
+     }
+    ]
+   },
+   "se_desbloquea_con": "b",
+   "orden_papel": {
+    "n1_ordenar_cronologicamente": [
+     4,
+     1,
+     3,
+     0,
+     2
+    ],
+    "n9_ordenar_proceso": [
+     2,
+     0,
+     4,
+     3,
+     1
+    ],
+    "n4_verdadero_falso": [
+     2,
+     0,
+     1
+    ],
+    "n5_relacionar_columnas": [
+     1,
+     3,
+     0,
+     2
+    ],
+    "n8_causa_efecto": [
+     2,
+     0,
+     3,
+     1
+    ]
+   }
+  }
+ ],
+ "reflexion_integradora_opcional": {
+  "origen": "tu Tesis (Relectura)",
+  "consigna": "Formulá una tesis sobre cómo debería ser la gestión del talento humano ideal en las empresas argentinas del siglo XXI. Incluí: (1) Tu tesis principal, (2) Dos evidencias que la apoyen, (3) Dos contraargumentos posibles, (4) Una conclusión que defienda tu postura."
+ },
+ "autotest_final": {
+  "titulo": "Autotest final",
+  "instrucciones": "Veinte preguntas de toda la unidad para practicar antes de la prueba final. Te dice al instante si está bien, y podés repetirlo las veces que quieras.",
+  "preguntas": [
+   {
+    "pregunta": "¿Cuál es un canal típico del reclutamiento externo?",
+    "opciones": [
+     "Las redes profesionales como LinkedIn",
+     "Los planes de sucesión",
+     "Los tablones de anuncios internos",
+     "Los programas de promoción"
+    ],
+    "correcta": 0,
+    "explicacion": "El reclutamiento externo usa portales de empleo, redes como LinkedIn, agencias y ferias; las otras opciones son del interno. Repasá la página 4.",
+    "propuesta": true,
+    "numero": 1
+   },
+   {
+    "pregunta": "Las pruebas psicotécnicas sirven para evaluar…",
+    "opciones": [
+     "Habilidades blandas en un grupo",
+     "Cuánto conoce la cultura de la empresa",
+     "Aptitudes y rasgos de personalidad",
+     "Los resultados de ventas del candidato"
+    ],
+    "correcta": 2,
+    "explicacion": "Según el apunte, las pruebas psicotécnicas evalúan aptitudes y rasgos de personalidad. Repasá la página 4.",
+    "propuesta": true,
+    "numero": 2
+   },
+   {
+    "pregunta": "La evaluación por competencias compara…",
+    "opciones": [
+     "A un candidato con otro en un juego simulado",
+     "Las capacidades del candidato con el perfil del puesto",
+     "El sueldo pedido con el sueldo ofrecido",
+     "Las opiniones de pares y superiores"
+    ],
+    "correcta": 1,
+    "explicacion": "La evaluación por competencias compara las capacidades del candidato con el perfil del puesto deseado. Repasá la página 4.",
+    "propuesta": true,
+    "numero": 3
+   },
+   {
+    "pregunta": "La capacitación técnica se centra en…",
+    "opciones": [
+     "La comunicación y el liderazgo",
+     "El trabajo en equipo y los conflictos",
+     "Los valores de la cultura organizacional",
+     "Herramientas, software y procesos del puesto"
+    ],
+    "correcta": 3,
+    "explicacion": "La capacitación técnica trata el manejo de herramientas, software y procesos específicos del puesto. Repasá la página 5.",
+    "propuesta": true,
+    "numero": 4
+   },
+   {
+    "pregunta": "¿Cuál de estas es una modalidad de capacitación que nombra el apunte?",
+    "opciones": [
+     "Las ferias de empleo",
+     "Las pruebas psicotécnicas",
+     "Los programas de mentoring",
+     "Los tablones de anuncios internos"
+    ],
+    "correcta": 2,
+    "explicacion": "Las modalidades de capacitación son talleres presenciales, e-learning, mentoring y capacitación en el puesto. Repasá la página 5.",
+    "propuesta": true,
+    "numero": 5
+   },
+   {
+    "pregunta": "¿Por qué los KPIs permiten una evaluación objetiva?",
+    "opciones": [
+     "Porque transforman aspectos cualitativos en métricas tangibles",
+     "Porque reemplazan el feedback del líder",
+     "Porque los define cada empleado a su gusto",
+     "Porque miden solo opiniones personales"
+    ],
+    "correcta": 0,
+    "explicacion": "Los KPIs transforman aspectos cualitativos en métricas tangibles, y eso permite evaluar de forma objetiva. Repasá la página 6.",
+    "propuesta": true,
+    "numero": 6
+   },
+   {
+    "pregunta": "¿Cuál es una ventaja de la Evaluación 360°?",
+    "opciones": [
+     "La realiza una sola persona",
+     "Se hace una única vez en la carrera",
+     "Evita que el empleado se autoevalúe",
+     "Reduce los sesgos individuales"
+    ],
+    "correcta": 3,
+    "explicacion": "Al reunir opiniones de distintas perspectivas, la Evaluación 360° reduce los sesgos individuales y gana objetividad. Repasá la página 6.",
+    "propuesta": true,
+    "numero": 7
+   },
+   {
+    "pregunta": "Según el apunte, ¿con qué frecuencia conviene dar feedback al empleado?",
+    "opciones": [
+     "Solo una vez al año",
+     "De forma continua, no solo una vez al año",
+     "Solo cuando comete errores",
+     "Solo al terminar su contrato"
+    ],
+    "correcta": 1,
+    "explicacion": "El apunte dice que es fundamental un feedback continuo, no solo anual, para mantener al empleado orientado. Repasá la página 6.",
+    "propuesta": true,
+    "numero": 8
+   },
+   {
+    "pregunta": "Una empresa premia a un trabajador como \"empleado del mes\". ¿Qué tipo de incentivo es?",
+    "opciones": [
+     "Un incentivo monetario por comisión",
+     "Un incentivo no monetario de reconocimiento",
+     "Una acción correctiva del control",
+     "Un indicador clave de rendimiento"
+    ],
+    "correcta": 1,
+    "explicacion": "El premio al \"empleado del mes\" es un incentivo no monetario, porque reconoce sin dar dinero. Repasá la página 7.",
+    "propuesta": true,
+    "numero": 9
+   },
+   {
+    "pregunta": "Según el apunte, una cultura organizacional sólida…",
+    "opciones": [
+     "Hace innecesaria la comunicación interna",
+     "Impide que la empresa cambie",
+     "Atrae y retiene a talentos que comparten sus principios",
+     "Depende solo de los sueldos que se pagan"
+    ],
+    "correcta": 2,
+    "explicacion": "Una cultura sólida atrae y retiene talentos que resuenan con sus principios y facilita la adaptación a los cambios. Repasá la página 7.",
+    "propuesta": true,
+    "numero": 10
+   },
+   {
+    "pregunta": "¿Qué impacto tiene la colaboración en la creatividad?",
+    "opciones": [
+     "Permite resolver problemas complejos con resultados más innovadores",
+     "Hace más lentas todas las decisiones",
+     "Reduce la diversidad de ideas del equipo",
+     "Reemplaza la necesidad de un líder"
+    ],
+    "correcta": 0,
+    "explicacion": "El trabajo en equipo combina perspectivas diversas y permite resolver problemas complejos de forma más eficiente e innovadora. Repasá la página 8.",
+    "propuesta": true,
+    "numero": 11
+   },
+   {
+    "pregunta": "Los MOOCs que menciona el apunte son…",
+    "opciones": [
+     "Programas de software de nóminas",
+     "Reuniones de brainstorming",
+     "Espacios de trabajo colaborativos",
+     "Cursos online"
+    ],
+    "correcta": 3,
+    "explicacion": "El acceso a cursos online (MOOCs) es una de las modalidades del aprendizaje continuo. Repasá la página 8.",
+    "propuesta": true,
+    "numero": 12
+   },
+   {
+    "pregunta": "¿Qué promueven, en cuanto a responsabilidad social, las empresas con políticas de RRHH efectivas?",
+    "opciones": [
+     "La inclusión, la diversidad y el desarrollo sostenible",
+     "La reducción de personal y de costos",
+     "La competencia interna entre empleados",
+     "La contratación solo de personal joven"
+    ],
+    "correcta": 0,
+    "explicacion": "Según el apunte, estas empresas promueven la inclusión, la diversidad y el desarrollo sostenible. Repasá la página 9.",
+    "propuesta": true,
+    "numero": 13
+   },
+   {
+    "pregunta": "Según el apunte, ¿cómo trabajan los empleados comprometidos?",
+    "opciones": [
+     "Con más horas y menos descanso",
+     "Con mayor entusiasmo y responsabilidad",
+     "Solo cuando reciben un bono",
+     "Con menos necesidad de un equipo"
+    ],
+    "correcta": 1,
+    "explicacion": "Los empleados comprometidos laboran con mayor entusiasmo y responsabilidad, y eso aumenta la productividad. Repasá la página 9.",
+    "propuesta": true,
+    "numero": 14
+   },
+   {
+    "pregunta": "Coordinar el trabajo entre departamentos es una tarea de…",
+    "opciones": [
+     "La planificación estratégica",
+     "La dirección de equipos",
+     "La organización del trabajo",
+     "El control de rendimiento"
+    ],
+    "correcta": 2,
+    "explicacion": "Coordinar departamentos, definir roles y diseñar procesos son tareas de la organización del trabajo. Repasá la página 10.",
+    "propuesta": true,
+    "numero": 15
+   },
+   {
+    "pregunta": "Definir KPIs alineados con los objetivos estratégicos es parte de…",
+    "opciones": [
+     "La organización del trabajo",
+     "El reclutamiento interno",
+     "La dirección de equipos",
+     "El control de rendimiento"
+    ],
+    "correcta": 3,
+    "explicacion": "El control de rendimiento empieza por establecer indicadores (KPIs) alineados con los objetivos estratégicos. Repasá la página 11.",
+    "propuesta": true,
+    "numero": 16
+   },
+   {
+    "pregunta": "Según el apunte, ¿qué usa la dirección para resolver conflictos y mantener la armonía del equipo?",
+    "opciones": [
+     "Sanciones y descuentos salariales",
+     "Cambios de puesto sin aviso",
+     "Reuniones solo una vez al año",
+     "Canales claros y técnicas de mediación"
+    ],
+    "correcta": 3,
+    "explicacion": "La dirección de equipos resuelve conflictos con comunicación efectiva, canales claros y técnicas de mediación. Repasá la página 11.",
+    "propuesta": true,
+    "numero": 17
+   },
+   {
+    "pregunta": "La comunicación vertical ascendente es la que va…",
+    "opciones": [
+     "De los empleados hacia los superiores",
+     "De los superiores hacia los empleados",
+     "Entre compañeros del mismo nivel",
+     "Por redes sociales internas"
+    ],
+    "correcta": 0,
+    "explicacion": "La comunicación vertical puede ser ascendente (de abajo hacia arriba) o descendente (de arriba hacia abajo). Repasá la página 12.",
+    "propuesta": true,
+    "numero": 18
+   },
+   {
+    "pregunta": "¿Cuál de estos es un ejemplo práctico de programa de reconocimiento?",
+    "opciones": [
+     "Las reuniones de seguimiento de desvíos",
+     "Los planes de sucesión",
+     "Los puntos canjeables por experiencias o productos",
+     "Las pruebas psicotécnicas"
+    ],
+    "correcta": 2,
+    "explicacion": "El apunte da como ejemplos el empleado del mes, la gamificación, los puntos canjeables y las celebraciones de hitos. Repasá la página 12.",
+    "propuesta": true,
+    "numero": 19
+   },
+   {
+    "pregunta": "Según el apunte, ¿cómo mejora la rentabilidad una buena administración?",
+    "opciones": [
+     "Subiendo los precios a los clientes",
+     "Con control financiero y gestión de recursos que reducen desperdicios",
+     "Eliminando los programas de bienestar",
+     "Contratando más personal en cada área"
+    ],
+    "correcta": 1,
+    "explicacion": "El control financiero y la gestión de recursos reducen desperdicios y mejoran la rentabilidad. Repasá la página 13.",
+    "propuesta": true,
+    "numero": 20
+   }
+  ]
+ },
+ "prueba_final": {
+  "titulo": "Prueba final de la unidad",
+  "instrucciones": "Marcá una sola opción por pregunta en la hoja de respuestas. Rellená el círculo completo.",
+  "opciones_por_pregunta": 4,
+  "puntaje_por_pregunta": 1,
+  "clave": "CBACBCBACBDADAD",
+  "preguntas": [
+   {
+    "pregunta": "¿Qué es el capital humano según la definición del PDF?",
+    "opciones": [
+     "El dinero que la empresa invierte en salarios",
+     "El número de empleados que tiene una organización",
+     "Conocimientos, habilidades, experiencias y competencias de los empleados",
+     "Los recursos físicos y tecnológicos de la empresa"
+    ],
+    "correcta": 2,
+    "explicacion": "El capital humano es el conjunto de conocimientos, habilidades, experiencias y competencias que poseen los empleados, añadiendo un valor incalculable a la organización. Revisá la página 3 para profundizar este concepto fundamental.",
+    "origen": "tu autotest",
+    "numero": 1
+   },
+   {
+    "pregunta": "¿Cuál es la principal característica del reclutamiento interno?",
+    "opciones": [
+     "Buscar talento en portales de empleo online",
+     "Promoción de empleados actuales con menor tiempo de adaptación",
+     "Contratar a través de agencias especializadas",
+     "Incorporar nuevas ideas desde fuera de la empresa"
+    ],
+    "correcta": 1,
+    "explicacion": "El reclutamiento interno promueve a empleados actuales, ofreciendo ventajas como reducción de costos, menor tiempo de adaptación (conocen la cultura) y mayor motivación. Repasá la página 4 para más detalles sobre ambos tipos de reclutamiento.",
+    "origen": "tu autotest",
+    "numero": 2
+   },
+   {
+    "pregunta": "¿Qué caracteriza a la Evaluación 360°?",
+    "opciones": [
+     "Evaluación desde superiores, pares, subordinados y autoevaluación",
+     "Solo el jefe evalúa al empleado",
+     "Evaluación anual obligatoria para todos",
+     "Sistema de puntos acumulables por tareas"
+    ],
+    "correcta": 0,
+    "explicacion": "La Evaluación 360° permite obtener una visión completa del desempeño desde múltiples perspectivas: superiores, pares, subordinados y autoevaluación, reduciendo sesgos y aumentando objetividad. Más información en la página 6.",
+    "origen": "tu autotest",
+    "numero": 3
+   },
+   {
+    "pregunta": "¿Qué significa SMART en el contexto de metas?",
+    "opciones": [
+     "Simples, Motivadoras, Alcanzables, Rápidas y Tecnológicas",
+     "Solo Medibles, Ambiciosas, Realistas y Temporales",
+     "Específicas, Medibles, Alcanzables, Relevantes y con Plazo Definido",
+     "Seguras, Modernas, Adaptables, Rentables y Transparentes"
+    ],
+    "correcta": 2,
+    "explicacion": "Las metas SMART son Específicas, Medibles, Alcanzables, Relevantes y con Plazo Definido. Este marco ayuda a establecer objetivos claros y alcanzables en los Planes de Desarrollo Individual. Revisá la página 5 para ejemplos prácticos.",
+    "origen": "tu autotest",
+    "numero": 4
+   },
+   {
+    "pregunta": "¿Cuáles son ejemplos de incentivos tanto monetarios como no monetarios?",
+    "opciones": [
+     "Solo bonos por desempeño y aumentos salariales",
+     "Bonos, reconocimiento público, días libres y desarrollo profesional",
+     "Únicamente felicitaciones y premios simbólicos",
+     "Solo participación en ganancias"
+    ],
+    "correcta": 1,
+    "explicacion": "Los incentivos incluyen monetarios (bonos, aumentos, comisiones) y no monetarios (reconocimiento público, días libres, desarrollo profesional, flexibilidad). Ambos son efectivos para motivar. Repasá la página 7 para entender su impacto.",
+    "origen": "tu autotest",
+    "numero": 5
+   },
+   {
+    "pregunta": "¿Qué es la cultura organizacional?",
+    "opciones": [
+     "El manual de procedimientos de la empresa",
+     "Las actividades recreativas que organiza RRHH",
+     "Valores, normas, creencias y comportamientos compartidos",
+     "El organigrama jerárquico de la empresa"
+    ],
+    "correcta": 2,
+    "explicacion": "La cultura organizacional es el conjunto de valores, normas, creencias y comportamientos compartidos que definen la identidad de una empresa. Se construye día a día, no se impone. Más en la página 7.",
+    "origen": "tu autotest",
+    "numero": 6
+   },
+   {
+    "pregunta": "¿Qué es el lifelong learning?",
+    "opciones": [
+     "Aprender solo durante la universidad",
+     "Aprendizaje continuo o lifelong learning durante toda la vida",
+     "Capacitación obligatoria anual",
+     "Educación solo para gerentes y directivos"
+    ],
+    "correcta": 1,
+    "explicacion": "Lifelong learning es el aprendizaje continuo durante toda la vida, esencial para mantenerse competitivo en un entorno empresarial en constante evolución. Revisá la página 8 para entender su importancia estratégica.",
+    "origen": "tu autotest",
+    "numero": 7
+   },
+   {
+    "pregunta": "¿Cuáles son las 4 funciones administrativas principales?",
+    "opciones": [
+     "Planificar, organizar, dirigir y controlar",
+     "Contratar, capacitar, evaluar y despedir",
+     "Comprar, vender, producir y distribuir",
+     "Investigar, innovar, implementar y mejorar"
+    ],
+    "correcta": 0,
+    "explicacion": "Las 4 funciones administrativas clásicas son: planificar (definir objetivos), organizar (estructurar recursos), dirigir (liderar equipos) y controlar (evaluar desempeño). Repasá las páginas 10-11 para ver cada una en detalle.",
+    "origen": "tu autotest",
+    "numero": 8
+   },
+   {
+    "pregunta": "¿Qué implica la dirección de equipos?",
+    "opciones": [
+     "Solo dar órdenes y supervisar cumplimiento",
+     "Diseñar la estructura organizacional",
+     "Motivar al personal, comunicación efectiva y resolver conflictos",
+     "Únicamente establecer metas financieras"
+    ],
+    "correcta": 2,
+    "explicacion": "La dirección de equipos implica motivar y guiar al personal, fomentar comunicación efectiva y resolver conflictos. Es una función clave del administrador. Más información en la página 11.",
+    "origen": "tu autotest",
+    "numero": 9
+   },
+   {
+    "pregunta": "¿Qué es el control de rendimiento?",
+    "opciones": [
+     "Castigar a quienes no cumplen objetivos",
+     "Establecer KPIs, monitorear resultados e implementar acciones correctivas",
+     "Revisar las cámaras de seguridad",
+     "Contar cuántas horas trabaja cada empleado"
+    ],
+    "correcta": 1,
+    "explicacion": "El control de rendimiento implica establecer KPIs, monitorear constantemente resultados e implementar acciones correctivas cuando hay desvíos para asegurar el cumplimiento de objetivos. Revisá la página 11 para ejemplos.",
+    "origen": "tu autotest",
+    "numero": 10
+   },
+   {
+    "pregunta": "¿Qué herramientas usa el reclutamiento interno?",
+    "opciones": [
+     "Portales de empleo online",
+     "Agencias de reclutamiento especializadas",
+     "Ferias de empleo",
+     "Planes de sucesión y programas de promoción"
+    ],
+    "correcta": 3,
+    "explicacion": "Las herramientas del reclutamiento interno son los tablones de anuncios internos, los planes de sucesión y los programas de promoción. Repasá la página 4.",
+    "origen": "nueva",
+    "propuesta": true,
+    "numero": 11
+   },
+   {
+    "pregunta": "¿Qué permiten identificar las evaluaciones de desempeño periódicas?",
+    "opciones": [
+     "Brechas de competencias y áreas de oportunidad",
+     "El sueldo que corresponde a cada puesto",
+     "Los canales de reclutamiento externo",
+     "Las tendencias del mercado"
+    ],
+    "correcta": 0,
+    "explicacion": "Las evaluaciones periódicas identifican brechas de competencias y áreas de oportunidad dentro del ciclo de mejora. Repasá la página 5.",
+    "origen": "nueva",
+    "propuesta": true,
+    "numero": 12
+   },
+   {
+    "pregunta": "¿Para qué usan las empresas software como SAP o Workday?",
+    "opciones": [
+     "Para dictar cursos online",
+     "Para la comunicación interna",
+     "Para aplicar metodologías ágiles",
+     "Para la administración del personal"
+    ],
+    "correcta": 3,
+    "explicacion": "SAP y Workday son software de RRHH para administrar el personal. Repasá la página 8.",
+    "origen": "nueva",
+    "propuesta": true,
+    "numero": 13
+   },
+   {
+    "pregunta": "¿Qué herramienta mejora la comunicación interna según el apunte?",
+    "opciones": [
+     "Los tableros de seguimiento de proyectos",
+     "Las pruebas psicotécnicas",
+     "Los planes de sucesión",
+     "Las licencias extendidas"
+    ],
+    "correcta": 0,
+    "explicacion": "Para mejorar la comunicación interna se usan reuniones periódicas, canales digitales y tableros de seguimiento de proyectos. Repasá la página 12.",
+    "origen": "nueva",
+    "propuesta": true,
+    "numero": 14
+   },
+   {
+    "pregunta": "Según el apunte, ¿qué demuestra una empresa que ofrece guarderías o subsidios para el cuidado de niños?",
+    "opciones": [
+     "Su interés en reducir costos",
+     "Su control sobre la vida de los empleados",
+     "Su necesidad de contratar menos personal",
+     "Su compromiso con los empleados"
+    ],
+    "correcta": 3,
+    "explicacion": "Beneficios como guarderías, teletrabajo o licencias extendidas demuestran el compromiso de la empresa con sus empleados. Repasá la página 7.",
+    "origen": "nueva",
+    "propuesta": true,
+    "numero": 15
+   }
+  ]
+ },
+ "repaso_vf_en_linea": [
+  {
+   "texto": "El capital humano es fácil de replicar y no representa una ventaja competitiva",
+   "correcto": false,
+   "explicacion": "FALSO. El capital humano es etéreo y difícil de replicar, lo que lo convierte en un factor determinante para la competitividad. Es el tesoro más valioso de una empresa. Repasá la página 3 para profundizar."
+  },
+  {
+   "texto": "Los incentivos no monetarios (reconocimiento, días libres) son menos efectivos que los monetarios",
+   "correcto": false,
+   "explicacion": "FALSO. Los incentivos no monetarios pueden ser igual o más efectivos porque activan la motivación intrínseca y generan compromiso organizacional a largo plazo. Revisá la página 7 para ver ejemplos."
+  },
+  {
+   "texto": "Los programas de bienestar laboral (salud física, mental y conciliación) previenen el burnout y mejoran la productividad",
+   "correcto": true,
+   "explicacion": "VERDADERO. Un enfoque integral en el bienestar no solo mejora la satisfacción y retención, sino que tiene un impacto positivo directo en la productividad y reduce el ausentismo. Más información en la página 7."
+  },
+  {
+   "texto": "Delegar eficientemente significa simplemente transferir tareas sin dar contexto ni recursos",
+   "correcto": false,
+   "explicacion": "FALSO. Delegar eficientemente implica definir claramente el objetivo, otorgar la autoridad necesaria, establecer plazos realistas y hacer seguimiento sin microgestión. Repasá la página 12 para ver cómo hacerlo bien."
+  },
+  {
+   "texto": "Una buena administración optimiza procesos, reduce costos, mejora el clima laboral y facilita la adaptación al cambio",
+   "correcto": true,
+   "explicacion": "VERDADERO. El impacto de una buena administración incluye mayor eficiencia, reducción de costos, mejor clima laboral y adaptabilidad a los desafíos del mercado. Revisá la página 13 para ver todos los beneficios."
+  }
+ ],
+ "senales": {
+  "conceptos_clave": [
+   {
+    "emoji": "👥",
+    "termino": "Capital Humano",
+    "color": "#9333EA",
+    "definicion": "Conjunto de conocimientos, habilidades, experiencias y competencias que poseen los empleados. Es el tesoro más valioso de una empresa, difícil de replicar y factor determinante para la competitividad.",
+    "importancia": "Sin capital humano no hay innovación, productividad ni ventaja competitiva. Es lo que diferencia a las empresas exitosas de las que fracasan."
+   },
+   {
+    "emoji": "🌟",
+    "termino": "Cultura Organizacional",
+    "color": "#EC4899",
+    "definicion": "Conjunto de valores, normas, creencias y comportamientos compartidos que definen la identidad de una empresa. Se construye día a día a través de las acciones del liderazgo y los miembros.",
+    "importancia": "Una cultura sólida atrae y retiene talento, fortalece la identidad corporativa, impulsa la innovación y crea ventaja competitiva sostenible."
+   },
+   {
+    "emoji": "📊",
+    "termino": "KPIs (Indicadores Clave)",
+    "color": "#10B981",
+    "definicion": "Métricas que transforman aspectos cualitativos en datos tangibles para medir el rendimiento. Permiten evaluar objetivamente si el desempeño está alineado con los objetivos estratégicos.",
+    "importancia": "Sin KPIs, la gestión es ciega. Los indicadores permiten tomar decisiones basadas en datos concretos y asegurar que todos trabajen hacia los mismos objetivos."
+   },
+   {
+    "emoji": "🎯",
+    "termino": "Delegación Efectiva",
+    "color": "#F59E0B",
+    "definicion": "Asignar responsabilidades considerando las capacidades de cada miembro del equipo, otorgando la autoridad necesaria y estableciendo plazos realistas sin caer en microgestión.",
+    "importancia": "Libera tiempo al líder para tareas estratégicas, desarrolla las capacidades del equipo, fomenta autonomía y genera confianza."
+   }
+  ],
+  "semaforo_conceptos": [
+   {
+    "emoji": "👥",
+    "termino": "Capital Humano"
+   },
+   {
+    "emoji": "🎯",
+    "termino": "Reclutamiento y Selección"
+   },
+   {
+    "emoji": "🌟",
+    "termino": "Motivación y Clima"
+   },
+   {
+    "emoji": "📊",
+    "termino": "Funciones del Administrador"
+   },
+   {
+    "emoji": "📈",
+    "termino": "Evaluación del Desempeño"
+   }
+  ],
+  "postits_conceptos": [
+   "Capital Humano",
+   "Cultura Organizacional",
+   "KPIs",
+   "Delegación"
+  ]
+ },
+ "sabias": {
+  "flip_cards": [
+   {
+    "emoji": "💰",
+    "color": "#9333EA",
+    "frente": "Reemplazar a un empleado cuesta entre 6 y 9 meses de su salario",
+    "dorso": "Estudios demuestran que el costo total de rotación de personal (reclutamiento, selección, capacitación y pérdida de productividad) equivale a 6-9 meses del salario del puesto. Por eso retener talento es clave para la rentabilidad."
+   },
+   {
+    "emoji": "🏆",
+    "color": "#EC4899",
+    "frente": "El 79% de los empleados renuncian por falta de reconocimiento",
+    "dorso": "Según estudios de Gallup, la principal razón por la que las personas dejan sus trabajos no es el salario, sino la falta de reconocimiento y valoración. Un simple 'gracias' puede cambiar todo."
+   },
+   {
+    "emoji": "📈",
+    "color": "#10B981",
+    "frente": "Empresas con cultura organizacional fuerte superan a la competencia en un 400%",
+    "dorso": "Las organizaciones con cultura sólida y alineada reportan hasta 4 veces más crecimiento de ingresos que sus competidores. La cultura no es un lujo, es una ventaja competitiva real y medible."
+   }
+  ],
+  "linea_de_tiempo": [
+   {
+    "emoji": "🏭",
+    "year": "1900s",
+    "text": "Era industrial: los empleados eran vistos como 'recursos' intercambiables"
+   },
+   {
+    "emoji": "👥",
+    "year": "1950s",
+    "text": "Nace RRHH formal: se reconoce la importancia de la gestión de personal"
+   },
+   {
+    "emoji": "💼",
+    "year": "1980s",
+    "text": "Gestión del talento: se empieza a valorar el capital humano como activo estratégico"
+   },
+   {
+    "emoji": "🌟",
+    "year": "2000s",
+    "text": "People Analytics: decisiones basadas en datos sobre el capital humano"
+   },
+   {
+    "emoji": "🤖",
+    "year": "2020s",
+    "text": "IA en RRHH: automatización de procesos y enfoque en bienestar integral"
+   }
+  ],
+  "encuesta": {
+   "pregunta": "¿Qué dato te sorprendió más?",
+   "opciones": [
+    {
+     "emoji": "💰",
+     "text": "Que reemplazar a un empleado cuesta 6-9 meses de su salario",
+     "votos_iniciales": 45
+    },
+    {
+     "emoji": "🏆",
+     "text": "Que el 79% renuncia por falta de reconocimiento",
+     "votos_iniciales": 38
+    },
+    {
+     "emoji": "📈",
+     "text": "Que cultura fuerte supera a la competencia en 400%",
+     "votos_iniciales": 29
+    }
+   ]
+  }
+ },
+ "cruces": {
+  "consigna_general": "Elegí un tema de cada bloque que te haya interesado y preparalo para explicárselo a un compañero. Podés usar esquemas, dibujos, ejemplos... ¡lo que quieras!",
+  "bloques": [
+   {
+    "id": "a",
+    "emoji": "👥",
+    "titulo": "BLOQUE A: Gestión del Talento Humano",
+    "color": "#9333EA",
+    "temas_sugeridos": [
+     "Capital humano como ventaja competitiva",
+     "Diferencia entre reclutamiento interno y externo",
+     "Métodos de selección: entrevistas, pruebas, dinámicas",
+     "Capacitación técnica vs. habilidades blandas",
+     "Evaluación 360°: cómo funciona y sus beneficios",
+     "Plan de Desarrollo Individual (PDI) y metas SMART"
+    ],
+    "placeholder": "Escribí acá el tema que elegiste y cómo lo vas a explicar..."
+   },
+   {
+    "id": "b",
+    "emoji": "🌟",
+    "titulo": "BLOQUE B: Motivación e Innovación",
+    "color": "#EC4899",
+    "temas_sugeridos": [
+     "Incentivos monetarios vs. no monetarios",
+     "Programas de bienestar laboral (salud física y mental)",
+     "Cultura organizacional: cómo se construye",
+     "Aprendizaje continuo (lifelong learning)",
+     "Colaboración y trabajo en equipo",
+     "Impacto de RRHH en la eficiencia organizacional"
+    ],
+    "placeholder": "Escribí acá el tema que elegiste y cómo lo vas a explicar..."
+   },
+   {
+    "id": "c",
+    "emoji": "📊",
+    "titulo": "BLOQUE C: El Rol del Administrador",
+    "color": "#10B981",
+    "temas_sugeridos": [
+     "Las 4 funciones administrativas (planificar, organizar, dirigir, controlar)",
+     "Planificación estratégica: metas a corto, mediano y largo plazo",
+     "Delegación efectiva: cómo hacerlo bien",
+     "Comunicación organizacional (vertical, horizontal, formal, informal)",
+     "Control de rendimiento mediante KPIs",
+     "Impacto de una buena administración"
+    ],
+    "placeholder": "Escribí acá el tema que elegiste y cómo lo vas a explicar..."
+   }
+  ]
+ },
+ "cierre": {
+  "glosario": [
+   {
+    "emoji": "👥",
+    "termino": "Capital Humano",
+    "categoria": "Concepto base",
+    "definicion": "Conjunto de conocimientos, habilidades, experiencias y competencias que poseen los empleados. Es el activo más valioso de una organización."
+   },
+   {
+    "emoji": "🎯",
+    "termino": "Reclutamiento",
+    "categoria": "Procesos",
+    "definicion": "Proceso de identificar y atraer talento. Puede ser interno (promoción de empleados actuales) o externo (búsqueda fuera de la organización)."
+   },
+   {
+    "emoji": "🔄",
+    "termino": "Evaluación 360°",
+    "categoria": "Herramientas",
+    "definicion": "Metodología que evalúa el desempeño desde múltiples perspectivas: superiores, pares, subordinados y autoevaluación, reduciendo sesgos."
+   },
+   {
+    "emoji": "📊",
+    "termino": "KPIs",
+    "categoria": "Métricas",
+    "definicion": "Indicadores clave de rendimiento que transforman aspectos cualitativos en métricas tangibles para medir y monitorear el desempeño."
+   },
+   {
+    "emoji": "🎓",
+    "termino": "Plan de Desarrollo Individual (PDI)",
+    "categoria": "Herramientas",
+    "definicion": "Plan personalizado basado en la evaluación de desempeño, con metas SMART y feedback continuo para guiar el crecimiento profesional."
+   },
+   {
+    "emoji": "🌟",
+    "termino": "Cultura Organizacional",
+    "categoria": "Concepto base",
+    "definicion": "Conjunto de valores, normas, creencias y comportamientos compartidos que definen la identidad de una empresa. Se construye día a día."
+   },
+   {
+    "emoji": "📚",
+    "termino": "Lifelong Learning",
+    "categoria": "Tendencias",
+    "definicion": "Aprendizaje continuo durante toda la vida, esencial para mantenerse competitivo en un entorno empresarial en constante evolución."
+   },
+   {
+    "emoji": "🤝",
+    "termino": "Delegación",
+    "categoria": "Procesos",
+    "definicion": "Asignar responsabilidades considerando las capacidades de cada miembro, otorgando autoridad necesaria y estableciendo plazos realistas."
+   }
+  ],
+  "recursos": [
+   {
+    "tipo": "📖 Libro",
+    "title": "La Gerencia del Talento Humano - Idalberto Chiavenato",
+    "desc": "Clásico sobre gestión de RRHH, reclutamiento, selección, capacitación y evaluación de desempeño",
+    "nivel": "Intermedio",
+    "color": "#9333EA"
+   },
+   {
+    "tipo": "🎬 Video",
+    "title": "TED: Cómo los grandes líderes inspiran acción - Simon Sinek",
+    "desc": "Charla sobre liderazgo, motivación y cómo construir cultura organizacional fuerte",
+    "nivel": "Introductorio",
+    "color": "#EC4899"
+   },
+   {
+    "tipo": "🌐 Web",
+    "title": "Harvard Business Review en Español - Sección RRHH",
+    "desc": "Artículos actualizados sobre gestión del talento, liderazgo y tendencias en administración",
+    "nivel": "Avanzado",
+    "color": "#10B981"
+   },
+   {
+    "tipo": "🎧 Podcast",
+    "title": "Hablemos de Management - Spotify",
+    "desc": "Podcast argentino sobre administración, liderazgo y gestión de equipos con casos reales",
+    "nivel": "Intermedio",
+    "color": "#F59E0B"
+   },
+   {
+    "tipo": "📄 Artículo",
+    "title": "People Analytics: El futuro de RRHH - McKinsey & Company",
+    "desc": "Cómo usar datos y analítica para tomar decisiones estratégicas sobre capital humano",
+    "nivel": "Avanzado",
+    "color": "#3B82F6"
+   }
+  ]
+ }
 }

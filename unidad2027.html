@@ -118,12 +118,13 @@ function mezclarBien(arr,seed,puntaje){if(arr.length<2)return arr.slice();var r=
 // verdadero o falso: que no alternen V F V F ni haya tres iguales seguidos
 function puntajeVF(arr){return function(a){var v=a.map(function(f){return f.correcto?"V":"F"}).join(""),p=0;
   if(v.length>=3&&/^(VF)+V?$|^(FV)+F?$/.test(v))p+=3;p+=(v.match(/VVV|FFF/g)||[]).length*2;a.forEach(function(f,i){if(arr.indexOf(f)===i)p+=1});return p}}
+function ordenPapel(nid,key){var n=nuc(nid);return n&&n.orden_papel&&n.orden_papel[key]}
 function semilla(nid,key){return D.id+"-"+nid+"-"+key+"-"+norm(S&&S.nombre)}
 // ================= estado =================
 var L="ABCD",D=null,S=null,KEY="",vista="umbral";
 var UI={sel5:{},sel8:{}}; // selecciones momentáneas (no se guardan)
 var params=new URLSearchParams(location.search);
-var UNIDAD=params.get("u")||"eeso206_3a_economia_u1_2027";
+var UNIDAD=(params.get("u")||"eeso206_3a_economia_u1").replace(/_2027$/,"");
 function guardar(){localStorage.setItem(KEY,JSON.stringify(S))}
 function cargarEstado(nombre){KEY="cv2027|"+UNIDAD+"|"+norm(nombre);S=JSON.parse(localStorage.getItem(KEY)||"null")||{nombre:nombre,resp:{},nucleo:{},reflexion:{},prueba:null};
   S.test=S.test||{};S.autotest=S.autotest||null;S.corr=S.corr||{};S.abiertos=S.abiertos||{};S.paso=S.paso||{};S.at=S.at||{cur:0,ans:{},fin:false}}
@@ -132,14 +133,14 @@ function setR(k,v){if(v==null)delete S.resp[k];else S.resp[k]=v;guardar();render
 function nuc(nid){return D.nucleos.find(function(x){return x.id===nid})}
 
 fetch("datos/"+UNIDAD+".json").then(function(r){if(!r.ok)throw new Error(r.status);return r.json()}).then(function(j){
-  D=j;document.title=(D.materia||"Cuaderno Vivo")+" · prueba 2027";
+  D=j;document.title=(D.materia||"Cuaderno Vivo")+" · Cuaderno Vivo";
   if(params.get("modo")==="papel"){vistaPapel();return}
   pantallaInicio();
 }).catch(function(e){document.getElementById("app").innerHTML='<div class="card" style="max-width:600px;margin:0 auto;padding:20px">No se pudo abrir la unidad '+esc(UNIDAD)+' ('+esc(e.message)+').</div>'});
 
 function encabezado(extra){
   return '<div class="hdr"><span style="font-size:32px">📓</span> <h1 style="display:inline;background:linear-gradient(135deg,'+D.color_primario+','+D.color_secundario+');-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text">'+esc(D.materia)+'</h1>'+
-    '<p style="font-size:14px;color:#6B7280;margin-top:4px">'+esc(D.emoji)+' Unidad '+D.unidad+': '+esc(D.titulo)+' · '+esc(D.curso)+'</p>'+(extra||'')+'<div class="prueba">Versión de prueba 2027 · se guarda solo en este navegador</div></div>'}
+    '<p style="font-size:14px;color:#6B7280;margin-top:4px">'+esc(D.emoji)+' Unidad '+D.unidad+': '+esc(D.titulo)+' · '+esc(D.curso)+'</p>'+(extra||'')+'<div class="prueba" id="avisoGuardado">'+(typeof textoGuardado==="function"?textoGuardado():"Tu avance se guarda en este navegador")+'</div></div>'}
 function pantallaInicio(){var ult=localStorage.getItem("cv2027|ultimo|"+UNIDAD)||"";
   document.getElementById("app").innerHTML=encabezado()+'<div class="cnt">'+secHeader("👋","HOLA","Antes de empezar","linear-gradient(135deg,#6366F1,#8B5CF6)")+
   '<div class="sb"><p class="consigna" style="margin:0">Escribí tu nombre y apellido. Así queda guardado tu avance en este navegador.</p><input type="text" id="nombre" value="'+esc(ult)+'" placeholder="Nombre y apellido" onkeydown="if(event.key===\'Enter\')empezar()"><button class="btn" onclick="empezar()">Empezar 🚀</button></div></div>'}
@@ -237,8 +238,8 @@ var ACT={n1_ordenar_cronologicamente:["📋","Ordenar","Tocá en el orden correc
   n8_causa_efecto:["⚡","Causa → Efecto","Conectá causas","Aplicar"],n9_ordenar_proceso:["🔢","Proceso","Ordená los pasos","Estructurar"]};
 // orden correcto de los elementos a ordenar (n1 y n9)
 function ordenCorrecto(a,key){return key==="n1_ordenar_cronologicamente"?a.orden_correcto.map(function(id){return a.items.find(function(x){return x.id===id})}):a.pasos_en_orden_correcto}
-function derRel(nid,a){return mezclarBien(a.pares.map(function(_,i){return i}),semilla(nid,"n5_relacionar_columnas"))}
-function efMez(nid,a){return mezclarBien(a.efectos.slice().sort(function(x,y){return ci8(a,x)-ci8(a,y)}),semilla(nid,"n8_causa_efecto"))}
+function derRel(nid,a){var op=ordenPapel(nid,"n5_relacionar_columnas");if(op)return op.slice();return mezclarBien(a.pares.map(function(_,i){return i}),semilla(nid,"n5_relacionar_columnas"))}
+function efMez(nid,a){var op=ordenPapel(nid,"n8_causa_efecto");if(op)return op.map(function(id){return a.efectos.find(function(e){return e.id===id})});return mezclarBien(a.efectos.slice().sort(function(x,y){return ci8(a,x)-ci8(a,y)}),semilla(nid,"n8_causa_efecto"))}
 function ci8(a,e){return a.causas.findIndex(function(c){return c.id===e.causa_id})}
 // lista de [clave de respuesta, respuesta correcta] de cada actividad
 function claves(nid,key,a){var pre=nid+"_"+key;
@@ -272,7 +273,7 @@ function corregirNucleo(nid){var n=nuc(nid),ok=0,tot=0;Object.keys(n.actividades
 
 function actividad(nid,key,a){var pre=nid+"_"+key,h='<p class="consigna">'+esc(a.consigna||"")+pags(a.paginas_referencia)+'</p>';
   if(key==="n1_ordenar_cronologicamente"||key==="n9_ordenar_proceso"){
-    var items=ordenCorrecto(a,key),mez=mezclarBien(items,semilla(nid,key)),puestos=items.filter(function(it){return R(pre+"_"+it.id)}).length;
+    var items=ordenCorrecto(a,key),op=ordenPapel(nid,key),mez=op?op.map(function(id){return items.find(function(x){return x.id===id})}):mezclarBien(items,semilla(nid,key)),puestos=items.filter(function(it){return R(pre+"_"+it.id)}).length;
     h+='<p style="font-size:12px;color:#9CA3AF;margin:-8px 0 12px">Tocá primero el que va 1°, después el 2°, y así.</p>';
     h+=mez.map(function(it){var k=pre+"_"+it.id,v=R(k),mk=marca(nid,k,String(items.indexOf(it)+1));
       return '<div class="tile '+(mk||(v?'sel':''))+'" onclick="'+(v?'':'setR(\''+k+'\',\''+(puestos+1)+'\')')+'" style="cursor:'+(v?'default':'pointer')+'">'+(v?'<span class="num" style="'+(mk==="ok"?'background:#10B981':mk==="no"?'background:#EF4444':'')+'">'+v+'</span>':'<span style="font-size:24px">'+esc(it.emoji)+'</span>')+'<span>'+esc(it.text)+'</span></div>'}).join("");
@@ -287,7 +288,7 @@ function actividad(nid,key,a){var pre=nid+"_"+key,h='<p class="consigna">'+esc(a
     return h+a.blanks.map(function(b){var k=pre+"_"+b.id,mk=marca(nid,k,b.respuesta_correcta,true);
       return '<div style="margin-bottom:14px"><p style="font-size:14px;color:#374151;margin-bottom:6px">'+esc(b.texto_antes)+' <span style="color:#9CA3AF;font-size:12px">('+esc(b.pista||"")+')</span></p><input type="text" data-k="'+k+'" value="'+esc(R(k))+'" placeholder="..." style="'+(mk==="ok"?'border-color:#10B981;background:#D1FAE5':mk==="no"?'border-color:#EF4444;background:#FEE2E2':'')+'"></div>'}).join("")}
   if(key==="n4_verdadero_falso"){if(!a.consigna)h='<p class="consigna">Evaluá si cada afirmación es verdadera o falsa.'+pags(a.paginas_referencia)+'</p>';
-    return h+mezclarBien(a.afirmaciones,semilla(nid,key),puntajeVF(a.afirmaciones)).map(function(f){var i=a.afirmaciones.indexOf(f),k=pre+"_"+i,v=R(k),mk=marca(nid,k,f.correcto?"V":"F");
+    var opv=ordenPapel(nid,key);return h+(opv?opv.map(function(i){return a.afirmaciones[i]}):mezclarBien(a.afirmaciones,semilla(nid,key),puntajeVF(a.afirmaciones))).map(function(f){var i=a.afirmaciones.indexOf(f),k=pre+"_"+i,v=R(k),mk=marca(nid,k,f.correcto?"V":"F");
       function b(val,txt){var s=v===val;return '<button onclick="setR(\''+k+'\',\''+val+'\')" style="flex:1;padding:8px;border-radius:10px;border:2px solid '+(s?'#6366F1':'#E5E7EB')+';background:'+(s?'#EEF2FF':'#fff')+';cursor:pointer;font-size:13px;font-weight:'+(s?700:500)+';font-family:inherit">'+txt+'</button>'}
       return '<div class="tile '+mk+'" style="display:block;cursor:default;padding:14px 16px"><p style="font-size:14px;font-weight:500">'+esc(f.texto)+'</p><div style="display:flex;gap:8px;margin-top:10px">'+b("V","✅ V")+b("F","❌ F")+'</div>'+
         (mk?'<p style="margin-top:10px;font-size:13px;color:'+(mk==="ok"?'#065F46':'#991B1B')+';font-style:italic">'+(mk==="ok"?'✨ ':'📖 ')+esc(f.explicacion)+'</p>':'')+'</div>'}).join("")}
@@ -399,6 +400,146 @@ function vResumen(){var fila=function(a,b){return '<tr><td>'+a+'</td><td style="
 // ================= modo papel =================
 function vistaPapel(){document.getElementById("app").innerHTML=encabezado()+'<div class="cnt">'+secHeader("📄","MODO PAPEL","Este curso trabaja con el cuadernillo impreso","linear-gradient(135deg,#64748B,#475569)")+
   '<div class="sb"><p class="consigna" style="margin:0">Desde acá se descarga el PDF de esta unidad.</p><a class="btn" style="text-align:center;text-decoration:none" href="pdfs/2027/'+esc(D.id)+'_alumno.pdf" target="_blank">Descargar el PDF</a></div></div>'}
+</script>
+<script>
+// ═════════ Capa campus: quién es el alumno, avance en Supabase y notas por mail (igual que unidad.html) ═════════
+var FORMSUBMIT_EMAIL = "profevilabordo@gmail.com";
+var SUPABASE_URL = "https://ygafevogfxwupmgwksto.supabase.co";
+var SUPABASE_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InlnYWZldm9nZnh3dXBtZ3drc3RvIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzI3MDA5NDMsImV4cCI6MjA4ODI3Njk0M30.5LoSWrwtFCR4qoQnmNY6UZB1SuiVpx-G9N1AG6cOev8";
+var HASH_DOCENTE = "5817ae4948371f9b6b7d94615c0704e6a13ba5a773938351ebd832d0fcdbdf2f";
+var SB_HEAD = {"apikey": SUPABASE_KEY, "Authorization": "Bearer " + SUPABASE_KEY};
+var ESTADO_NUBE = "2027_estado";
+
+function esDocente(){ return sessionStorage.getItem("campus_auth") === HASH_DOCENTE || sessionStorage.getItem("is_docente") === "true"; }
+function codigoAlumno(){ var c = sessionStorage.getItem("alumno_codigo") || localStorage.getItem("campus_alumno_codigo"); return c && c !== "docente_hash" ? c : null; }
+function textoGuardado(){ return esDocente() ? "Modo profe: tus notas llegan como PROFE 1" : codigoAlumno() ? "Tu avance se guarda en la nube y tus notas le llegan a la profe" : "Tu avance se guarda en este navegador"; }
+
+// ── Inicio: con el código del campus entra directo; si no hay código, lo pide ──
+var _inicioOriginal = pantallaInicio;
+pantallaInicio = function(){
+  if(esDocente()){ entrarComo("PROFE 1", null); return; }
+  var cod = codigoAlumno();
+  if(cod){ buscarNombre(cod).then(function(n){ entrarComo(n || localStorage.getItem("campus_nombre_" + cod) || cod, cod); }); return; }
+  pedirCodigo();
+};
+function buscarNombre(cod){
+  return fetch(SUPABASE_URL + "/rest/v1/alumnos?codigo=eq." + encodeURIComponent(cod) + "&select=nombre,curso", {headers: SB_HEAD})
+    .then(function(r){ return r.ok ? r.json() : []; })
+    .then(function(d){ if(d && d.length){ localStorage.setItem("campus_nombre_" + cod, d[0].nombre); localStorage.setItem("campus_alumno_nombre", d[0].nombre); return d[0].nombre; } return null; })
+    .catch(function(){ return null; });
+}
+function pedirCodigo(){
+  document.getElementById("app").innerHTML = encabezado() + '<div class="cnt">' + secHeader("👋", "HOLA", "Antes de empezar", "linear-gradient(135deg,#6366F1,#8B5CF6)") +
+    '<div class="sb"><p class="consigna" style="margin:0">Escribí la clave personal que te dio tu profe. Así se guarda tu avance y tus notas le llegan.</p>' +
+    '<input type="text" id="codigoAlumno" autocomplete="off" placeholder="tu clave personal..." onkeydown="if(event.key===\'Enter\')verificarCodigo()">' +
+    '<button class="btn" onclick="verificarCodigo()">Entrar 🚀</button><p id="codigoError" style="display:none;color:#EF4444;font-size:13px;margin-top:8px;text-align:center">No encontré esa clave. Pedile a tu profe que la revise.</p></div></div>';
+}
+function verificarCodigo(){
+  var cod = document.getElementById("codigoAlumno").value.trim().toLowerCase(); if(!cod) return;
+  fetch(SUPABASE_URL + "/rest/v1/alumnos?codigo=eq." + encodeURIComponent(cod) + "&select=nombre,curso", {headers: SB_HEAD})
+    .then(function(r){ if(!r.ok) throw new Error(r.status); return r.json(); })
+    .then(function(d){
+      if(d && d.length){ sessionStorage.setItem("alumno_codigo", cod); localStorage.setItem("campus_alumno_codigo", cod);
+        localStorage.setItem("campus_alumno_nombre", d[0].nombre); localStorage.setItem("campus_nombre_" + cod, d[0].nombre); entrarComo(d[0].nombre, cod); }
+      else document.getElementById("codigoError").style.display = "block";
+    })
+    .catch(function(){ _inicioOriginal(); toastNota("📮 Sin conexión: escribí tu nombre. Tus notas se mandan cuando vuelva internet."); }); // sin internet: entra con el nombre
+}
+function entrarComo(nombre, cod){
+  cargarEstado(nombre); localStorage.setItem("cv2027|ultimo|" + UNIDAD, nombre);
+  document.getElementById("progressBar").classList.remove("oculto"); ir(S.vista || "umbral");
+  if(cod) traerDeLaNube(cod);
+}
+var _salirOriginal = salir;
+salir = function(){
+  if(codigoAlumno()){ sessionStorage.removeItem("alumno_codigo"); localStorage.removeItem("campus_alumno_codigo"); localStorage.removeItem("campus_alumno_nombre"); }
+  _salirOriginal();
+};
+
+// ── Avance en Supabase (tabla progreso) ──
+function puntajeAvance(s){ if(!s) return -1; return Object.keys(s.resp || {}).length + 10 * (Object.keys(s.nucleo || {}).length + Object.keys(s.test || {}).length + Object.keys(s.reflexion || {}).length + (s.prueba ? 1 : 0) + (s.autotest ? 1 : 0)); }
+function traerDeLaNube(cod){
+  fetch(SUPABASE_URL + "/rest/v1/progreso?alumno_codigo=eq." + encodeURIComponent(cod) + "&unidad=eq." + encodeURIComponent(D.id) + "&seccion=eq." + ESTADO_NUBE + "&select=datos", {headers: SB_HEAD})
+    .then(function(r){ return r.ok ? r.json() : []; })
+    .then(function(d){
+      var nube = d && d.length && d[d.length - 1].datos; if(!nube || !S) return;
+      if(puntajeAvance(nube) > puntajeAvance(S)){ var n = S.nombre; S = nube; S.nombre = n; S.test = S.test || {}; S.corr = S.corr || {}; S.abiertos = S.abiertos || {}; S.paso = S.paso || {}; S.at = S.at || {cur: 0, ans: {}, fin: false};
+        _guardarOriginal(); render(); toastNota("☁️ Recuperé tu avance de la nube"); }
+    }).catch(function(){});
+}
+var _guardarOriginal = guardar, _nubeTimer = null;
+guardar = function(){
+  _guardarOriginal();
+  var cod = codigoAlumno(); if(!cod || !S || !D || esDocente()) return;
+  clearTimeout(_nubeTimer);
+  _nubeTimer = setTimeout(function(){ subirProgreso({seccion: ESTADO_NUBE, datos: S, completada: false}); }, 2000);
+};
+function subirProgreso(extra){
+  var cod = codigoAlumno(); if(!cod || !D || esDocente()) return Promise.resolve();
+  var p = {alumno_codigo: cod, materia: D.materia, unidad: D.id}; for(var k in extra) p[k] = extra[k];
+  return fetch(SUPABASE_URL + "/rest/v1/progreso", {method: "POST", headers: Object.assign({"Content-Type": "application/json", "Prefer": "resolution=merge-duplicates,return=minimal"}, SB_HEAD), body: JSON.stringify(p)})
+    .catch(function(){ console.warn("No se pudo guardar en Supabase; queda en este navegador"); });
+}
+function trackProgreso(seccion, nota){ return subirProgreso({seccion: "2027_" + seccion, completada: true, nota: nota}); }
+
+// ── Notas por mail (FormSubmit), con cola si no hay internet ──
+function metadatosUnidad(){
+  var m = String(D.id).match(/^(eetp|eeso)(\d+)_(\d+)([a-z])/i);
+  return {escuela: m ? m[1].toUpperCase() + " " + m[2] : (D.escuela || "—"), curso: m ? m[3] + "°" + m[4].toUpperCase() : (D.curso || "—"), materia: D.materia || "—", unidad: D.unidad || "?", titulo: D.titulo || ""};
+}
+function identidadAlumno(){ return {nombre: (S && S.nombre) || "Sin identificar", codigo: esDocente() ? "—" : (codigoAlumno() || "—")}; }
+function toastNota(msg){ var t = document.createElement("div"); t.textContent = msg;
+  t.style.cssText = "position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#1E293B;color:#fff;padding:12px 22px;border-radius:12px;font-size:14px;font-weight:600;z-index:99999;box-shadow:0 8px 24px rgba(0,0,0,.25)";
+  document.body.appendChild(t); setTimeout(function(){ t.remove(); }, 4000); }
+function guardarMailPendiente(data){ try{ var q = JSON.parse(localStorage.getItem("cv_mails_pendientes") || "[]"); q.push(data); localStorage.setItem("cv_mails_pendientes", JSON.stringify(q)); }catch(e){} }
+function enviarFormSubmit(data){
+  return fetch("https://formsubmit.co/ajax/" + FORMSUBMIT_EMAIL, {method: "POST", headers: {"Content-Type": "application/json", "Accept": "application/json"}, body: JSON.stringify(data)})
+    .then(function(r){ if(!r.ok) throw new Error("HTTP " + r.status); toastNota("📧 Tu nota se envió a la profe"); })
+    .catch(function(){ guardarMailPendiente(data); toastNota("📮 Sin conexión: tu nota se enviará automáticamente más tarde"); });
+}
+function reintentarMailsPendientes(){ try{ var q = JSON.parse(localStorage.getItem("cv_mails_pendientes") || "[]"); if(!q.length) return; localStorage.setItem("cv_mails_pendientes", "[]"); q.forEach(enviarFormSubmit); }catch(e){} }
+setTimeout(reintentarMailsPendientes, 5000);
+function mailNota(seccion, campos){
+  var md = metadatosUnidad(), al = identidadAlumno();
+  var data = {"Evaluación": "U" + md.unidad + " " + seccion + " — " + md.titulo, "Escuela": md.escuela, "Curso": md.curso, "Asignatura": md.materia,
+    "Unidad": "U" + md.unidad, "Trimestre": "T" + md.unidad, "Sección": seccion, "Estudiante": al.nombre, "Código": al.codigo};
+  for(var k in campos) data[k] = campos[k];
+  data["_subject"] = "✅ [" + md.curso + "-" + md.materia + "-U" + md.unidad + "] " + seccion + ": " + al.nombre; data["_captcha"] = "false";
+  return enviarFormSubmit(data);
+}
+function pct(a, b){ return b ? Math.round(a / b * 100) : 0; }
+
+// ── Momentos que mandan nota ──
+var _corregirNucleo = corregirNucleo;
+corregirNucleo = function(nid){ var antes = !!(S && S.nucleo[nid]); _corregirNucleo(nid);
+  if(S && !antes && S.nucleo[nid]){ var r = S.nucleo[nid], info = nuc(nid).bloque_info || {};
+    mailNota("Núcleo " + nid.toUpperCase(), {"Bloque": info.titulo || "", "Nota": pct(r.correctas, r.total) + "/100", "Detalle": r.correctas + "/" + r.total + " correctas en el primer intento"});
+    trackProgreso("nucleo_" + nid, pct(r.correctas, r.total)); } };
+var _enviarReflexion = enviarReflexion;
+enviarReflexion = function(nid){ var antes = !!(S && S.reflexion[nid]); _enviarReflexion(nid);
+  if(S && !antes && S.reflexion[nid]){ var r = nuc(nid).reflexion, txt = [];
+    r.defini_con_tus_palabras.conceptos.forEach(function(c, i){ txt.push(c.termino + ": " + (R(nid + "_def_" + i) || "")); });
+    txt.push("Comparador " + r.comparador.concepto_a.nombre + " / " + r.comparador.concepto_b.nombre + ". Se parecen: " + [R(nid + "_cmp_s1"), R(nid + "_cmp_s2")].filter(Boolean).join("; ") +
+      ". Solo " + r.comparador.concepto_a.nombre + ": " + [R(nid + "_cmp_d1"), R(nid + "_cmp_d2")].filter(Boolean).join("; ") + ". Solo " + r.comparador.concepto_b.nombre + ": " + [R(nid + "_cmp_d3"), R(nid + "_cmp_d4")].filter(Boolean).join("; "));
+    var rol = R(nid + "_rol") && r.pregunta.roles ? (r.pregunta.roles.find(function(x){ return x.id === R(nid + "_rol"); }) || {}).label : "";
+    txt.push(r.pregunta.titulo + (rol ? " (" + rol + ")" : "") + ": " + (R(nid + "_preg") || ""));
+    mailNota("Reflexión " + nid.toUpperCase(), {"Estado": "Enviada ✅ (la corrige la profe)", "Detalle": txt.join("\n\n")});
+    trackProgreso("reflexion_" + nid); } };
+var _entregarTest = entregarTest;
+entregarTest = function(nid){ var antes = !!(S && S.test[nid]); _entregarTest(nid);
+  if(S && !antes && S.test[nid]){ var r = S.test[nid];
+    mailNota("Test " + nid.toUpperCase(), {"Nota": pct(r.correctas, r.total) + "/100", "Detalle": r.correctas + "/" + r.total + " correctas · respuestas " + r.respuestas});
+    trackProgreso("test_" + nid, pct(r.correctas, r.total)); } };
+var _terminarAutotest = terminarAutotest;
+terminarAutotest = function(){ _terminarAutotest();
+  var a = S.autotest; if(!a) return; var este = pct(a.ultimo, a.total); if(a.intentos === 1) a.primer = este; var primer = a.primer != null ? a.primer : este;
+  mailNota("Autotest", {"Nota": Math.round((primer + este) / 2) + "/100", "Nota Primer Intento": primer + "/100", "Nota Este Intento": este + "/100", "Detalle": "Intento Nº " + a.intentos});
+  trackProgreso(a.intentos === 1 ? "autotest_1er_intento" : "autotest_reintento", este); };
+var _entregarPrueba = entregarPrueba;
+entregarPrueba = function(){ var antes = !!(S && S.prueba); _entregarPrueba();
+  if(S && !antes && S.prueba){ var r = S.prueba;
+    mailNota("Prueba final", {"Nota": pct(r.correctas, r.total) + "/100", "Detalle": r.correctas + "/" + r.total + " correctas · respuestas " + r.respuestas});
+    trackProgreso("prueba_final", pct(r.correctas, r.total)); } };
 </script>
 </body>
 </html>

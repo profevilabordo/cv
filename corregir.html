@@ -108,7 +108,7 @@ function analizarHoja(img,qrInfo,qrCentro){var w=img.width,h=img.height,g=aGris(
 var L4="ABCD",UNIDADES={},flujo=null,ultimo=null,repetido=0,pausa=false,actual=null;
 var NOMBRE_TEST={tb_a:"Test del bloque A",tb_b:"Test del bloque B",tb_c:"Test del bloque C",at:"Autotest final",pf:"Prueba final"};
 function esc(t){return String(t==null?"":t).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;")}
-function cargarUnidad(u){if(UNIDADES[u])return Promise.resolve(UNIDADES[u]);return fetch("datos/"+encodeURIComponent(u)+".json").then(function(r){if(!r.ok)throw new Error("no encuentro la unidad "+u);return r.json()}).then(function(d){UNIDADES[u]=d;return d})}
+function cargarUnidad(u){if(UNIDADES[u])return Promise.resolve(UNIDADES[u]);return fetch("datos/"+encodeURIComponent(String(u).replace(/_2027$/,""))+".json").then(function(r){if(!r.ok)throw new Error("no encuentro la unidad "+u);return r.json()}).then(function(d){UNIDADES[u]=d;return d})}
 function preguntasDe(D,t){if(t==="at")return D.autotest_final&&D.autotest_final.preguntas;if(t==="pf")return D.prueba_final&&D.prueba_final.preguntas;
   var n=D.nucleos.find(function(x){return "tb_"+x.id===t});return n&&n.test_bloque&&n.test_bloque.preguntas}
 function estado(t){document.getElementById("estado").textContent=t}

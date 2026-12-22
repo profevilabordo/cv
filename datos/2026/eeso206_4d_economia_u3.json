@@ -1,0 +1,872 @@
+{
+  "id": "eeso206_4d_economia_u3",
+  "materia": "Economía",
+  "unidad": 3,
+  "titulo": "Pensamiento económico y economía empresarial",
+  "emoji": "🧠",
+  "color_primario": "#7C3AED",
+  "color_secundario": "#A78BFA",
+
+  "umbral": {
+    "preguntas_disparadoras": [
+      {
+        "emoji": "🥖",
+        "texto": "¿Cómo hace la panadería de tu barrio para saber cuántos kilos de pan le conviene hornear cada día?",
+        "pista": "Hay una regla económica que compara lo que suma vender uno más con lo que cuesta producirlo..."
+      },
+      {
+        "emoji": "👥",
+        "texto": "Si en un taller con tres máquinas ponés diez trabajadores, ¿se produce diez veces más?",
+        "pista": "Pensá qué le pasa a cada trabajador nuevo cuando las máquinas y el espacio no aumentan..."
+      },
+      {
+        "emoji": "💰",
+        "texto": "Hace 400 años se pensaba que un país era rico si tenía mucho oro guardado. ¿Por qué hoy no lo medimos así?",
+        "pista": "Las ideas sobre qué genera la riqueza cambiaron varias veces a lo largo de los siglos..."
+      }
+    ],
+    "situaciones_conecta": [
+      {"emoji": "🏪", "label": "Conozco un negocio o emprendimiento familiar de cerca"},
+      {"emoji": "🧾", "label": "Alguna vez calculé cuánto costaba hacer algo y cuánto podía cobrar"},
+      {"emoji": "📺", "label": "Escuché hablar de Adam Smith, Keynes o la 'mano invisible'"},
+      {"emoji": "⚙️", "label": "Vi cómo se organiza el trabajo en una fábrica o taller"}
+    ],
+    "termometro_pregunta": "¿Cuánto sabés sobre cómo piensan y deciden las empresas?"
+  },
+
+  "mapa": {
+    "ruta_paradas": [
+      {"id": 0, "emoji": "🪙", "title": "Mercantilistas y fisiócratas", "desc": "El oro, la tierra y las primeras ideas económicas", "color": "#7C3AED"},
+      {"id": 1, "emoji": "📚", "title": "Clásicos y marginalistas", "desc": "Smith, Ricardo y la revolución marginalista", "color": "#A78BFA"},
+      {"id": 2, "emoji": "🏭", "title": "La empresa produce", "desc": "Factores, función de producción y corto plazo", "color": "#10B981"},
+      {"id": 3, "emoji": "📉", "title": "Rendimientos decrecientes", "desc": "Producto total, medio, marginal y productividad", "color": "#0EA5E9"},
+      {"id": 4, "emoji": "🎯", "title": "Costos, ingresos y beneficio", "desc": "El punto donde IMg = CMg", "color": "#F59E0B"}
+    ],
+
+    "panoramica_bloques": [
+      {
+        "id": "a",
+        "emoji": "🪙",
+        "title": "BLOQUE A",
+        "subtitle": "Historia del pensamiento económico",
+        "color": "#7C3AED",
+        "items": [
+          "Mercantilismo: la riqueza como oro y plata",
+          "Fisiocracia: Quesnay y el 'laissez faire'",
+          "Adam Smith, la división del trabajo y la mano invisible",
+          "David Ricardo y la ventaja comparativa",
+          "La revolución marginalista y el valor marginal",
+          "Keynesianismo, monetarismo y escuelas actuales"
+        ]
+      },
+      {
+        "id": "b",
+        "emoji": "🏭",
+        "title": "BLOQUE B",
+        "subtitle": "La empresa y la producción",
+        "color": "#10B981",
+        "items": [
+          "La empresa como unidad económica de producción",
+          "Factores: tierra, trabajo, capital y capacidad empresarial",
+          "Corto plazo y largo plazo",
+          "La función de producción Q = f(K, L)",
+          "Producto total, medio y marginal",
+          "Productividad y ley de rendimientos decrecientes"
+        ]
+      },
+      {
+        "id": "c",
+        "emoji": "🎯",
+        "title": "BLOQUE C",
+        "subtitle": "Costos, ingresos y beneficio",
+        "color": "#F59E0B",
+        "items": [
+          "Costos fijos, variables y totales",
+          "Las curvas de costos y su forma",
+          "Costo medio y costo marginal",
+          "Ingreso total, medio y marginal",
+          "Beneficio = Ingreso total − Costo total",
+          "La condición de maximización IMg = CMg"
+        ]
+      }
+    ],
+
+    "mapa_mental": {
+      "centro": {"emoji": "🧠", "title": "PENSAMIENTO ECONÓMICO Y EMPRESA"},
+      "ramas": [
+        {
+          "id": "que",
+          "emoji": "❓",
+          "title": "¿Qué estudiamos?",
+          "color": "#7C3AED",
+          "items": ["Evolución de las ideas económicas", "La empresa como unidad de producción", "Producción y productividad", "Costos, ingresos y beneficio"]
+        },
+        {
+          "id": "quienes",
+          "emoji": "👥",
+          "title": "¿Quiénes participan?",
+          "color": "#A78BFA",
+          "items": ["Mercantilistas y fisiócratas", "Clásicos: Smith y Ricardo", "Marginalistas y Keynes", "Empresas y trabajadores"]
+        },
+        {
+          "id": "como",
+          "emoji": "⚙️",
+          "title": "¿Cómo funciona?",
+          "color": "#10B981",
+          "items": ["Se combinan los factores productivos", "Q = f(K, L)", "Se mide el producto marginal", "Se comparan IMg y CMg"]
+        },
+        {
+          "id": "porque",
+          "emoji": "🎯",
+          "title": "¿Por qué es importante?",
+          "color": "#F59E0B",
+          "items": ["Explica de dónde vienen las ideas económicas", "Muestra cómo deciden las empresas", "Permite calcular si un negocio conviene", "Sirve para cualquier emprendimiento propio"]
+        }
+      ]
+    }
+  },
+
+  "nucleo_a": {
+    "bloque_info": {
+      "id": "A",
+      "emoji": "🪙",
+      "titulo": "BLOQUE A: Historia del pensamiento económico",
+      "color": "#7C3AED",
+      "paginas": [2, 3]
+    },
+
+    "n1_ordenar_cronologicamente": {
+      "consigna": "Ordená cronológicamente las escuelas del pensamiento económico según su aparición.",
+      "paginas_referencia": "2-3",
+      "items": [
+        {"id": 0, "text": "Mercantilismo: la riqueza es el oro y la plata acumulados (siglos XVI a XVIII)", "emoji": "🪙"},
+        {"id": 1, "text": "Fisiocracia: Quesnay y la tierra como única fuente de riqueza (mediados del siglo XVIII)", "emoji": "🌾"},
+        {"id": 2, "text": "Escuela clásica: Adam Smith publica 'La riqueza de las naciones' (1776)", "emoji": "📚"},
+        {"id": 3, "text": "Revolución marginalista: Jevons, Menger y Walras (fines del siglo XIX)", "emoji": "📐"},
+        {"id": 4, "text": "Keynesianismo: Keynes publica la 'Teoría general' (1936)", "emoji": "🏛️"}
+      ],
+      "orden_correcto": [0, 1, 2, 3, 4]
+    },
+
+    "n2_clasificador": {
+      "consigna": "Clasificá cada idea según corresponda a la escuela clásica o al keynesianismo.",
+      "paginas_referencia": "3",
+      "categorias": [
+        {"name": "Escuela clásica", "emoji": "📚", "color": "#7C3AED"},
+        {"name": "Keynesianismo", "emoji": "🏛️", "color": "#F59E0B"}
+      ],
+      "items": [
+        {"id": 0, "text": "La riqueza depende de la capacidad productiva, la división del trabajo y la especialización", "categoria_correcta": 0},
+        {"id": 1, "text": "La economía puede quedar estancada en un equilibrio con desempleo involuntario", "categoria_correcta": 1},
+        {"id": 2, "text": "La 'mano invisible' del mercado coordina espontáneamente las decisiones", "categoria_correcta": 0},
+        {"id": 3, "text": "El Estado debe sostener la demanda con gasto público y política fiscal", "categoria_correcta": 1},
+        {"id": 4, "text": "La intervención estatal debe reducirse a la defensa, la justicia y algunas obras públicas", "categoria_correcta": 0},
+        {"id": 5, "text": "Surge como respuesta a la Gran Depresión de 1929-1930", "categoria_correcta": 1}
+      ]
+    },
+
+    "n3_completar_mapa": {
+      "paginas_referencia": "2-3",
+      "blanks": [
+        {"id": "b1", "texto_antes": "Los ________ identificaban la riqueza de una nación con la cantidad de oro y plata que lograba acumular.", "respuesta_correcta": "mercantilistas", "pista": "M____________"},
+        {"id": "b2", "texto_antes": "Adam Smith llamó '________ ________' al mecanismo por el cual cada individuo, al buscar su propio interés, termina contribuyendo al bienestar general.", "respuesta_correcta": "mano invisible", "pista": "m___ i_______"},
+        {"id": "b3", "texto_antes": "El ________, encabezado por Milton Friedman, puso el énfasis en el control de la cantidad de dinero en circulación.", "respuesta_correcta": "monetarismo", "pista": "M__________"}
+      ]
+    },
+
+    "n4_verdadero_falso": {
+      "paginas_referencia": "2-3",
+      "afirmaciones": [
+        {"texto": "Los fisiócratas sostenían que la verdadera fuente de riqueza era la tierra y la producción agrícola.", "correcto": true, "explicacion": "Verdadero. Para ellos era el único sector capaz de generar un excedente neto por encima de los costos de producción."},
+        {"texto": "Para Adam Smith la riqueza de las naciones dependía de la acumulación de metales preciosos.", "correcto": false, "explicacion": "Falso. Smith sostuvo que dependía de la capacidad productiva, potenciada por la división del trabajo y la especialización."},
+        {"texto": "Los marginalistas explicaron el valor de los bienes por el costo de producción, igual que los clásicos.", "correcto": false, "explicacion": "Falso. Desplazaron el foco hacia la utilidad que cada unidad adicional del bien le reporta al consumidor: el 'valor marginal'."},
+        {"texto": "Keynes cuestionó la idea de que los mercados tienden espontáneamente al pleno empleo.", "correcto": true, "explicacion": "Verdadero. Sostuvo que con demanda agregada insuficiente la economía puede quedar estancada con desempleo involuntario."}
+      ]
+    },
+
+    "n5_relacionar_columnas": {
+      "paginas_referencia": "2-3",
+      "pares": [
+        {"izquierda": "Mercantilismo", "derecha": "La riqueza de una nación es el oro y la plata que acumula", "emoji": "🪙"},
+        {"izquierda": "François Quesnay", "derecha": "Referente de la fisiocracia y del 'laissez faire, laissez passer'", "emoji": "🌾"},
+        {"izquierda": "David Ricardo", "derecha": "Ventaja comparativa y distribución entre renta, ganancia y salario", "emoji": "⚖️"},
+        {"izquierda": "Milton Friedman", "derecha": "La cantidad de dinero como determinante de la inflación en el largo plazo", "emoji": "💵"}
+      ]
+    },
+
+    "n6_palabra_intrusa": {
+      "paginas_referencia": "2-3",
+      "grupos": [
+        {
+          "id": 0,
+          "emoji": "🪙",
+          "pregunta": "¿Cuál NO es una idea del mercantilismo?",
+          "paginas": "2",
+          "palabras": [
+            {"text": "Acumular oro y plata", "es_intrusa": false},
+            {"text": "Favorecer las exportaciones", "es_intrusa": false},
+            {"text": "Restringir las importaciones con aranceles", "es_intrusa": false},
+            {"text": "La tierra como única fuente de riqueza", "es_intrusa": true}
+          ],
+          "explicacion": "La tierra como única fuente de riqueza es la tesis central de los fisiócratas, que surgieron como reacción al mercantilismo."
+        },
+        {
+          "id": 1,
+          "emoji": "📚",
+          "pregunta": "¿Cuál NO pertenece a la escuela clásica?",
+          "paginas": "3",
+          "palabras": [
+            {"text": "Adam Smith", "es_intrusa": false},
+            {"text": "David Ricardo", "es_intrusa": false},
+            {"text": "La metáfora de la mano invisible", "es_intrusa": false},
+            {"text": "Milton Friedman", "es_intrusa": true}
+          ],
+          "explicacion": "Friedman encabezó el monetarismo, corriente que ganó protagonismo recién a partir de la década de 1970."
+        }
+      ]
+    },
+
+    "n7_defini_con_tus_palabras": {
+      "paginas_referencia": "2-3",
+      "conceptos": [
+        {"termino": "Mercantilismo", "pista": "¿En qué veían la riqueza de un país entre los siglos XVI y XVIII?", "palabras_clave": ["oro", "plata", "exportaciones", "Estado"]},
+        {"termino": "Mano invisible", "pista": "¿Qué pasa, según Smith, cuando cada uno busca su propio interés?", "palabras_clave": ["interés propio", "libre competencia", "precios", "bienestar general"]},
+        {"termino": "Keynesianismo", "pista": "¿Qué propuso Keynes frente al desempleo masivo?", "palabras_clave": ["demanda agregada", "gasto público", "Estado", "desempleo"]}
+      ]
+    },
+
+    "n8_causa_efecto": {
+      "paginas_referencia": "2-3",
+      "causas": [
+        {"id": 0, "text": "Los Estados europeos buscan acumular la mayor cantidad posible de metales preciosos", "emoji": "🪙"},
+        {"id": 1, "text": "La Gran Depresión de 1929-1930 deja desempleo masivo y prolongado", "emoji": "📉"},
+        {"id": 2, "text": "En los años 70 aparece una estanflación que el keynesianismo no logra explicar", "emoji": "🔥"}
+      ],
+      "efectos": [
+        {"id": 10, "text": "Se promueven las exportaciones y se restringen las importaciones con aranceles", "emoji": "🚢", "causa_id": 0},
+        {"id": 11, "text": "Keynes propone que el Estado sostenga la demanda con gasto público", "emoji": "🏛️", "causa_id": 1},
+        {"id": 12, "text": "Gana protagonismo el monetarismo y un rol más acotado del Estado", "emoji": "💵", "causa_id": 2}
+      ]
+    },
+
+    "n9_ordenar_proceso": {
+      "consigna": "Ordená el proceso que llevó de la Gran Depresión al nacimiento del keynesianismo.",
+      "paginas_referencia": "3",
+      "pasos_en_orden_correcto": [
+        {"id": 0, "text": "Estalla la Gran Depresión de 1929-1930 con desempleo masivo", "emoji": "💥"},
+        {"id": 1, "text": "El pensamiento clásico no logra explicar ni resolver la crisis", "emoji": "❓"},
+        {"id": 2, "text": "Keynes publica en 1936 la 'Teoría general de la ocupación, el interés y el dinero'", "emoji": "📖"},
+        {"id": 3, "text": "Sostiene que con demanda insuficiente hay equilibrio con desempleo involuntario", "emoji": "🧠"},
+        {"id": 4, "text": "Propone que el Estado intervenga con gasto público y política fiscal", "emoji": "🏛️"}
+      ]
+    },
+
+    "n10_comparador": {
+      "paginas_referencia": "2",
+      "concepto_a": {"nombre": "Mercantilismo", "emoji": "🪙", "color": "#7C3AED"},
+      "concepto_b": {"nombre": "Fisiocracia", "emoji": "🌾", "color": "#10B981"}
+    }
+  },
+
+  "nucleo_b": {
+    "bloque_info": {
+      "id": "B",
+      "emoji": "🏭",
+      "titulo": "BLOQUE B: La empresa y la producción",
+      "color": "#10B981",
+      "paginas": [4, 5, 6]
+    },
+
+    "n1_ordenar_cronologicamente": {
+      "consigna": "Ordená la secuencia lógica del análisis de la producción de una empresa en el corto plazo.",
+      "paginas_referencia": "4-6",
+      "items": [
+        {"id": 0, "text": "La empresa combina tierra, trabajo, capital y capacidad empresarial", "emoji": "🧩"},
+        {"id": 1, "text": "Se fija el capital y solo puede variar el trabajo: análisis de corto plazo", "emoji": "🔒"},
+        {"id": 2, "text": "La función de producción Q = f(K, L) indica la máxima cantidad que puede obtener", "emoji": "📐"},
+        {"id": 3, "text": "Al sumar trabajadores se mide el producto total, medio y marginal", "emoji": "📊"},
+        {"id": 4, "text": "A partir de cierto punto el producto marginal decrece: rendimientos decrecientes", "emoji": "📉"}
+      ],
+      "orden_correcto": [0, 1, 2, 3, 4]
+    },
+
+    "n2_clasificador": {
+      "consigna": "Clasificá cada definición según corresponda al producto medio o al producto marginal.",
+      "paginas_referencia": "5",
+      "categorias": [
+        {"name": "Producto medio (PMe)", "emoji": "📊", "color": "#10B981"},
+        {"name": "Producto marginal (PMg)", "emoji": "📈", "color": "#0EA5E9"}
+      ],
+      "items": [
+        {"id": 0, "text": "Se calcula como PT / L", "categoria_correcta": 0},
+        {"id": 1, "text": "Se calcula como ΔPT / ΔL", "categoria_correcta": 1},
+        {"id": 2, "text": "Mide cuánto produce, en promedio, cada unidad del factor variable", "categoria_correcta": 0},
+        {"id": 3, "text": "Mide la producción adicional que aporta una unidad más del factor variable", "categoria_correcta": 1},
+        {"id": 4, "text": "Es una medida sintética de la productividad de la mano de obra", "categoria_correcta": 0},
+        {"id": 5, "text": "Cuando empieza a decrecer, avisa que la combinación productiva llegó a su límite de eficiencia", "categoria_correcta": 1}
+      ]
+    },
+
+    "n3_completar_mapa": {
+      "paginas_referencia": "4-6",
+      "blanks": [
+        {"id": "b1", "texto_antes": "En el ________ plazo al menos un factor de producción permanece fijo, típicamente el capital.", "respuesta_correcta": "corto", "pista": "C____"},
+        {"id": "b2", "texto_antes": "La función de producción se representa como Q = f(K, L), donde K es el capital y L es el ________.", "respuesta_correcta": "trabajo", "pista": "T______"},
+        {"id": "b3", "texto_antes": "La ley de rendimientos decrecientes también se conoce como ley de proporciones ________.", "respuesta_correcta": "variables", "pista": "V________"}
+      ]
+    },
+
+    "n4_verdadero_falso": {
+      "paginas_referencia": "4-6",
+      "afirmaciones": [
+        {"texto": "La teoría microeconómica supone que las empresas actúan racionalmente buscando maximizar su beneficio.", "correcto": true, "explicacion": "Verdadero. El beneficio es la diferencia entre los ingresos totales por la venta y los costos totales de producir."},
+        {"texto": "En el largo plazo todos los factores de producción son variables.", "correcto": true, "explicacion": "Verdadero. La empresa puede modificar incluso su capacidad instalada; por eso los rendimientos decrecientes son un fenómeno de corto plazo."},
+        {"texto": "La función de producción describe cualquier combinación posible de factores.", "correcto": false, "explicacion": "Falso. Describe solo las combinaciones técnicamente eficientes, las que dan la máxima producción sin desperdiciar recursos."},
+        {"texto": "La ley de rendimientos decrecientes implica que el producto total cae apenas se suma factor variable.", "correcto": false, "explicacion": "Falso. En una primera etapa el producto marginal incluso crece; después decrece, aunque el producto total puede seguir aumentando a menor ritmo."}
+      ]
+    },
+
+    "n5_relacionar_columnas": {
+      "paginas_referencia": "4-6",
+      "pares": [
+        {"izquierda": "Producto total (PT)", "derecha": "Cantidad total producida con una determinada cantidad de factor variable", "emoji": "📦"},
+        {"izquierda": "Producto medio (PMe)", "derecha": "Producto total dividido por la cantidad de factor variable (PT / L)", "emoji": "📊"},
+        {"izquierda": "Producto marginal (PMg)", "derecha": "Variación del producto total sobre la variación del factor (ΔPT / ΔL)", "emoji": "📈"},
+        {"izquierda": "Productividad", "derecha": "Relación entre lo producido y los recursos utilizados para producirlo", "emoji": "⚙️"}
+      ]
+    },
+
+    "n6_palabra_intrusa": {
+      "paginas_referencia": "4-6",
+      "grupos": [
+        {
+          "id": 0,
+          "emoji": "🧩",
+          "pregunta": "¿Cuál NO es un factor de producción según el apunte?",
+          "paginas": "4",
+          "palabras": [
+            {"text": "Tierra o recursos naturales", "es_intrusa": false},
+            {"text": "Trabajo", "es_intrusa": false},
+            {"text": "Capital", "es_intrusa": false},
+            {"text": "Ingreso marginal", "es_intrusa": true}
+          ],
+          "explicacion": "Los factores son tierra, trabajo, capital y capacidad empresarial u organización. El ingreso marginal pertenece al análisis de los ingresos."
+        },
+        {
+          "id": 1,
+          "emoji": "📉",
+          "pregunta": "¿Cuál NO corresponde a la ley de rendimientos decrecientes?",
+          "paginas": "5-6",
+          "palabras": [
+            {"text": "Al menos un factor permanece fijo", "es_intrusa": false},
+            {"text": "Es un fenómeno propio del corto plazo", "es_intrusa": false},
+            {"text": "Todos los factores de producción son variables", "es_intrusa": true},
+            {"text": "A partir de cierto punto el producto marginal decrece", "es_intrusa": false}
+          ],
+          "explicacion": "Que todos los factores sean variables es la definición del largo plazo, donde esta ley no se aplica."
+        }
+      ]
+    },
+
+    "n7_defini_con_tus_palabras": {
+      "paginas_referencia": "4-6",
+      "conceptos": [
+        {"termino": "Función de producción", "pista": "¿Qué relación expresa Q = f(K, L)?", "palabras_clave": ["máxima cantidad", "capital", "trabajo", "tecnología"]},
+        {"termino": "Producto marginal", "pista": "¿Qué aporta el último trabajador que entró?", "palabras_clave": ["unidad adicional", "ΔPT / ΔL", "factor variable"]},
+        {"termino": "Ley de rendimientos decrecientes", "pista": "¿Qué pasa si sumás trabajadores sin ampliar las máquinas?", "palabras_clave": ["factor fijo", "corto plazo", "producto marginal", "decrece"]}
+      ]
+    },
+
+    "n8_causa_efecto": {
+      "paginas_referencia": "5-6",
+      "causas": [
+        {"id": 0, "text": "Se incorporan los primeros trabajadores y mejora la división de tareas", "emoji": "🤝"},
+        {"id": 1, "text": "El capital y las instalaciones permanecen fijos mientras se suma trabajo", "emoji": "🔒"},
+        {"id": 2, "text": "Se sigue incorporando factor variable más allá de cierto límite", "emoji": "🚧"}
+      ],
+      "efectos": [
+        {"id": 10, "text": "En una primera etapa el producto marginal es creciente", "emoji": "📈", "causa_id": 0},
+        {"id": 11, "text": "Cada trabajador dispone de menos maquinaria y espacio, y aporta menos", "emoji": "📉", "causa_id": 1},
+        {"id": 12, "text": "El producto marginal puede volverse negativo y el producto total disminuye", "emoji": "⛔", "causa_id": 2}
+      ]
+    },
+
+    "n9_ordenar_proceso": {
+      "consigna": "Ordená las etapas por las que pasa la producción de un taller a medida que suma trabajadores con máquinas fijas.",
+      "paginas_referencia": "6",
+      "pasos_en_orden_correcto": [
+        {"id": 0, "text": "Con pocos trabajadores, los factores fijos disponibles se aprovechan mejor", "emoji": "🔧"},
+        {"id": 1, "text": "El producto marginal crece al profundizarse la división del trabajo", "emoji": "📈"},
+        {"id": 2, "text": "Se llega al punto en que cada trabajador nuevo aporta menos que el anterior", "emoji": "⚠️"},
+        {"id": 3, "text": "El producto marginal decrece, aunque el producto total sigue subiendo a menor ritmo", "emoji": "📉"},
+        {"id": 4, "text": "Si se insiste, los trabajadores se entorpecen y el producto total cae", "emoji": "⛔"}
+      ]
+    },
+
+    "n10_comparador": {
+      "paginas_referencia": "4",
+      "concepto_a": {"nombre": "Corto plazo", "emoji": "🔒", "color": "#10B981"},
+      "concepto_b": {"nombre": "Largo plazo", "emoji": "🔓", "color": "#0EA5E9"}
+    }
+  },
+
+  "nucleo_c": {
+    "bloque_info": {
+      "id": "C",
+      "emoji": "🎯",
+      "titulo": "BLOQUE C: Costos, ingresos y beneficio",
+      "color": "#F59E0B",
+      "paginas": [6, 7, 8, 9]
+    },
+
+    "n1_ordenar_cronologicamente": {
+      "consigna": "Ordená la secuencia lógica que sigue una empresa para decidir cuánto le conviene producir.",
+      "paginas_referencia": "6-9",
+      "items": [
+        {"id": 0, "text": "Suma sus costos fijos y variables: CT = CF + CV", "emoji": "🧾"},
+        {"id": 1, "text": "Calcula el costo medio (CT / Q) y el costo marginal (ΔCT / ΔQ)", "emoji": "📐"},
+        {"id": 2, "text": "Calcula el ingreso total multiplicando precio por cantidad: IT = P × Q", "emoji": "💵"},
+        {"id": 3, "text": "Obtiene el ingreso marginal de vender una unidad más (ΔIT / ΔQ)", "emoji": "📈"},
+        {"id": 4, "text": "Produce hasta el nivel en que IMg = CMg y maximiza su beneficio", "emoji": "🎯"}
+      ],
+      "orden_correcto": [0, 1, 2, 3, 4]
+    },
+
+    "n2_clasificador": {
+      "consigna": "Clasificá cada erogación según sea un costo fijo o un costo variable.",
+      "paginas_referencia": "6-7",
+      "categorias": [
+        {"name": "Costo fijo", "emoji": "🏢", "color": "#F59E0B"},
+        {"name": "Costo variable", "emoji": "📦", "color": "#EC4899"}
+      ],
+      "items": [
+        {"id": 0, "text": "Alquiler del local o de las instalaciones", "categoria_correcta": 0},
+        {"id": 1, "text": "Materias primas e insumos utilizados en la producción", "categoria_correcta": 1},
+        {"id": 2, "text": "Sueldos del personal administrativo permanente", "categoria_correcta": 0},
+        {"id": 3, "text": "Energía eléctrica consumida por el proceso productivo", "categoria_correcta": 1},
+        {"id": 4, "text": "Primas de seguros y amortización de la maquinaria", "categoria_correcta": 0},
+        {"id": 5, "text": "Sueldos del personal contratado según el volumen de producción", "categoria_correcta": 1}
+      ]
+    },
+
+    "n3_completar_mapa": {
+      "paginas_referencia": "7-9",
+      "blanks": [
+        {"id": "b1", "texto_antes": "El costo ________, también llamado costo unitario, es el costo total dividido por la cantidad producida: CMe = CT / Q.", "respuesta_correcta": "medio", "pista": "M____"},
+        {"id": "b2", "texto_antes": "En competencia perfecta la empresa es tomadora de ________, por lo que su ingreso marginal es constante.", "respuesta_correcta": "precios", "pista": "P______"},
+        {"id": "b3", "texto_antes": "El beneficio económico se define como la diferencia entre el ingreso total y el ________ total.", "respuesta_correcta": "costo", "pista": "C____"}
+      ]
+    },
+
+    "n4_verdadero_falso": {
+      "paginas_referencia": "6-9",
+      "afirmaciones": [
+        {"texto": "Los costos fijos existen incluso si la producción de la empresa fuera igual a cero.", "correcto": true, "explicacion": "Verdadero. El alquiler, los seguros o la amortización se pagan sin importar cuánto se produzca."},
+        {"texto": "La curva de costo variable total crece siempre al mismo ritmo.", "correcto": false, "explicacion": "Falso. Primero crece a ritmo decreciente y, por la ley de rendimientos decrecientes, después crece cada vez más rápido."},
+        {"texto": "El costo fijo medio es siempre decreciente a medida que aumenta la producción.", "correcto": true, "explicacion": "Verdadero. Es la 'dilución de los costos fijos': el mismo costo fijo se reparte entre más unidades."},
+        {"texto": "Si el ingreso marginal es menor que el costo marginal, conviene producir esa unidad extra.", "correcto": false, "explicacion": "Falso. Esa unidad reduciría el beneficio total, así que no conviene incorporarla a la producción."}
+      ]
+    },
+
+    "n5_relacionar_columnas": {
+      "paginas_referencia": "7-9",
+      "pares": [
+        {"izquierda": "Curva de costo fijo total", "derecha": "Línea horizontal: no cambia con la cantidad producida", "emoji": "➖"},
+        {"izquierda": "Costo fijo medio", "derecha": "Siempre decreciente: se diluye entre más unidades", "emoji": "📉"},
+        {"izquierda": "Ingreso medio en competencia perfecta", "derecha": "Coincide exactamente con el precio de venta del bien", "emoji": "🏷️"},
+        {"izquierda": "IMg = CMg", "derecha": "Condición de maximización del beneficio", "emoji": "🎯"}
+      ]
+    },
+
+    "n6_palabra_intrusa": {
+      "paginas_referencia": "7-9",
+      "grupos": [
+        {
+          "id": 0,
+          "emoji": "🏢",
+          "pregunta": "¿Cuál NO es un costo fijo según el apunte?",
+          "paginas": "7",
+          "palabras": [
+            {"text": "Alquiler del local", "es_intrusa": false},
+            {"text": "Primas de seguros", "es_intrusa": false},
+            {"text": "Materias primas e insumos", "es_intrusa": true},
+            {"text": "Amortización de la maquinaria", "es_intrusa": false}
+          ],
+          "explicacion": "Las materias primas son el ejemplo típico de costo variable: aumentan de manera directa con la cantidad producida."
+        },
+        {
+          "id": 1,
+          "emoji": "💵",
+          "pregunta": "¿Cuál NO forma parte del análisis de los ingresos de la empresa?",
+          "paginas": "8-9",
+          "palabras": [
+            {"text": "Ingreso total (IT = P × Q)", "es_intrusa": false},
+            {"text": "Ingreso medio (IT / Q)", "es_intrusa": false},
+            {"text": "Ingreso marginal (ΔIT / ΔQ)", "es_intrusa": false},
+            {"text": "Costo variable medio (CV / Q)", "es_intrusa": true}
+          ],
+          "explicacion": "El costo variable medio pertenece al análisis de costos, no al de ingresos."
+        }
+      ]
+    },
+
+    "n7_defini_con_tus_palabras": {
+      "paginas_referencia": "7-9",
+      "conceptos": [
+        {"termino": "Costo marginal", "pista": "¿Cuánto te cuesta producir una unidad más?", "palabras_clave": ["unidad adicional", "ΔCT / ΔQ", "forma de U", "costo variable"]},
+        {"termino": "Ingreso marginal", "pista": "¿Cuánto te entra por vender una unidad más?", "palabras_clave": ["ΔIT / ΔQ", "precio", "competencia perfecta", "constante"]},
+        {"termino": "Maximización del beneficio", "pista": "¿En qué punto la empresa deja de sumar producción?", "palabras_clave": ["IMg = CMg", "ingreso total", "costo total", "punto óptimo"]}
+      ]
+    },
+
+    "n8_causa_efecto": {
+      "paginas_referencia": "7-9",
+      "causas": [
+        {"id": 0, "text": "El mismo costo fijo total se reparte entre más unidades producidas", "emoji": "➗"},
+        {"id": 1, "text": "A partir de cierto nivel de producción rigen los rendimientos decrecientes", "emoji": "📉"},
+        {"id": 2, "text": "El ingreso marginal de una unidad extra supera a su costo marginal", "emoji": "📈"}
+      ],
+      "efectos": [
+        {"id": 10, "text": "El costo fijo medio decrece: es la 'dilución de los costos fijos'", "emoji": "🫗", "causa_id": 0},
+        {"id": 11, "text": "El costo variable medio y el costo marginal adoptan forma de 'U'", "emoji": "🔤", "causa_id": 1},
+        {"id": 12, "text": "Conviene seguir produciendo porque esa unidad aumenta el beneficio total", "emoji": "✅", "causa_id": 2}
+      ]
+    },
+
+    "n9_ordenar_proceso": {
+      "consigna": "Ordená el razonamiento marginal con el que una empresa encuentra su nivel óptimo de producción.",
+      "paginas_referencia": "9",
+      "pasos_en_orden_correcto": [
+        {"id": 0, "text": "Calcula el ingreso adicional que le deja vender una unidad más", "emoji": "💵"},
+        {"id": 1, "text": "Calcula el costo adicional de producir esa misma unidad", "emoji": "🧾"},
+        {"id": 2, "text": "Si IMg > CMg, esa unidad aumenta el beneficio y conviene producirla", "emoji": "✅"},
+        {"id": 3, "text": "Si IMg < CMg, esa unidad reduce el beneficio y no conviene producirla", "emoji": "❌"},
+        {"id": 4, "text": "El beneficio es máximo en el nivel donde IMg = CMg", "emoji": "🎯"}
+      ]
+    },
+
+    "n10_comparador": {
+      "paginas_referencia": "7-8",
+      "concepto_a": {"nombre": "Costo medio (CMe)", "emoji": "📊", "color": "#F59E0B"},
+      "concepto_b": {"nombre": "Costo marginal (CMg)", "emoji": "📈", "color": "#EC4899"}
+    }
+  },
+
+  "senales": {
+    "conceptos_clave": [
+      {
+        "termino": "Mano invisible",
+        "emoji": "🤲",
+        "color": "#7C3AED",
+        "definicion": "Metáfora de Adam Smith según la cual, en libre competencia, cada individuo que persigue su propio interés termina contribuyendo sin proponérselo al bienestar general, porque el mercado coordina las decisiones a través de los precios.",
+        "importancia": "Es la idea fundacional de la economía moderna y sigue estando en el centro del debate entre mercado y Estado."
+      },
+      {
+        "termino": "Función de producción",
+        "emoji": "📐",
+        "color": "#10B981",
+        "definicion": "Relación técnica que expresa la máxima cantidad de un bien que se puede obtener con una combinación de factores, dado un nivel de tecnología: Q = f(K, L).",
+        "importancia": "Es la herramienta base para analizar cómo cambia la producción cuando se modifica la cantidad de un factor."
+      },
+      {
+        "termino": "Ley de rendimientos decrecientes",
+        "emoji": "📉",
+        "color": "#0EA5E9",
+        "definicion": "Con al menos un factor fijo, a partir de cierto punto cada unidad adicional del factor variable genera un incremento cada vez menor del producto total.",
+        "importancia": "Explica por qué ninguna empresa suma trabajadores o insumos de manera indefinida y por qué existe un punto óptimo."
+      },
+      {
+        "termino": "Maximización del beneficio",
+        "emoji": "🎯",
+        "color": "#F59E0B",
+        "definicion": "Criterio según el cual la empresa produce hasta el nivel en que el ingreso marginal se iguala al costo marginal (IMg = CMg).",
+        "importancia": "Es el principio central de la teoría microeconómica de la empresa y ordena todas sus decisiones de producción."
+      }
+    ],
+    "semaforo_conceptos": [
+      "Fisiocracia",
+      "Ventaja comparativa",
+      "Producto marginal",
+      "Costo medio y costo marginal",
+      "Ingreso medio"
+    ],
+    "postits_conceptos": [
+      "Q = f(K, L)",
+      "Rendimientos decrecientes",
+      "CT = CF + CV",
+      "IMg = CMg"
+    ]
+  },
+
+  "sabias": {
+    "flip_cards": [
+      {
+        "emoji": "📌",
+        "frente": "Adam Smith explicó la división del trabajo con una fábrica de alfileres: 10 operarios producían más de 48.000 por día",
+        "dorso": "Trabajando cada uno por su cuenta, calculaba Smith, no habrían hecho ni 20 alfileres diarios por persona. Repartir el proceso en 18 operaciones distintas multiplicó la producción por miles: es el primer ejemplo famoso de productividad de la historia económica.",
+        "color": "#7C3AED"
+      },
+      {
+        "emoji": "🩺",
+        "frente": "El fundador de la fisiocracia era médico del rey de Francia y dibujó la economía como si fuera un aparato circulatorio",
+        "dorso": "François Quesnay atendía a Luis XV en Versalles y en 1758 publicó su 'Tableau Économique', donde la riqueza circula entre clases sociales como la sangre por el cuerpo. Está considerado el primer modelo macroeconómico de la historia, dos siglos antes de que existiera el PBI.",
+        "color": "#10B981"
+      },
+      {
+        "emoji": "📈",
+        "frente": "Keynes casi se funde especulando en el mercado de divisas y después se hizo millonario invirtiendo",
+        "dorso": "En 1920 perdió prácticamente todo apostando a las monedas europeas y tuvo que pedir prestado para seguir. Rehízo su fortuna operando desde la cama antes del desayuno y además multiplicó el fondo del King's College de Cambridge. El economista que pedía intervenir el mercado lo conocía por dentro.",
+        "color": "#F59E0B"
+      }
+    ],
+
+    "linea_de_tiempo": [
+      {"year": "1758", "text": "Quesnay publica el 'Tableau Économique', primer modelo de la economía", "emoji": "🩺"},
+      {"year": "1776", "text": "Adam Smith publica 'La riqueza de las naciones'", "emoji": "📚"},
+      {"year": "1871", "text": "Jevons y Menger inician la revolución marginalista", "emoji": "📐"},
+      {"year": "1936", "text": "Keynes publica la 'Teoría general' tras la Gran Depresión", "emoji": "🏛️"},
+      {"year": "1976", "text": "Milton Friedman recibe el Nobel de Economía", "emoji": "💵"}
+    ],
+
+    "encuesta": {
+      "pregunta": "¿Qué dato te sorprendió más?",
+      "opciones": [
+        {"emoji": "📌", "text": "Los 48.000 alfileres de la fábrica de Smith", "votos_iniciales": 44},
+        {"emoji": "🩺", "text": "Que el fundador de la fisiocracia fuera médico del rey", "votos_iniciales": 38},
+        {"emoji": "📈", "text": "Que Keynes casi se funde especulando", "votos_iniciales": 41}
+      ]
+    }
+  },
+
+  "cruces": {
+    "consigna_general": "Elegí uno de estos temas del PDF y preparate para explicárselo a un compañero. Podés usar ejemplos de negocios que conozcas, gráficos o comparaciones con la actualidad. La idea es que tu compañero entienda el tema aunque no lo haya leído todavía.",
+    "bloques": [
+      {
+        "id": "a",
+        "emoji": "🪙",
+        "titulo": "BLOQUE A: Historia del pensamiento económico",
+        "color": "#7C3AED",
+        "temas_sugeridos": [
+          "Explicale por qué los mercantilistas creían que un país era rico si acumulaba oro y plata.",
+          "Contale qué proponían los fisiócratas y qué significa 'laissez faire, laissez passer'.",
+          "Enseñale qué es la mano invisible de Adam Smith usando un ejemplo cotidiano.",
+          "Mostrá en qué se diferencian los clásicos de los marginalistas al explicar el valor de un bien.",
+          "Explicale qué propuso Keynes en 1936 y por qué el monetarismo lo discutió después."
+        ],
+        "placeholder": "Escribí acá el tema que elegiste y cómo lo vas a explicar a tu compañero/a..."
+      },
+      {
+        "id": "b",
+        "emoji": "🏭",
+        "titulo": "BLOQUE B: La empresa y la producción",
+        "color": "#10B981",
+        "temas_sugeridos": [
+          "Explicale qué es una empresa para la teoría económica y qué factores combina.",
+          "Enseñale la diferencia entre corto plazo y largo plazo con un ejemplo real.",
+          "Contale qué expresa la función de producción Q = f(K, L).",
+          "Mostrá la diferencia entre producto total, producto medio y producto marginal.",
+          "Explicale la ley de rendimientos decrecientes con el ejemplo del taller y sus máquinas."
+        ],
+        "placeholder": "Escribí acá el tema que elegiste y cómo lo vas a explicar a tu compañero/a..."
+      },
+      {
+        "id": "c",
+        "emoji": "🎯",
+        "titulo": "BLOQUE C: Costos, ingresos y beneficio",
+        "color": "#F59E0B",
+        "temas_sugeridos": [
+          "Explicale la diferencia entre costos fijos y costos variables con ejemplos de un negocio del barrio.",
+          "Contale por qué la curva de costo total tiene la misma forma que la de costo variable.",
+          "Enseñale qué es la 'dilución de los costos fijos' y por qué conviene producir más.",
+          "Mostrá por qué el costo marginal corta al costo medio justo en su punto mínimo.",
+          "Explicale por qué la empresa maximiza su beneficio donde IMg = CMg."
+        ],
+        "placeholder": "Escribí acá el tema que elegiste y cómo lo vas a explicar a tu compañero/a..."
+      }
+    ]
+  },
+
+  "relectura": {
+    "tribunal": {
+      "titulo_debate": "El único objetivo de una empresa debe ser maximizar su beneficio",
+      "contexto": "La teoría microeconómica parte del supuesto de que las empresas actúan racionalmente buscando maximizar la diferencia entre ingresos y costos. Analizá, con los conceptos del apunte, si ese objetivo alcanza para explicar y orientar todas las decisiones de una empresa.",
+      "roles": [
+        {"id": "fiscal", "label": "A favor del supuesto", "emoji": "🎯", "color": "#7C3AED", "desc": "Defendé que sin maximizar el beneficio la empresa no sobrevive ni puede sostener empleo e inversión."},
+        {"id": "defensa", "label": "En contra del supuesto", "emoji": "🌱", "color": "#10B981", "desc": "Argumentá que una empresa también responde a trabajadores, comunidad y ambiente, y no solo al criterio IMg = CMg."},
+        {"id": "juez", "label": "Posición equilibrada", "emoji": "⚖️", "color": "#F59E0B", "desc": "Buscá una postura que combine la racionalidad económica con otros objetivos sociales."}
+      ]
+    },
+
+    "tesis": {
+      "consigna": "Formulá una tesis sobre qué corriente del pensamiento económico explica mejor la realidad de una empresa argentina hoy. Incluí conceptos del apunte, argumentos propios y las críticas que podría recibir tu postura."
+    },
+
+    "critica": {
+      "consigna": "Analizá críticamente el modelo de empresa que presenta la teoría microeconómica. ¿Qué permite entender con claridad? ¿Qué deja afuera de la realidad de un emprendimiento? Si tuvieras que abrir tu propio negocio, ¿qué herramientas de esta unidad usarías y cuáles te parecen insuficientes?"
+    }
+  },
+
+  "emocional": {},
+
+  "autotest": {
+    "banco_respuestas_docente": [
+      "1. A - Con la cantidad de oro y plata que lograba acumular. (p. 2)",
+      "2. C - La tierra y la producción agrícola. (p. 2)",
+      "3. B - La mano invisible. (p. 3)",
+      "4. D - Que el Estado sostenga la demanda con gasto público. (p. 3)",
+      "5. B - El control de la cantidad de dinero en circulación. (p. 3)",
+      "6. C - La máxima producción posible con una combinación de factores. (p. 4)",
+      "7. B - Producto medio = PT / L. (p. 5)",
+      "8. D - El producto marginal del factor variable comienza a decrecer. (p. 6)",
+      "9. C - El alquiler del local. (p. 7)",
+      "10. D - Donde el ingreso marginal se iguala al costo marginal. (p. 9)",
+      "11. VERDADERO - El costo marginal corta al costo medio en su punto mínimo. (p. 8)",
+      "12. FALSO - En el largo plazo todos los factores son variables. (p. 4)",
+      "13. VERDADERO - En competencia perfecta el ingreso medio coincide con el precio. (p. 8)",
+      "14. FALSO - El producto marginal no es negativo desde el principio: primero crece. (p. 6)",
+      "15. VERDADERO - El costo total es la suma del costo fijo total y el variable total. (p. 7)"
+    ],
+
+    "preguntas": [
+      {
+        "pregunta": "¿Con qué identificaban los mercantilistas la riqueza de una nación?",
+        "opciones": [
+          "Con la cantidad de oro y plata que lograba acumular",
+          "Con la producción agrícola de su territorio",
+          "Con la cantidad de trabajadores empleados",
+          "Con el nivel de gasto público"
+        ],
+        "correcta": 0,
+        "explicacion": "Por eso el Estado debía favorecer las exportaciones y restringir las importaciones con aranceles y barreras. Revisá la página 2."
+      },
+      {
+        "pregunta": "Según los fisiócratas, ¿cuál era la verdadera fuente de la riqueza?",
+        "opciones": [
+          "El comercio internacional",
+          "La acumulación de metales preciosos",
+          "La tierra y la producción agrícola",
+          "La industria manufacturera"
+        ],
+        "correcta": 2,
+        "explicacion": "Para Quesnay y sus seguidores era el único sector capaz de generar un excedente neto por encima de los costos. Revisá la página 2."
+      },
+      {
+        "pregunta": "¿Cómo llamó Adam Smith al mecanismo por el cual el interés individual termina beneficiando al conjunto?",
+        "opciones": [
+          "Ventaja comparativa",
+          "Mano invisible",
+          "Demanda agregada",
+          "Valor marginal"
+        ],
+        "correcta": 1,
+        "explicacion": "En libre competencia, el mercado coordina de manera espontánea las decisiones de productores y consumidores a través de los precios. Revisá la página 3."
+      },
+      {
+        "pregunta": "¿Qué propuso Keynes frente a una economía estancada con desempleo involuntario?",
+        "opciones": [
+          "Reducir la cantidad de dinero en circulación",
+          "Aumentar las exportaciones de metales preciosos",
+          "Dejar que el mercado se autorregule sin intervenir",
+          "Que el Estado intervenga con gasto público y política fiscal"
+        ],
+        "correcta": 3,
+        "explicacion": "Keynes sostenía que con demanda agregada insuficiente el mercado no vuelve solo al pleno empleo. Revisá la página 3."
+      },
+      {
+        "pregunta": "¿En qué puso el énfasis el monetarismo de Milton Friedman?",
+        "opciones": [
+          "En la expansión del gasto público",
+          "En el control de la cantidad de dinero en circulación",
+          "En la acumulación de oro del Banco Central",
+          "En la nacionalización de las empresas"
+        ],
+        "correcta": 1,
+        "explicacion": "Lo consideraba el principal determinante de la inflación en el largo plazo, junto con un rol más acotado del Estado. Revisá la página 3."
+      },
+      {
+        "pregunta": "¿Qué expresa la función de producción Q = f(K, L)?",
+        "opciones": [
+          "El beneficio que obtiene la empresa por unidad vendida",
+          "El costo total de producir una cantidad determinada",
+          "La máxima cantidad que se puede producir con una combinación de factores",
+          "La cantidad de dinero necesaria para comprar maquinaria"
+        ],
+        "correcta": 2,
+        "explicacion": "Es una relación técnica que solo incluye las combinaciones técnicamente eficientes, dado un nivel de tecnología. Revisá la página 4."
+      },
+      {
+        "pregunta": "¿Cómo se calcula el producto medio del trabajo?",
+        "opciones": [
+          "Como ΔPT / ΔL",
+          "Como PT / L",
+          "Como CT / Q",
+          "Como P × Q"
+        ],
+        "correcta": 1,
+        "explicacion": "El producto medio divide el producto total por la cantidad de factor variable y mide la productividad de la mano de obra. Revisá la página 5."
+      },
+      {
+        "pregunta": "¿Qué establece la ley de rendimientos decrecientes?",
+        "opciones": [
+          "Que el producto total siempre disminuye al sumar trabajadores",
+          "Que todos los factores de producción son variables",
+          "Que el costo fijo aumenta con la producción",
+          "Que a partir de cierto punto el producto marginal del factor variable comienza a decrecer"
+        ],
+        "correcta": 3,
+        "explicacion": "Rige en el corto plazo, cuando al menos un factor —típicamente el capital— permanece fijo. Revisá la página 6."
+      },
+      {
+        "pregunta": "¿Cuál de los siguientes es un costo fijo típico?",
+        "opciones": [
+          "Las materias primas",
+          "La energía eléctrica del proceso productivo",
+          "El alquiler del local",
+          "Los sueldos del personal contratado por volumen de producción"
+        ],
+        "correcta": 2,
+        "explicacion": "Los costos fijos se pagan aunque la producción sea igual a cero, como el alquiler, los seguros o la amortización. Revisá la página 7."
+      },
+      {
+        "pregunta": "¿En qué nivel de producción maximiza su beneficio la empresa?",
+        "opciones": [
+          "Donde el costo total es igual a cero",
+          "Donde el producto marginal es máximo",
+          "Donde el costo fijo medio se hace constante",
+          "Donde el ingreso marginal se iguala al costo marginal"
+        ],
+        "correcta": 3,
+        "explicacion": "Producir por debajo de ese nivel deja ganancias sin aprovechar; producir por encima reduce el beneficio total. Revisá la página 9."
+      }
+    ],
+
+    "verdadero_falso": [
+      {"texto": "La curva de costo marginal corta a la de costo medio exactamente en su punto mínimo.", "correcto": true, "explicacion": "VERDADERO. Mientras el costo marginal está por debajo, el costo medio baja; cuando lo supera, el costo medio sube. Revisá la página 8."},
+      {"texto": "En el largo plazo al menos un factor de producción permanece fijo.", "correcto": false, "explicacion": "FALSO. Eso ocurre en el corto plazo; en el largo plazo todos los factores son variables. Revisá la página 4."},
+      {"texto": "En competencia perfecta el ingreso medio coincide con el precio de venta del bien.", "correcto": true, "explicacion": "VERDADERO. Todas las unidades se venden al mismo precio, así que IMe = P. Revisá la página 8."},
+      {"texto": "La ley de rendimientos decrecientes implica que el producto marginal es negativo desde el principio.", "correcto": false, "explicacion": "FALSO. En una primera etapa el producto marginal es creciente; recién después empieza a decrecer. Revisá la página 6."},
+      {"texto": "El costo total de la empresa es la suma del costo fijo total y el costo variable total.", "correcto": true, "explicacion": "VERDADERO. CT = CF + CV en cada nivel de producción. Revisá la página 7."}
+    ]
+  },
+
+  "cierre": {
+    "glosario": [
+      {"termino": "Mercantilismo", "emoji": "🪙", "definicion": "Conjunto de ideas de los siglos XVI a XVIII que identificaba la riqueza con la acumulación de oro y plata y proponía intervenir para exportar más e importar menos.", "categoria": "Escuelas"},
+      {"termino": "Mano invisible", "emoji": "🤲", "definicion": "Metáfora de Adam Smith: en libre competencia, la búsqueda del interés propio contribuye sin proponérselo al bienestar general.", "categoria": "Escuelas"},
+      {"termino": "Función de producción", "emoji": "📐", "definicion": "Relación técnica que indica la máxima producción posible con una combinación de factores, dado un nivel de tecnología: Q = f(K, L).", "categoria": "Producción"},
+      {"termino": "Producto marginal", "emoji": "📈", "definicion": "Producción adicional obtenida al incorporar una unidad más del factor variable: PMg = ΔPT / ΔL.", "categoria": "Producción"},
+      {"termino": "Rendimientos decrecientes", "emoji": "📉", "definicion": "Ley de corto plazo: con al menos un factor fijo, a partir de cierto punto cada unidad adicional del factor variable aporta menos que la anterior.", "categoria": "Producción"},
+      {"termino": "Costos fijos y variables", "emoji": "🧾", "definicion": "Los fijos no dependen del nivel de producción; los variables aumentan con la cantidad producida. Su suma es el costo total.", "categoria": "Costos"},
+      {"termino": "Costo marginal", "emoji": "📊", "definicion": "Costo adicional de producir una unidad más: CMg = ΔCT / ΔQ. Tiene forma de 'U' por los rendimientos decrecientes.", "categoria": "Costos"},
+      {"termino": "Maximización del beneficio", "emoji": "🎯", "definicion": "Criterio por el cual la empresa produce hasta el nivel en que el ingreso marginal iguala al costo marginal (IMg = CMg).", "categoria": "Decisiones"}
+    ],
+
+    "recursos": [
+      {"tipo": "📖 Libro", "title": "Economía: principios y aplicaciones - Mochón y Beker", "desc": "Manual clásico usado en secundarios y universidades argentinas, con los capítulos de producción y costos muy claros.", "nivel": "Intermedio", "color": "#7C3AED"},
+      {"tipo": "🎬 Video", "title": "Educatina - Playlist de Economía (YouTube)", "desc": "Videos cortos en español sobre costos, producción y escuelas del pensamiento económico.", "nivel": "Introductorio", "color": "#A78BFA"},
+      {"tipo": "🌐 Web", "title": "Khan Academy en español - Microeconomía", "desc": "Curso gratuito con ejercicios sobre función de producción, costos y decisiones de la empresa.", "nivel": "Introductorio", "color": "#10B981"},
+      {"tipo": "🎧 Podcast", "title": "Value School - episodios de historia del pensamiento económico", "desc": "Charlas en español sobre Smith, Keynes, Friedman y las escuelas que siguen discutiendo hoy.", "nivel": "Intermedio", "color": "#0EA5E9"},
+      {"tipo": "📄 Artículo", "title": "'La riqueza de las naciones' - capítulo I, la fábrica de alfileres", "desc": "Fragmento breve de Adam Smith, de dominio público, donde explica la división del trabajo.", "nivel": "Avanzado", "color": "#F59E0B"}
+    ]
+  }
+}

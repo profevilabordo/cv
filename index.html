@@ -646,8 +646,10 @@ escuelas.forEach(function(esc) {
       unitsHtml += "<div class=\"unit-row\">";
       if (archivo) {
         if (!firstReady) firstReady = archivo;
-        var viewer = "unidad.html";
-        unitsHtml += "<a href=\"" + viewer + "?datos=" + archivo + "\" class=\"unit ready\" style=\"background:" + m.color + "\">U" + (i + 1) + "</a>";
+        // Desde 2027 las unidades se abren con unidad2027.html; la versión 2026 quedó de respaldo en datos/2026/
+        var idUnidad = archivo.replace(/^datos\//, "").replace(/\.json$/, "");
+        unitsHtml += "<a href=\"unidad2027.html?u=" + idUnidad + "\" class=\"unit ready\" style=\"background:" + m.color + "\">U" + (i + 1) + "</a>";
+        unitsHtml += "<a href=\"pdfs/2027/" + idUnidad + "_alumno.pdf\" class=\"pdf\" target=\"_blank\" title=\"Cuadernillo U" + (i+1) + "\">📘 Cuadernillo</a>";
       } else {
         unitsHtml += "<span class=\"unit soon\" style=\"background:" + m.color + "\">U" + (i + 1) + "</span>";
       }
@@ -904,8 +906,8 @@ function generarPDF(tipo) {
   if (!jsonSeleccionado) return;
   
   var url = tipo === 'docente' 
-    ? 'generar-pdf-docente.html?datos=' + jsonSeleccionado
-    : 'generar-pdf.html?datos=' + jsonSeleccionado;
+    ? 'generar-pdf-docente.html?datos=' + jsonSeleccionado.replace('datos/', 'datos/2026/')
+    : 'generar-pdf.html?datos=' + jsonSeleccionado.replace('datos/', 'datos/2026/');
   
   window.open(url, '_blank');
   cerrarModalGenerar();

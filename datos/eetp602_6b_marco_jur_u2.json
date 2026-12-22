@@ -1,1857 +1,2969 @@
 {
-  "id": "eetp602_5a6b_marcojuridico_u2",
-  "materia": "Marco Jurídico",
-  "unidad": 2,
-  "titulo": "Contratos y Sociedades Comerciales",
-  "emoji": "📜",
-  "color_primario": "#1E40AF",
-  "color_secundario": "#3B82F6",
-  "umbral": {
-    "preguntas_disparadoras": [
-      {
-        "emoji": "📱",
-        "texto": "Cuando comprás un celular en cuotas, alquilás un departamento o aceptás los términos de una app, ¿estás firmando un contrato? ¿Qué te obliga a cumplirlo?",
-        "pista": "Pensá que cada vez que dos personas se ponen de acuerdo para intercambiar algo con valor económico, ahí hay un contrato..."
-      },
-      {
-        "emoji": "💻",
-        "texto": "Si vos y un amigo deciden armar una empresa de desarrollo de software o de servicio técnico electrónico, ¿conviene hacerlo a nombre personal o crear una sociedad? ¿Qué pasaría si la empresa fracasa?",
-        "pista": "Si vendés a nombre personal y tu cliente te demanda, responde tu casa, tu auto y tu sueldo. Si tenés sociedad, no..."
-      },
-      {
-        "emoji": "🤝",
-        "texto": "¿Por qué McDonald's tiene tantos locales pero no es dueña de casi ninguno? ¿Cómo hace una marca para multiplicarse sin invertir su propio capital?",
-        "pista": "El 93% de los locales de McDonald's son franquicias. Existe un contrato moderno que permite esto..."
-      }
+ "formato": "cuaderno-vivo-2027",
+ "version_formato": 1,
+ "estado": "PRUEBA - revisar lo marcado como propuesta",
+ "id": "eetp602_6b_marco_jur_u2",
+ "escuela": "EETP N°602",
+ "curso": "6° B",
+ "materia": "Marco Jurídico",
+ "unidad": 2,
+ "titulo": "Contratos y Sociedades Comerciales",
+ "emoji": "📜",
+ "color_primario": "#1E40AF",
+ "color_secundario": "#3B82F6",
+ "pdf_teoria": "pdfs/eetp602_6b_marco_jur_u2.pdf",
+ "secciones": {
+  "papel": [
+   "umbral",
+   "mapa",
+   "nucleos",
+   "prueba_final",
+   "cierre"
+  ],
+  "en_linea": [
+   "umbral",
+   "mapa",
+   "nucleos",
+   "senales",
+   "sabias",
+   "cruces",
+   "emocional",
+   "autotest_final",
+   "prueba_final",
+   "cierre"
+  ],
+  "anexo_papel_opcional": [
+   "senales",
+   "sabias",
+   "cruces"
+  ]
+ },
+ "umbral": {
+  "preguntas_disparadoras": [
+   {
+    "emoji": "📱",
+    "texto": "Cuando comprás un celular en cuotas, alquilás un departamento o aceptás los términos de una app, ¿estás firmando un contrato? ¿Qué te obliga a cumplirlo?",
+    "pista": "Pensá que cada vez que dos personas se ponen de acuerdo para intercambiar algo con valor económico, ahí hay un contrato..."
+   },
+   {
+    "emoji": "💻",
+    "texto": "Si vos y un amigo deciden armar una empresa de desarrollo de software o de servicio técnico electrónico, ¿conviene hacerlo a nombre personal o crear una sociedad? ¿Qué pasaría si la empresa fracasa?",
+    "pista": "Si vendés a nombre personal y tu cliente te demanda, responde tu casa, tu auto y tu sueldo. Si tenés sociedad, no..."
+   },
+   {
+    "emoji": "🤝",
+    "texto": "¿Por qué McDonald's tiene tantos locales pero no es dueña de casi ninguno? ¿Cómo hace una marca para multiplicarse sin invertir su propio capital?",
+    "pista": "El 93% de los locales de McDonald's son franquicias. Existe un contrato moderno que permite esto..."
+   }
+  ],
+  "situaciones_conecta": [
+   {
+    "emoji": "🛒",
+    "label": "Compré algo en cuotas con una tarjeta de crédito"
+   },
+   {
+    "emoji": "🏠",
+    "label": "Firmé o vi firmar un contrato de alquiler"
+   },
+   {
+    "emoji": "🏦",
+    "label": "Abrí una caja de ahorro o cuenta bancaria"
+   },
+   {
+    "emoji": "🍔",
+    "label": "Compré en un local de franquicia (McDonald's, Subway, Grido)"
+   }
+  ],
+  "termometro_pregunta": "¿Cuánto sabés sobre contratos, sociedades y cómo se organizan los negocios en Argentina?"
+ },
+ "mapa": {
+  "ruta_paradas": [
+   {
+    "id": 1,
+    "title": "¿Qué es un contrato?",
+    "desc": "Concepto, elementos esenciales y clasificaciones",
+    "emoji": "📝",
+    "color": "#1E40AF"
+   },
+   {
+    "id": 2,
+    "title": "Efectos y extinción",
+    "desc": "Obligaciones que nacen, cómo se cumplen y cómo se terminan",
+    "emoji": "⚖️",
+    "color": "#3B82F6"
+   },
+   {
+    "id": 3,
+    "title": "Contratos en particular",
+    "desc": "Compraventa, locaciones, contratos bancarios",
+    "emoji": "🤝",
+    "color": "#10B981"
+   },
+   {
+    "id": 4,
+    "title": "Contratos modernos",
+    "desc": "Franquicia, distribución, concesión, leasing",
+    "emoji": "💼",
+    "color": "#F59E0B"
+   },
+   {
+    "id": 5,
+    "title": "Sociedades comerciales",
+    "desc": "Personalidad jurídica y tipos societarios (SRL, SA)",
+    "emoji": "🏢",
+    "color": "#EC4899"
+   }
+  ],
+  "panoramica_bloques": [
+   {
+    "id": "A",
+    "title": "BLOQUE A",
+    "subtitle": "Teoría General del Contrato",
+    "items": [
+     "Definición y elementos esenciales del contrato",
+     "Clasificación: bilateral, oneroso, conmutativo, de adhesión",
+     "Obligaciones que nacen del contrato (dar, hacer, no hacer)",
+     "Efectos entre partes y respecto de terceros",
+     "Modos de extinción: cumplimiento, rescisión, resolución, nulidad"
     ],
-    "situaciones_conecta": [
-      {
-        "emoji": "🛒",
-        "label": "Compré algo en cuotas con una tarjeta de crédito"
-      },
-      {
-        "emoji": "🏠",
-        "label": "Firmé o vi firmar un contrato de alquiler"
-      },
-      {
-        "emoji": "🏦",
-        "label": "Abrí una caja de ahorro o cuenta bancaria"
-      },
-      {
-        "emoji": "🍔",
-        "label": "Compré en un local de franquicia (McDonald's, Subway, Grido)"
-      }
+    "emoji": "📝",
+    "color": "#1E40AF"
+   },
+   {
+    "id": "B",
+    "title": "BLOQUE B",
+    "subtitle": "Contratos en Particular",
+    "items": [
+     "Compraventa: caracteres y obligaciones",
+     "Locación de cosas (alquiler)",
+     "Locación de obra vs. locación de servicios",
+     "Contratos bancarios: cuenta corriente, préstamo, tarjeta de crédito",
+     "Contratos empresariales modernos: franquicia, distribución, concesión, leasing"
     ],
-    "termometro_pregunta": "¿Cuánto sabés sobre contratos, sociedades y cómo se organizan los negocios en Argentina?"
-  },
-  "mapa": {
-    "ruta_paradas": [
-      {
-        "id": 1,
-        "title": "¿Qué es un contrato?",
-        "desc": "Concepto, elementos esenciales y clasificaciones",
-        "emoji": "📝",
-        "color": "#1E40AF"
-      },
-      {
-        "id": 2,
-        "title": "Efectos y extinción",
-        "desc": "Obligaciones que nacen, cómo se cumplen y cómo se terminan",
-        "emoji": "⚖️",
-        "color": "#3B82F6"
-      },
-      {
-        "id": 3,
-        "title": "Contratos en particular",
-        "desc": "Compraventa, locaciones, contratos bancarios",
-        "emoji": "🤝",
-        "color": "#10B981"
-      },
-      {
-        "id": 4,
-        "title": "Contratos modernos",
-        "desc": "Franquicia, distribución, concesión, leasing",
-        "emoji": "💼",
-        "color": "#F59E0B"
-      },
-      {
-        "id": 5,
-        "title": "Sociedades comerciales",
-        "desc": "Personalidad jurídica y tipos societarios (SRL, SA)",
-        "emoji": "🏢",
-        "color": "#EC4899"
-      }
+    "emoji": "🤝",
+    "color": "#10B981"
+   },
+   {
+    "id": "C",
+    "title": "BLOQUE C",
+    "subtitle": "Sociedades Comerciales",
+    "items": [
+     "Concepto de sociedad y personalidad jurídica",
+     "Requisitos para constituirla",
+     "Tipos societarios: Colectiva, Comandita, SRL, SA",
+     "Diferencias clave entre SRL y SA",
+     "Aplicación a empresas de software y electrónica"
     ],
-    "panoramica_bloques": [
-      {
-        "id": "A",
-        "title": "BLOQUE A",
-        "subtitle": "Teoría General del Contrato",
-        "items": [
-          "Definición y elementos esenciales del contrato",
-          "Clasificación: bilateral, oneroso, conmutativo, de adhesión",
-          "Obligaciones que nacen del contrato (dar, hacer, no hacer)",
-          "Efectos entre partes y respecto de terceros",
-          "Modos de extinción: cumplimiento, rescisión, resolución, nulidad"
-        ],
-        "emoji": "📝",
-        "color": "#1E40AF"
-      },
-      {
-        "id": "B",
-        "title": "BLOQUE B",
-        "subtitle": "Contratos en Particular",
-        "items": [
-          "Compraventa: caracteres y obligaciones",
-          "Locación de cosas (alquiler)",
-          "Locación de obra vs. locación de servicios",
-          "Contratos bancarios: cuenta corriente, préstamo, tarjeta de crédito",
-          "Contratos empresariales modernos: franquicia, distribución, concesión, leasing"
-        ],
-        "emoji": "🤝",
-        "color": "#10B981"
-      },
-      {
-        "id": "C",
-        "title": "BLOQUE C",
-        "subtitle": "Sociedades Comerciales",
-        "items": [
-          "Concepto de sociedad y personalidad jurídica",
-          "Requisitos para constituirla",
-          "Tipos societarios: Colectiva, Comandita, SRL, SA",
-          "Diferencias clave entre SRL y SA",
-          "Aplicación a empresas de software y electrónica"
-        ],
-        "emoji": "🏢",
-        "color": "#EC4899"
-      }
-    ],
-    "mapa_mental": {
-      "centro": {
-        "title": "Contratos y Sociedades Comerciales",
-        "emoji": "📜"
-      },
-      "ramas": [
-        {
-          "id": "que",
-          "title": "¿Qué es un contrato?",
-          "items": [
-            "Acto jurídico entre dos o más partes",
-            "Manifestación de consentimiento",
-            "Crea, modifica o extingue obligaciones",
-            "Tiene contenido patrimonial"
-          ],
-          "color": "#1E40AF",
-          "emoji": "📝"
-        },
-        {
-          "id": "tipos",
-          "title": "¿Qué tipos hay?",
-          "items": [
-            "Compraventa, locación, donación",
-            "Contratos bancarios y financieros",
-            "Franquicia, leasing, concesión",
-            "De consumo (con Ley 24.240)"
-          ],
-          "color": "#10B981",
-          "emoji": "🤝"
-        },
-        {
-          "id": "sociedad",
-          "title": "¿Qué es una sociedad?",
-          "items": [
-            "Persona jurídica distinta de los socios",
-            "Tiene patrimonio y nombre propio",
-            "Permite limitar la responsabilidad",
-            "Tipos: SRL, SA, Colectiva, Comandita"
-          ],
-          "color": "#EC4899",
-          "emoji": "🏢"
-        },
-        {
-          "id": "porque",
-          "title": "¿Por qué es importante?",
-          "items": [
-            "Da seguridad jurídica a los negocios",
-            "Permite emprender protegiendo patrimonio",
-            "Regula el comercio y la actividad económica",
-            "Aplica a software, electrónica y servicios"
-          ],
-          "color": "#F59E0B",
-          "emoji": "💡"
-        }
-      ]
+    "emoji": "🏢",
+    "color": "#EC4899"
+   }
+  ],
+  "mapa_mental": {
+   "centro": {
+    "title": "Contratos y Sociedades Comerciales",
+    "emoji": "📜"
+   },
+   "ramas": [
+    {
+     "id": "que",
+     "title": "¿Qué es un contrato?",
+     "items": [
+      "Acto jurídico entre dos o más partes",
+      "Manifestación de consentimiento",
+      "Crea, modifica o extingue obligaciones",
+      "Tiene contenido patrimonial"
+     ],
+     "color": "#1E40AF",
+     "emoji": "📝"
+    },
+    {
+     "id": "tipos",
+     "title": "¿Qué tipos hay?",
+     "items": [
+      "Compraventa, locación, donación",
+      "Contratos bancarios y financieros",
+      "Franquicia, leasing, concesión",
+      "De consumo (con Ley 24.240)"
+     ],
+     "color": "#10B981",
+     "emoji": "🤝"
+    },
+    {
+     "id": "sociedad",
+     "title": "¿Qué es una sociedad?",
+     "items": [
+      "Persona jurídica distinta de los socios",
+      "Tiene patrimonio y nombre propio",
+      "Permite limitar la responsabilidad",
+      "Tipos: SRL, SA, Colectiva, Comandita"
+     ],
+     "color": "#EC4899",
+     "emoji": "🏢"
+    },
+    {
+     "id": "porque",
+     "title": "¿Por qué es importante?",
+     "items": [
+      "Da seguridad jurídica a los negocios",
+      "Permite emprender protegiendo patrimonio",
+      "Regula el comercio y la actividad económica",
+      "Aplica a software, electrónica y servicios"
+     ],
+     "color": "#F59E0B",
+     "emoji": "💡"
     }
-  },
-  "nucleo_a": {
-    "bloque_info": {
-      "id": "a",
-      "emoji": "📝",
-      "titulo": "BLOQUE A: Teoría General del Contrato",
-      "color": "#1E40AF",
-      "paginas": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8
-      ]
-    },
-    "n1_ordenar_cronologicamente": {
-      "consigna": "Ordená las etapas de un contrato desde que nace hasta que se extingue:",
-      "items": [
-        {
-          "id": 0,
-          "text": "Una parte hace una oferta (propone los términos)",
-          "emoji": "💬"
-        },
-        {
-          "id": 1,
-          "text": "La otra parte acepta y se forma el consentimiento",
-          "emoji": "🤝"
-        },
-        {
-          "id": 2,
-          "text": "Se perfecciona el contrato y nacen las obligaciones",
-          "emoji": "📝"
-        },
-        {
-          "id": 3,
-          "text": "Cada parte cumple su prestación (dar, hacer, no hacer)",
-          "emoji": "✅"
-        },
-        {
-          "id": 4,
-          "text": "El contrato se extingue por cumplimiento normal",
-          "emoji": "🏁"
-        }
-      ],
-      "orden_correcto": [
-        0,
-        1,
-        2,
-        3,
-        4
-      ]
-    },
-    "n2_clasificador": {
-      "consigna": "Clasificá cada contrato según las prestaciones de las partes:",
-      "categorias": [
-        {
-          "name": "Bilateral y Oneroso",
-          "emoji": "⚖️",
-          "color": "#1E40AF"
-        },
-        {
-          "name": "Unilateral o Gratuito",
-          "emoji": "🎁",
-          "color": "#10B981"
-        }
-      ],
-      "items": [
-        {
-          "id": 0,
-          "text": "Compraventa de una notebook",
-          "categoria_correcta": 0
-        },
-        {
-          "id": 1,
-          "text": "Donación de un libro a la biblioteca",
-          "categoria_correcta": 1
-        },
-        {
-          "id": 2,
-          "text": "Alquiler de un departamento",
-          "categoria_correcta": 0
-        },
-        {
-          "id": 3,
-          "text": "Comodato (préstamo de uso gratuito)",
-          "categoria_correcta": 1
-        },
-        {
-          "id": 4,
-          "text": "Permuta (intercambio de cosas)",
-          "categoria_correcta": 0
-        },
-        {
-          "id": 5,
-          "text": "Donación pura y simple sin cargo",
-          "categoria_correcta": 1
-        }
-      ]
-    },
-    "n3_completar_mapa": {
-      "consigna": "Completá los conceptos clave sobre la teoría general del contrato:",
-      "blanks": [
-        {
-          "id": "b1",
-          "texto_antes": "El contrato es un acto jurídico mediante el cual dos o más partes manifiestan su",
-          "respuesta_correcta": "consentimiento",
-          "pista": "C_____________"
-        },
-        {
-          "id": "b2",
-          "texto_antes": "Los cuatro elementos esenciales del contrato son: consentimiento, capacidad, objeto y",
-          "respuesta_correcta": "causa",
-          "pista": "C____"
-        },
-        {
-          "id": "b3",
-          "texto_antes": "Cuando una parte hace depender el contrato de un hecho futuro e incierto, está agregando una",
-          "respuesta_correcta": "condición",
-          "pista": "C________"
-        },
-        {
-          "id": "b4",
-          "texto_antes": "El principio latino que significa 'los pactos deben cumplirse' es",
-          "respuesta_correcta": "pacta sunt servanda",
-          "pista": "P____ s___ s_______"
-        }
-      ]
-    },
-    "n4_verdadero_falso": {
-      "afirmaciones": [
-        {
-          "texto": "Un contrato puede celebrarse entre una sola persona consigo misma",
-          "correcto": false,
-          "explicacion": "Falso. El contrato siempre requiere como mínimo dos partes distintas. No puede haber contrato consigo mismo."
-        },
-        {
-          "texto": "Si una persona acepta un contrato bajo amenaza o engaño, el contrato es perfectamente válido",
-          "correcto": false,
-          "explicacion": "Falso. El consentimiento debe ser libre y consciente. Si fue arrancado por violencia o dolo, el contrato es anulable."
-        },
-        {
-          "texto": "El principio 'pacta sunt servanda' significa que los pactos deben ser cumplidos",
-          "correcto": true,
-          "explicacion": "Verdadero. Es la base de la seguridad jurídica en los negocios: lo acordado por las partes es obligatorio."
-        },
-        {
-          "texto": "La rescisión y la resolución son exactamente lo mismo",
-          "correcto": false,
-          "explicacion": "Falso. Rescisión es por acuerdo sin culpa. Resolución es por incumplimiento de una parte."
-        }
-      ]
-    },
-    "n5_relacionar_columnas": {
-      "pares": [
-        {
-          "izquierda": "Consentimiento",
-          "derecha": "Acuerdo de voluntades entre las partes",
-          "emoji": "🤝"
-        },
-        {
-          "izquierda": "Capacidad",
-          "derecha": "Aptitud legal para contratar",
-          "emoji": "👤"
-        },
-        {
-          "izquierda": "Objeto",
-          "derecha": "Lo que se quiere lograr con el contrato (cosa o servicio)",
-          "emoji": "📦"
-        },
-        {
-          "izquierda": "Causa",
-          "derecha": "Fin perseguido por las partes al contratar",
-          "emoji": "🎯"
-        }
-      ]
-    },
-    "n6_palabra_intrusa": {
-      "grupos": [
-        {
-          "pregunta": "¿Cuál NO es un elemento esencial del contrato?",
-          "emoji": "📝",
-          "palabras": [
-            {
-              "text": "Consentimiento",
-              "es_intrusa": false
-            },
-            {
-              "text": "Capacidad",
-              "es_intrusa": false
-            },
-            {
-              "text": "Comisión",
-              "es_intrusa": true
-            },
-            {
-              "text": "Objeto",
-              "es_intrusa": false
-            }
-          ],
-          "explicacion": "Comisión NO es elemento esencial. Los esenciales son: consentimiento, capacidad, objeto y causa."
-        },
-        {
-          "pregunta": "¿Cuál NO corresponde a la clasificación de contratos por prestaciones?",
-          "emoji": "⚖️",
-          "palabras": [
-            {
-              "text": "Bilateral",
-              "es_intrusa": false
-            },
-            {
-              "text": "Unilateral",
-              "es_intrusa": false
-            },
-            {
-              "text": "Aleatorio",
-              "es_intrusa": true
-            },
-            {
-              "text": "Las partes obligadas",
-              "es_intrusa": false
-            }
-          ],
-          "explicacion": "Aleatorio es otra clasificación (por previsibilidad), no por prestaciones."
-        }
-      ]
-    },
-    "n7_defini_con_tus_palabras": {
-      "conceptos": [
-        {
-          "termino": "Contrato",
-          "pista": "¿Qué es ese acuerdo que crea obligaciones patrimoniales entre dos partes?",
-          "palabras_clave": [
-            "acto",
-            "jurídico",
-            "partes",
-            "consentimiento",
-            "obligaciones",
-            "patrimonial",
-            "acuerdo"
-          ]
-        },
-        {
-          "termino": "Buena fe contractual",
-          "pista": "¿Cómo deben celebrarse, interpretarse y ejecutarse los contratos?",
-          "palabras_clave": [
-            "honestidad",
-            "lealtad",
-            "interpretar",
-            "ejecutar",
-            "celebrar",
-            "razonable",
-            "previsible"
-          ]
-        },
-        {
-          "termino": "Resolución del contrato",
-          "pista": "¿Qué pasa cuando una parte no cumple con su obligación?",
-          "palabras_clave": [
-            "incumplimiento",
-            "extinción",
-            "daños",
-            "retroactivo",
-            "perjuicios",
-            "vuelve atrás"
-          ]
-        }
-      ]
-    },
-    "n8_causa_efecto": {
-      "causas": [
-        {
-          "id": 0,
-          "text": "Un menor de edad firma un contrato sin autorización",
-          "emoji": "🚫"
-        },
-        {
-          "id": 1,
-          "text": "Una parte no cumple con su obligación",
-          "emoji": "💔"
-        },
-        {
-          "id": 2,
-          "text": "Las dos partes acuerdan dejar sin efecto el contrato",
-          "emoji": "🤝"
-        },
-        {
-          "id": 3,
-          "text": "El contrato tiene objeto ilícito",
-          "emoji": "⚠️"
-        }
-      ],
-      "efectos": [
-        {
-          "id": 0,
-          "causa_id": 0,
-          "text": "El contrato es anulable por falta de capacidad",
-          "emoji": "❌"
-        },
-        {
-          "id": 1,
-          "causa_id": 1,
-          "text": "La otra puede resolver el contrato y reclamar daños",
-          "emoji": "⚖️"
-        },
-        {
-          "id": 2,
-          "causa_id": 2,
-          "text": "Se produce la rescisión bilateral (distracto)",
-          "emoji": "📝"
-        },
-        {
-          "id": 3,
-          "causa_id": 3,
-          "text": "El contrato es nulo desde su origen (efecto retroactivo)",
-          "emoji": "🚫"
-        }
-      ]
-    },
-    "n9_ordenar_proceso": {
-      "consigna": "Ordená los pasos para que un contrato sea válido y produzca efectos:",
-      "pasos_en_orden_correcto": [
-        {
-          "id": 0,
-          "text": "Las partes deben tener capacidad para contratar",
-          "emoji": "👥"
-        },
-        {
-          "id": 1,
-          "text": "Manifiestan su consentimiento libre y consciente",
-          "emoji": "🤝"
-        },
-        {
-          "id": 2,
-          "text": "Definen un objeto lícito, posible y determinado",
-          "emoji": "📦"
-        },
-        {
-          "id": 3,
-          "text": "Tienen una causa lícita (fin perseguido legítimo)",
-          "emoji": "🎯"
-        },
-        {
-          "id": 4,
-          "text": "El contrato produce efectos obligatorios entre las partes",
-          "emoji": "⚖️"
-        }
-      ]
-    },
-    "n10_comparador": {
-      "concepto_a": {
-        "nombre": "Rescisión",
-        "emoji": "🤝",
-        "color": "#10B981"
-      },
-      "concepto_b": {
-        "nombre": "Resolución",
-        "emoji": "💔",
-        "color": "#DC2626"
-      }
-    }
-  },
-  "nucleo_b": {
-    "bloque_info": {
-      "id": "b",
-      "emoji": "🤝",
-      "titulo": "BLOQUE B: Contratos en Particular",
-      "color": "#10B981",
-      "paginas": [
-        9,
-        10,
-        11,
-        12,
-        13,
-        14,
-        15
-      ]
-    },
-    "n1_ordenar_cronologicamente": {
-      "consigna": "Ordená las etapas de una compraventa con reserva de dominio:",
-      "items": [
-        {
-          "id": 0,
-          "text": "Vendedor y comprador acuerdan el precio y forma de pago en cuotas",
-          "emoji": "💬"
-        },
-        {
-          "id": 1,
-          "text": "Se firma el contrato con cláusula de reserva de dominio",
-          "emoji": "📝"
-        },
-        {
-          "id": 2,
-          "text": "El comprador recibe la cosa y comienza a pagar las cuotas",
-          "emoji": "📦"
-        },
-        {
-          "id": 3,
-          "text": "Mientras paga, la propiedad sigue siendo del vendedor",
-          "emoji": "🔒"
-        },
-        {
-          "id": 4,
-          "text": "Al pagar la última cuota, recién se transfiere la propiedad",
-          "emoji": "✅"
-        }
-      ],
-      "orden_correcto": [
-        0,
-        1,
-        2,
-        3,
-        4
-      ]
-    },
-    "n2_clasificador": {
-      "consigna": "Clasificá cada situación según corresponda al tipo de locación:",
-      "categorias": [
-        {
-          "name": "Locación de Obra (resultado)",
-          "emoji": "🏗️",
-          "color": "#1E40AF"
-        },
-        {
-          "name": "Locación de Servicios (medios)",
-          "emoji": "🔧",
-          "color": "#10B981"
-        }
-      ],
-      "items": [
-        {
-          "id": 0,
-          "text": "Desarrollo de un sistema de gestión a medida",
-          "categoria_correcta": 0
-        },
-        {
-          "id": 1,
-          "text": "Soporte técnico mensual por horas",
-          "categoria_correcta": 1
-        },
-        {
-          "id": 2,
-          "text": "Construcción de una casa",
-          "categoria_correcta": 0
-        },
-        {
-          "id": 3,
-          "text": "Asesoramiento informático continuo",
-          "categoria_correcta": 1
-        },
-        {
-          "id": 4,
-          "text": "Armar y entregar un equipo electrónico",
-          "categoria_correcta": 0
-        },
-        {
-          "id": 5,
-          "text": "Consultoría profesional mensual",
-          "categoria_correcta": 1
-        }
-      ]
-    },
-    "n3_completar_mapa": {
-      "consigna": "Completá sobre contratos en particular:",
-      "blanks": [
-        {
-          "id": "b1",
-          "texto_antes": "En la compraventa, el vendedor se obliga a transferir la propiedad de una cosa y el comprador a pagar un",
-          "respuesta_correcta": "precio",
-          "pista": "P_____"
-        },
-        {
-          "id": "b2",
-          "texto_antes": "En la locación de cosas, el dueño se llama locador y quien usa la cosa se llama",
-          "respuesta_correcta": "locatario",
-          "pista": "L________"
-        },
-        {
-          "id": "b3",
-          "texto_antes": "El contrato que combina locación con opción de compra al final del plazo se llama",
-          "respuesta_correcta": "leasing",
-          "pista": "L______"
-        },
-        {
-          "id": "b4",
-          "texto_antes": "La defensa que permite negarse a cumplir si la otra parte no cumple se llama",
-          "respuesta_correcta": "excepción de incumplimiento",
-          "pista": "E_________ __ i__________"
-        }
-      ]
-    },
-    "n4_verdadero_falso": {
-      "afirmaciones": [
-        {
-          "texto": "La compraventa de un inmueble puede hacerse de forma oral, sin escritura pública",
-          "correcto": false,
-          "explicacion": "Falso. La compraventa de inmuebles requiere escritura pública. Solo la compraventa de muebles puede hacerse oralmente."
-        },
-        {
-          "texto": "Si trabajás como técnico para una sola empresa cumpliendo horarios y recibiendo órdenes, eso es relación laboral, no locación de servicios",
-          "correcto": true,
-          "explicacion": "Verdadero. Hay subordinación: esto es relación laboral, con aportes, vacaciones e indemnización."
-        },
-        {
-          "texto": "En la franquicia, el franquiciado y el franquiciante forman una única persona jurídica",
-          "correcto": false,
-          "explicacion": "Falso. Son jurídicamente independientes. El franquiciante solo cede marca, know-how y sistema."
-        },
-        {
-          "texto": "El leasing tiene ventajas impositivas: los cánones se deducen como gastos",
-          "correcto": true,
-          "explicacion": "Verdadero. Permite acceder a tecnología cara, renovarla rápido y deducir cánones como gastos."
-        }
-      ]
-    },
-    "n5_relacionar_columnas": {
-      "pares": [
-        {
-          "izquierda": "Locador",
-          "derecha": "Dueño que da en alquiler la cosa",
-          "emoji": "🏠"
-        },
-        {
-          "izquierda": "Comitente",
-          "derecha": "Quien encarga la obra o servicio",
-          "emoji": "👤"
-        },
-        {
-          "izquierda": "Franquiciante",
-          "derecha": "Empresa que cede su marca, know-how y sistema",
-          "emoji": "🏪"
-        },
-        {
-          "izquierda": "Tomador del leasing",
-          "derecha": "Empresa que usa el bien y paga el canon",
-          "emoji": "💻"
-        }
-      ]
-    },
-    "n6_palabra_intrusa": {
-      "grupos": [
-        {
-          "pregunta": "¿Cuál NO es un contrato bancario?",
-          "emoji": "🏦",
-          "palabras": [
-            {
-              "text": "Cuenta corriente bancaria",
-              "es_intrusa": false
-            },
-            {
-              "text": "Tarjeta de crédito",
-              "es_intrusa": false
-            },
-            {
-              "text": "Donación bancaria",
-              "es_intrusa": true
-            },
-            {
-              "text": "Caja de seguridad",
-              "es_intrusa": false
-            }
-          ],
-          "explicacion": "Donación bancaria no existe como contrato bancario típico. Los principales son: depósito, cuenta corriente, préstamo, tarjeta y caja de seguridad."
-        },
-        {
-          "pregunta": "¿Cuál NO es un contrato empresarial moderno?",
-          "emoji": "💼",
-          "palabras": [
-            {
-              "text": "Franquicia",
-              "es_intrusa": false
-            },
-            {
-              "text": "Mandato",
-              "es_intrusa": true
-            },
-            {
-              "text": "Leasing",
-              "es_intrusa": false
-            },
-            {
-              "text": "Concesión",
-              "es_intrusa": false
-            }
-          ],
-          "explicacion": "Mandato es un contrato clásico de representación, no empresarial moderno. Los modernos son: franquicia, distribución, concesión y leasing."
-        }
-      ]
-    },
-    "n7_defini_con_tus_palabras": {
-      "conceptos": [
-        {
-          "termino": "Leasing",
-          "pista": "¿Cómo se llama el contrato que mezcla alquiler con opción de comprar al final?",
-          "palabras_clave": [
-            "locación",
-            "uso",
-            "canon",
-            "opción",
-            "compra",
-            "valor",
-            "residual"
-          ]
-        },
-        {
-          "termino": "Franquicia",
-          "pista": "¿Qué contrato permite usar la marca y sistema de negocio de otra empresa?",
-          "palabras_clave": [
-            "marca",
-            "sistema",
-            "know-how",
-            "franquiciante",
-            "franquiciado",
-            "regalías",
-            "probado"
-          ]
-        },
-        {
-          "termino": "Vicio redhibitorio",
-          "pista": "¿Qué nombre técnico tiene un defecto oculto que tiene la cosa vendida?",
-          "palabras_clave": [
-            "defecto",
-            "oculto",
-            "cosa",
-            "vendedor",
-            "responde",
-            "impropia",
-            "destino"
-          ]
-        }
-      ]
-    },
-    "n8_causa_efecto": {
-      "causas": [
-        {
-          "id": 0,
-          "text": "El comprador no paga las cuotas pactadas",
-          "emoji": "💸"
-        },
-        {
-          "id": 1,
-          "text": "El locador no entrega el inmueble en buen estado",
-          "emoji": "🏠"
-        },
-        {
-          "id": 2,
-          "text": "Se descubre que el vendedor sabía de un defecto oculto",
-          "emoji": "🔍"
-        },
-        {
-          "id": 3,
-          "text": "El franquiciado deja de pagar las regalías",
-          "emoji": "📜"
-        }
-      ],
-      "efectos": [
-        {
-          "id": 0,
-          "causa_id": 0,
-          "text": "El vendedor puede resolver el contrato y reclamar daños",
-          "emoji": "⚖️"
-        },
-        {
-          "id": 1,
-          "causa_id": 1,
-          "text": "El locatario puede negarse a pagar (excepción de incumplimiento)",
-          "emoji": "🚫"
-        },
-        {
-          "id": 2,
-          "causa_id": 2,
-          "text": "El comprador puede reclamar por vicios redhibitorios",
-          "emoji": "💰"
-        },
-        {
-          "id": 3,
-          "causa_id": 3,
-          "text": "El franquiciante puede resolver y exigir cese del uso de la marca",
-          "emoji": "❌"
-        }
-      ]
-    },
-    "n9_ordenar_proceso": {
-      "consigna": "Ordená cómo funciona un contrato de leasing de equipos informáticos:",
-      "pasos_en_orden_correcto": [
-        {
-          "id": 0,
-          "text": "La empresa necesita equipos pero no quiere descapitalizarse",
-          "emoji": "💻"
-        },
-        {
-          "id": 1,
-          "text": "Firma un contrato de leasing con un banco o sociedad de leasing",
-          "emoji": "🏦"
-        },
-        {
-          "id": 2,
-          "text": "El dador adquiere los equipos y los entrega a la empresa (tomador)",
-          "emoji": "📦"
-        },
-        {
-          "id": 3,
-          "text": "La empresa paga un canon mensual durante el plazo pactado",
-          "emoji": "💵"
-        },
-        {
-          "id": 4,
-          "text": "Al final puede comprar los equipos por el valor residual o devolverlos",
-          "emoji": "✅"
-        }
-      ]
-    },
-    "n10_comparador": {
-      "concepto_a": {
-        "nombre": "Locación de Obra",
-        "emoji": "🏗️",
-        "color": "#1E40AF"
-      },
-      "concepto_b": {
-        "nombre": "Locación de Servicios",
-        "emoji": "🔧",
-        "color": "#10B981"
-      }
-    }
-  },
-  "nucleo_c": {
-    "bloque_info": {
-      "id": "c",
-      "emoji": "🏢",
-      "titulo": "BLOQUE C: Sociedades Comerciales",
-      "color": "#EC4899",
-      "paginas": [
-        16,
-        17,
-        18,
-        19,
-        20,
-        21,
-        22
-      ]
-    },
-    "n1_ordenar_cronologicamente": {
-      "consigna": "Ordená los pasos para constituir una SRL en Argentina:",
-      "items": [
-        {
-          "id": 0,
-          "text": "Los socios acuerdan formar la sociedad y definen el objeto",
-          "emoji": "🤝"
-        },
-        {
-          "id": 1,
-          "text": "Redactan el contrato social con cláusulas obligatorias",
-          "emoji": "📝"
-        },
-        {
-          "id": 2,
-          "text": "Realizan los aportes de capital comprometidos",
-          "emoji": "💰"
-        },
-        {
-          "id": 3,
-          "text": "Inscriben el contrato en el Registro Público (IGPJ Santa Fe)",
-          "emoji": "🏛️"
-        },
-        {
-          "id": 4,
-          "text": "La sociedad obtiene personalidad jurídica propia",
-          "emoji": "🏢"
-        }
-      ],
-      "orden_correcto": [
-        0,
-        1,
-        2,
-        3,
-        4
-      ]
-    },
-    "n2_clasificador": {
-      "consigna": "Clasificá cada característica según el tipo de sociedad:",
-      "categorias": [
-        {
-          "name": "SRL",
-          "emoji": "🏪",
-          "color": "#10B981"
-        },
-        {
-          "name": "SA",
-          "emoji": "🏢",
-          "color": "#3B82F6"
-        }
-      ],
-      "items": [
-        {
-          "id": 0,
-          "text": "Capital dividido en cuotas sociales",
-          "categoria_correcta": 0
-        },
-        {
-          "id": 1,
-          "text": "Capital dividido en acciones",
-          "categoria_correcta": 1
-        },
-        {
-          "id": 2,
-          "text": "Máximo 50 socios",
-          "categoria_correcta": 0
-        },
-        {
-          "id": 3,
-          "text": "Administrada por un Directorio",
-          "categoria_correcta": 1
-        },
-        {
-          "id": 4,
-          "text": "Administrada por uno o más gerentes",
-          "categoria_correcta": 0
-        },
-        {
-          "id": 5,
-          "text": "Las participaciones se transmiten libremente",
-          "categoria_correcta": 1
-        },
-        {
-          "id": 6,
-          "text": "Ideal para PyMEs y empresas familiares",
-          "categoria_correcta": 0
-        },
-        {
-          "id": 7,
-          "text": "Cotiza en la Bolsa de Valores",
-          "categoria_correcta": 1
-        }
-      ]
-    },
-    "n3_completar_mapa": {
-      "consigna": "Completá los conceptos clave sobre sociedades:",
-      "blanks": [
-        {
-          "id": "b1",
-          "texto_antes": "La sociedad regularmente constituida tiene una personalidad jurídica distinta de los",
-          "respuesta_correcta": "socios",
-          "pista": "S_____"
-        },
-        {
-          "id": "b2",
-          "texto_antes": "En la SRL, la responsabilidad de los socios está limitada al",
-          "respuesta_correcta": "aporte",
-          "pista": "A_____"
-        },
-        {
-          "id": "b3",
-          "texto_antes": "El capital de la Sociedad Anónima está dividido en",
-          "respuesta_correcta": "acciones",
-          "pista": "A_______"
-        },
-        {
-          "id": "b4",
-          "texto_antes": "Cuando los socios usan la sociedad para cometer fraude, los jueces aplican la teoría de la",
-          "respuesta_correcta": "inoponibilidad",
-          "pista": "I_____________"
-        }
-      ]
-    },
-    "n4_verdadero_falso": {
-      "afirmaciones": [
-        {
-          "texto": "Si una SRL fracasa, los acreedores pueden ir contra la casa, el auto y el sueldo personal de los socios",
-          "correcto": false,
-          "explicacion": "Falso. En la SRL la responsabilidad está limitada al aporte. El patrimonio personal queda protegido."
-        },
-        {
-          "texto": "Una sociedad regularmente constituida es una persona jurídica distinta de los socios",
-          "correcto": true,
-          "explicacion": "Verdadero. La sociedad es un nuevo sujeto de derecho con patrimonio, nombre, domicilio y responsabilidad propios."
-        },
-        {
-          "texto": "En la sociedad colectiva los socios responden con todo su patrimonio personal",
-          "correcto": true,
-          "explicacion": "Verdadero. Responden subsidiaria, ilimitada y solidariamente. Por eso casi no se usa hoy."
-        },
-        {
-          "texto": "La SAS (Sociedad por Acciones Simplificada) está pensada especialmente para grandes empresas multinacionales",
-          "correcto": false,
-          "explicacion": "Falso. La SAS está pensada para emprendedores y startups, con constitución online en 24 horas (Ley 27.349)."
-        }
-      ]
-    },
-    "n5_relacionar_columnas": {
-      "pares": [
-        {
-          "izquierda": "Asamblea",
-          "derecha": "Órgano de gobierno de la SA, reúne a accionistas",
-          "emoji": "👥"
-        },
-        {
-          "izquierda": "Directorio",
-          "derecha": "Órgano de administración de la SA",
-          "emoji": "💼"
-        },
-        {
-          "izquierda": "Sindicatura",
-          "derecha": "Órgano de fiscalización que controla la administración",
-          "emoji": "🔍"
-        },
-        {
-          "izquierda": "Gerencia",
-          "derecha": "Órgano de administración de la SRL",
-          "emoji": "🏪"
-        }
-      ]
-    },
-    "n6_palabra_intrusa": {
-      "grupos": [
-        {
-          "pregunta": "¿Cuál NO es un tipo societario regulado por la Ley 19.550?",
-          "emoji": "🏢",
-          "palabras": [
-            {
-              "text": "Sociedad Colectiva",
-              "es_intrusa": false
-            },
-            {
-              "text": "SRL",
-              "es_intrusa": false
-            },
-            {
-              "text": "Fundación",
-              "es_intrusa": true
-            },
-            {
-              "text": "SA",
-              "es_intrusa": false
-            }
-          ],
-          "explicacion": "Fundación es una persona jurídica (CCyC) pero no sociedad comercial. Las sociedades son: Colectiva, Comandita, Capital e Industria, SRL y SA."
-        },
-        {
-          "pregunta": "¿Cuál NO es un atributo de la personalidad jurídica de la sociedad?",
-          "emoji": "⚖️",
-          "palabras": [
-            {
-              "text": "Patrimonio propio",
-              "es_intrusa": false
-            },
-            {
-              "text": "Nombre propio",
-              "es_intrusa": false
-            },
-            {
-              "text": "Edad propia",
-              "es_intrusa": true
-            },
-            {
-              "text": "Domicilio propio",
-              "es_intrusa": false
-            }
-          ],
-          "explicacion": "Edad no es atributo. Los atributos son: nombre, patrimonio, domicilio y capacidad."
-        }
-      ]
-    },
-    "n7_defini_con_tus_palabras": {
-      "conceptos": [
-        {
-          "termino": "Personalidad jurídica",
-          "pista": "¿Qué atributo hace que la sociedad sea un sujeto distinto de los socios?",
-          "palabras_clave": [
-            "sujeto",
-            "distinto",
-            "socios",
-            "patrimonio",
-            "propio",
-            "obligaciones",
-            "derechos"
-          ]
-        },
-        {
-          "termino": "Inoponibilidad de la personalidad jurídica",
-          "pista": "¿Qué pasa cuando los socios usan la sociedad para hacer fraude?",
-          "palabras_clave": [
-            "fraude",
-            "velo",
-            "correr",
-            "socios",
-            "responsables",
-            "abuso",
-            "directamente"
-          ]
-        },
-        {
-          "termino": "Sociedad Anónima",
-          "pista": "¿Qué tipo societario tiene su capital dividido en acciones?",
-          "palabras_clave": [
-            "acciones",
-            "accionistas",
-            "limitada",
-            "capital",
-            "directorio",
-            "asamblea",
-            "transmisible"
-          ]
-        }
-      ]
-    },
-    "n8_causa_efecto": {
-      "causas": [
-        {
-          "id": 0,
-          "text": "Se constituye regularmente una SRL",
-          "emoji": "🏢"
-        },
-        {
-          "id": 1,
-          "text": "Los socios usan la sociedad para hacer fraude",
-          "emoji": "🚫"
-        },
-        {
-          "id": 2,
-          "text": "La sociedad fracasa y no puede pagar deudas",
-          "emoji": "💸"
-        },
-        {
-          "id": 3,
-          "text": "Una empresa familiar crece y necesita capital de inversores",
-          "emoji": "📈"
-        }
-      ],
-      "efectos": [
-        {
-          "id": 0,
-          "causa_id": 0,
-          "text": "Nace una persona jurídica distinta de los socios, con patrimonio propio",
-          "emoji": "✅"
-        },
-        {
-          "id": 1,
-          "causa_id": 1,
-          "text": "El juez 'corre el velo' y atribuye consecuencias a los socios",
-          "emoji": "⚖️"
-        },
-        {
-          "id": 2,
-          "causa_id": 2,
-          "text": "Los socios pierden solo el aporte, su patrimonio personal queda a salvo",
-          "emoji": "🛡️"
-        },
-        {
-          "id": 3,
-          "causa_id": 3,
-          "text": "Conviene transformar la SRL en SA para emitir acciones",
-          "emoji": "🔄"
-        }
-      ]
-    },
-    "n9_ordenar_proceso": {
-      "consigna": "Ordená los órganos de la Sociedad Anónima según su jerarquía y función:",
-      "pasos_en_orden_correcto": [
-        {
-          "id": 0,
-          "text": "ASAMBLEA DE ACCIONISTAS: órgano de gobierno, toma las decisiones más importantes",
-          "emoji": "👥"
-        },
-        {
-          "id": 1,
-          "text": "Designa al DIRECTORIO en asamblea ordinaria anual",
-          "emoji": "🗳️"
-        },
-        {
-          "id": 2,
-          "text": "DIRECTORIO: órgano de administración, lleva la gestión cotidiana",
-          "emoji": "💼"
-        },
-        {
-          "id": 3,
-          "text": "SINDICATURA: órgano de fiscalización, controla la administración",
-          "emoji": "🔍"
-        },
-        {
-          "id": 4,
-          "text": "Rinde cuentas a la asamblea con el balance anual",
-          "emoji": "📊"
-        }
-      ]
-    },
-    "n10_comparador": {
-      "concepto_a": {
-        "nombre": "SRL",
-        "emoji": "🏪",
-        "color": "#10B981"
-      },
-      "concepto_b": {
-        "nombre": "SA",
-        "emoji": "🏢",
-        "color": "#3B82F6"
-      }
-    }
-  },
-  "senales": {
-    "conceptos_clave": [
-      {
-        "termino": "Contrato",
-        "emoji": "📝",
-        "color": "#1E40AF",
-        "definicion": "Acto jurídico mediante el cual dos o más partes manifiestan su consentimiento para crear, regular, modificar, transferir o extinguir relaciones jurídicas patrimoniales.",
-        "importancia": "Sin entender qué es un contrato no se puede operar en negocios. Cada compra, alquiler, contratación de servicio o aceptación de app es un contrato. Es la 'gramática' de la economía."
-      },
-      {
-        "termino": "Leasing",
-        "emoji": "💼",
-        "color": "#F59E0B",
-        "definicion": "Contrato por el cual el dador transfiere al tomador la tenencia de un bien a cambio de un canon, dándole opción de compra al final del plazo.",
-        "importancia": "Herramienta financiera clave para empresas. Permite acceder a equipos caros (servidores, maquinaria SMD) sin descapitalizarse y tiene ventajas impositivas."
-      },
-      {
-        "termino": "Personalidad jurídica",
-        "emoji": "🏢",
-        "color": "#EC4899",
-        "definicion": "Atributo de las sociedades regularmente constituidas por el cual son sujetos de derecho distintos de los socios, con patrimonio, nombre y domicilio propios.",
-        "importancia": "Idea clave para emprender. Con sociedad (SRL/SA), pierden solo lo aportado. A nombre personal, responden con todo. La personalidad jurídica protege el patrimonio personal."
-      },
-      {
-        "termino": "SRL",
-        "emoji": "🏪",
-        "color": "#10B981",
-        "definicion": "Sociedad de Responsabilidad Limitada. Tipo societario donde los socios (mín 2, máx 50) limitan responsabilidad al aporte. Capital en cuotas, administrada por gerentes. Ideal para PyMEs.",
-        "importancia": "Forma jurídica más usada por PyMEs en Argentina. Si arman empresa de software o electrónica con socios, lo más probable es una SRL: protege patrimonio y costos razonables."
-      }
-    ],
-    "semaforo_conceptos": [
-      "Consentimiento (elemento esencial)",
-      "Obligaciones de medios vs resultado",
-      "Rescisión, resolución y nulidad",
-      "Leasing y franquicia"
-    ],
-    "postits_conceptos": [
-      "Contrato",
-      "Leasing",
-      "Personalidad Jurídica",
-      "SRL"
-    ]
-  },
-  "sabias": {
-    "flip_cards": [
-      {
-        "emoji": "🍔",
-        "frente": "¿Sabías que McDonald's no es dueña de la mayoría de sus locales?",
-        "dorso": "El 93% de los locales de McDonald's son franquicias. No opera la mayoría directamente. Pero hay un secreto: el verdadero negocio es alquilar a los franquiciados los terrenos donde se instalan. Son uno de los mayores propietarios inmobiliarios del mundo.",
-        "color": "#F59E0B"
-      },
-      {
-        "emoji": "🏢",
-        "frente": "¿Sabías que la primera SA de la historia se fundó en 1602?",
-        "dorso": "La Compañía Holandesa de las Indias Orientales (VOC) fue la primera Sociedad Anónima. Fue la primera que vendió acciones al público (Bolsa de Ámsterdam). Llegó a ser la corporación más valiosa de la historia: 7,9 billones de dólares actuales. Más que Apple, Google, Amazon y Microsoft juntas.",
-        "color": "#3B82F6"
-      },
-      {
-        "emoji": "💻",
-        "frente": "¿Sabías que en Argentina podés crear una empresa 100% online en 24 hs?",
-        "dorso": "Desde 2017 existe la SAS (Sociedad por Acciones Simplificada), regulada por la Ley 27.349. Se constituye totalmente online con firma digital en menos de 24 horas. Está pensada para emprendedores y startups, con capital mínimo bajo y flexibilidad.",
-        "color": "#10B981"
-      },
-      {
-        "emoji": "📜",
-        "frente": "'Pacta sunt servanda' tiene más de 2000 años",
-        "dorso": "El principio 'pacta sunt servanda' (los pactos deben cumplirse) viene del Derecho Romano. Sigue siendo la base del Derecho Contractual moderno en todo el mundo. Está en el art. 959 del Código Civil y Comercial argentino: 'Todo contrato válidamente celebrado es obligatorio para las partes'.",
-        "color": "#DC2626"
-      }
-    ],
-    "linea_de_tiempo": [
-      {
-        "year": "1602",
-        "text": "Primera Sociedad Anónima (Compañía Holandesa de las Indias Orientales)",
-        "emoji": "🚢"
-      },
-      {
-        "year": "1869",
-        "text": "Código de Comercio argentino",
-        "emoji": "📜"
-      },
-      {
-        "year": "1972",
-        "text": "Ley General de Sociedades 19.550",
-        "emoji": "⚖️"
-      },
-      {
-        "year": "2015",
-        "text": "Código Civil y Comercial unificado (Ley 26.994)",
-        "emoji": "📚"
-      },
-      {
-        "year": "2017",
-        "text": "Ley 27.349: SAS para emprendedores",
-        "emoji": "💻"
-      }
-    ],
-    "encuesta": {
-      "pregunta": "¿Qué dato te sorprendió más?",
-      "opciones": [
-        {
-          "emoji": "🍔",
-          "text": "Que McDonald's gana más alquilando terrenos que vendiendo hamburguesas",
-          "votos_iniciales": 45
-        },
-        {
-          "emoji": "🚢",
-          "text": "Que la primera SA se fundó en 1602 y aún hoy se usa el modelo",
-          "votos_iniciales": 28
-        },
-        {
-          "emoji": "💻",
-          "text": "Que se puede armar una empresa online en 24 horas (SAS)",
-          "votos_iniciales": 27
-        }
-      ]
-    }
-  },
-  "cruces": {
-    "exposicion_estudiantes": {
-      "consigna": "Elegí un tema y preparalo para exponer en 5 minutos a tus compañeros.",
-      "temas_disponibles": [
-        {
-          "id": 1,
-          "titulo": "¿Por qué conviene una SRL para emprendimientos de software?",
-          "materias_vinculadas": [
-            "Administración",
-            "Emprendedorismo"
-          ],
-          "emoji": "💻",
-          "color": "#1E40AF",
-          "guia": "Investigá: ¿cuál es la responsabilidad limitada? ¿Qué pasa si la empresa fracasa? ¿Cuáles son los costos?"
-        },
-        {
-          "id": 2,
-          "titulo": "Cómo funciona una franquicia: el caso McDonald's o Grido",
-          "materias_vinculadas": [
-            "Marketing",
-            "Economía"
-          ],
-          "emoji": "🏪",
-          "color": "#F59E0B",
-          "guia": "Investigá: ¿qué invierte el franquiciado? ¿Cuánto gana? ¿Quién controla la calidad?"
-        },
-        {
-          "id": 3,
-          "titulo": "Locación de obra vs locación de servicios en tu carrera técnica",
-          "materias_vinculadas": [
-            "Derechos Laborales",
-            "Orientación Vocacional"
-          ],
-          "emoji": "🔧",
-          "color": "#10B981",
-          "guia": "Investigá: ¿cuándo te conviene firmar cada una? ¿Cuáles son tus obligaciones y derechos en cada caso?"
-        }
-      ]
-    },
-    "puentes": [
-      {
-        "materia": "Administración",
-        "emoji": "💼",
-        "color": "#1E40AF",
-        "conexion": "La forma legal de la empresa (SRL, SA) determina su estructura organizacional, sus órganos de administración y sus obligaciones.",
-        "pregunta": "¿Cómo afecta la personalidad jurídica a la organización de una empresa?",
-        "vinculo": "La SRL necesita gerentes; la SA necesita directorio, asamblea y sindicatura."
-      },
-      {
-        "materia": "Economía",
-        "emoji": "📊",
-        "color": "#F59E0B",
-        "conexion": "Los contratos son la base del intercambio económico. Sin seguridad jurídica en los contratos, no hay mercado posible.",
-        "pregunta": "¿Qué pasaría con la economía si no se cumplieran los contratos?",
-        "vinculo": "El principio 'pacta sunt servanda' es fundamental para la confianza en los negocios."
-      },
-      {
-        "materia": "Programación / Sistemas",
-        "emoji": "💻",
-        "color": "#3B82F6",
-        "conexion": "Cuando desarrollen software, firmarán contratos de obra (si es a medida) o de servicios (si es soporte). La diferencia define qué les pueden exigir.",
-        "pregunta": "¿Qué tipo de contrato deberían firmar para un desarrollo de software 'a medida'?",
-        "vinculo": "Obligación de resultado: el código debe funcionar según las especificaciones, no solo 'se hizo el esfuerzo'."
-      },
-      {
-        "materia": "Electrónica",
-        "emoji": "⚡",
-        "color": "#EC4899",
-        "conexion": "Las empresas de electrónica usan leasing para maquinaria cara (SMD, medición), franquicias para distribuir productos, y concesiones para servicio técnico.",
-        "pregunta": "¿Qué contrato elegirían para acceder a maquinaria cara que se vuelve obsoleta rápido?",
-        "vinculo": "El leasing permite renovar tecnología sin descapitalizarse y tiene ventajas impositivas."
-      }
-    ],
-    "telarana": [
-      {
-        "target": "Historia",
-        "emoji": "📜",
-        "color": "#10B981",
-        "desc": "Origen de las Sociedades Anónimas en el comercio internacional (siglo XVII)"
-      },
-      {
-        "target": "Filosofía",
-        "emoji": "💭",
-        "color": "#6366F1",
-        "desc": "Justicia contractual: ¿es justo obligar a cumplir un contrato firmado bajo presión?"
-      },
-      {
-        "target": "Matemática Financiera",
-        "emoji": "📈",
-        "color": "#3B82F6",
-        "desc": "Cálculo del costo total de un leasing (CFT, TNA, valor residual)"
-      }
-    ]
-  },
-  "relectura": {
-    "tribunal": {
-      "titulo_debate": "Los contratos de adhesión (telefonía, bancos, redes sociales) deberían prohibirse porque el consumidor no negocia nada",
-      "contexto": "Cuando aceptás WhatsApp, firmás contrato bancario o contratás internet, no podés negociar: o aceptás todo o no usás el servicio. Algunos dicen que vulnera el consentimiento real y debe prohibirse. Otros dicen que son necesarios para que funcione el comercio masivo.",
-      "roles": [
-        {
-          "id": "fiscal",
-          "emoji": "🚫",
-          "label": "A favor de prohibir",
-          "color": "#DC2626",
-          "desc": "Argumentá por qué estos contratos vulneran el consentimiento real y deberían prohibirse o regularse mucho más."
-        },
-        {
-          "id": "defensa",
-          "emoji": "✅",
-          "label": "A favor de mantenerlos",
-          "color": "#10B981",
-          "desc": "Argumentá por qué son necesarios para el comercio masivo y la Ley de Defensa del Consumidor ya protege lo suficiente."
-        },
-        {
-          "id": "juez",
-          "emoji": "🤝",
-          "label": "Posición equilibrada",
-          "color": "#3B82F6",
-          "desc": "Proponé qué se debería mejorar manteniendo los contratos de adhesión pero protegiendo más al consumidor."
-        }
-      ]
-    },
-    "tesis": {
-      "consigna": "Redactá una tesis sobre: '¿Conviene constituir una SRL desde el inicio de un emprendimiento técnico o conviene operar a nombre personal y formalizar después?'. Usá ejemplos concretos (limitación de responsabilidad, costos, formalidades). Tu tesis debe tener: 1) Posición clara, 2) Tres argumentos con ejemplos, 3) Consideración de la postura contraria, 4) Conclusión."
-    },
-    "critica": {
-      "consigna": "Analizá críticamente el contrato de franquicia. Identificá: 1) Ventajas para el franquiciado (¿qué gana?), 2) Riesgos (¿qué pierde de autonomía?), 3) Ventajas para el franquiciante, 4) Tu propuesta: ¿qué cláusulas mínimas pondrías para proteger al franquiciado argentino?"
-    }
-  },
-  "autotest": {
-    "preguntas": [
-      {
-        "pregunta": "¿Cuáles son los cuatro elementos esenciales del contrato?",
-        "opciones": [
-          "Forma, plazo, condición y cargo",
-          "Consentimiento, capacidad, objeto y causa",
-          "Oferta, aceptación, firma y testigos",
-          "Vendedor, comprador, cosa y precio"
-        ],
-        "correcta": 1,
-        "explicacion": "Los cuatro elementos esenciales son consentimiento, capacidad, objeto y causa. Sin alguno, no hay contrato válido."
-      },
-      {
-        "pregunta": "En la locación de obra, lo que se garantiza es:",
-        "opciones": [
-          "El esfuerzo y la diligencia",
-          "El resultado concreto (la obra terminada)",
-          "El tiempo dedicado",
-          "Solo la calidad de los materiales"
-        ],
-        "correcta": 1,
-        "explicacion": "La locación de obra es obligación de resultado: el contratista garantiza entregar la obra terminada según especificaciones."
-      },
-      {
-        "pregunta": "¿Cuál es la principal diferencia entre rescisión y resolución?",
-        "opciones": [
-          "No hay ninguna diferencia",
-          "Rescisión: por acuerdo sin culpa. Resolución: por incumplimiento",
-          "Rescisión la decide el juez; resolución las partes",
-          "Resolución es voluntaria; rescisión obligatoria"
-        ],
-        "correcta": 1,
-        "explicacion": "Rescisión: extinción por acuerdo o decisión unilateral sin culpa. Resolución: consecuencia del incumplimiento."
-      },
-      {
-        "pregunta": "En la SRL, los socios responden:",
-        "opciones": [
-          "Con todo su patrimonio personal",
-          "Hasta el monto de su aporte",
-          "Solo si son gerentes",
-          "Por las deudas de los otros socios también"
-        ],
-        "correcta": 1,
-        "explicacion": "Responsabilidad limitada al aporte realizado. Patrimonio personal queda protegido. Razón por la que se elige para PyMEs."
-      },
-      {
-        "pregunta": "¿Qué contrato combina locación con opción de compra?",
-        "opciones": [
-          "Franquicia",
-          "Concesión",
-          "Leasing",
-          "Distribución"
-        ],
-        "correcta": 2,
-        "explicacion": "Leasing: herramienta financiera que permite usar un bien pagando canon mensual y comprarlo al final por valor residual."
-      },
-      {
-        "pregunta": "La 'inoponibilidad de la personalidad jurídica' significa que:",
-        "opciones": [
-          "La sociedad no puede ser demandada nunca",
-          "Cuando hay fraude, los jueces pueden hacer responsables a los socios directamente",
-          "Los socios siempre responden con su patrimonio",
-          "La sociedad no tiene patrimonio propio"
-        ],
-        "correcta": 1,
-        "explicacion": "Cuando hay fraude, los jueces aplican el art. 54 LGS y 'corren el velo': atribuyen consecuencias a los socios."
-      },
-      {
-        "pregunta": "El capital de una SA está dividido en:",
-        "opciones": [
-          "Cuotas sociales",
-          "Partes de interés",
-          "Acciones",
-          "Bonos"
-        ],
-        "correcta": 2,
-        "explicacion": "Capital en acciones (fácilmente transmisibles). Diferencia más grande con SRL (cuotas sociales, más restringidas)."
-      },
-      {
-        "pregunta": "Si encargás un sistema de software 'a medida' a un desarrollador, estás celebrando una:",
-        "opciones": [
-          "Compraventa",
-          "Locación de obra",
-          "Locación de servicios",
-          "Donación"
-        ],
-        "correcta": 1,
-        "explicacion": "Locación de obra: se contrata el resultado (sistema funcionando). Si no funciona, hay incumplimiento aunque se haya trabajado muchas horas."
-      },
-      {
-        "pregunta": "¿Qué significa que el consentimiento sea 'libre y consciente'?",
-        "opciones": [
-          "Que ambas partes tengan el mismo dinero",
-          "Que no fue arrancado por violencia, engaño o error",
-          "Que está firmado por un escribano",
-          "Que el contrato está escrito en papelería oficial"
-        ],
-        "correcta": 1,
-        "explicacion": "Consentimiento libre: sin violencia o amenaza. Consciente: sin engaño o error. Si falta, el contrato es anulable."
-      },
-      {
-        "pregunta": "La garantía por vicios redhibitorios en una compraventa significa que:",
-        "opciones": [
-          "El vendedor responde si el comprador es desplazado por un tercero",
-          "El vendedor responde por defectos ocultos que tenga la cosa",
-          "El comprador no puede devolver la cosa",
-          "La venta es nula automáticamente"
-        ],
-        "correcta": 1,
-        "explicacion": "Vicio redhibitorio: defecto oculto que hace la cosa impropia para su destino. El vendedor debe responder."
-      },
-      {
-        "pregunta": "¿Cuántos socios como máximo puede tener una SRL?",
-        "opciones": [
-          "2",
-          "10",
-          "25",
-          "50"
-        ],
-        "correcta": 3,
-        "explicacion": "SRL: mínimo 2, máximo 50 socios. Arriba de 50, pasa a ser SA o debe cambiar de forma."
-      },
-      {
-        "pregunta": "El contrato de franquicia requiere que el franquiciado pague al franquiciante:",
-        "opciones": [
-          "Un salario mensual",
-          "Un canon inicial ('fee') y regalías periódicas ('royalties')",
-          "Solo si la franquicia es exitosa",
-          "El dinero corre por cuenta del banco"
-        ],
-        "correcta": 1,
-        "explicacion": "Franquicia: el franquiciado paga canon inicial (por adquirir derechos) + regalías periódicas (porcentaje de ventas)."
-      },
-      {
-        "pregunta": "Si una persona menor de edad firma un contrato sin autorización, el contrato es:",
-        "opciones": [
-          "Válido, porque la ley presume la intención de las partes",
-          "Anulable, porque falta un elemento esencial (capacidad)",
-          "Nulo desde el origen, sin posibilidad de ratificación",
-          "Válido solo si es por escrito"
-        ],
-        "correcta": 1,
-        "explicacion": "Anulable por falta de capacidad (elemento esencial). El menor puede confirmarlo cuando es mayor, o los padres pueden impugnarlo."
-      },
-      {
-        "pregunta": "¿Cuál es el principio fundamental que soporta toda la teoría del contrato?",
-        "opciones": [
-          "La igualdad de partes ante la ley",
-          "'Pacta sunt servanda': los pactos deben cumplirse",
-          "La protección del consumidor",
-          "El Estado siempre puede anular contratos"
-        ],
-        "correcta": 1,
-        "explicacion": "'Pacta sunt servanda' (Derecho Romano): lo acordado por las partes es obligatorio como si fuera ley. Base de la seguridad jurídica."
-      },
-      {
-        "pregunta": "Una SA tiene un órgano de gobierno (la Asamblea), un órgano de administración (Directorio) y un órgano de fiscalización. ¿Cómo se llama este último?",
-        "opciones": [
-          "Gerencia",
-          "Consejo",
-          "Sindicatura",
-          "Auditoría"
-        ],
-        "correcta": 2,
-        "explicacion": "Sindicatura: órgano de fiscalización de la SA. Controla la administración del directorio y rinde al cuerpo accionario."
-      }
-    ],
-    "banco_respuestas_docente": [
-      {
-        "nucleo": "a",
-        "actividad": "n1_ordenar_cronologicamente",
-        "respuesta_modelo": "Orden correcto: 0→1→2→3→4. El contrato es un proceso: oferta, aceptación, consentimiento, cumplimiento, extinción."
-      },
-      {
-        "nucleo": "a",
-        "actividad": "n2_clasificador",
-        "respuesta_modelo": "Bilateral/Oneroso: compraventa notebook, alquiler depto, permuta. Unilateral/Gratuito: donación, comodato, donación pura."
-      },
-      {
-        "nucleo": "a",
-        "actividad": "n5_relacionar_columnas",
-        "respuesta_modelo": "Consentimiento↔Acuerdo voluntades. Capacidad↔Aptitud legal. Objeto↔Lo que se busca. Causa↔Fin perseguido."
-      },
-      {
-        "nucleo": "b",
-        "actividad": "n1_ordenar_cronologicamente",
-        "respuesta_modelo": "Orden correcto: 0→1→2→3→4. En venta a plazos con reserva de dominio: acuerdo, firma, entrega y pago, el vendedor mantiene propiedad hasta última cuota."
-      },
-      {
-        "nucleo": "b",
-        "actividad": "n2_clasificador",
-        "respuesta_modelo": "Obra: desarrollo software a medida, construcción, armar equipo (resultado). Servicios: soporte técnico, asesoramiento, consultoría (medios/actividad)."
-      },
-      {
-        "nucleo": "c",
-        "actividad": "n1_ordenar_cronologicamente",
-        "respuesta_modelo": "Constitución SRL: acuerdo socios→contrato social→aportes→inscripción Registro→nace persona jurídica."
-      },
-      {
-        "nucleo": "c",
-        "actividad": "n2_clasificador",
-        "respuesta_modelo": "SRL: cuotas, máx 50, gerentes, restringida transmisión, PyMEs. SA: acciones, sin límite, directorio, libre transmisión, grandes empresas."
-      },
-      {
-        "nucleo": "c",
-        "actividad": "n10_comparador",
-        "respuesta_modelo": "SRL: responsabilidad limitada, pocos socios, cerrada. SA: responsabilidad limitada, muchos socios, abierta, cotizable. Ambas protegen patrimonio personal."
-      }
-    ]
-  },
-  "cierre": {
-    "glosario": [
-      {
-        "termino": "Contrato",
-        "emoji": "📝",
-        "definicion": "Acto jurídico mediante el cual dos o más partes manifiestan su consentimiento para crear, regular, modificar, transferir o extinguir relaciones jurídicas patrimoniales.",
-        "categoria": "Concepto base"
-      },
-      {
-        "termino": "Consentimiento",
-        "emoji": "🤝",
-        "definicion": "Acuerdo de voluntades entre las partes, formado con la oferta de una y la aceptación de la otra. Debe ser libre y consciente.",
-        "categoria": "Elementos esenciales"
-      },
-      {
-        "termino": "Pacta sunt servanda",
-        "emoji": "📜",
-        "definicion": "Principio del Derecho Romano según el cual los pactos deben cumplirse. Base de la seguridad jurídica en los negocios.",
-        "categoria": "Principios"
-      },
-      {
-        "termino": "Resolución",
-        "emoji": "💔",
-        "definicion": "Extinción del contrato por incumplimiento de una parte. Sus efectos suelen ser retroactivos.",
-        "categoria": "Extinción"
-      },
-      {
-        "termino": "Vicio redhibitorio",
-        "emoji": "🔍",
-        "definicion": "Defecto oculto de la cosa vendida que la hace impropia para su destino y por el cual el vendedor debe responder.",
-        "categoria": "Compraventa"
-      },
-      {
-        "termino": "Leasing",
-        "emoji": "💼",
-        "definicion": "Contrato por el cual el dador transfiere al tomador la tenencia de un bien a cambio de un canon, dándole opción de compra al final.",
-        "categoria": "Contratos modernos"
-      },
-      {
-        "termino": "Franquicia",
-        "emoji": "🏪",
-        "definicion": "Contrato por el cual el franquiciante otorga al franquiciado el derecho a usar un sistema probado, marca y know-how a cambio de canon + regalías.",
-        "categoria": "Contratos modernos"
-      },
-      {
-        "termino": "Personalidad jurídica",
-        "emoji": "🏢",
-        "definicion": "Atributo por el cual la sociedad regularmente constituida es un sujeto de derecho distinto de los socios, con patrimonio, nombre y domicilio propios.",
-        "categoria": "Sociedades"
-      },
-      {
-        "termino": "SRL",
-        "emoji": "🏪",
-        "definicion": "Sociedad de Responsabilidad Limitada. Capital en cuotas, mín 2 y máx 50 socios, responsabilidad limitada al aporte. Ideal para PyMEs.",
-        "categoria": "Tipos societarios"
-      },
-      {
-        "termino": "SA",
-        "emoji": "🏢",
-        "definicion": "Sociedad Anónima. Capital en acciones (transmisibles libremente), responsabilidad limitada al aporte. Para empresas grandes.",
-        "categoria": "Tipos societarios"
-      },
-      {
-        "termino": "Inoponibilidad",
-        "emoji": "⚖️",
-        "definicion": "Técnica jurídica por la cual los jueces 'corren el velo societario' y atribuyen consecuencias a los socios cuando se usa la sociedad para fraude.",
-        "categoria": "Sociedades"
-      },
-      {
-        "termino": "SAS",
-        "emoji": "💻",
-        "definicion": "Sociedad por Acciones Simplificada. Regulada por Ley 27.349 (2017). Se constituye 100% online en 24 horas. Para emprendedores.",
-        "categoria": "Tipos societarios"
-      }
-    ],
-    "recursos": [
-      {
-        "tipo": "📖 Libro",
-        "title": "Manual de Contratos Civiles y Comerciales - Ricardo Lorenzetti",
-        "desc": "Manual completo sobre teoría general de contratos y contratos en particular según el nuevo Código Civil y Comercial.",
-        "nivel": "Avanzado",
-        "color": "#1E40AF"
-      },
-      {
-        "tipo": "🌐 Web",
-        "title": "Código Civil y Comercial de la Nación - InfoLEG",
-        "desc": "Texto completo del Código vigente desde 2015 (Ley 26.994). Permite buscar artículos sobre contratos y obligaciones.",
-        "nivel": "Intermedio",
-        "color": "#F59E0B"
-      },
-      {
-        "tipo": "🌐 Web",
-        "title": "Ley General de Sociedades 19.550 - InfoLEG",
-        "desc": "Texto completo de la Ley de Sociedades con reformas. Fundamental para profundizar en tipos societarios.",
-        "nivel": "Intermedio",
-        "color": "#EC4899"
-      },
-      {
-        "tipo": "🎬 Video",
-        "title": "¿Qué es una SRL? Diferencias con SA - Emprender Mejor",
-        "desc": "Video explicativo en lenguaje simple sobre SRL vs SA, con ejemplos argentinos. Ideal para entender cuál conviene.",
-        "nivel": "Introductorio",
-        "color": "#10B981"
-      },
-      {
-        "tipo": "🌐 Web",
-        "title": "Trámites a Distancia (TAD) - Constitución de SAS",
-        "desc": "Plataforma oficial para constituir SAS en menos de 24 horas. Útil para ver el proceso real de crear empresa.",
-        "nivel": "Introductorio",
-        "color": "#3B82F6"
-      }
-    ]
+   ]
   }
+ },
+ "nucleos": [
+  {
+   "id": "a",
+   "bloque_info": {
+    "id": "a",
+    "emoji": "📝",
+    "titulo": "BLOQUE A: Teoría General del Contrato",
+    "color": "#1E40AF",
+    "paginas": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   },
+   "actividades": {
+    "n1_ordenar_cronologicamente": {
+     "consigna": "Ordená las etapas de un contrato desde que nace hasta que se extingue:",
+     "items": [
+      {
+       "id": 0,
+       "text": "Una parte hace una oferta (propone los términos)",
+       "emoji": "💬"
+      },
+      {
+       "id": 1,
+       "text": "La otra parte acepta y se forma el consentimiento",
+       "emoji": "🤝"
+      },
+      {
+       "id": 2,
+       "text": "Se perfecciona el contrato y nacen las obligaciones",
+       "emoji": "📝"
+      },
+      {
+       "id": 3,
+       "text": "Cada parte cumple su prestación (dar, hacer, no hacer)",
+       "emoji": "✅"
+      },
+      {
+       "id": 4,
+       "text": "El contrato se extingue por cumplimiento normal",
+       "emoji": "🏁"
+      }
+     ],
+     "orden_correcto": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "n2_clasificador": {
+     "consigna": "Clasificá cada contrato según las prestaciones de las partes:",
+     "categorias": [
+      {
+       "name": "Bilateral y Oneroso",
+       "emoji": "⚖️",
+       "color": "#1E40AF"
+      },
+      {
+       "name": "Unilateral o Gratuito",
+       "emoji": "🎁",
+       "color": "#10B981"
+      }
+     ],
+     "items": [
+      {
+       "id": 0,
+       "text": "Compraventa de una notebook",
+       "categoria_correcta": 0
+      },
+      {
+       "id": 1,
+       "text": "Donación de un libro a la biblioteca",
+       "categoria_correcta": 1
+      },
+      {
+       "id": 2,
+       "text": "Alquiler de un departamento",
+       "categoria_correcta": 0
+      },
+      {
+       "id": 3,
+       "text": "Comodato (préstamo de uso gratuito)",
+       "categoria_correcta": 1
+      },
+      {
+       "id": 4,
+       "text": "Permuta (intercambio de cosas)",
+       "categoria_correcta": 0
+      },
+      {
+       "id": 5,
+       "text": "Donación pura y simple sin cargo",
+       "categoria_correcta": 1
+      }
+     ]
+    },
+    "n3_completar_mapa": {
+     "consigna": "Completá los conceptos clave sobre la teoría general del contrato:",
+     "blanks": [
+      {
+       "id": "b1",
+       "texto_antes": "El contrato es un acto jurídico mediante el cual dos o más partes manifiestan su",
+       "respuesta_correcta": "consentimiento",
+       "pista": "C_____________"
+      },
+      {
+       "id": "b2",
+       "texto_antes": "Los cuatro elementos esenciales del contrato son: consentimiento, capacidad, objeto y",
+       "respuesta_correcta": "causa",
+       "pista": "C____"
+      },
+      {
+       "id": "b3",
+       "texto_antes": "Cuando una parte hace depender el contrato de un hecho futuro e incierto, está agregando una",
+       "respuesta_correcta": "condición",
+       "pista": "C________"
+      },
+      {
+       "id": "b4",
+       "texto_antes": "El principio latino que significa 'los pactos deben cumplirse' es",
+       "respuesta_correcta": "pacta sunt servanda",
+       "pista": "P____ s___ s_______"
+      }
+     ]
+    },
+    "n4_verdadero_falso": {
+     "afirmaciones": [
+      {
+       "texto": "Un contrato puede celebrarse entre una sola persona consigo misma",
+       "correcto": false,
+       "explicacion": "Falso. El contrato siempre requiere como mínimo dos partes distintas. No puede haber contrato consigo mismo."
+      },
+      {
+       "texto": "Si una persona acepta un contrato bajo amenaza o engaño, el contrato es perfectamente válido",
+       "correcto": false,
+       "explicacion": "Falso. El consentimiento debe ser libre y consciente. Si fue arrancado por violencia o dolo, el contrato es anulable."
+      },
+      {
+       "texto": "El principio 'pacta sunt servanda' significa que los pactos deben ser cumplidos",
+       "correcto": true,
+       "explicacion": "Verdadero. Es la base de la seguridad jurídica en los negocios: lo acordado por las partes es obligatorio."
+      },
+      {
+       "texto": "La rescisión y la resolución son exactamente lo mismo",
+       "correcto": false,
+       "explicacion": "Falso. Rescisión es por acuerdo sin culpa. Resolución es por incumplimiento de una parte."
+      }
+     ]
+    },
+    "n5_relacionar_columnas": {
+     "pares": [
+      {
+       "izquierda": "Consentimiento",
+       "derecha": "Acuerdo de voluntades entre las partes",
+       "emoji": "🤝"
+      },
+      {
+       "izquierda": "Capacidad",
+       "derecha": "Aptitud legal para contratar",
+       "emoji": "👤"
+      },
+      {
+       "izquierda": "Objeto",
+       "derecha": "Lo que se quiere lograr con el contrato (cosa o servicio)",
+       "emoji": "📦"
+      },
+      {
+       "izquierda": "Causa",
+       "derecha": "Fin perseguido por las partes al contratar",
+       "emoji": "🎯"
+      }
+     ]
+    },
+    "n6_palabra_intrusa": {
+     "grupos": [
+      {
+       "pregunta": "¿Cuál NO es un elemento esencial del contrato?",
+       "emoji": "📝",
+       "palabras": [
+        {
+         "text": "Consentimiento",
+         "es_intrusa": false
+        },
+        {
+         "text": "Capacidad",
+         "es_intrusa": false
+        },
+        {
+         "text": "Comisión",
+         "es_intrusa": true
+        },
+        {
+         "text": "Objeto",
+         "es_intrusa": false
+        }
+       ],
+       "explicacion": "Comisión NO es elemento esencial. Los esenciales son: consentimiento, capacidad, objeto y causa."
+      },
+      {
+       "pregunta": "¿Cuál NO corresponde a la clasificación de contratos por prestaciones?",
+       "emoji": "⚖️",
+       "palabras": [
+        {
+         "text": "Bilateral",
+         "es_intrusa": false
+        },
+        {
+         "text": "Unilateral",
+         "es_intrusa": false
+        },
+        {
+         "text": "Aleatorio",
+         "es_intrusa": true
+        },
+        {
+         "text": "Las partes obligadas",
+         "es_intrusa": false
+        }
+       ],
+       "explicacion": "Aleatorio es otra clasificación (por previsibilidad), no por prestaciones."
+      }
+     ]
+    },
+    "n8_causa_efecto": {
+     "causas": [
+      {
+       "id": 0,
+       "text": "Un menor de edad firma un contrato sin autorización",
+       "emoji": "🚫"
+      },
+      {
+       "id": 1,
+       "text": "Una parte no cumple con su obligación",
+       "emoji": "💔"
+      },
+      {
+       "id": 2,
+       "text": "Las dos partes acuerdan dejar sin efecto el contrato",
+       "emoji": "🤝"
+      },
+      {
+       "id": 3,
+       "text": "El contrato tiene objeto ilícito",
+       "emoji": "⚠️"
+      }
+     ],
+     "efectos": [
+      {
+       "id": 0,
+       "causa_id": 0,
+       "text": "El contrato es anulable por falta de capacidad",
+       "emoji": "❌"
+      },
+      {
+       "id": 1,
+       "causa_id": 1,
+       "text": "La otra puede resolver el contrato y reclamar daños",
+       "emoji": "⚖️"
+      },
+      {
+       "id": 2,
+       "causa_id": 2,
+       "text": "Se produce la rescisión bilateral (distracto)",
+       "emoji": "📝"
+      },
+      {
+       "id": 3,
+       "causa_id": 3,
+       "text": "El contrato es nulo desde su origen (efecto retroactivo)",
+       "emoji": "🚫"
+      }
+     ]
+    },
+    "n9_ordenar_proceso": {
+     "consigna": "Ordená los pasos para que un contrato sea válido y produzca efectos:",
+     "pasos_en_orden_correcto": [
+      {
+       "id": 0,
+       "text": "Las partes deben tener capacidad para contratar",
+       "emoji": "👥"
+      },
+      {
+       "id": 1,
+       "text": "Manifiestan su consentimiento libre y consciente",
+       "emoji": "🤝"
+      },
+      {
+       "id": 2,
+       "text": "Definen un objeto lícito, posible y determinado",
+       "emoji": "📦"
+      },
+      {
+       "id": 3,
+       "text": "Tienen una causa lícita (fin perseguido legítimo)",
+       "emoji": "🎯"
+      },
+      {
+       "id": 4,
+       "text": "El contrato produce efectos obligatorios entre las partes",
+       "emoji": "⚖️"
+      }
+     ]
+    }
+   },
+   "autochequeo": [
+    {
+     "pregunta": "Según la definición del Código Civil y Comercial, ¿sobre qué tipo de relaciones jurídicas actúa un contrato?",
+     "opciones": [
+      "Relaciones jurídicas familiares",
+      "Relaciones jurídicas penales",
+      "Relaciones jurídicas patrimoniales",
+      "Relaciones jurídicas políticas"
+     ],
+     "correcta": 2,
+     "explicacion": "El art. 957 dice que el contrato sirve para crear, regular, modificar, transferir o extinguir relaciones jurídicas patrimoniales. Repasá la página 3.",
+     "propuesta": true
+    },
+    {
+     "pregunta": "¿Cómo se llama el elemento esencial del contrato que es el fin que persiguen las partes al contratar?",
+     "opciones": [
+      "La causa",
+      "El objeto",
+      "La capacidad",
+      "El cargo"
+     ],
+     "correcta": 0,
+     "explicacion": "La causa es el fin perseguido por las partes y tiene que ser lícita. Repasá la página 5.",
+     "propuesta": true
+    },
+    {
+     "pregunta": "En la compraventa uno entrega la cosa y el otro paga el precio: los dos quedan obligados. Por eso es un contrato…",
+     "opciones": [
+      "Unilateral",
+      "Bilateral",
+      "Gratuito",
+      "Aleatorio"
+     ],
+     "correcta": 1,
+     "explicacion": "En los bilaterales las partes se obligan recíprocamente y cada una es deudora y acreedora de la otra. Repasá la página 6.",
+     "propuesta": true
+    }
+   ],
+   "reflexion": {
+    "defini_con_tus_palabras": {
+     "conceptos": [
+      {
+       "termino": "Contrato",
+       "pista": "¿Qué es ese acuerdo que crea obligaciones patrimoniales entre dos partes?",
+       "palabras_clave": [
+        "acto",
+        "jurídico",
+        "partes",
+        "consentimiento",
+        "obligaciones",
+        "patrimonial",
+        "acuerdo"
+       ],
+       "respuesta_modelo": "Acto jurídico por el cual dos o más partes manifiestan su consentimiento para crear, regular, modificar, transferir o extinguir relaciones jurídicas patrimoniales (art. 957 CCyC).",
+       "respuesta_modelo_propuesta": true
+      },
+      {
+       "termino": "Buena fe contractual",
+       "pista": "¿Cómo deben celebrarse, interpretarse y ejecutarse los contratos?",
+       "palabras_clave": [
+        "honestidad",
+        "lealtad",
+        "interpretar",
+        "ejecutar",
+        "celebrar",
+        "razonable",
+        "previsible"
+       ],
+       "respuesta_modelo": "Principio por el cual los contratos deben celebrarse, interpretarse y ejecutarse de buena fe (art. 961 CCyC). Obliga no solo a lo pactado expresamente, sino también a sus consecuencias razonablemente previsibles.",
+       "respuesta_modelo_propuesta": true
+      },
+      {
+       "termino": "Resolución del contrato",
+       "pista": "¿Qué pasa cuando una parte no cumple con su obligación?",
+       "palabras_clave": [
+        "incumplimiento",
+        "extinción",
+        "daños",
+        "retroactivo",
+        "perjuicios",
+        "vuelve atrás"
+       ],
+       "respuesta_modelo": "Extinción del contrato por una causa sobreviniente, generalmente el incumplimiento de una parte. Sus efectos suelen ser retroactivos y la parte cumplidora puede reclamar además daños y perjuicios.",
+       "respuesta_modelo_propuesta": true
+      }
+     ]
+    },
+    "comparador": {
+     "concepto_a": {
+      "nombre": "Rescisión",
+      "emoji": "🤝",
+      "color": "#10B981"
+     },
+     "concepto_b": {
+      "nombre": "Resolución",
+      "emoji": "💔",
+      "color": "#DC2626"
+     },
+     "respuesta_modelo": {
+      "similitudes": [
+       "Extinguen el contrato por una vía distinta del cumplimiento",
+       "Después de ellas, el contrato ya no obliga a las partes"
+      ],
+      "diferencias_a": [
+       "Puede ser bilateral (distracto) o unilateral, si la ley o el contrato la autorizan",
+       "No hace falta culpa de nadie y las prestaciones ya cumplidas quedan firmes"
+      ],
+      "diferencias_b": [
+       "Es la consecuencia del incumplimiento de una de las partes",
+       "Las cosas suelen volver al estado anterior y se suman los daños y perjuicios"
+      ]
+     },
+     "respuesta_modelo_propuesta": true
+    },
+    "pregunta": {
+     "titulo": "Cuando un contrato sale mal",
+     "origen": "nueva",
+     "consigna": "Recordá una vez en que algo que vos o tu familia compraron o contrataron salió mal: no llegó, vino fallado o no prestaron el servicio como se había acordado. Explicá qué podían exigir y por qué. Usá al menos dos conceptos del Bloque A (fuerza obligatoria, pacta sunt servanda, buena fe, excepción de incumplimiento, resolución, rescisión) y contá ese ejemplo de tu vida cotidiana.",
+     "lineas_papel": 8,
+     "rubrica": {
+      "niveles": [
+       "Logrado",
+       "En proceso",
+       "A revisar"
+      ],
+      "puntaje_por_nivel": [
+       2,
+       1,
+       0
+      ],
+      "criterios": [
+       {
+        "criterio": "Usa conceptos del bloque",
+        "logrado": "Usa dos o más conceptos y los explica bien",
+        "en_proceso": "Nombra un concepto o los usa sin explicarlos",
+        "a_revisar": "No usa conceptos del bloque"
+       },
+       {
+        "criterio": "Da un ejemplo propio",
+        "logrado": "El ejemplo es de su vida y se relaciona con los conceptos",
+        "en_proceso": "Da un ejemplo pero no lo relaciona",
+        "a_revisar": "No da ejemplo"
+       },
+       {
+        "criterio": "Explica qué se podía exigir",
+        "logrado": "Dice qué podía reclamar la parte cumplidora y por qué",
+        "en_proceso": "Cuenta el problema sin decir qué se podía exigir",
+        "a_revisar": "Copia frases del apunte"
+       }
+      ],
+      "propuesta": true
+     },
+     "respuesta_modelo": "Mi hermano pagó por internet un joystick que nunca llegó. El contrato era obligatorio para los dos por la fuerza obligatoria (pacta sunt servanda): él ya había pagado, así que el vendedor tenía que entregar. Como el vendedor no cumplió, mi hermano podía exigir el cumplimiento o pedir la resolución del contrato, que deja todo como antes y le devuelve la plata, y además reclamar daños y perjuicios. Si todavía no hubiera pagado, podía negarse a pagar por la excepción de incumplimiento."
+    }
+   },
+   "test_bloque": {
+    "titulo": "Test del bloque A",
+    "instrucciones": "Diez preguntas sobre todo el bloque. Se entrega una sola vez y queda la nota.",
+    "preguntas": [
+     {
+      "pregunta": "Dos partes firman un acuerdo solo para cambiar la fecha de pago de una deuda que ya existía. ¿Es un contrato?",
+      "opciones": [
+       "No, porque un contrato solo puede crear obligaciones nuevas",
+       "Sí, porque los contratos también sirven para modificar relaciones",
+       "No, porque la deuda ya existía antes de ese acuerdo",
+       "Sí, pero solo si lo firman ante un escribano público"
+      ],
+      "correcta": 1,
+      "explicacion": "Los contratos no solo crean obligaciones: también sirven para regular, modificar, transferir o extinguir relaciones patrimoniales. Repasá la página 4.",
+      "propuesta": true,
+      "numero": 1
+     },
+     {
+      "pregunta": "¿Qué requisitos tiene que cumplir el objeto de un contrato?",
+      "opciones": [
+       "Ser gratuito, escrito y firmado ante un escribano",
+       "Ser siempre una cosa inmueble registrada",
+       "Depender de un hecho futuro e incierto",
+       "Ser lícito, posible, determinado o determinable y valuable en dinero"
+      ],
+      "correcta": 3,
+      "explicacion": "El objeto es lo que se quiere lograr con el contrato y debe ser lícito, posible, determinado o determinable y de valor económico. Repasá la página 4.",
+      "propuesta": true,
+      "numero": 2
+     },
+     {
+      "pregunta": "La garantía de evicción existe en la compraventa aunque las partes no la mencionen. Por eso es un elemento…",
+      "opciones": [
+       "Natural",
+       "Esencial",
+       "Accidental",
+       "Formal"
+      ],
+      "correcta": 0,
+      "explicacion": "Los elementos naturales la ley los considera incluidos aunque no se mencionen, y las partes pueden modificarlos o excluirlos. Repasá la página 5.",
+      "propuesta": true,
+      "numero": 3
+     },
+     {
+      "pregunta": "“Te vendo el auto si me dan el préstamo.” ¿Qué elemento accidental aparece en esta frase?",
+      "opciones": [
+       "Un plazo",
+       "Un cargo",
+       "Una condición",
+       "Una causa"
+      ],
+      "correcta": 2,
+      "explicacion": "La condición hace depender el contrato de un hecho futuro e incierto, como que den o no el préstamo. Repasá la página 5.",
+      "propuesta": true,
+      "numero": 4
+     },
+     {
+      "pregunta": "Comprás un televisor a un precio fijo: desde el principio sabés qué das y qué recibís. Por eso es un contrato…",
+      "opciones": [
+       "Aleatorio",
+       "Conmutativo",
+       "Gratuito",
+       "Real"
+      ],
+      "correcta": 1,
+      "explicacion": "En los conmutativos las ventajas y los sacrificios son ciertos y conocidos al momento de contratar. Repasá la página 6.",
+      "propuesta": true,
+      "numero": 5
+     },
+     {
+      "pregunta": "La compraventa, la locación, el mandato y el depósito tienen nombre y regulación específica en el Código. Por eso son contratos…",
+      "opciones": [
+       "Nominados",
+       "Innominados",
+       "Aleatorios",
+       "Accesorios"
+      ],
+      "correcta": 0,
+      "explicacion": "Los nominados tienen un nombre y una regulación específica en el Código, como la compraventa o la locación. Repasá la página 7.",
+      "propuesta": true,
+      "numero": 6
+     },
+     {
+      "pregunta": "El vendedor de una computadora debe entregarla al comprador. Según su objeto, ¿qué tipo de obligación es?",
+      "opciones": [
+       "De hacer",
+       "De no hacer",
+       "De medios",
+       "De dar"
+      ],
+      "correcta": 3,
+      "explicacion": "En las obligaciones de dar el deudor debe entregar una cosa, como la computadora vendida. Repasá la página 8.",
+      "propuesta": true,
+      "numero": 7
+     },
+     {
+      "pregunta": "¿Cómo se llama el hecho jurídico del que nace una obligación, que en esta unidad es siempre el contrato?",
+      "opciones": [
+       "Vínculo jurídico",
+       "Prestación",
+       "Causa fuente",
+       "Sujeto acreedor"
+      ],
+      "correcta": 2,
+      "explicacion": "La causa fuente es el hecho del que nace la obligación; en esta unidad, el contrato. Repasá la página 8.",
+      "propuesta": true,
+      "numero": 8
+     },
+     {
+      "pregunta": "Un comprador se niega a pagar porque el vendedor todavía no le entregó la mercadería. ¿Qué figura está usando?",
+      "opciones": [
+       "La excepción de incumplimiento",
+       "La teoría de la imprevisión",
+       "La revocación",
+       "El efecto relativo"
+      ],
+      "correcta": 0,
+      "explicacion": "En los contratos bilaterales una parte puede negarse a cumplir si la otra no cumple la suya. Repasá la página 9.",
+      "propuesta": true,
+      "numero": 9
+     },
+     {
+      "pregunta": "¿Qué establece el efecto relativo de los contratos (art. 1021 CCyC)?",
+      "opciones": [
+       "Que el contrato dura solo un tiempo relativo",
+       "Que el contrato no perjudica ni beneficia a terceros",
+       "Que una parte puede cambiarlo cuando quiera",
+       "Que solo vale si lo firma un escribano"
+      ],
+      "correcta": 1,
+      "explicacion": "Por el efecto relativo solo las partes quedan vinculadas, salvo excepciones como los contratos a favor de terceros. Repasá la página 9.",
+      "propuesta": true,
+      "numero": 10
+     }
+    ]
+   },
+   "se_desbloquea_con": null,
+   "orden_papel": {
+    "n1_ordenar_cronologicamente": [
+     4,
+     0,
+     2,
+     1,
+     3
+    ],
+    "n9_ordenar_proceso": [
+     1,
+     3,
+     4,
+     2,
+     0
+    ],
+    "n4_verdadero_falso": [
+     1,
+     2,
+     3,
+     0
+    ],
+    "n5_relacionar_columnas": [
+     2,
+     0,
+     1,
+     3
+    ],
+    "n8_causa_efecto": [
+     1,
+     2,
+     0,
+     3
+    ]
+   }
+  },
+  {
+   "id": "b",
+   "bloque_info": {
+    "id": "b",
+    "emoji": "🤝",
+    "titulo": "BLOQUE B: Contratos en Particular",
+    "color": "#10B981",
+    "paginas": [
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ]
+   },
+   "actividades": {
+    "n1_ordenar_cronologicamente": {
+     "consigna": "Ordená las etapas de una compraventa con reserva de dominio:",
+     "items": [
+      {
+       "id": 0,
+       "text": "Vendedor y comprador acuerdan el precio y forma de pago en cuotas",
+       "emoji": "💬"
+      },
+      {
+       "id": 1,
+       "text": "Se firma el contrato con cláusula de reserva de dominio",
+       "emoji": "📝"
+      },
+      {
+       "id": 2,
+       "text": "El comprador recibe la cosa y comienza a pagar las cuotas",
+       "emoji": "📦"
+      },
+      {
+       "id": 3,
+       "text": "Mientras paga, la propiedad sigue siendo del vendedor",
+       "emoji": "🔒"
+      },
+      {
+       "id": 4,
+       "text": "Al pagar la última cuota, recién se transfiere la propiedad",
+       "emoji": "✅"
+      }
+     ],
+     "orden_correcto": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "n2_clasificador": {
+     "consigna": "Clasificá cada situación según corresponda al tipo de locación:",
+     "categorias": [
+      {
+       "name": "Locación de Obra (resultado)",
+       "emoji": "🏗️",
+       "color": "#1E40AF"
+      },
+      {
+       "name": "Locación de Servicios (medios)",
+       "emoji": "🔧",
+       "color": "#10B981"
+      }
+     ],
+     "items": [
+      {
+       "id": 0,
+       "text": "Desarrollo de un sistema de gestión a medida",
+       "categoria_correcta": 0
+      },
+      {
+       "id": 1,
+       "text": "Soporte técnico mensual por horas",
+       "categoria_correcta": 1
+      },
+      {
+       "id": 2,
+       "text": "Construcción de una casa",
+       "categoria_correcta": 0
+      },
+      {
+       "id": 3,
+       "text": "Asesoramiento informático continuo",
+       "categoria_correcta": 1
+      },
+      {
+       "id": 4,
+       "text": "Armar y entregar un equipo electrónico",
+       "categoria_correcta": 0
+      },
+      {
+       "id": 5,
+       "text": "Consultoría profesional mensual",
+       "categoria_correcta": 1
+      }
+     ]
+    },
+    "n3_completar_mapa": {
+     "consigna": "Completá sobre contratos en particular:",
+     "blanks": [
+      {
+       "id": "b1",
+       "texto_antes": "En la compraventa, el vendedor se obliga a transferir la propiedad de una cosa y el comprador a pagar un",
+       "respuesta_correcta": "precio",
+       "pista": "P_____"
+      },
+      {
+       "id": "b2",
+       "texto_antes": "En la locación de cosas, el dueño se llama locador y quien usa la cosa se llama",
+       "respuesta_correcta": "locatario",
+       "pista": "L________"
+      },
+      {
+       "id": "b3",
+       "texto_antes": "El contrato que combina locación con opción de compra al final del plazo se llama",
+       "respuesta_correcta": "leasing",
+       "pista": "L______"
+      },
+      {
+       "id": "b4",
+       "texto_antes": "La defensa que permite negarse a cumplir si la otra parte no cumple se llama",
+       "respuesta_correcta": "excepción de incumplimiento",
+       "pista": "E_________ __ i__________"
+      }
+     ]
+    },
+    "n4_verdadero_falso": {
+     "afirmaciones": [
+      {
+       "texto": "La compraventa de un inmueble puede hacerse de forma oral, sin escritura pública",
+       "correcto": false,
+       "explicacion": "Falso. La compraventa de inmuebles requiere escritura pública. Solo la compraventa de muebles puede hacerse oralmente."
+      },
+      {
+       "texto": "Si trabajás como técnico para una sola empresa cumpliendo horarios y recibiendo órdenes, eso es relación laboral, no locación de servicios",
+       "correcto": true,
+       "explicacion": "Verdadero. Hay subordinación: esto es relación laboral, con aportes, vacaciones e indemnización."
+      },
+      {
+       "texto": "En la franquicia, el franquiciado y el franquiciante forman una única persona jurídica",
+       "correcto": false,
+       "explicacion": "Falso. Son jurídicamente independientes. El franquiciante solo cede marca, know-how y sistema."
+      },
+      {
+       "texto": "El leasing tiene ventajas impositivas: los cánones se deducen como gastos",
+       "correcto": true,
+       "explicacion": "Verdadero. Permite acceder a tecnología cara, renovarla rápido y deducir cánones como gastos."
+      }
+     ]
+    },
+    "n5_relacionar_columnas": {
+     "pares": [
+      {
+       "izquierda": "Locador",
+       "derecha": "Dueño que da en alquiler la cosa",
+       "emoji": "🏠"
+      },
+      {
+       "izquierda": "Comitente",
+       "derecha": "Quien encarga la obra o servicio",
+       "emoji": "👤"
+      },
+      {
+       "izquierda": "Franquiciante",
+       "derecha": "Empresa que cede su marca, know-how y sistema",
+       "emoji": "🏪"
+      },
+      {
+       "izquierda": "Tomador del leasing",
+       "derecha": "Empresa que usa el bien y paga el canon",
+       "emoji": "💻"
+      }
+     ]
+    },
+    "n6_palabra_intrusa": {
+     "grupos": [
+      {
+       "pregunta": "¿Cuál NO es un contrato bancario?",
+       "emoji": "🏦",
+       "palabras": [
+        {
+         "text": "Cuenta corriente bancaria",
+         "es_intrusa": false
+        },
+        {
+         "text": "Tarjeta de crédito",
+         "es_intrusa": false
+        },
+        {
+         "text": "Donación bancaria",
+         "es_intrusa": true
+        },
+        {
+         "text": "Caja de seguridad",
+         "es_intrusa": false
+        }
+       ],
+       "explicacion": "Donación bancaria no existe como contrato bancario típico. Los principales son: depósito, cuenta corriente, préstamo, tarjeta y caja de seguridad."
+      },
+      {
+       "pregunta": "¿Cuál NO es un contrato empresarial moderno?",
+       "emoji": "💼",
+       "palabras": [
+        {
+         "text": "Franquicia",
+         "es_intrusa": false
+        },
+        {
+         "text": "Mandato",
+         "es_intrusa": true
+        },
+        {
+         "text": "Leasing",
+         "es_intrusa": false
+        },
+        {
+         "text": "Concesión",
+         "es_intrusa": false
+        }
+       ],
+       "explicacion": "Mandato es un contrato clásico de representación, no empresarial moderno. Los modernos son: franquicia, distribución, concesión y leasing."
+      }
+     ]
+    },
+    "n8_causa_efecto": {
+     "causas": [
+      {
+       "id": 0,
+       "text": "El comprador no paga las cuotas pactadas",
+       "emoji": "💸"
+      },
+      {
+       "id": 1,
+       "text": "El locador no entrega el inmueble en buen estado",
+       "emoji": "🏠"
+      },
+      {
+       "id": 2,
+       "text": "Se descubre que el vendedor sabía de un defecto oculto",
+       "emoji": "🔍"
+      },
+      {
+       "id": 3,
+       "text": "El franquiciado deja de pagar las regalías",
+       "emoji": "📜"
+      }
+     ],
+     "efectos": [
+      {
+       "id": 0,
+       "causa_id": 0,
+       "text": "El vendedor puede resolver el contrato y reclamar daños",
+       "emoji": "⚖️"
+      },
+      {
+       "id": 1,
+       "causa_id": 1,
+       "text": "El locatario puede negarse a pagar (excepción de incumplimiento)",
+       "emoji": "🚫"
+      },
+      {
+       "id": 2,
+       "causa_id": 2,
+       "text": "El comprador puede reclamar por vicios redhibitorios",
+       "emoji": "💰"
+      },
+      {
+       "id": 3,
+       "causa_id": 3,
+       "text": "El franquiciante puede resolver y exigir cese del uso de la marca",
+       "emoji": "❌"
+      }
+     ]
+    },
+    "n9_ordenar_proceso": {
+     "consigna": "Ordená cómo funciona un contrato de leasing de equipos informáticos:",
+     "pasos_en_orden_correcto": [
+      {
+       "id": 0,
+       "text": "La empresa necesita equipos pero no quiere descapitalizarse",
+       "emoji": "💻"
+      },
+      {
+       "id": 1,
+       "text": "Firma un contrato de leasing con un banco o sociedad de leasing",
+       "emoji": "🏦"
+      },
+      {
+       "id": 2,
+       "text": "El dador adquiere los equipos y los entrega a la empresa (tomador)",
+       "emoji": "📦"
+      },
+      {
+       "id": 3,
+       "text": "La empresa paga un canon mensual durante el plazo pactado",
+       "emoji": "💵"
+      },
+      {
+       "id": 4,
+       "text": "Al final puede comprar los equipos por el valor residual o devolverlos",
+       "emoji": "✅"
+      }
+     ]
+    }
+   },
+   "autochequeo": [
+    {
+     "pregunta": "En la compraventa, ¿cómo se llama la parte que se obliga a pagar el precio en dinero?",
+     "opciones": [
+      "Vendedor",
+      "Comprador",
+      "Locador",
+      "Comitente"
+     ],
+     "correcta": 1,
+     "explicacion": "Según el art. 1123 del CCyC, el vendedor transfiere la propiedad de la cosa y el comprador paga el precio en dinero. Repasá la página 12.",
+     "propuesta": true
+    },
+    {
+     "pregunta": "La palabra “locación” viene del latín “locare”. ¿Qué significa?",
+     "opciones": [
+      "Alquilar",
+      "Comprar",
+      "Prestar",
+      "Colocar"
+     ],
+     "correcta": 3,
+     "explicacion": "El apunte explica que locación viene del latín locare, que significa colocar. Repasá la página 13.",
+     "propuesta": true
+    },
+    {
+     "pregunta": "En un depósito a la vista, como una caja de ahorro, ¿cuándo puede el cliente usar su dinero?",
+     "opciones": [
+      "Cuando quiera",
+      "Solo al terminar un plazo fijo",
+      "Solo una vez por año",
+      "Solo con permiso del BCRA"
+     ],
+     "correcta": 0,
+     "explicacion": "En el depósito a la vista el dinero está disponible cuando el cliente quiera, a diferencia del plazo fijo. Repasá la página 16.",
+     "propuesta": true
+    }
+   ],
+   "reflexion": {
+    "defini_con_tus_palabras": {
+     "conceptos": [
+      {
+       "termino": "Leasing",
+       "pista": "¿Cómo se llama el contrato que mezcla alquiler con opción de comprar al final?",
+       "palabras_clave": [
+        "locación",
+        "uso",
+        "canon",
+        "opción",
+        "compra",
+        "valor",
+        "residual"
+       ],
+       "respuesta_modelo": "Contrato por el cual el dador transfiere al tomador la tenencia de un bien para su uso y goce, contra el pago de un canon, y le da una opción de compra por un precio (art. 1227 CCyC).",
+       "respuesta_modelo_propuesta": true
+      },
+      {
+       "termino": "Franquicia",
+       "pista": "¿Qué contrato permite usar la marca y sistema de negocio de otra empresa?",
+       "palabras_clave": [
+        "marca",
+        "sistema",
+        "know-how",
+        "franquiciante",
+        "franquiciado",
+        "regalías",
+        "probado"
+       ],
+       "respuesta_modelo": "Contrato por el cual el franquiciante otorga al franquiciado el derecho a usar un sistema probado para vender bienes o servicios bajo su marca, con conocimientos técnicos y asistencia continua, a cambio de un canon inicial y regalías.",
+       "respuesta_modelo_propuesta": true
+      },
+      {
+       "termino": "Vicio redhibitorio",
+       "pista": "¿Qué nombre técnico tiene un defecto oculto que tiene la cosa vendida?",
+       "palabras_clave": [
+        "defecto",
+        "oculto",
+        "cosa",
+        "vendedor",
+        "responde",
+        "impropia",
+        "destino"
+       ],
+       "respuesta_modelo": "Defecto oculto de la cosa vendida, que existe al momento de la venta y la hace impropia para su destino. El vendedor debe garantizar por él.",
+       "respuesta_modelo_propuesta": true
+      }
+     ]
+    },
+    "comparador": {
+     "concepto_a": {
+      "nombre": "Locación de Obra",
+      "emoji": "🏗️",
+      "color": "#1E40AF"
+     },
+     "concepto_b": {
+      "nombre": "Locación de Servicios",
+      "emoji": "🔧",
+      "color": "#10B981"
+     },
+     "respuesta_modelo": {
+      "similitudes": [
+       "Se paga una retribución a cambio de un trabajo",
+       "Quien trabaja lo hace en forma independiente, sin subordinación"
+      ],
+      "diferencias_a": [
+       "El contratista promete entregar algo concreto: una casa, un software, un equipo armado",
+       "Se puede pactar por ajuste alzado, por unidad de medida o por coste y costas"
+      ],
+      "diferencias_b": [
+       "El prestador promete su mejor esfuerzo, no el éxito",
+       "Ejemplos: asesoramiento informático, consultoría o clases particulares"
+      ]
+     },
+     "respuesta_modelo_propuesta": true
+    },
+    "pregunta": {
+     "titulo": "¿Quién gana más con la franquicia?",
+     "origen": "adaptada de tu Crítica (Relectura)",
+     "consigna": "Leé este argumento: “En la franquicia gana mucho más el franquiciante que el franquiciado”. En 8 renglones escribí una fortaleza del argumento (qué ventajas tiene el franquiciante), una debilidad (qué gana también el franquiciado) y tu conclusión, proponiendo una cláusula que pondrías en el contrato para que el franquiciado esté más protegido.",
+     "lineas_papel": 8,
+     "rubrica": {
+      "niveles": [
+       "Logrado",
+       "En proceso",
+       "A revisar"
+      ],
+      "puntaje_por_nivel": [
+       2,
+       1,
+       0
+      ],
+      "criterios": [
+       {
+        "criterio": "Fortaleza",
+        "logrado": "Nombra una ventaja del franquiciante con datos del apunte (expande su red sin capital propio, cobra canon y regalías, controla calidad e imagen)",
+        "en_proceso": "Nombra una ventaja sin explicarla",
+        "a_revisar": "No la escribe"
+       },
+       {
+        "criterio": "Debilidad",
+        "logrado": "Muestra qué gana el franquiciado con datos del apunte (marca conocida, sistema probado, capacitación, asistencia)",
+        "en_proceso": "Lo dice en general",
+        "a_revisar": "No la escribe"
+       },
+       {
+        "criterio": "Conclusión y propuesta",
+        "logrado": "Toma posición y propone una cláusula relacionada con lo que analizó",
+        "en_proceso": "Toma posición sin proponer una cláusula clara",
+        "a_revisar": "No concluye"
+       }
+      ],
+      "propuesta": true
+     },
+     "respuesta_modelo": "Fortaleza: el franquiciante expande su red sin invertir capital propio, cobra un canon inicial y regalías periódicas, y mantiene el control sobre la calidad y la imagen. Debilidad: el franquiciado también gana, porque emprende con una marca conocida y un sistema probado, y recibe conocimientos técnicos, manuales, capacitación y asistencia continua. Conclusión: el franquiciante arriesga menos, pero no es un mal negocio para el franquiciado si el contrato fija por escrito qué asistencia y capacitación recibe y cuánto paga de regalías."
+    }
+   },
+   "test_bloque": {
+    "titulo": "Test del bloque B",
+    "instrucciones": "Diez preguntas sobre todo el bloque. Se entrega una sola vez y queda la nota.",
+    "preguntas": [
+     {
+      "pregunta": "Según el apunte, ¿puede el dinero extranjero ser la “cosa” que se vende en una compraventa?",
+      "opciones": [
+       "No, el dinero nunca es una cosa",
+       "Solo si lo autoriza el comprador",
+       "Sí, cuando se vende como tal",
+       "Solo si se firma escritura pública"
+      ],
+      "correcta": 2,
+      "explicacion": "La cosa puede ser mueble o inmueble, y hasta el dinero extranjero se considera cosa cuando se vende como tal. Repasá la página 12.",
+      "propuesta": true,
+      "numero": 1
+     },
+     {
+      "pregunta": "Desde que rige el Código Civil y Comercial (2015), ¿qué pasó con la distinción entre compraventa civil y comercial?",
+      "opciones": [
+       "Ya no existe formalmente, porque el Código unificó la regulación",
+       "Se amplió con un tercer tipo de compraventa mixta",
+       "Quedó en manos de cada provincia argentina",
+       "Solo se mantiene para la venta de inmuebles urbanos"
+      ],
+      "correcta": 0,
+      "explicacion": "El Código unificó la regulación; hoy se habla de compraventa comercial solo cuando se hace con fines de lucro o en una actividad empresarial. Repasá la página 12.",
+      "propuesta": true,
+      "numero": 2
+     },
+     {
+      "pregunta": "En una compraventa con reserva de dominio, ¿quién es dueño de la cosa mientras se pagan las cuotas?",
+      "opciones": [
+       "El comprador, desde que paga la primera cuota",
+       "El banco que financia la compra",
+       "Los dos, por partes iguales",
+       "El vendedor, hasta que el comprador termine de pagar"
+      ],
+      "correcta": 3,
+      "explicacion": "En la reserva de dominio el vendedor mantiene la propiedad hasta el pago total: es una garantía típica de las ventas a plazo. Repasá la página 13.",
+      "propuesta": true,
+      "numero": 3
+     },
+     {
+      "pregunta": "En una compraventa con cláusula de pago contra entrega, ¿cuándo paga el comprador?",
+      "opciones": [
+       "Antes de elegir la cosa",
+       "Al recibir la cosa",
+       "En cuotas mensuales",
+       "Un año después de recibirla"
+      ],
+      "correcta": 1,
+      "explicacion": "En esta modalidad especial el comprador paga en el momento en que recibe la cosa. Repasá la página 13.",
+      "propuesta": true,
+      "numero": 4
+     },
+     {
+      "pregunta": "¿Por qué en la locación de cosas la cosa alquilada tiene que ser no consumible?",
+      "opciones": [
+       "Porque si se consumiera con el uso sería un préstamo",
+       "Porque las cosas consumibles no tienen precio",
+       "Porque solamente se pueden alquilar inmuebles",
+       "Porque la ley prohíbe alquilar cosas muebles"
+      ],
+      "correcta": 0,
+      "explicacion": "La cosa debe ser no consumible, de lo contrario sería préstamo; puede ser mueble o inmueble. Repasá la página 14.",
+      "propuesta": true,
+      "numero": 5
+     },
+     {
+      "pregunta": "En la locación de cosas, ¿a quién le corresponde hacer las reparaciones menores?",
+      "opciones": [
+       "Al locador (dueño)",
+       "Al comitente",
+       "Al locatario (inquilino)",
+       "Al dador"
+      ],
+      "correcta": 2,
+      "explicacion": "El locatario debe conservar la cosa y hacer las reparaciones menores; el locador hace las que no son de uso ordinario. Repasá la página 14.",
+      "propuesta": true,
+      "numero": 6
+     },
+     {
+      "pregunta": "Una fábrica cobra a su cliente según la cantidad de plaquetas que produce. ¿Qué modalidad de locación de obra es?",
+      "opciones": [
+       "Por ajuste alzado",
+       "Por unidad de medida",
+       "Por coste y costas",
+       "Por reserva de dominio"
+      ],
+      "correcta": 1,
+      "explicacion": "En la modalidad por unidad de medida se paga por unidades realizadas: metro cuadrado, línea de código o plaqueta producida. Repasá la página 15.",
+      "propuesta": true,
+      "numero": 7
+     },
+     {
+      "pregunta": "¿Por qué importa distinguir una locación de servicios de una relación laboral?",
+      "opciones": [
+       "Porque solo la locación de servicios paga impuestos",
+       "Porque la relación laboral no tiene ningún contrato",
+       "Porque solo la locación puede hacerse de palabra",
+       "Porque cambian los aportes, la indemnización y las vacaciones"
+      ],
+      "correcta": 3,
+      "explicacion": "Si hay subordinación es relación laboral, regida por la Ley de Contrato de Trabajo, con aportes, indemnización y vacaciones. Repasá la página 15.",
+      "propuesta": true,
+      "numero": 8
+     },
+     {
+      "pregunta": "Una empresa le paga una comisión al banco para tener una suma a su disposición y usarla solo si la necesita. ¿Qué contrato es?",
+      "opciones": [
+       "Depósito a plazo fijo",
+       "Caja de seguridad",
+       "Apertura de crédito",
+       "Préstamo hipotecario"
+      ],
+      "correcta": 2,
+      "explicacion": "En la apertura de crédito el banco tiene el dinero a disposición del cliente, que paga una comisión por el derecho a usarlo. Repasá la página 16.",
+      "propuesta": true,
+      "numero": 9
+     },
+     {
+      "pregunta": "Un distribuidor compra un producto a $100 y lo revende a $150. ¿De dónde sale su ganancia?",
+      "opciones": [
+       "De la diferencia entre el precio de compra y el de reventa",
+       "De un sueldo fijo que le paga el fabricante",
+       "De las regalías que le cobra al fabricante",
+       "De un canon que le pagan los comercios"
+      ],
+      "correcta": 0,
+      "explicacion": "El distribuidor compra para revender y asume el riesgo: gana con la diferencia entre el precio de compra y el de reventa. Repasá la página 18.",
+      "propuesta": true,
+      "numero": 10
+     }
+    ]
+   },
+   "se_desbloquea_con": "a",
+   "orden_papel": {
+    "n1_ordenar_cronologicamente": [
+     4,
+     1,
+     3,
+     2,
+     0
+    ],
+    "n9_ordenar_proceso": [
+     3,
+     0,
+     4,
+     2,
+     1
+    ],
+    "n4_verdadero_falso": [
+     1,
+     3,
+     0,
+     2
+    ],
+    "n5_relacionar_columnas": [
+     1,
+     2,
+     0,
+     3
+    ],
+    "n8_causa_efecto": [
+     1,
+     3,
+     0,
+     2
+    ]
+   }
+  },
+  {
+   "id": "c",
+   "bloque_info": {
+    "id": "c",
+    "emoji": "🏢",
+    "titulo": "BLOQUE C: Sociedades Comerciales",
+    "color": "#EC4899",
+    "paginas": [
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22
+    ]
+   },
+   "actividades": {
+    "n1_ordenar_cronologicamente": {
+     "consigna": "Ordená los pasos para constituir una SRL en Argentina:",
+     "items": [
+      {
+       "id": 0,
+       "text": "Los socios acuerdan formar la sociedad y definen el objeto",
+       "emoji": "🤝"
+      },
+      {
+       "id": 1,
+       "text": "Redactan el contrato social con cláusulas obligatorias",
+       "emoji": "📝"
+      },
+      {
+       "id": 2,
+       "text": "Realizan los aportes de capital comprometidos",
+       "emoji": "💰"
+      },
+      {
+       "id": 3,
+       "text": "Inscriben el contrato en el Registro Público (IGPJ Santa Fe)",
+       "emoji": "🏛️"
+      },
+      {
+       "id": 4,
+       "text": "La sociedad obtiene personalidad jurídica propia",
+       "emoji": "🏢"
+      }
+     ],
+     "orden_correcto": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "n2_clasificador": {
+     "consigna": "Clasificá cada característica según el tipo de sociedad:",
+     "categorias": [
+      {
+       "name": "SRL",
+       "emoji": "🏪",
+       "color": "#10B981"
+      },
+      {
+       "name": "SA",
+       "emoji": "🏢",
+       "color": "#3B82F6"
+      }
+     ],
+     "items": [
+      {
+       "id": 0,
+       "text": "Capital dividido en cuotas sociales",
+       "categoria_correcta": 0
+      },
+      {
+       "id": 1,
+       "text": "Capital dividido en acciones",
+       "categoria_correcta": 1
+      },
+      {
+       "id": 2,
+       "text": "Máximo 50 socios",
+       "categoria_correcta": 0
+      },
+      {
+       "id": 3,
+       "text": "Administrada por un Directorio",
+       "categoria_correcta": 1
+      },
+      {
+       "id": 4,
+       "text": "Administrada por uno o más gerentes",
+       "categoria_correcta": 0
+      },
+      {
+       "id": 5,
+       "text": "Las participaciones se transmiten libremente",
+       "categoria_correcta": 1
+      },
+      {
+       "id": 6,
+       "text": "Ideal para PyMEs y empresas familiares",
+       "categoria_correcta": 0
+      },
+      {
+       "id": 7,
+       "text": "Cotiza en la Bolsa de Valores",
+       "categoria_correcta": 1
+      }
+     ]
+    },
+    "n3_completar_mapa": {
+     "consigna": "Completá los conceptos clave sobre sociedades:",
+     "blanks": [
+      {
+       "id": "b1",
+       "texto_antes": "La sociedad regularmente constituida tiene una personalidad jurídica distinta de los",
+       "respuesta_correcta": "socios",
+       "pista": "S_____"
+      },
+      {
+       "id": "b2",
+       "texto_antes": "En la SRL, la responsabilidad de los socios está limitada al",
+       "respuesta_correcta": "aporte",
+       "pista": "A_____"
+      },
+      {
+       "id": "b3",
+       "texto_antes": "El capital de la Sociedad Anónima está dividido en",
+       "respuesta_correcta": "acciones",
+       "pista": "A_______"
+      },
+      {
+       "id": "b4",
+       "texto_antes": "Cuando los socios usan la sociedad para cometer fraude, los jueces aplican la teoría de la",
+       "respuesta_correcta": "inoponibilidad",
+       "pista": "I_____________"
+      }
+     ]
+    },
+    "n4_verdadero_falso": {
+     "afirmaciones": [
+      {
+       "texto": "Si una SRL fracasa, los acreedores pueden ir contra la casa, el auto y el sueldo personal de los socios",
+       "correcto": false,
+       "explicacion": "Falso. En la SRL la responsabilidad está limitada al aporte. El patrimonio personal queda protegido."
+      },
+      {
+       "texto": "Una sociedad regularmente constituida es una persona jurídica distinta de los socios",
+       "correcto": true,
+       "explicacion": "Verdadero. La sociedad es un nuevo sujeto de derecho con patrimonio, nombre, domicilio y responsabilidad propios."
+      },
+      {
+       "texto": "En la sociedad colectiva los socios responden con todo su patrimonio personal",
+       "correcto": true,
+       "explicacion": "Verdadero. Responden subsidiaria, ilimitada y solidariamente. Por eso casi no se usa hoy."
+      },
+      {
+       "texto": "La SAS (Sociedad por Acciones Simplificada) está pensada especialmente para grandes empresas multinacionales",
+       "correcto": false,
+       "explicacion": "Falso. La SAS está pensada para emprendedores y startups, con constitución online en 24 horas (Ley 27.349)."
+      }
+     ]
+    },
+    "n5_relacionar_columnas": {
+     "pares": [
+      {
+       "izquierda": "Asamblea",
+       "derecha": "Órgano de gobierno de la SA, reúne a accionistas",
+       "emoji": "👥"
+      },
+      {
+       "izquierda": "Directorio",
+       "derecha": "Órgano de administración de la SA",
+       "emoji": "💼"
+      },
+      {
+       "izquierda": "Sindicatura",
+       "derecha": "Órgano de fiscalización que controla la administración",
+       "emoji": "🔍"
+      },
+      {
+       "izquierda": "Gerencia",
+       "derecha": "Órgano de administración de la SRL",
+       "emoji": "🏪"
+      }
+     ]
+    },
+    "n6_palabra_intrusa": {
+     "grupos": [
+      {
+       "pregunta": "¿Cuál NO es un tipo societario regulado por la Ley 19.550?",
+       "emoji": "🏢",
+       "palabras": [
+        {
+         "text": "Sociedad Colectiva",
+         "es_intrusa": false
+        },
+        {
+         "text": "SRL",
+         "es_intrusa": false
+        },
+        {
+         "text": "Fundación",
+         "es_intrusa": true
+        },
+        {
+         "text": "SA",
+         "es_intrusa": false
+        }
+       ],
+       "explicacion": "Fundación es una persona jurídica (CCyC) pero no sociedad comercial. Las sociedades son: Colectiva, Comandita, Capital e Industria, SRL y SA."
+      },
+      {
+       "pregunta": "¿Cuál NO es un atributo de la personalidad jurídica de la sociedad?",
+       "emoji": "⚖️",
+       "palabras": [
+        {
+         "text": "Patrimonio propio",
+         "es_intrusa": false
+        },
+        {
+         "text": "Nombre propio",
+         "es_intrusa": false
+        },
+        {
+         "text": "Edad propia",
+         "es_intrusa": true
+        },
+        {
+         "text": "Domicilio propio",
+         "es_intrusa": false
+        }
+       ],
+       "explicacion": "Edad no es atributo. Los atributos son: nombre, patrimonio, domicilio y capacidad."
+      }
+     ]
+    },
+    "n8_causa_efecto": {
+     "causas": [
+      {
+       "id": 0,
+       "text": "Se constituye regularmente una SRL",
+       "emoji": "🏢"
+      },
+      {
+       "id": 1,
+       "text": "Los socios usan la sociedad para hacer fraude",
+       "emoji": "🚫"
+      },
+      {
+       "id": 2,
+       "text": "La sociedad fracasa y no puede pagar deudas",
+       "emoji": "💸"
+      },
+      {
+       "id": 3,
+       "text": "Una empresa familiar crece y necesita capital de inversores",
+       "emoji": "📈"
+      }
+     ],
+     "efectos": [
+      {
+       "id": 0,
+       "causa_id": 0,
+       "text": "Nace una persona jurídica distinta de los socios, con patrimonio propio",
+       "emoji": "✅"
+      },
+      {
+       "id": 1,
+       "causa_id": 1,
+       "text": "El juez 'corre el velo' y atribuye consecuencias a los socios",
+       "emoji": "⚖️"
+      },
+      {
+       "id": 2,
+       "causa_id": 2,
+       "text": "Los socios pierden solo el aporte, su patrimonio personal queda a salvo",
+       "emoji": "🛡️"
+      },
+      {
+       "id": 3,
+       "causa_id": 3,
+       "text": "Conviene transformar la SRL en SA para emitir acciones",
+       "emoji": "🔄"
+      }
+     ]
+    },
+    "n9_ordenar_proceso": {
+     "consigna": "Ordená los órganos de la Sociedad Anónima según su jerarquía y función:",
+     "pasos_en_orden_correcto": [
+      {
+       "id": 0,
+       "text": "ASAMBLEA DE ACCIONISTAS: órgano de gobierno, toma las decisiones más importantes",
+       "emoji": "👥"
+      },
+      {
+       "id": 1,
+       "text": "Designa al DIRECTORIO en asamblea ordinaria anual",
+       "emoji": "🗳️"
+      },
+      {
+       "id": 2,
+       "text": "DIRECTORIO: órgano de administración, lleva la gestión cotidiana",
+       "emoji": "💼"
+      },
+      {
+       "id": 3,
+       "text": "SINDICATURA: órgano de fiscalización, controla la administración",
+       "emoji": "🔍"
+      },
+      {
+       "id": 4,
+       "text": "Rinde cuentas a la asamblea con el balance anual",
+       "emoji": "📊"
+      }
+     ]
+    }
+   },
+   "autochequeo": [
+    {
+     "pregunta": "La razón social de una sociedad colectiva incluye el nombre de uno o varios socios y la expresión…",
+     "opciones": [
+      "“Sociedad Anónima” o “SA”",
+      "“de Responsabilidad Limitada”",
+      "“por Acciones Simplificada”",
+      "“y compañía” o “y cía.”"
+     ],
+     "correcta": 3,
+     "explicacion": "La razón social de la SC lleva el nombre de uno o varios socios, “y compañía” y “Sociedad Colectiva” o “SC”. Repasá la página 23.",
+     "propuesta": true
+    },
+    {
+     "pregunta": "Según el apunte, ¿qué es la Sociedad Anónima?",
+     "opciones": [
+      "La sociedad de personas por excelencia",
+      "Una sociedad sin capital propio",
+      "La sociedad de capital por excelencia",
+      "Una sociedad de socios industriales"
+     ],
+     "correcta": 2,
+     "explicacion": "La SA es la sociedad de capital por excelencia, elegida por las grandes empresas y las que necesitan reunir grandes capitales. Repasá la página 25.",
+     "propuesta": true
+    },
+    {
+     "pregunta": "Según el cuadro comparativo, ¿cuál es el uso típico de la SA?",
+     "opciones": [
+      "Empresas grandes y que cotizan",
+      "Negocios familiares pequeños",
+      "Juntar capital con know-how",
+      "Inversores pasivos y activos"
+     ],
+     "correcta": 0,
+     "explicacion": "En el cuadro, la SA aparece para empresas grandes y con cotización; la SC, para negocios familiares pequeños. Repasá la página 26.",
+     "propuesta": true
+    }
+   ],
+   "reflexion": {
+    "defini_con_tus_palabras": {
+     "conceptos": [
+      {
+       "termino": "Personalidad jurídica",
+       "pista": "¿Qué atributo hace que la sociedad sea un sujeto distinto de los socios?",
+       "palabras_clave": [
+        "sujeto",
+        "distinto",
+        "socios",
+        "patrimonio",
+        "propio",
+        "obligaciones",
+        "derechos"
+       ],
+       "respuesta_modelo": "Atributo por el cual la sociedad regularmente constituida es un sujeto de derecho distinto de sus socios, con nombre, patrimonio, domicilio y capacidad propios.",
+       "respuesta_modelo_propuesta": true
+      },
+      {
+       "termino": "Inoponibilidad de la personalidad jurídica",
+       "pista": "¿Qué pasa cuando los socios usan la sociedad para hacer fraude?",
+       "palabras_clave": [
+        "fraude",
+        "velo",
+        "correr",
+        "socios",
+        "responsables",
+        "abuso",
+        "directamente"
+       ],
+       "respuesta_modelo": "Técnica por la cual los jueces desconocen la personalidad de la sociedad (“corren el velo”) cuando se la usa para fines ajenos a su objeto, encubrir ilícitos o frustrar derechos de terceros, y atribuyen las consecuencias a los socios o controlantes (art. 54 LGS).",
+       "respuesta_modelo_propuesta": true
+      },
+      {
+       "termino": "Sociedad Anónima",
+       "pista": "¿Qué tipo societario tiene su capital dividido en acciones?",
+       "palabras_clave": [
+        "acciones",
+        "accionistas",
+        "limitada",
+        "capital",
+        "directorio",
+        "asamblea",
+        "transmisible"
+       ],
+       "respuesta_modelo": "Sociedad de capital por excelencia, con el capital dividido en acciones fácilmente transmisibles; los accionistas limitan su responsabilidad a las acciones suscriptas. Se organiza con asamblea, directorio y sindicatura.",
+       "respuesta_modelo_propuesta": true
+      }
+     ]
+    },
+    "comparador": {
+     "concepto_a": {
+      "nombre": "SRL",
+      "emoji": "🏪",
+      "color": "#10B981"
+     },
+     "concepto_b": {
+      "nombre": "SA",
+      "emoji": "🏢",
+      "color": "#3B82F6"
+     },
+     "respuesta_modelo": {
+      "similitudes": [
+       "Protegen el patrimonio personal: cada socio arriesga lo que aportó",
+       "Son personas jurídicas distintas de sus socios, con patrimonio propio"
+      ],
+      "diferencias_a": [
+       "Su denominación lleva “SRL” y puede incluir el nombre de los socios",
+       "Es la preferida por las PyMEs, con 2 a 50 socios"
+      ],
+      "diferencias_b": [
+       "Su nombre puede ser de fantasía, seguido de “SA”, y sus acciones pueden cotizar en bolsa",
+       "La ley le exige un capital mínimo y la eligen las grandes empresas"
+      ]
+     },
+     "respuesta_modelo_propuesta": true
+    },
+    "pregunta": {
+     "titulo": "Tribunal: aceptar todo o no usar el servicio",
+     "origen": "adaptada de tu Tribunal (Relectura)",
+     "consigna": "Debate: “Los contratos de adhesión (telefonía, bancos, redes sociales) deberían prohibirse porque el consumidor no negocia nada”. Pensá en la última vez que tocaste “Acepto” en una aplicación o en un contrato de internet o de celular. Elegí un rol: A favor de prohibirlos, En contra (mantenerlos) o Posición equilibrada. Escribí dos argumentos y usá como evidencia algo del apunte, por ejemplo la diferencia entre contratos de adhesión y paritarios, la protección de los contratos de consumo o las reglas de los contratos bancarios.",
+     "roles": [
+      {
+       "id": "fiscal",
+       "emoji": "🚫",
+       "label": "A favor de prohibir",
+       "color": "#DC2626",
+       "desc": "Argumentá por qué estos contratos vulneran el consentimiento real y deberían prohibirse o regularse mucho más."
+      },
+      {
+       "id": "defensa",
+       "emoji": "✅",
+       "label": "A favor de mantenerlos",
+       "color": "#10B981",
+       "desc": "Argumentá por qué son necesarios para el comercio masivo y la Ley de Defensa del Consumidor ya protege lo suficiente."
+      },
+      {
+       "id": "juez",
+       "emoji": "🤝",
+       "label": "Posición equilibrada",
+       "color": "#3B82F6",
+       "desc": "Proponé qué se debería mejorar manteniendo los contratos de adhesión pero protegiendo más al consumidor."
+      }
+     ],
+     "lineas_papel": 8,
+     "rubrica": {
+      "niveles": [
+       "Logrado",
+       "En proceso",
+       "A revisar"
+      ],
+      "puntaje_por_nivel": [
+       2,
+       1,
+       0
+      ],
+      "criterios": [
+       {
+        "criterio": "Rol claro",
+        "logrado": "Dice qué rol eligió y lo sostiene",
+        "en_proceso": "El rol se entiende a medias",
+        "a_revisar": "No elige rol"
+       },
+       {
+        "criterio": "Dos argumentos",
+        "logrado": "Escribe dos argumentos distintos",
+        "en_proceso": "Escribe uno solo",
+        "a_revisar": "No argumenta"
+       },
+       {
+        "criterio": "Evidencia del apunte",
+        "logrado": "Usa un dato del apunte (adhesión y paritarios, Ley 24.240, transparencia, forma escrita, información al cliente bancario)",
+        "en_proceso": "Menciona el apunte sin un dato concreto",
+        "a_revisar": "No usa evidencia"
+       }
+      ],
+      "propuesta": true
+     },
+     "respuesta_modelo": "Rol: en contra de prohibirlos. 1) Los contratos de adhesión son los que permiten que bancos, telefonía y servicios públicos atiendan a millones de personas: sería imposible negociar cláusula por cláusula como en un contrato paritario. 2) El cliente no queda sin protección: los contratos de consumo están protegidos por la Ley 24.240 y por el CCyC, y en los bancarios el banco tiene que informar el costo total (CFT, TNA y comisiones), celebrarlos por escrito y entregar copia. Por eso conviene mantenerlos y controlar que se cumplan esas reglas."
+    }
+   },
+   "test_bloque": {
+    "titulo": "Test del bloque C",
+    "instrucciones": "Diez preguntas sobre todo el bloque. Se entrega una sola vez y queda la nota.",
+    "preguntas": [
+     {
+      "pregunta": "Según el art. 1° de la Ley General de Sociedades, ¿qué es esencial para que haya sociedad?",
+      "opciones": [
+       "Que haya por lo menos diez socios fundadores inscriptos",
+       "Que la sociedad cotice sus acciones en la bolsa",
+       "Que todos los socios administren juntos la empresa",
+       "Que los socios participen de los beneficios y soporten las pérdidas"
+      ],
+      "correcta": 3,
+      "explicacion": "La participación en beneficios y pérdidas es esencial: sin ella no hay sociedad. Repasá la página 21.",
+      "propuesta": true,
+      "numero": 1
+     },
+     {
+      "pregunta": "Una sociedad actúa frente a terceros con su denominación o razón social. ¿Qué consecuencia de la personalidad jurídica es esa?",
+      "opciones": [
+       "Domicilio propio",
+       "Nombre propio",
+       "Patrimonio propio",
+       "Capacidad propia"
+      ],
+      "correcta": 1,
+      "explicacion": "Por tener nombre propio, la sociedad actúa con su denominación o razón social. Repasá la página 22.",
+      "propuesta": true,
+      "numero": 2
+     },
+     {
+      "pregunta": "¿Qué documento reúne el acuerdo entre los socios, con su denominación, domicilio, objeto y capital?",
+      "opciones": [
+       "El balance anual",
+       "La factura de los aportes",
+       "El contrato social o estatuto",
+       "El acta del directorio"
+      ],
+      "correcta": 2,
+      "explicacion": "El contrato social o estatuto es el acuerdo entre los socios y es uno de los requisitos para constituir la sociedad. Repasá la página 22.",
+      "propuesta": true,
+      "numero": 3
+     },
+     {
+      "pregunta": "En la sociedad colectiva, ¿qué capital mínimo exige la ley?",
+      "opciones": [
+       "No hay mínimo legal",
+       "El mismo que la SA",
+       "Cincuenta cuotas sociales",
+       "Una acción por socio"
+      ],
+      "correcta": 0,
+      "explicacion": "Entre las características de la SC, el apunte señala que no tiene capital mínimo legal. Repasá la página 23.",
+      "propuesta": true,
+      "numero": 4
+     },
+     {
+      "pregunta": "En la sociedad en comandita simple, ¿qué socios responden solo hasta su aporte y no participan en la administración?",
+      "opciones": [
+       "Los comanditados",
+       "Los industriales",
+       "Los capitalistas",
+       "Los comanditarios"
+      ],
+      "correcta": 3,
+      "explicacion": "Los comanditarios tienen responsabilidad limitada al aporte y no administran; los comanditados responden como en la colectiva. Repasá la página 23.",
+      "propuesta": true,
+      "numero": 5
+     },
+     {
+      "pregunta": "En la sociedad de capital e industria, ¿cómo responden los socios capitalistas?",
+      "opciones": [
+       "En forma ilimitada y solidaria, como los colectivos",
+       "Solo hasta las ganancias que no cobraron",
+       "Solo hasta el monto de su aporte",
+       "No responden por las deudas sociales"
+      ],
+      "correcta": 0,
+      "explicacion": "Los capitalistas aportan dinero o bienes y responden como los socios colectivos; los industriales, hasta las ganancias no percibidas. Repasá la página 24.",
+      "propuesta": true,
+      "numero": 6
+     },
+     {
+      "pregunta": "¿Por qué se dice que la SRL tiene un “carácter cerrado”?",
+      "opciones": [
+       "Porque no puede tener más de dos socios",
+       "Porque el contrato puede limitar la libre transmisión de las cuotas",
+       "Porque no puede contratar con terceros",
+       "Porque no se inscribe en ningún registro"
+      ],
+      "correcta": 1,
+      "explicacion": "La cesión de cuotas está más restringida que en la SA, y eso preserva el carácter cerrado de la SRL. Repasá la página 24.",
+      "propuesta": true,
+      "numero": 7
+     },
+     {
+      "pregunta": "Según el apunte, ¿para qué emprendimientos es ideal la SRL?",
+      "opciones": [
+       "Grandes empresas que cotizan sus acciones en la bolsa",
+       "Negocios donde un socio solo aporta su trabajo",
+       "Emprendimientos medianos, como estudios técnicos o empresas familiares",
+       "Empresas de un único socio sin otros integrantes"
+      ],
+      "correcta": 2,
+      "explicacion": "La SRL es ideal para emprendimientos medianos: estudios técnicos, empresas familiares y servicios profesionales. Repasá la página 24.",
+      "propuesta": true,
+      "numero": 8
+     },
+     {
+      "pregunta": "¿En qué se diferencian las acciones ordinarias de las preferidas?",
+      "opciones": [
+       "Las ordinarias no tienen voto; las preferidas dan un voto cada una",
+       "Las ordinarias dan un voto cada una; las preferidas, privilegios económicos",
+       "Las ordinarias no se pueden vender; las preferidas se venden libremente",
+       "Las ordinarias son propias de la SRL; las preferidas, de la SA"
+      ],
+      "correcta": 1,
+      "explicacion": "Las acciones ordinarias tienen un voto cada una y las preferidas tienen privilegios económicos pero generalmente sin voto. Repasá la página 25.",
+      "propuesta": true,
+      "numero": 9
+     },
+     {
+      "pregunta": "En la SA, ¿qué órgano aprueba los balances, designa a los directores y modifica el estatuto?",
+      "opciones": [
+       "El directorio",
+       "La sindicatura",
+       "La gerencia",
+       "La asamblea de accionistas"
+      ],
+      "correcta": 3,
+      "explicacion": "La asamblea de accionistas es el órgano de gobierno y toma las decisiones más importantes. Repasá la página 25.",
+      "propuesta": true,
+      "numero": 10
+     }
+    ]
+   },
+   "se_desbloquea_con": "b",
+   "orden_papel": {
+    "n1_ordenar_cronologicamente": [
+     2,
+     3,
+     1,
+     4,
+     0
+    ],
+    "n9_ordenar_proceso": [
+     4,
+     0,
+     3,
+     1,
+     2
+    ],
+    "n4_verdadero_falso": [
+     3,
+     0,
+     1,
+     2
+    ],
+    "n5_relacionar_columnas": [
+     1,
+     2,
+     0,
+     3
+    ],
+    "n8_causa_efecto": [
+     1,
+     3,
+     2,
+     0
+    ]
+   }
+  }
+ ],
+ "reflexion_integradora_opcional": {
+  "origen": "tu Tesis (Relectura)",
+  "consigna": "Redactá una tesis sobre: '¿Conviene constituir una SRL desde el inicio de un emprendimiento técnico o conviene operar a nombre personal y formalizar después?'. Usá ejemplos concretos (limitación de responsabilidad, costos, formalidades). Tu tesis debe tener: 1) Posición clara, 2) Tres argumentos con ejemplos, 3) Consideración de la postura contraria, 4) Conclusión."
+ },
+ "autotest_final": {
+  "titulo": "Autotest final",
+  "instrucciones": "Veinte preguntas de toda la unidad para practicar antes de la prueba final. Te dice al instante si está bien, y podés repetirlo las veces que quieras.",
+  "preguntas": [
+   {
+    "pregunta": "Agarrás un paquete de galletitas de la góndola y lo pagás en la caja sin decir nada. ¿Cómo manifestaste tu consentimiento?",
+    "opciones": [
+     "Por la conducta",
+     "Por escritura pública",
+     "Por un instrumento privado firmado",
+     "No hubo consentimiento"
+    ],
+    "correcta": 0,
+    "explicacion": "El consentimiento puede expresarse por escrito, oralmente, por gestos o incluso por la conducta, como tomar la mercadería y pagarla. Repasá la página 4.",
+    "propuesta": true,
+    "numero": 1
+   },
+   {
+    "pregunta": "¿Cuál de estos caracteres corresponde a la compraventa?",
+    "opciones": [
+     "Real: nace recién con la entrega de la cosa",
+     "Gratuito: solo una parte hace un sacrificio",
+     "Consensual: nace con el solo consentimiento",
+     "Aleatorio: la ganancia depende del azar"
+    ],
+    "correcta": 2,
+    "explicacion": "La compraventa es bilateral, onerosa, conmutativa y consensual: no requiere la entrega para nacer. Repasá la página 12.",
+    "propuesta": true,
+    "numero": 2
+   },
+   {
+    "pregunta": "Según el apunte, desde la reforma de 2015, ¿en qué tipos societarios se admite la sociedad unipersonal?",
+    "opciones": [
+     "En la SRL y en la Sociedad Colectiva",
+     "En la SAS y en la SA",
+     "En la Comandita Simple y la Colectiva",
+     "En la de Capital e Industria y la SRL"
+    ],
+    "correcta": 1,
+    "explicacion": "Antes se exigían dos o más socios; desde 2015 algunos tipos, como la SAS y la SA, admiten un solo socio. Repasá la página 21.",
+    "propuesta": true,
+    "numero": 3
+   },
+   {
+    "pregunta": "Dos personas firman una “compraventa” que en realidad sirve para ocultar un soborno. ¿Qué pasa con ese contrato?",
+    "opciones": [
+     "Es válido porque hubo consentimiento",
+     "Es anulable por error de una parte",
+     "Se resuelve por incumplimiento",
+     "Es nulo por causa ilícita"
+    ],
+    "correcta": 3,
+    "explicacion": "La causa del contrato tiene que ser lícita; si el fin real es ocultar un soborno, el contrato es nulo. Repasá la página 5.",
+    "propuesta": true,
+    "numero": 4
+   },
+   {
+    "pregunta": "¿Qué contrato bancario permite usar cheques y es la cuenta típica de las empresas?",
+    "opciones": [
+     "La caja de seguridad",
+     "El depósito a plazo fijo",
+     "La cuenta corriente bancaria",
+     "La apertura de crédito"
+    ],
+    "correcta": 2,
+    "explicacion": "En la cuenta corriente el banco presta un servicio de caja, registra ingresos y egresos y permite usar cheques. Repasá la página 16.",
+    "propuesta": true,
+    "numero": 5
+   },
+   {
+    "pregunta": "Una SRL le inicia un juicio a un cliente que no le pagó. ¿Qué consecuencia de la personalidad jurídica le permite hacerlo?",
+    "opciones": [
+     "Su capacidad propia",
+     "Su domicilio propio",
+     "La responsabilidad ilimitada de los socios",
+     "El patrimonio personal de los socios"
+    ],
+    "correcta": 0,
+    "explicacion": "Por su capacidad propia, la sociedad puede contratar, ser titular de derechos y obligaciones, demandar y ser demandada. Repasá la página 22.",
+    "propuesta": true,
+    "numero": 6
+   },
+   {
+    "pregunta": "Alguien dona un terreno con la obligación de construir una capilla. Esa obligación accesoria es un…",
+    "opciones": [
+     "Plazo",
+     "Precio",
+     "Vicio",
+     "Cargo"
+    ],
+    "correcta": 3,
+    "explicacion": "El cargo es una obligación accesoria impuesta a una de las partes, como construir una capilla en el terreno donado. Repasá la página 5.",
+    "propuesta": true,
+    "numero": 7
+   },
+   {
+    "pregunta": "Si pagás solo una parte del resumen de tu tarjeta de crédito, ¿qué pasa con el resto?",
+    "opciones": [
+     "El banco perdona el saldo",
+     "Pagás interés sobre el saldo",
+     "El comercio te devuelve la diferencia",
+     "Queda congelado sin costo"
+    ],
+    "correcta": 1,
+    "explicacion": "La tarjeta da un crédito rotativo: se paga total o parcialmente, y si es parcial se paga interés sobre el saldo. Repasá la página 17.",
+    "propuesta": true,
+    "numero": 8
+   },
+   {
+    "pregunta": "¿Con qué otro nombre se conoce la teoría de la inoponibilidad de la personalidad jurídica?",
+    "opciones": [
+     "Teoría del descorrimiento del velo",
+     "Teoría de la imprevisión",
+     "Principio pacta sunt servanda",
+     "Excepción de incumplimiento"
+    ],
+    "correcta": 0,
+    "explicacion": "Cuando los jueces corren el velo societario ante un fraude se habla de teoría de la inoponibilidad o del descorrimiento del velo. Repasá la página 22.",
+    "propuesta": true,
+    "numero": 9
+   },
+   {
+    "pregunta": "¿Qué norma da una protección especial a los contratos de consumo, junto con los arts. 1092 a 1122 del CCyC?",
+    "opciones": [
+     "La Ley General de Sociedades (Ley 19.550)",
+     "La Ley de Tarjetas de Crédito (Ley 25.065)",
+     "La Ley de Defensa del Consumidor (Ley 24.240)",
+     "La Ley de Contrato de Trabajo"
+    ],
+    "correcta": 2,
+    "explicacion": "Los contratos de consumo, entre un consumidor y un proveedor profesional, están protegidos por la Ley 24.240 y el CCyC. Repasá la página 7.",
+    "propuesta": true,
+    "numero": 10
+   },
+   {
+    "pregunta": "Según el apunte, ¿qué beneficio obtiene el franquiciante con la franquicia?",
+    "opciones": [
+     "Cobra un sueldo fijo al franquiciado",
+     "Se queda con la propiedad del local",
+     "Deja de controlar la calidad y la imagen",
+     "Expande su red sin invertir capital propio"
+    ],
+    "correcta": 3,
+    "explicacion": "El franquiciado pone el capital y abre el local, y así el franquiciante amplía su red sin invertir capital propio. Repasá la página 18.",
+    "propuesta": true,
+    "numero": 11
+   },
+   {
+    "pregunta": "En una sociedad colectiva, un acreedor le reclama toda la deuda a uno solo de los socios. ¿Puede hacerlo?",
+    "opciones": [
+     "No, cada socio paga solo su parte",
+     "Sí, porque la responsabilidad de los socios es solidaria",
+     "No, solo puede reclamarle a la sociedad",
+     "Sí, pero solo hasta el monto de su aporte"
+    ],
+    "correcta": 1,
+    "explicacion": "Por la solidaridad, el acreedor puede reclamar el total a uno solo, que después arregla con los demás socios. Repasá la página 23.",
+    "propuesta": true,
+    "numero": 12
+   },
+   {
+    "pregunta": "Por una crisis extraordinaria e imprevisible, cumplir el contrato se vuelve excesivamente caro para una parte. ¿Qué puede pedir?",
+    "opciones": [
+     "La revocación por ingratitud de la otra parte",
+     "La nulidad por falta de capacidad",
+     "La resolución o la adecuación del contrato",
+     "Nada, porque lo pactado no admite excepciones"
+    ],
+    "correcta": 2,
+    "explicacion": "Es la teoría de la imprevisión (art. 1091 CCyC), una excepción al principio de obligatoriedad. Repasá la página 9.",
+    "propuesta": true,
+    "numero": 13
+   },
+   {
+    "pregunta": "Según el art. 1502 del CCyC, ¿cómo actúa el concesionario frente a terceros?",
+    "opciones": [
+     "En nombre y por cuenta propia",
+     "En nombre y por cuenta del concedente",
+     "Como empleado del concedente",
+     "Como socio del concedente"
+    ],
+    "correcta": 0,
+    "explicacion": "El concesionario actúa en nombre y por cuenta propia y pone su organización para comercializar lo que provee el concedente. Repasá la página 18.",
+    "propuesta": true,
+    "numero": 14
+   },
+   {
+    "pregunta": "Un grupo de socios quiere una empresa en la que los inversores puedan entrar y salir con facilidad. ¿Qué rasgo de la SA les sirve?",
+    "opciones": [
+     "Sus cuotas tienen la cesión restringida",
+     "Sus acciones se transmiten libremente",
+     "Su máximo es de cincuenta socios",
+     "Sus socios responden en forma ilimitada"
+    ],
+    "correcta": 1,
+    "explicacion": "Las acciones de la SA se transmiten libremente, lo que da agilidad para entrar y salir; es la gran diferencia con la SRL. Repasá la página 25.",
+    "propuesta": true,
+    "numero": 15
+   },
+   {
+    "pregunta": "Un cliente deja sin efecto su contrato de servicios avisando con anticipación, como lo permite el contrato. ¿Qué es?",
+    "opciones": [
+     "Una resolución por incumplimiento",
+     "Una nulidad",
+     "Una revocación por ingratitud",
+     "Una rescisión unilateral"
+    ],
+    "correcta": 3,
+    "explicacion": "La rescisión unilateral la hace una parte sola cuando la ley o el contrato lo autorizan, sin necesidad de incumplimiento. Repasá la página 10.",
+    "propuesta": true,
+    "numero": 16
+   },
+   {
+    "pregunta": "Una empresa vende sus propios servidores a una sociedad de leasing y al mismo tiempo los toma en leasing. ¿Cómo se llama esto?",
+    "opciones": [
+     "Lease-back o retroleasing",
+     "Leasing operativo",
+     "Leasing financiero",
+     "Concesión"
+    ],
+    "correcta": 0,
+    "explicacion": "En el lease-back la empresa vende un bien propio y lo toma en leasing: es una forma de financiarse con sus propios bienes. Repasá la página 20.",
+    "propuesta": true,
+    "numero": 17
+   },
+   {
+    "pregunta": "Según el apunte, ¿por qué la sociedad colectiva se usa poco en la actualidad?",
+    "opciones": [
+     "Porque exige un capital mínimo muy alto",
+     "Porque no puede tener nombre propio",
+     "Porque la ley prohíbe crear nuevas",
+     "Por la dura responsabilidad que asumen los socios"
+    ],
+    "correcta": 3,
+    "explicacion": "Los socios responden en forma subsidiaria, ilimitada y solidaria; por eso se usa solo en negocios familiares con alta confianza. Repasá la página 23.",
+    "propuesta": true,
+    "numero": 18
+   },
+   {
+    "pregunta": "Según el cuadro mental del apunte, ¿qué modo de extinción corresponde a un “vicio de origen”?",
+    "opciones": [
+     "La rescisión",
+     "La resolución",
+     "La nulidad",
+     "La revocación"
+    ],
+    "correcta": 2,
+    "explicacion": "El cuadro mental resume: rescisión es acuerdo, resolución es incumplimiento, revocación es decisión autorizada por ley y nulidad es vicio de origen. Repasá la página 11.",
+    "propuesta": true,
+    "numero": 19
+   },
+   {
+    "pregunta": "Un consultor informático asesoró todos los meses con la diligencia esperable, pero el problema del cliente sigue. ¿Cumplió su contrato?",
+    "opciones": [
+     "No, porque toda locación garantiza un resultado",
+     "Sí, porque en la locación de servicios no se garantiza un resultado",
+     "No, porque tendría que devolver lo cobrado",
+     "Sí, pero solo si el cliente rescindió antes"
+    ],
+    "correcta": 1,
+    "explicacion": "La locación de servicios genera una obligación de medios: si puso la diligencia esperable, cumplió aunque el problema persista. Repasá la página 15.",
+    "propuesta": true,
+    "numero": 20
+   }
+  ]
+ },
+ "prueba_final": {
+  "titulo": "Prueba final de la unidad",
+  "instrucciones": "Marcá una sola opción por pregunta en la hoja de respuestas. Rellená el círculo completo.",
+  "opciones_por_pregunta": 4,
+  "puntaje_por_pregunta": 1,
+  "clave": "BBCBCBCDADDAACD",
+  "preguntas": [
+   {
+    "pregunta": "¿Cuáles son los cuatro elementos esenciales del contrato?",
+    "opciones": [
+     "Forma, plazo, condición y cargo",
+     "Consentimiento, capacidad, objeto y causa",
+     "Oferta, aceptación, firma y testigos",
+     "Vendedor, comprador, cosa y precio"
+    ],
+    "correcta": 1,
+    "explicacion": "Los cuatro elementos esenciales son consentimiento, capacidad, objeto y causa. Sin alguno, no hay contrato válido.",
+    "origen": "tu autotest",
+    "numero": 1
+   },
+   {
+    "pregunta": "En la locación de obra, lo que se garantiza es:",
+    "opciones": [
+     "El esfuerzo y la diligencia",
+     "El resultado concreto (la obra terminada)",
+     "El tiempo dedicado",
+     "Solo la calidad de los materiales"
+    ],
+    "correcta": 1,
+    "explicacion": "La locación de obra es obligación de resultado: el contratista garantiza entregar la obra terminada según especificaciones.",
+    "origen": "tu autotest",
+    "numero": 2
+   },
+   {
+    "pregunta": "¿Cuál es la principal diferencia entre rescisión y resolución?",
+    "opciones": [
+     "No hay ninguna diferencia",
+     "Rescisión la decide el juez; resolución las partes",
+     "Rescisión: por acuerdo sin culpa. Resolución: por incumplimiento",
+     "Resolución es voluntaria; rescisión obligatoria"
+    ],
+    "correcta": 2,
+    "explicacion": "Rescisión: extinción por acuerdo o decisión unilateral sin culpa. Resolución: consecuencia del incumplimiento.",
+    "origen": "tu autotest",
+    "numero": 3
+   },
+   {
+    "pregunta": "En la SRL, los socios responden:",
+    "opciones": [
+     "Con todo su patrimonio personal",
+     "Hasta el monto de su aporte",
+     "Solo si son gerentes",
+     "Por las deudas de los otros socios también"
+    ],
+    "correcta": 1,
+    "explicacion": "Responsabilidad limitada al aporte realizado. Patrimonio personal queda protegido. Razón por la que se elige para PyMEs.",
+    "origen": "tu autotest",
+    "numero": 4
+   },
+   {
+    "pregunta": "¿Qué contrato combina locación con opción de compra?",
+    "opciones": [
+     "Franquicia",
+     "Concesión",
+     "Leasing",
+     "Distribución"
+    ],
+    "correcta": 2,
+    "explicacion": "Leasing: herramienta financiera que permite usar un bien pagando canon mensual y comprarlo al final por valor residual.",
+    "origen": "tu autotest",
+    "numero": 5
+   },
+   {
+    "pregunta": "La 'inoponibilidad de la personalidad jurídica' significa que:",
+    "opciones": [
+     "La sociedad no puede ser demandada nunca",
+     "Cuando hay fraude, los jueces pueden hacer responsables a los socios directamente",
+     "Los socios siempre responden con su patrimonio",
+     "La sociedad no tiene patrimonio propio"
+    ],
+    "correcta": 1,
+    "explicacion": "Cuando hay fraude, los jueces aplican el art. 54 LGS y 'corren el velo': atribuyen consecuencias a los socios.",
+    "origen": "tu autotest",
+    "numero": 6
+   },
+   {
+    "pregunta": "El capital de una SA está dividido en:",
+    "opciones": [
+     "Cuotas sociales",
+     "Partes de interés",
+     "Acciones",
+     "Bonos"
+    ],
+    "correcta": 2,
+    "explicacion": "Capital en acciones (fácilmente transmisibles). Diferencia más grande con SRL (cuotas sociales, más restringidas).",
+    "origen": "tu autotest",
+    "numero": 7
+   },
+   {
+    "pregunta": "Si encargás un sistema de software 'a medida' a un desarrollador, estás celebrando una:",
+    "opciones": [
+     "Compraventa",
+     "Donación",
+     "Locación de servicios",
+     "Locación de obra"
+    ],
+    "correcta": 3,
+    "explicacion": "Locación de obra: se contrata el resultado (sistema funcionando). Si no funciona, hay incumplimiento aunque se haya trabajado muchas horas.",
+    "origen": "tu autotest",
+    "numero": 8
+   },
+   {
+    "pregunta": "¿Qué significa que el consentimiento sea 'libre y consciente'?",
+    "opciones": [
+     "Que no fue arrancado por violencia, engaño o error",
+     "Que ambas partes tengan el mismo dinero",
+     "Que está firmado por un escribano",
+     "Que el contrato está escrito en papelería oficial"
+    ],
+    "correcta": 0,
+    "explicacion": "Consentimiento libre: sin violencia o amenaza. Consciente: sin engaño o error. Si falta, el contrato es anulable.",
+    "origen": "tu autotest",
+    "numero": 9
+   },
+   {
+    "pregunta": "La garantía por vicios redhibitorios en una compraventa significa que:",
+    "opciones": [
+     "El vendedor responde si el comprador es desplazado por un tercero",
+     "La venta es nula automáticamente",
+     "El comprador no puede devolver la cosa",
+     "El vendedor responde por defectos ocultos que tenga la cosa"
+    ],
+    "correcta": 3,
+    "explicacion": "Vicio redhibitorio: defecto oculto que hace la cosa impropia para su destino. El vendedor debe responder.",
+    "origen": "tu autotest",
+    "numero": 10
+   },
+   {
+    "pregunta": "¿Cuántos socios como máximo puede tener una SRL?",
+    "opciones": [
+     "2",
+     "10",
+     "25",
+     "50"
+    ],
+    "correcta": 3,
+    "explicacion": "SRL: mínimo 2, máximo 50 socios. Arriba de 50, pasa a ser SA o debe cambiar de forma.",
+    "origen": "tu autotest",
+    "numero": 11
+   },
+   {
+    "pregunta": "El contrato de franquicia requiere que el franquiciado pague al franquiciante:",
+    "opciones": [
+     "Un canon inicial ('fee') y regalías periódicas ('royalties')",
+     "Un salario mensual",
+     "Solo si la franquicia es exitosa",
+     "El dinero corre por cuenta del banco"
+    ],
+    "correcta": 0,
+    "explicacion": "Franquicia: el franquiciado le paga al franquiciante un canon inicial (por adquirir los derechos) y regalías periódicas (un porcentaje de las ventas). Repasá la página 17.",
+    "origen": "tu autotest",
+    "numero": 12,
+    "corregida": "2026-12-21: decía que pagaba el franquiciante"
+   },
+   {
+    "pregunta": "Si una persona menor de edad firma un contrato sin autorización, el contrato es:",
+    "opciones": [
+     "Anulable, porque falta un elemento esencial (capacidad)",
+     "Válido, porque la ley presume la intención de las partes",
+     "Nulo desde el origen, sin posibilidad de ratificación",
+     "Válido solo si es por escrito"
+    ],
+    "correcta": 0,
+    "explicacion": "Anulable por falta de capacidad (elemento esencial). El menor puede confirmarlo cuando es mayor, o los padres pueden impugnarlo.",
+    "origen": "tu autotest",
+    "numero": 13
+   },
+   {
+    "pregunta": "¿Cuál es el principio fundamental que soporta toda la teoría del contrato?",
+    "opciones": [
+     "La igualdad de partes ante la ley",
+     "La protección del consumidor",
+     "'Pacta sunt servanda': los pactos deben cumplirse",
+     "El Estado siempre puede anular contratos"
+    ],
+    "correcta": 2,
+    "explicacion": "'Pacta sunt servanda' (Derecho Romano): lo acordado por las partes es obligatorio como si fuera ley. Base de la seguridad jurídica.",
+    "origen": "tu autotest",
+    "numero": 14
+   },
+   {
+    "pregunta": "Una SA tiene un órgano de gobierno (la Asamblea), un órgano de administración (Directorio) y un órgano de fiscalización. ¿Cómo se llama este último?",
+    "opciones": [
+     "Gerencia",
+     "Consejo",
+     "Auditoría",
+     "Sindicatura"
+    ],
+    "correcta": 3,
+    "explicacion": "Sindicatura: órgano de fiscalización de la SA. Controla la administración del directorio y rinde al cuerpo accionario.",
+    "origen": "tu autotest",
+    "numero": 15
+   }
+  ]
+ },
+ "repaso_vf_en_linea": [],
+ "senales": {
+  "conceptos_clave": [
+   {
+    "termino": "Contrato",
+    "emoji": "📝",
+    "color": "#1E40AF",
+    "definicion": "Acto jurídico mediante el cual dos o más partes manifiestan su consentimiento para crear, regular, modificar, transferir o extinguir relaciones jurídicas patrimoniales.",
+    "importancia": "Sin entender qué es un contrato no se puede operar en negocios. Cada compra, alquiler, contratación de servicio o aceptación de app es un contrato. Es la 'gramática' de la economía."
+   },
+   {
+    "termino": "Leasing",
+    "emoji": "💼",
+    "color": "#F59E0B",
+    "definicion": "Contrato por el cual el dador transfiere al tomador la tenencia de un bien a cambio de un canon, dándole opción de compra al final del plazo.",
+    "importancia": "Herramienta financiera clave para empresas. Permite acceder a equipos caros (servidores, maquinaria SMD) sin descapitalizarse y tiene ventajas impositivas."
+   },
+   {
+    "termino": "Personalidad jurídica",
+    "emoji": "🏢",
+    "color": "#EC4899",
+    "definicion": "Atributo de las sociedades regularmente constituidas por el cual son sujetos de derecho distintos de los socios, con patrimonio, nombre y domicilio propios.",
+    "importancia": "Idea clave para emprender. Con sociedad (SRL/SA), pierden solo lo aportado. A nombre personal, responden con todo. La personalidad jurídica protege el patrimonio personal."
+   },
+   {
+    "termino": "SRL",
+    "emoji": "🏪",
+    "color": "#10B981",
+    "definicion": "Sociedad de Responsabilidad Limitada. Tipo societario donde los socios (mín 2, máx 50) limitan responsabilidad al aporte. Capital en cuotas, administrada por gerentes. Ideal para PyMEs.",
+    "importancia": "Forma jurídica más usada por PyMEs en Argentina. Si arman empresa de software o electrónica con socios, lo más probable es una SRL: protege patrimonio y costos razonables."
+   }
+  ],
+  "semaforo_conceptos": [
+   "Consentimiento (elemento esencial)",
+   "Obligaciones de medios vs resultado",
+   "Rescisión, resolución y nulidad",
+   "Leasing y franquicia"
+  ],
+  "postits_conceptos": [
+   "Contrato",
+   "Leasing",
+   "Personalidad Jurídica",
+   "SRL"
+  ]
+ },
+ "sabias": {
+  "flip_cards": [
+   {
+    "emoji": "🍔",
+    "frente": "¿Sabías que McDonald's no es dueña de la mayoría de sus locales?",
+    "dorso": "El 93% de los locales de McDonald's son franquicias. No opera la mayoría directamente. Pero hay un secreto: el verdadero negocio es alquilar a los franquiciados los terrenos donde se instalan. Son uno de los mayores propietarios inmobiliarios del mundo.",
+    "color": "#F59E0B"
+   },
+   {
+    "emoji": "🏢",
+    "frente": "¿Sabías que la primera SA de la historia se fundó en 1602?",
+    "dorso": "La Compañía Holandesa de las Indias Orientales (VOC) fue la primera Sociedad Anónima. Fue la primera que vendió acciones al público (Bolsa de Ámsterdam). Llegó a ser la corporación más valiosa de la historia: 7,9 billones de dólares actuales. Más que Apple, Google, Amazon y Microsoft juntas.",
+    "color": "#3B82F6"
+   },
+   {
+    "emoji": "💻",
+    "frente": "¿Sabías que en Argentina podés crear una empresa 100% online en 24 hs?",
+    "dorso": "Desde 2017 existe la SAS (Sociedad por Acciones Simplificada), regulada por la Ley 27.349. Se constituye totalmente online con firma digital en menos de 24 horas. Está pensada para emprendedores y startups, con capital mínimo bajo y flexibilidad.",
+    "color": "#10B981"
+   },
+   {
+    "emoji": "📜",
+    "frente": "'Pacta sunt servanda' tiene más de 2000 años",
+    "dorso": "El principio 'pacta sunt servanda' (los pactos deben cumplirse) viene del Derecho Romano. Sigue siendo la base del Derecho Contractual moderno en todo el mundo. Está en el art. 959 del Código Civil y Comercial argentino: 'Todo contrato válidamente celebrado es obligatorio para las partes'.",
+    "color": "#DC2626"
+   }
+  ],
+  "linea_de_tiempo": [
+   {
+    "year": "1602",
+    "text": "Primera Sociedad Anónima (Compañía Holandesa de las Indias Orientales)",
+    "emoji": "🚢"
+   },
+   {
+    "year": "1869",
+    "text": "Código de Comercio argentino",
+    "emoji": "📜"
+   },
+   {
+    "year": "1972",
+    "text": "Ley General de Sociedades 19.550",
+    "emoji": "⚖️"
+   },
+   {
+    "year": "2015",
+    "text": "Código Civil y Comercial unificado (Ley 26.994)",
+    "emoji": "📚"
+   },
+   {
+    "year": "2017",
+    "text": "Ley 27.349: SAS para emprendedores",
+    "emoji": "💻"
+   }
+  ],
+  "encuesta": {
+   "pregunta": "¿Qué dato te sorprendió más?",
+   "opciones": [
+    {
+     "emoji": "🍔",
+     "text": "Que McDonald's gana más alquilando terrenos que vendiendo hamburguesas",
+     "votos_iniciales": 45
+    },
+    {
+     "emoji": "🚢",
+     "text": "Que la primera SA se fundó en 1602 y aún hoy se usa el modelo",
+     "votos_iniciales": 28
+    },
+    {
+     "emoji": "💻",
+     "text": "Que se puede armar una empresa online en 24 horas (SAS)",
+     "votos_iniciales": 27
+    }
+   ]
+  }
+ },
+ "cruces": {
+  "exposicion_estudiantes": {
+   "consigna": "Elegí un tema y preparalo para exponer en 5 minutos a tus compañeros.",
+   "temas_disponibles": [
+    {
+     "id": 1,
+     "titulo": "¿Por qué conviene una SRL para emprendimientos de software?",
+     "materias_vinculadas": [
+      "Administración",
+      "Emprendedorismo"
+     ],
+     "emoji": "💻",
+     "color": "#1E40AF",
+     "guia": "Investigá: ¿cuál es la responsabilidad limitada? ¿Qué pasa si la empresa fracasa? ¿Cuáles son los costos?"
+    },
+    {
+     "id": 2,
+     "titulo": "Cómo funciona una franquicia: el caso McDonald's o Grido",
+     "materias_vinculadas": [
+      "Marketing",
+      "Economía"
+     ],
+     "emoji": "🏪",
+     "color": "#F59E0B",
+     "guia": "Investigá: ¿qué invierte el franquiciado? ¿Cuánto gana? ¿Quién controla la calidad?"
+    },
+    {
+     "id": 3,
+     "titulo": "Locación de obra vs locación de servicios en tu carrera técnica",
+     "materias_vinculadas": [
+      "Derechos Laborales",
+      "Orientación Vocacional"
+     ],
+     "emoji": "🔧",
+     "color": "#10B981",
+     "guia": "Investigá: ¿cuándo te conviene firmar cada una? ¿Cuáles son tus obligaciones y derechos en cada caso?"
+    }
+   ]
+  },
+  "puentes": [
+   {
+    "materia": "Administración",
+    "emoji": "💼",
+    "color": "#1E40AF",
+    "conexion": "La forma legal de la empresa (SRL, SA) determina su estructura organizacional, sus órganos de administración y sus obligaciones.",
+    "pregunta": "¿Cómo afecta la personalidad jurídica a la organización de una empresa?",
+    "vinculo": "La SRL necesita gerentes; la SA necesita directorio, asamblea y sindicatura."
+   },
+   {
+    "materia": "Economía",
+    "emoji": "📊",
+    "color": "#F59E0B",
+    "conexion": "Los contratos son la base del intercambio económico. Sin seguridad jurídica en los contratos, no hay mercado posible.",
+    "pregunta": "¿Qué pasaría con la economía si no se cumplieran los contratos?",
+    "vinculo": "El principio 'pacta sunt servanda' es fundamental para la confianza en los negocios."
+   },
+   {
+    "materia": "Programación / Sistemas",
+    "emoji": "💻",
+    "color": "#3B82F6",
+    "conexion": "Cuando desarrollen software, firmarán contratos de obra (si es a medida) o de servicios (si es soporte). La diferencia define qué les pueden exigir.",
+    "pregunta": "¿Qué tipo de contrato deberían firmar para un desarrollo de software 'a medida'?",
+    "vinculo": "Obligación de resultado: el código debe funcionar según las especificaciones, no solo 'se hizo el esfuerzo'."
+   },
+   {
+    "materia": "Electrónica",
+    "emoji": "⚡",
+    "color": "#EC4899",
+    "conexion": "Las empresas de electrónica usan leasing para maquinaria cara (SMD, medición), franquicias para distribuir productos, y concesiones para servicio técnico.",
+    "pregunta": "¿Qué contrato elegirían para acceder a maquinaria cara que se vuelve obsoleta rápido?",
+    "vinculo": "El leasing permite renovar tecnología sin descapitalizarse y tiene ventajas impositivas."
+   }
+  ],
+  "telarana": [
+   {
+    "target": "Historia",
+    "emoji": "📜",
+    "color": "#10B981",
+    "desc": "Origen de las Sociedades Anónimas en el comercio internacional (siglo XVII)"
+   },
+   {
+    "target": "Filosofía",
+    "emoji": "💭",
+    "color": "#6366F1",
+    "desc": "Justicia contractual: ¿es justo obligar a cumplir un contrato firmado bajo presión?"
+   },
+   {
+    "target": "Matemática Financiera",
+    "emoji": "📈",
+    "color": "#3B82F6",
+    "desc": "Cálculo del costo total de un leasing (CFT, TNA, valor residual)"
+   }
+  ]
+ },
+ "cierre": {
+  "glosario": [
+   {
+    "termino": "Contrato",
+    "emoji": "📝",
+    "definicion": "Acto jurídico mediante el cual dos o más partes manifiestan su consentimiento para crear, regular, modificar, transferir o extinguir relaciones jurídicas patrimoniales.",
+    "categoria": "Concepto base"
+   },
+   {
+    "termino": "Consentimiento",
+    "emoji": "🤝",
+    "definicion": "Acuerdo de voluntades entre las partes, formado con la oferta de una y la aceptación de la otra. Debe ser libre y consciente.",
+    "categoria": "Elementos esenciales"
+   },
+   {
+    "termino": "Pacta sunt servanda",
+    "emoji": "📜",
+    "definicion": "Principio del Derecho Romano según el cual los pactos deben cumplirse. Base de la seguridad jurídica en los negocios.",
+    "categoria": "Principios"
+   },
+   {
+    "termino": "Resolución",
+    "emoji": "💔",
+    "definicion": "Extinción del contrato por incumplimiento de una parte. Sus efectos suelen ser retroactivos.",
+    "categoria": "Extinción"
+   },
+   {
+    "termino": "Vicio redhibitorio",
+    "emoji": "🔍",
+    "definicion": "Defecto oculto de la cosa vendida que la hace impropia para su destino y por el cual el vendedor debe responder.",
+    "categoria": "Compraventa"
+   },
+   {
+    "termino": "Leasing",
+    "emoji": "💼",
+    "definicion": "Contrato por el cual el dador transfiere al tomador la tenencia de un bien a cambio de un canon, dándole opción de compra al final.",
+    "categoria": "Contratos modernos"
+   },
+   {
+    "termino": "Franquicia",
+    "emoji": "🏪",
+    "definicion": "Contrato por el cual el franquiciante otorga al franquiciado el derecho a usar un sistema probado, marca y know-how a cambio de canon + regalías.",
+    "categoria": "Contratos modernos"
+   },
+   {
+    "termino": "Personalidad jurídica",
+    "emoji": "🏢",
+    "definicion": "Atributo por el cual la sociedad regularmente constituida es un sujeto de derecho distinto de los socios, con patrimonio, nombre y domicilio propios.",
+    "categoria": "Sociedades"
+   },
+   {
+    "termino": "SRL",
+    "emoji": "🏪",
+    "definicion": "Sociedad de Responsabilidad Limitada. Capital en cuotas, mín 2 y máx 50 socios, responsabilidad limitada al aporte. Ideal para PyMEs.",
+    "categoria": "Tipos societarios"
+   },
+   {
+    "termino": "SA",
+    "emoji": "🏢",
+    "definicion": "Sociedad Anónima. Capital en acciones (transmisibles libremente), responsabilidad limitada al aporte. Para empresas grandes.",
+    "categoria": "Tipos societarios"
+   },
+   {
+    "termino": "Inoponibilidad",
+    "emoji": "⚖️",
+    "definicion": "Técnica jurídica por la cual los jueces 'corren el velo societario' y atribuyen consecuencias a los socios cuando se usa la sociedad para fraude.",
+    "categoria": "Sociedades"
+   },
+   {
+    "termino": "SAS",
+    "emoji": "💻",
+    "definicion": "Sociedad por Acciones Simplificada. Regulada por Ley 27.349 (2017). Se constituye 100% online en 24 horas. Para emprendedores.",
+    "categoria": "Tipos societarios"
+   }
+  ],
+  "recursos": [
+   {
+    "tipo": "📖 Libro",
+    "title": "Manual de Contratos Civiles y Comerciales - Ricardo Lorenzetti",
+    "desc": "Manual completo sobre teoría general de contratos y contratos en particular según el nuevo Código Civil y Comercial.",
+    "nivel": "Avanzado",
+    "color": "#1E40AF"
+   },
+   {
+    "tipo": "🌐 Web",
+    "title": "Código Civil y Comercial de la Nación - InfoLEG",
+    "desc": "Texto completo del Código vigente desde 2015 (Ley 26.994). Permite buscar artículos sobre contratos y obligaciones.",
+    "nivel": "Intermedio",
+    "color": "#F59E0B"
+   },
+   {
+    "tipo": "🌐 Web",
+    "title": "Ley General de Sociedades 19.550 - InfoLEG",
+    "desc": "Texto completo de la Ley de Sociedades con reformas. Fundamental para profundizar en tipos societarios.",
+    "nivel": "Intermedio",
+    "color": "#EC4899"
+   },
+   {
+    "tipo": "🎬 Video",
+    "title": "¿Qué es una SRL? Diferencias con SA - Emprender Mejor",
+    "desc": "Video explicativo en lenguaje simple sobre SRL vs SA, con ejemplos argentinos. Ideal para entender cuál conviene.",
+    "nivel": "Introductorio",
+    "color": "#10B981"
+   },
+   {
+    "tipo": "🌐 Web",
+    "title": "Trámites a Distancia (TAD) - Constitución de SAS",
+    "desc": "Plataforma oficial para constituir SAS en menos de 24 horas. Útil para ver el proceso real de crear empresa.",
+    "nivel": "Introductorio",
+    "color": "#3B82F6"
+   }
+  ]
+ }
 }
